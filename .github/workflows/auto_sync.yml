@@ -21,4 +21,3 @@ jobs:
           git add archive_state_v2.json
           git diff --staged --quiet || git commit -m "Sync archive_state_v2.json"
           git push
-          
