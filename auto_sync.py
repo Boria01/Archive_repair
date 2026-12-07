@@ -60,7 +60,7 @@ STATE_FILE = Path(require_str_env("STATE_FILE", "archive_state_v2.json"))
 MAX_MESSAGES_PER_RUN = require_int_env("MAX_MESSAGES_PER_RUN", 300)
 MAX_RUNTIME_MIN = require_float_env("MAX_RUNTIME_MIN", 300.0)
 MAX_HASH_MB = require_int_env("MAX_HASH_MB", 150)
-FLUSH_EVERY = 40
+FLUSH_EVERY = 25
 CAPTION_LIMIT = 1024
 ALBUM_SIZE = 10
 
@@ -105,7 +105,7 @@ MODEL_COOLDOWN: dict[str, float] = {}
 tg = TelegramClient(
     StringSession(TG_SESSION), TG_API_ID, TG_API_HASH, flood_sleep_threshold=300
 )
-ai = genai.Client(api_key=GEMINI_API_KEY, http_options=types.HttpOptions(timeout=25000))
+ai = genai.Client(api_key=GEMINI_API_KEY, http_options=types.HttpOptions(timeout=45000))
 GEMINI_MODELS: list[str] = []
 TARGET = None
 
@@ -243,8 +243,8 @@ def safe_name(name: str, fallback: str) -> str:
     return re.sub(r'[\\/:*?"<>|\r\n]+', "_", name).strip(" .") or fallback
 
 
-async def tg_call(fn, *a, timeout_sec: float = 45.0, **kw):
-    for attempt in range(4):
+async def tg_call(fn, *a, timeout_sec: float = 90.0, **kw):
+    for attempt in range(3):
         try:
             return await asyncio.wait_for(fn(*a, **kw), timeout=timeout_sec)
         except FloodWaitError as e:
@@ -253,7 +253,7 @@ async def tg_call(fn, *a, timeout_sec: float = 45.0, **kw):
             log(f"FloodWait {e.seconds}s, жду")
             await asyncio.sleep(e.seconds + 1)
         except (asyncio.TimeoutError, ConnectionError, OSError) as e:
-            if attempt == 3:
+            if attempt == 2:
                 raise TransientError(f"Telegram timeout/error: {type(e).__name__}")
             await asyncio.sleep(2 ** attempt)
     raise TransientError("Telegram недоступен после попыток")
@@ -292,7 +292,7 @@ async def classify(caption: str, names: list[str], channel: str) -> dict:
         if "gemma" not in m.lower():
             kwargs["config"] = types.GenerateContentConfig(response_mime_type="application/json")
         try:
-            resp = await asyncio.wait_for(ai.aio.models.generate_content(**kwargs), timeout=25.0)
+            resp = await asyncio.wait_for(ai.aio.models.generate_content(**kwargs), timeout=40.0)
             txt = re.sub(r"^```(?:json)?\s*|\s*```$", "", (resp.text or "").strip(), flags=re.DOTALL).strip()
             data = json.loads(txt)
             if isinstance(data, list):
@@ -333,7 +333,11 @@ async def prepare_item(m, state: dict, run_hashes: set):
 
     data, inner = None, []
     if is_photo or size <= MAX_HASH_MB * 1024 * 1024:
-        data = await tg_call(tg.download_media, m, file=bytes, timeout_sec=35.0)
+        try:
+            data = await tg_call(tg.download_media, m, file=bytes, timeout_sec=90.0)
+        except TransientError as e:
+            log(f"   пропускаю {name} (msg={m.id}) из-за таймаута скачивания: {e}")
+            return None
         if not data:
             return None
         digest = sha256_bytes(data)
@@ -466,7 +470,7 @@ async def source_file(s: dict, use_media: bool):
     elif use_media and s["src"].media:
         return s["src"].media
     else:
-        data = await tg_call(tg.download_media, s["src"], file=bytes, timeout_sec=35.0)
+        data = await tg_call(tg.download_media, s["src"], file=bytes, timeout_sec=90.0)
     bio = io.BytesIO(data)
     bio.name = s["meta"]["name"]
     return bio
@@ -590,7 +594,7 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> None:
         save_state(state)
 
     for idx, unit in enumerate(units, start=1):
-        if idx % 10 == 0:
+        if idx % 25 == 0:
             log(f"   [{ch_key}] единица {idx}/{len(units)}, в очереди плат: {len(pending)}")
         if time.monotonic() > deadline:
             log("   лимит времени, останавливаюсь")
