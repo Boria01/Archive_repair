@@ -1,12 +1,32 @@
 {
  "last_ids": {
-  "BIOSARCHIVE_PHOTOS": 1,
-  "videocard_notebook_resistance": 1,
-  "biosarchive": 1,
-  "schematicslaptop": 1
+  "BIOSARCHIVE_PHOTOS": 3,
+  "videocard_notebook_resistance": 40,
+  "biosarchive": 574,
+  "schematicslaptop": 12
  },
  "files": {},
- "doc_ids": {},
+ "doc_ids": {
+  "5868422779568652744": "unsorted",
+  "5868422779568652749": "unsorted",
+  "5868422779568652751": "unsorted"
+ },
  "boards": {},
- "unsorted": []
+ "unsorted": [
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 2,
+   "name": "Lenovo laptop motherboard schematic diagram.pdf"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 4,
+   "name": "MFL67099809-E1941S-EN-20110105.pdf"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 6,
+   "name": "power mosfet - eq.pdf"
+  }
+ ]
 }
