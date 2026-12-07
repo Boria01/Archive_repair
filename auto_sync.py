@@ -17,20 +17,58 @@ from telethon import TelegramClient
 from telethon.errors import FloodWaitError
 from telethon.sessions import StringSession
 
-TG_API_ID = int(os.environ["TG_API_ID"].strip())
-TG_API_HASH = os.environ["TG_API_HASH"].strip()
-TG_SESSION = os.environ["TG_SESSION"].strip()
-GEMINI_API_KEY = os.environ["GEMINI_API_KEY"].strip()
-TARGET_CHANNEL_ID = int(os.environ.get("TARGET_CHANNEL_ID", "-1005684382147").strip())
 
-MODEL_NAME = os.environ.get("GEMINI_MODEL", "gemini-3-flash-preview")
-STATE_FILE = Path(os.environ.get("STATE_FILE", "archive_state_v2.json"))
-MAX_MESSAGES_PER_RUN = int(os.environ.get("MAX_MESSAGES_PER_RUN", "300"))
-MAX_RUNTIME_MIN = float(os.environ.get("MAX_RUNTIME_MIN", "300"))
-MAX_HASH_MB = int(os.environ.get("MAX_HASH_MB", "150"))
+def require_str_env(name: str, default: str | None = None) -> str:
+    raw = os.environ.get(name, "").strip()
+    if raw:
+        return raw
+    if default is not None:
+        return default
+    raise RuntimeError(f"Не задана переменная окружения: {name}")
+
+
+def require_int_env(name: str, default: int | None = None) -> int:
+    raw = os.environ.get(name, "").strip()
+    if not raw:
+        if default is not None:
+            return default
+        raise RuntimeError(f"Не задана числовая переменная окружения: {name}")
+    try:
+        return int(raw)
+    except ValueError as e:
+        raise RuntimeError(f"Переменная {name} должна быть целым числом, получено: {raw!r}") from e
+
+
+def require_float_env(name: str, default: float) -> float:
+    raw = os.environ.get(name, "").strip()
+    if not raw:
+        return default
+    try:
+        return float(raw)
+    except ValueError as e:
+        raise RuntimeError(f"Переменная {name} должна быть числом, получено: {raw!r}") from e
+
+
+TG_API_ID = require_int_env("TG_API_ID")
+TG_API_HASH = require_str_env("TG_API_HASH")
+TG_SESSION = require_str_env("TG_SESSION")
+GEMINI_API_KEY = require_str_env("GEMINI_API_KEY")
+TARGET_CHANNEL_ID = require_int_env("TARGET_CHANNEL_ID", -1005684382147)
+
+ENV_GEMINI_MODELS = os.environ.get("GEMINI_MODELS", "").strip()
+STATE_FILE = Path(require_str_env("STATE_FILE", "archive_state_v2.json"))
+MAX_MESSAGES_PER_RUN = require_int_env("MAX_MESSAGES_PER_RUN", 300)
+MAX_RUNTIME_MIN = require_float_env("MAX_RUNTIME_MIN", 300.0)
+MAX_HASH_MB = require_int_env("MAX_HASH_MB", 150)
 FLUSH_EVERY = 40
 CAPTION_LIMIT = 1024
 ALBUM_SIZE = 10
+
+DEFAULT_GEMINI_MODELS = [
+    "gemini-3.8-flash",
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+]
 
 CHANNELS = [
     "https://t.me/BIOSARCHIVE_PHOTOS",
@@ -62,11 +100,13 @@ REV_RE = [re.compile(p, re.I) for p in (
 )]
 
 SKIP_ATTRS = ("video", "sticker", "voice", "audio", "gif", "video_note")
+MODEL_COOLDOWN: dict[str, float] = {}
 
 tg = TelegramClient(
     StringSession(TG_SESSION), TG_API_ID, TG_API_HASH, flood_sleep_threshold=300
 )
-ai = genai.Client(api_key=GEMINI_API_KEY)
+ai = genai.Client(api_key=GEMINI_API_KEY, http_options=types.HttpOptions(timeout=45000))
+GEMINI_MODELS: list[str] = []
 TARGET = None
 
 
@@ -78,13 +118,53 @@ def log(*a) -> None:
     print(*a, flush=True)
 
 
+def init_gemini_models() -> list[str]:
+    if ENV_GEMINI_MODELS:
+        models = [m.strip().removeprefix("models/") for m in ENV_GEMINI_MODELS.split(",") if m.strip()]
+        log(f"Использую модели Gemini из ENV: {models}")
+        return models
+
+    candidates: list[str] = []
+    try:
+        for m in ai.models.list():
+            name = getattr(m, "name", "") or ""
+            clean = name.removeprefix("models/")
+            low = clean.lower()
+            if not clean:
+                continue
+            if not ("gemini" in low or "gemma-3" in low or "gemma-4" in low):
+                continue
+            if any(
+                bad in low
+                for bad in (
+                    "embedding", "imagen", "veo", "tts", "audio", "aqa",
+                    "image", "computer-use", "pro", "live", "transcribe", "omni", "genie",
+                )
+            ):
+                continue
+            candidates.append(clean)
+    except Exception as e:
+        log(f"Не удалось получить список моделей через models.list(): {e}")
+
+    for fb in DEFAULT_GEMINI_MODELS:
+        if fb not in candidates:
+            candidates.append(fb)
+
+    candidates.sort(key=lambda x: (
+        0 if "flash-lite" in x.lower() else (1 if "flash" in x.lower() else 2),
+        x,
+    ))
+    log(f"Кандидаты моделей Gemini: {candidates}")
+    return candidates
+
+
 def load_state() -> dict:
     data = {}
     if STATE_FILE.exists():
         data = json.loads(STATE_FILE.read_text(encoding="utf-8"))
     data.setdefault("last_ids", {})
     data.setdefault("files", {})      # sha -> {board, name}
-    data.setdefault("doc_ids", {})    # telegram document id -> sha или "processed"
+    data.setdefault("doc_ids", {})    # telegram document id -> sha / "junk" / "unsorted"
     data.setdefault("boards", {})
     data.setdefault("unsorted", [])
     return data
@@ -205,21 +285,35 @@ async def classify(caption: str, names: list[str], channel: str) -> dict:
 Файлы: {", ".join(names[:40])}
 Текст: {caption[:1500]}
 """
-    cfg = types.GenerateContentConfig(response_mime_type="application/json", temperature=0)
-    for attempt in range(4):
+    now = time.monotonic()
+    for m in list(GEMINI_MODELS):
+        if MODEL_COOLDOWN.get(m, 0.0) > now:
+            continue
+        kwargs: dict = {"model": m, "contents": prompt}
+        if "gemma" not in m.lower():
+            kwargs["config"] = types.GenerateContentConfig(response_mime_type="application/json")
         try:
-            resp = await ai.aio.models.generate_content(
-                model=MODEL_NAME, contents=prompt, config=cfg
-            )
-            data = json.loads(resp.text)
+            resp = await ai.aio.models.generate_content(**kwargs)
+            txt = re.sub(r"^```(?:json)?\s*|\s*```$", "", (resp.text or "").strip(), flags=re.DOTALL).strip()
+            data = json.loads(txt)
             if isinstance(data, list):
-                data = data[0]
+                data = data[0] if data else {}
             if isinstance(data, dict):
                 return data
         except Exception as e:
-            log(f"Gemini попытка {attempt + 1}: {e}")
-        await asyncio.sleep(2 * (attempt + 1) ** 2)
-    raise TransientError("Gemini не ответил")
+            err_s = str(e)
+            if "404" in err_s or "NOT_FOUND" in err_s:
+                log(f"Модель {m} вернула 404 — убираю из списка")
+                if m in GEMINI_MODELS:
+                    GEMINI_MODELS.remove(m)
+                continue
+            if any(code in err_s for code in ("429", "RESOURCE_EXHAUSTED", "503", "504", "DEADLINE_EXCEEDED")):
+                log(f"Модель {m} временно недоступна ({err_s[:80]}), кулдаун 10 мин")
+                MODEL_COOLDOWN[m] = time.monotonic() + 600
+                continue
+            log(f"Ошибка Gemini на модели {m}: {e}")
+
+    raise TransientError("Нет доступных моделей Gemini в этом прогоне")
 
 
 def is_candidate(m) -> bool:
@@ -532,8 +626,9 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> None:
 
 
 async def main() -> None:
-    global TARGET
+    global TARGET, GEMINI_MODELS
     state = load_state()
+    GEMINI_MODELS = init_gemini_models()
     deadline = time.monotonic() + MAX_RUNTIME_MIN * 60
 
     await tg.connect()
@@ -558,4 +653,3 @@ async def main() -> None:
 
 if __name__ == "__main__":
     asyncio.run(main())
-        
