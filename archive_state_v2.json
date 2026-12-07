@@ -1,9 +1,9 @@
 {
  "last_ids": {
-  "BIOSARCHIVE_PHOTOS": 34,
-  "videocard_notebook_resistance": 40,
-  "biosarchive": 574,
-  "schematicslaptop": 12
+  "BIOSARCHIVE_PHOTOS": 306,
+  "videocard_notebook_resistance": 45,
+  "biosarchive": 744,
+  "schematicslaptop": 31
  },
  "files": {
   "69c59ac25f5eb60cb9d24401ae5971bfcc6201980b10b22a0cf242a4ca9fab67": {
@@ -85,6 +85,1118 @@
   "c57635a45e2ce75a6b0860dd3d1d6f1f85a7c2f00223385144e9675db7a1873d": {
    "board": "092592",
    "name": "DJ1 CP DISCRETE (09259-2 4EK01) PHOTO.zip"
+  },
+  "8fd0108bfbcfd6fcd5e84f8ff45d220ef3d03ddac2c659beb48c30d6aaaa0ada": {
+   "board": "6050A0066801",
+   "name": "6050A0066801-MB-A02.ZIP"
+  },
+  "45a96063053eba43a73d49f200079a5882d28a1d7f9f3b06286057b2e0b6202c": {
+   "board": "6050A2371701",
+   "name": "6050A2371701-MB-A01.zip"
+  },
+  "f0150c47cf5d831946c4568638af3dbb3f34006ee905c5af5b33eabcad9bd018": {
+   "board": "6050A2466401",
+   "name": "6050A2466401-MB-A0.zip"
+  },
+  "f89eed87a54c0b6d35e21b07bc8f9257c9981ec437618b6f2646a9bbb4708c74": {
+   "board": "6050A2489901",
+   "name": "6050A2489901 MB-A02.ZIP"
+  },
+  "d999a05347c5c245a997a4caf7b0596d7248d8b1ec52a14e82087d655e254091": {
+   "board": "6050A2559101",
+   "name": "6050A2559101-MB-A03.zip"
+  },
+  "ea1f607f6b53b88bea73ea8d0e8223e07c6815d382fe6a7bea330c53bf8411df": {
+   "board": "112532",
+   "name": "11253-2 (4ST06).ZIP"
+  },
+  "6ec551f28dae92996e44d2fe918e216b5172f51b631f7df561b97026aadf7857": {
+   "board": "132831",
+   "name": "13283-1 XY1KC.ZIP"
+  },
+  "6fa7f8b3a86c60eb746a7453cc47dea9f6d8008e80ce74a5c308ffc2f633364d": {
+   "board": "142051",
+   "name": "14205-1 (02F04).ZIP"
+  },
+  "54e8f8bf9d0c9d2085888290d0964db80438e03201d967641df9b9606137c4a7": {
+   "board": "153411",
+   "name": "15341-1(91N85).ZIP"
+  },
+  "efb8e13684b8a12191e6466a5af6847167ea9833502df7d12ccf60539f3f6c55": {
+   "board": "152501",
+   "name": "15250-1 RXDMV.ZIP"
+  },
+  "51e723d7d8228687c1a7e0fa9a089a8ca61615d41e7381aa939b9c3154bf7649": {
+   "board": "A15HC",
+   "name": "A15HC (REV 2.0).zip"
+  },
+  "08113bd50125eee467ebd47729389798b029f1d2cbbd9f78a796c71fb1c483b4": {
+   "board": "8203115A",
+   "name": "A1278 (820-3115-A).zip"
+  },
+  "428a65aee8866d56ec9702db11d0d77e1786c3dea60d64bc466273a545453fd7": {
+   "board": "LAB843P",
+   "name": "AAL10 LA-B843P (REV 1.0) (A00) 2015-07-29.zip"
+  },
+  "94085f30efa89e7065ee3f1574f54585a30e0be33445457042192bb79326c969": {
+   "board": "LAB912P",
+   "name": "AAL11 LA-B912P (REV 1.0) (A00) 2015-01-21.zip"
+  },
+  "408bb12db40e43afb785b64789d0af460483996bd3a08383ca5af993d29fc5c4": {
+   "board": "LAC451P",
+   "name": "AAZ50 LA-C451P (REV 1.0) 2019-09-25.ZIP"
+  },
+  "40f0ee9595cde7d09687a0623b6e68c40544fbc6dd160750a73cd858252f2a70": {
+   "board": "LAC781P",
+   "name": "ABL51 LA-C781P (REV 1.0) 2015-03-20 .zip"
+  },
+  "b360d73d80361659f74ff5954f101c57a0f1535dfc3000ce8b96a739ba35f585": {
+   "board": "LAC811P",
+   "name": "ABQ52 LA-C811P (REV 1.0) 2015-04-02 .zip"
+  },
+  "ad50521751c41323fab788d2f1c4a308888d97344cbd328de081a8bca177d22e": {
+   "board": "NMA272",
+   "name": "ACLI1-ACLU2 NM-A272 (REV 1.0).ZIP"
+  },
+  "69809d527ff79cd63dcfaa345ff9ab187bcdd83425caa177cd65eafd653966e1": {
+   "board": "NMA362",
+   "name": "ACLU1 ACLU NM-A271 (REV 1.0).ZIP"
+  },
+  "a6f523bcd1b3f58eb0f7904e49145f8fd1f1b3ed878d5bf10e0c89ede35bd9e6": {
+   "board": "NMA362",
+   "name": "ACLU3 ACLU4 NM-A362 (REV 1.0).zip"
+  },
+  "f1aa6a1cd47f4e681ad206273649ef63a8a58ef5e537c4711d9f8d27269529de": {
+   "board": "NMA362",
+   "name": "ACLU3 ACLU4 UMA NM-A362 (REV 1.0).zip"
+  },
+  "2de99c2c49c6c4c91bc0ec05e1ed2722a83ab09a94fdeee5301dd197bf51b0b4": {
+   "board": "NMA281",
+   "name": "ACLU5 ACLU6 NM-A281 (REV 1.0).zip"
+  },
+  "01bca4097722220c921db73147e793996c76cd3af59dedcb310e9ebdbf266889": {
+   "board": "NMA291",
+   "name": "ACLU8 ACLU9 NM-A291 (REV 1.0).zip"
+  },
+  "b0da1e586662df304354f42b7dfcab6b7fb78b04d73301a6ba25763171d58842": {
+   "board": "NMA311",
+   "name": "ACLU9 ACLU0 NM-A311 (REV 1.0).zip"
+  },
+  "03d57990380a3a93d80db6fd02a39bfb0e22ea9c7c98afcc7f2764d8e6022843": {
+   "board": "MBX266",
+   "name": "Z50CR  (S1202-2 4RM01) (MBX-266).zip"
+  },
+  "1545d4a1b3cad08d13477335ca129b41e7d299af6274b4e692b8c3731ba1c9c4": {
+   "board": "NMC221",
+   "name": "FY515_516_517_518_FY523_524_525_526_NM_C221_REV_1_0.zip"
+  },
+  "4e69b0c25fc978b81339ecda62103c18e3c4736a992de229658ee393b8e4919a": {
+   "board": "LAG712P",
+   "name": "EDI54 LA-G712P (REV 1.0) (A00) PHOTO.zip"
+  },
+  "d219982175c8e4355ce96123f5ef7151ba47cfee70139a9f74e3ed0f8b23c771": {
+   "board": "LAK321P",
+   "name": "GLMS1 LA-K321P (REV 1B) 2020-08-17.zip"
+  },
+  "9d16c3516d94454a3b84bd93bad12852205ed1aa182af9f5affd92748a666a91": {
+   "board": "NMA273",
+   "name": "ACLUA-ACLUB NM-A273 (REV 1.0) 2013-12-27 PHOTO .zip"
+  },
+  "88c0ecb17b80e38cbeeeb8fdbc8877e0ca197bd5a538ed572e385857b11c7779": {
+   "board": "LAC841P",
+   "name": "ADP80 LA-C841P (REV 3.0) (A02) 2015-11-19 .zip"
+  },
+  "69c18c63ec3364a90ab7a6c3ea3c24fb5c875cec16d445681374cc41bb9b2fad": {
+   "board": "LAC701P",
+   "name": "AHL50-ABL520 LA-C701P (REV 1.0) 2015-09-15.ZIP"
+  },
+  "ff6facb3f6a48dceb0e036c132306136650514392cf738443c0cc417113f87e0": {
+   "board": "NMA161",
+   "name": "AILE2 NM-A161 (REV 1.0) 2013-12-12 .zip"
+  },
+  "e33ee7555e7329e6bf4e7b1a9a58346f5e81f285aed5f778f5ca46c1d9e3ec07": {
+   "board": "NMA151",
+   "name": "AILEI NM-A151 (REV 1.0) 2013-12-12 .ZIP"
+  },
+  "d039bc9a61b9571c7534dab7fad704af954fcc46046a4755da3c1b74ca820dcf": {
+   "board": "X421FL",
+   "name": "X421FL Rev2.0_DISCRETE photo.zip"
+  },
+  "18a44c7e58b2cf9621560d093d453f0fa33a3e01358c297e948c7e3eec3dd14c": {
+   "board": "NMA221",
+   "name": "AITE1 NM-A221 (REV 1.0) 2014-08-07.zip"
+  },
+  "79fd71c146aa15d1c49ba35f62c07f1ee04d543eb73a0af2cf6e31429d52cbbc": {
+   "board": "LAC771P",
+   "name": "AIVP1-AIVP2 LA-C771P (REV 1.0) 2015-03-13.zip"
+  },
+  "59c37f53f6a3b11f222189143254c5cf3cd1f3b21bebc3c0a7d734a6ad29622d": {
+   "board": "LAC291P",
+   "name": "AIWB0 B1 LA-C291P (REV 1.0) 2015-07-08.ZIP"
+  },
+  "96ea42c0d58f7cfb7c75ec3da7f2659990e73cebc424b36dd578ae4abc825d60": {
+   "board": "LAC292P",
+   "name": "AIWB0-B1 LA-C292P (REV 1.0) 2015-07-08.ZIP"
+  },
+  "4cb08a38f591248934892c0fb37df756e22af0d6d8721a1f77eea8daf6901d3c": {
+   "board": "LAB972P",
+   "name": "AS056 LA-B972P (REV 1.0) 2014-10-17.zip"
+  },
+  "8a6fe48ac599a82f07ca93587c4665012a74bdf001b821ca5a9b2eb7b07402c4": {
+   "board": "LAB972P",
+   "name": "ASO56 LA-B972P (REV 1.0) 2014-10-17 .zip"
+  },
+  "90a7ef019ed7954022aafcff2dc30939798687e1fd36e94bef29e7c05c26c529": {
+   "board": "DA0X8M",
+   "name": "DA0X8MMB6D0 REV D (X8M-D) PHOTO.zip"
+  },
+  "55e263ab76f6decc406467de66f35206cbfac710bd512600cd15f2d8c43e5de4": {
+   "board": "LAB211P",
+   "name": "Z5WAL LA-B211P (REV 1.0) 2014-03-26 PHOTO.rar"
+  },
+  "fc364ff91106149321f9323ac80ee1c190474b2b02e5eb666193656b83b787bd": {
+   "board": "LAE903P",
+   "name": "Acer Aspire A515-41G C5V08 LA-E903P REV 1A 2017-05-09 PHOTO .zip"
+  },
+  "58e24361bbc5d75a088aa7111b9b06ce2248b9712379582ffb0ab80aea994dfa": {
+   "board": "DA0LI5",
+   "name": "LENOVO 11E DA0LI5MB6H0 LI5 PHOTO.zip"
+  },
+  "3b1c39919bdebec71dea84efdd43eba878f9f366a10271c0109bc9e4b3a1c0a4": {
+   "board": "4480EC050021",
+   "name": "HP_Envy_X360_CINNA_13_AMD_RR_448_0EC05_0021_Rev_17885_2_photo.zip"
+  },
+  "8e503db1ff97ff9eceb485d19d1563d1cc355f2bb8012573326d4543ff5d4d34": {
+   "board": "ASUS1215N",
+   "name": "ASUS 1215N VX6 (REV 1.5).ZIP"
+  },
+  "51bfe7efb226b54e3161a464d77eb059bbabc827e22a7c055541b82dd6a5f384": {
+   "board": "ASUSFX505DY",
+   "name": "ASUS FX505DY (REV 2.1).zip"
+  },
+  "e85eede1f8e08305a4f7c15d0a864ba0363f09d093949fef66f4db50db5b2e3a": {
+   "board": "LAK661P",
+   "name": "DELL G15 5510 GDL55 LA-K661P REV 1.0(A00) 2021-02-04 photo.zip"
+  },
+  "40045d4703b5b1a195c4f9162484e28922cd19b4c308f46f5c16fc10e70d9e59": {
+   "board": "ASUSX513EA",
+   "name": "ASUS X513EA R5.3.rar"
+  },
+  "81d9de7eb2fc8c93a2a2b61d3331ab54f0b0ca59b5ac93f60a72b53729a7c89b": {
+   "board": "HONOR7APRO",
+   "name": "Honor 7A Pro (AUM-L29) PHOTO.rar"
+  },
+  "f2544fae4dacb40f641ca33f30cc50c5c6a097c9dcc144e4076a7ef3c72b6d7b": {
+   "board": "DA0LI5",
+   "name": "LENOVO 11E DA0LI5MB6H0 LI5 photo.zip"
+  },
+  "b71e2f3179e98e73198b4b4c4a7ec69d9789fae788d4169b8fa9f649913e9b4a": {
+   "board": "CUREUMAHRHPBMV",
+   "name": "HP ProBook 6560b CURE-UMA-HR-HPB_MV-MB-V1 photo.zip"
+  },
+  "160fabf40eddd3edd177b52f13002967b11e96b94adca04f40735b4e7adce847": {
+   "board": "072413",
+   "name": "photo 07241-3 48.4J103.031 -  Wistron Astrosphre MCP.zip"
+  },
+  "bf3d2b84176bcdaa05f0d2fcea1de0bb60ce780018becbb6de80e876bb176da7": {
+   "board": "DABLQ",
+   "name": "Satellite_L50_C_20H_PSKWNE_074016EN_BLQ_DABLQMB16B0_Rev_B_photo.zip"
+  },
+  "ffc3d73ff24150d401b8468cd4210978fffa4be4b298623f487cb40383368783": {
+   "board": "ASUSGL553VD",
+   "name": "ASUS GL553VD (REV 2.0).zip"
+  },
+  "23a60398584b10fc861863e0d4bb2b9d344ac99fcc02860a24defce31d880aee": {
+   "board": "ASUSGU502DU",
+   "name": "ASUS GU502DU (REV 2.0).zip"
+  },
+  "e1235015f432142992605f3bad1cea33b8d6f7a26e5d643ec9bacf9a2a87539b": {
+   "board": "ASUSK42F",
+   "name": "ASUS K42F (REV 3.2).ZIP"
+  },
+  "cf0c46440775ed8d434f7cf0f6be60a51f472275e739cdcc71dd77a60361eccd": {
+   "board": "K42JR",
+   "name": "ASUS K42JR (REV 3.0).zip"
+  },
+  "d5b9e418081001cad165e6043a3b75ee4b927beb3e11740da130c2d0a0a19bdf": {
+   "board": "NMD601",
+   "name": "HY560_HY562_HY664_HY547_HY56B_HY57H_HY665_NM_D601_REV_1_0_2021_03.rar"
+  },
+  "7a997fe655b9aac6e921f64fcb5b1f48fea345b51596348359c6e6ebdefea509": {
+   "board": "X542BP",
+   "name": "ASUS  X542B X542BP_REV.2.0 photo.rar"
+  },
+  "66490500f79723b175f2f78a97e2d38834a89f4fe5c700e5e9ade7042a64428c": {
+   "board": "6050A3147201",
+   "name": "HP 835 G7 Aero G7 LINDEN-6050A3147201-MB-A01 PHOTO.rar"
+  },
+  "a19bd860754736a482c956b82c09abb51fe3fc7661e665cede7586cb5f3d40fb": {
+   "board": "142161",
+   "name": "Dell Inspiron 15-3558 (14-3458)  IRIS HSW_BDW 14216-1 PHOTO.rar"
+  },
+  "cec9b15a189cd4fd28b18fe129608a156f8ef1767e1c0034719349e572a18c44": {
+   "board": "ASUSK43L",
+   "name": "ASUS K43L (REV 3.1).rar"
+  },
+  "5bfc8e8ec03169c0da4bd85e07d64a3a53685779311715e701eb3b3536f25aa7": {
+   "board": "ASUSK50IJ",
+   "name": "ASUS K50IJ (REV 2.3).rar"
+  },
+  "6b8f318159166528a136fc0c51d8cb2b0b9fa19efa7af611515f1b5f63fcbf9b": {
+   "board": "ASUSK501UX",
+   "name": "ASUS K501UX (REV 2.0).rar"
+  },
+  "cdca650ab6f82015f431471f9914f335dc154160099e67767e6c313c610fe336": {
+   "board": "ASUSK54LY",
+   "name": "ASUS K54LY (REV 2.1).rar"
+  },
+  "f5416a7cf3b31d879d355735ad209f7296c49b25b3425313aa5c64659e94402f": {
+   "board": "DA0X8C",
+   "name": "HP X8C DA0X8CMB6E REV E Photo.rar"
+  },
+  "00463e4bb0cdb19b56c4827b377f4ceadc980cb0f45d433b3f669cebc69dca45": {
+   "board": "LAE801P",
+   "name": "HP 15-BS LA-E801P_CKL50_Rev1.0_2017.03.10_UMA photo.zip"
+  },
+  "167aa9636c09a153a56b5b6bfc9ec7e15e17a90945d732c80dbab415b9cb0da6": {
+   "board": "DA0P5D",
+   "name": "HP 15-DY DA0P5DMB8C0 - P5D photo.zip"
+  },
+  "e13b52acafbd4b6c5f90ba0e5cc3b7b3f7d4912781cf358ab7a95a4fdaa75833": {
+   "board": "X54L",
+   "name": "ASUS X54L REV 2.0  PHOTO.rar"
+  },
+  "bec8890b36183c11649b53e42dd8c2bf3eb2c3ea449ac6de7836422e0cc3aba0": {
+   "board": "DA0P5D",
+   "name": "HP 15-DY DA0P5DMB8C0 - P5D photo.zip"
+  },
+  "04cf54edc45fe97ebe8814514b3e5f8a574558ff1232c6888defa64dfe41de3f": {
+   "board": "NMC361",
+   "name": "FG541 FG741 NM-C361 (REV 1.0) PHOTO.zip"
+  },
+  "75cb0ce48b5273b53890d11608ad2fe03d8105c0b7d19d5373d60c67b6e48ba3": {
+   "board": "NMC531",
+   "name": "Lenovo Legion Y540-17IRH NM-C531 FY710 FY714 Rev2.0 photo.zip"
+  },
+  "4f2e572139ec2774e536ae51b42f9d6bc61e9d0e06576c0ea0d0793ddce77da3": {
+   "board": "NMB461",
+   "name": "NM-B461_EL480_EL580_Rev1.0_UMA photo.zip"
+  },
+  "3d926ad829953ba174ab11f7356fb0580c6bcf463a521cb96a57b65fd79c7613": {
+   "board": "LAC503P",
+   "name": "LA-C503P ASW50 photo.rar"
+  },
+  "ff7cd9c52a90996fba8a08bc701e002394774f38bcb38868e79fde5da4cfbb12": {
+   "board": "ASUSUX302",
+   "name": "ASUS UX302 (REV 2.0).zip"
+  },
+  "7ff55b7abdbba3f1c8bf65e5c9def4e62524f4b362cde3fbc1e21d771bee9601": {
+   "board": "ASUSUX32VD",
+   "name": "ASUS UX32VD (REV 2.4).zip"
+  },
+  "a7458abf96222b17abba7f638f56aff2be619e6805ae748427bff9f41a824026": {
+   "board": "NMC871",
+   "name": "GY530 GY531 GY532 NM-C871 photo.zip"
+  },
+  "1a82d34b2b7cc09d761cda1ab6fc7fa7ebc6d5a467c4ed42ff4ee2c64ae10e51": {
+   "board": "LAC292P",
+   "name": "AIWB0-B1 LA-C292P (REV 1.0) PHOTO .ZIP"
+  },
+  "3d2c6f3ab6254aa83cc88d9be8448d3b54488a269f15cfb253c107c2000dff68": {
+   "board": "UX561UAR",
+   "name": "ASUS UX561UAR (REV 2.0).ZIP"
+  },
+  "602021d6705a18dd04f409cc3309b6af9d5f323367c1ff34dde6f2ad32cf62db": {
+   "board": "X55VD",
+   "name": "ASUS X55VD (REV 2.1).zip"
+  },
+  "6c369215296ede23e301b4720c272a4fcff82b38fccf96a5885ed47cdac6a9e2": {
+   "board": "ASUSX55U",
+   "name": "ASUS X55U (REV 1.2).zip"
+  },
+  "85ccd92ab0e04bc0fb44e76e3f1d8df7a76ef6c4c101d66fa751898bfd1433b6": {
+   "board": "6050A2983401",
+   "name": "HP 14-cm0005la 6050A2983401_HAGRID_RevA02_UMA photo.rar"
+  },
+  "611dff61673cc19e46562a1c78c46cd5687fb7be192e4759f9df53b4e2aa41ae": {
+   "board": "ASUSX205TA",
+   "name": "ASUS X205TA (REV 2.0).ZIP"
+  },
+  "1966a67a691ad149be12b7368024d6eb7881e71313b332bf1591f4ea9cdb6b02": {
+   "board": "ASUSX401A",
+   "name": "ASUS X401A (REV 2.0).zip"
+  },
+  "cb4de04c465a74cf56791b9659a0162400686c39994ce240b864c3f23f95479a": {
+   "board": "LAE841P",
+   "name": "CTL51 53 LA-E841P (REV 2.0) PHOTO.zip"
+  },
+  "b45187093c77d692b389384e11e16ae91b19ff66a0e6c9b385c9452958478662": {
+   "board": "CA4DB10L",
+   "name": "ACER SWIFT SF314-51 3 SF314 CA4DB-10L_Rev2.2 photo.zip"
+  },
+  "704a63865fc9bf31597d271f9036fb8eb1b83166e9a61bb3ccd65a7ef47cee5e": {
+   "board": "DA0X8M",
+   "name": "HP Hp 450 G7 da0x8mmb6d0 rev.d photo.zip"
+  },
+  "b71a63c606228a00f9cab6e3bb53c14891a0626ec56f9a2adc2cfb44d76287fb": {
+   "board": "NMA681",
+   "name": "CG410 CG510 NM-A681 (REV 1.0).zip"
+  },
+  "0636b2da7cdedcc708480495b7210053de8d2a76232d5e60661c89746fcc6067": {
+   "board": "LV315KB4480DC04003M",
+   "name": "LENOVO_V130_15IKB_LV315KB_448_0DC04_003M_Rev_17807_3M_DISCRETE_photo.zip"
+  },
+  "ed6d572ff6bd1edb34970b7cd677f8be6dcaca40b8830264da3b8d70d5f79ae1": {
+   "board": "NMA181",
+   "name": "NM-A181 REV 1.0.rar"
+  },
+  "53054a6818bb35021d08e6b85910a93042e66545b910716e7d1fabffec6cc57c": {
+   "board": "LAK051P",
+   "name": "FLV34 LA-K051P REV 1B.rar"
+  },
+  "b3f6f07ef8aad0be3769425c7c7f49eb1ca3117df0d217b5c9e7caffc3277a52": {
+   "board": "ASUSFX505DY",
+   "name": "ASUS FX505DY PHOTO.rar"
+  },
+  "9b7778ade941ab9c3f6a464f939033847dc4e8c419ef9ed70a5e20b13aba5e0a": {
+   "board": "6050A363130",
+   "name": "HSTNN-I20C 6050A363130 PHOTO.rar"
+  },
+  "0de332d628864e009187c45215dc5da99c08f150d27fe7cda178b97443071f0d": {
+   "board": "NB2593",
+   "name": "photo_190.jpg"
+  },
+  "7b6acf5392b0812a57c5ce9c296df1a974f53f828ebdf794d48e061d20d35f23": {
+   "board": "NMB461",
+   "name": "NM-B461_EL480_EL580_Rev1.0_2017.11.17_UMA photo.zip"
+  },
+  "175256fae18aaf94a34af65867a380be6040c36b9e7e7dc5a109b30772917ced": {
+   "board": "LV315KB",
+   "name": "LENOVO_V130_15IKB_LV315KB_448_0DC04_003M_Rev_17807_3M_DISCRETE_photo.zip"
+  },
+  "843e3b5404481f0af72ef177b24196650bf3d7b9c469608518dc3cee5ad008a7": {
+   "board": "DA0U82",
+   "name": "DA0U82MB6D0 REV D PHOTO.rar"
+  },
+  "351300d2fc49880c552aaebf046f68b58a05a40ae4f865b36d8e16d4c5ca4af6": {
+   "board": "NM321",
+   "name": "LENOVO IDEAPAD 320 DG425 DG525 DG725 NM-321 REV 1.0 PHOTO.rar"
+  },
+  "d1cf7e41f7c4f27097ca56f336711346de67b21aa8596a368d7ee5fca3bdd0b1": {
+   "board": "NMB531",
+   "name": "EE485 EE585 NM-B531 REV 1.0 2018-02-22 PHOTO.rar"
+  },
+  "f4325343e4ddaffb1788cd3509dc84d978e043d48c23258f161fff3f3c677523": {
+   "board": "NMA281",
+   "name": "ACLU5 ACLU6 NM-A281 REV 1.0 PHOTO.rar"
+  },
+  "3158a30ccc022a70b15433f4f263f979e27fbc09461f48983eb75acfee68db9d": {
+   "board": "K53SV",
+   "name": "ASUS K53SV REV 3.0 PHOTO.rar"
+  },
+  "18bdf4fe28ec11c1016648291b909f61eb998623743f182b7e24269a28ab711e": {
+   "board": "ASUSX409DL",
+   "name": "ASUS X409DL (REV 2.0).zip"
+  },
+  "a7cf293161def49da5021ee0397cab44e6c7a845681208a6b4565ffe1ad4f2fa": {
+   "board": "ASUSX421IA",
+   "name": "ASUS X421IA (R2.0).zip"
+  },
+  "0ae20bbc93b1abdab7f581a68bd1d45ce20bc01db99c5f5c720026829aefdb84": {
+   "board": "UX550GD",
+   "name": "photo_211.jpg"
+  },
+  "7472b99d855fcd253b022753654c2e44034fb71dcbd9e0b791bce562adde98f6": {
+   "board": "ASUSX550L",
+   "name": "ASUS X550L X550LC (REV 2.0).zip"
+  },
+  "a6e1f16e93f4d63b9397b3df9ade7260f09ebc3166d496096ee46761edcd55fb": {
+   "board": "ASUSX542BP",
+   "name": "ASUS X542BP (REV 2.0).zip"
+  },
+  "b25e22652bbd8b2eb020f2d90193c87139bb3fe6b9fcdf49bb6f114f0d3e7ce8": {
+   "board": "ASUSX451CA",
+   "name": "ASUS X451CA (REV 2.2).zip"
+  },
+  "2886260adc97d06e6d229afbe17f6e8346bd423690f195b23231c24b9df2b327": {
+   "board": "X507MA",
+   "name": "ASUS X507MA (REV 2.1).zip"
+  },
+  "167be1429613a960d1de96a00d4a291298e26c1d2d0f3acf796e07d17fa63835": {
+   "board": "152182",
+   "name": "LENOVO_THINKPAD_X1_WISTRON_LGF-1 15218-2 photo.zip"
+  },
+  "ea60462519cce9523485afe6e36323679cb963bf5da8af240d810c55806930be": {
+   "board": "LAC752P",
+   "name": "ASW70 LA-C752P (REV 1.0).zip"
+  },
+  "fdca290784315cd17ffc59d42f1a25b266772d3e079c9d75da246b2ab0eb2847": {
+   "board": "LA9061P",
+   "name": "VIWZ1 Z2 LA-9061P REV 2A PHOTO.rar"
+  },
+  "d2c6c30143eb58f6db520f7a5bc53e125b3aa59b2bf9ec38d710d30f08a13f0b": {
+   "board": "DAH98",
+   "name": "DAH98MB38B0 REV.B HF Quanta H98_ PHOTO.7z"
+  },
+  "38955e61267272e1e19ce03c67575d74397414b63e451af43d73458a4f985213": {
+   "board": "LAH461P",
+   "name": "HP15-DK0064UR LA-H461P Photo.zip"
+  },
+  "5a79638ed35ff2dd8d3f7e2cb52465a1546106e2da598420f5bbb42ef87afe76": {
+   "board": "DA00PA",
+   "name": "HP 14s-dq1033ur DA00PAMB6D0 0PAD REV G photo.zip"
+  },
+  "f581cabe1a3d4fc5da15d5bcc98ea7bb8c833a2a819ec2fb7976f3c850d7ef5d": {
+   "board": "LAB092P",
+   "name": "ZIWB2 ZIWB3 ZIWE1 LA-B092P (REV 1.0) PHOTO .zip"
+  },
+  "2b24926849dc870c1cf51da11e1dccacaa56acc21f83253326e429e8ac941cdf": {
+   "board": "6050A2637901",
+   "name": "HP_EliteBook_840_G2_CHICLET_6050A2637901_MB_A02_UMA.rar"
+  },
+  "7bad69452d8735c318ecd75807c9ff1de2c4380c87527e45833477acc18eae5a": {
+   "board": "X512DK",
+   "name": "ASUS X512DK REV 2.1 PHOTO.rar"
+  },
+  "1e1177e8a8017eb52816e00da8b3b3db815672894ec1bf1790edb796dd964f56": {
+   "board": "ASUSX550LC",
+   "name": "ASUS X550LC (REV 2.0).zip"
+  },
+  "bdadccd67bc62b8796494771624a9a48a32dbedc7b978942be3051fd1b3739ae": {
+   "board": "ASUSX550LD",
+   "name": "ASUS X550LD (REV 2.0).zip"
+  },
+  "8c0cca3286f69feaf3e94f5e396c968dd1564c9548d0e7ea1b93ee56ad7297f8": {
+   "board": "IT158TC",
+   "name": "M5488 (IT-158TC).ZIP"
+  },
+  "08c743d2b427a302f50b1e6c456362825c9bf590b0e28da5d073e2cf33d6adb2": {
+   "board": "103161",
+   "name": "DV15 HR (10316-1 4IP16).zip"
+  },
+  "9b16e264da7ea2783c724faad71a5ff2b0ef39a88c7fc9ebb0627bf411bec6bd": {
+   "board": "LAD711P",
+   "name": "HP 15-ba016ur la-d711p rev 1.0 2016-03-01 UMA photo.zip"
+  },
+  "d418f1638beaa19c0c77d7753e2301254cfd3038a37b5614422fd448db1c6a53": {
+   "board": "LAD711P",
+   "name": "HP_15_ba055ur_BDL51_LA_D711P_REV_1_0_2016_03_01_Discrete_photo.zip"
+  },
+  "53116c19d40d9a468f3d02629773d640402577814ec02878a8b4e5be56b868e7": {
+   "board": "NMA581",
+   "name": "ThinkPad T460 NM-A581_BT460_Rev3.0_2015.12.24_UMA photo.rar"
+  },
+  "8addb085e98e4b1cae22c172d02624ada2b2755f4528416aebc4a34e896742bc": {
+   "board": "LAJ442P",
+   "name": "HP ELITEBOOK_X360_1040_G7_COMPAL_LA-J442P photo.zip"
+  },
+  "99273169f6950365b129f82e1159e1d50c7446c18533036803ba16da3bdb7f58": {
+   "board": "188481",
+   "name": "ACER Swift SF314-41 STRONGBOW_PK MB 18848-1 photo.zip"
+  },
+  "e0bde0003ad892b706373973f4bcf47b0568945d89430bd4bf605fbe21895870": {
+   "board": "DAX8J",
+   "name": "DAX8JMB16E0 REV E X8J-6L PHOTO.rar"
+  },
+  "5f7bbc931aa91274ab7a979e82d947146487308c79a738c6bbbbff9341f2cf0b": {
+   "board": "MS16P71",
+   "name": "MS-16P71_Rev1.0  PHOTO.rar"
+  },
+  "44248c483e1d9a81d2edb6c96308840dcc1657ae7e84b97aae8d507b09a0f936": {
+   "board": "DA0PAD",
+   "name": "HP 14s-dq1033ur DA0PADMB8G0  0PAD rev G photo.zip"
+  },
+  "2d66dfec9e59924c6955ee82ba6b49b00a1ee9261c4c7d8705da80fb93cb4615": {
+   "board": "DA0XKT",
+   "name": "ASUS F751G Quanta DA0XKTMB8C0.zip"
+  },
+  "70a9982ef255629cdae589d557e91451b0e199c38f74716ac45590fbc25555af": {
+   "board": "NMC871",
+   "name": "GY530 GY531 GY532 NM-C871 PHOTO.rar"
+  },
+  "4952300a0cd961527662cbf4883d6ffe5788983774df29443756182794e1ee52": {
+   "board": "BA4101609A",
+   "name": "BA41-01609A.ZIP"
+  },
+  "eca37c1224214d057196ce0630e052abec8bbe97c6099e37b2b21abb0b1e3218": {
+   "board": "DA0X8C",
+   "name": "DA0X8CMB6E0 X8C _REV_E_ PHOTO .rar"
+  },
+  "766d71ad3b2574c0765e41e541d1856d696a029f35b0ddaa60e1607e128c9d27": {
+   "board": "BA4101944A",
+   "name": "BA41-01944A.ZIP"
+  },
+  "c810900675d3d0a43b8c8a308dd9c432da7432d4e9e55d4a9371296fff26de07": {
+   "board": "BA4102030A",
+   "name": "BA41-02030A.ZIP"
+  },
+  "678e63f4970805a328098cccb01221f8b600a917207d877c7088a44091845975": {
+   "board": "G3MQ",
+   "name": "Quanta G3MQ PHOTO.rar"
+  },
+  "2b09bdf8a01b82edd1bb33311f43142290c2e46ea8d34aa1ee975e2db5ae2983": {
+   "board": "BA4101231A",
+   "name": "SAMSUNG _BA41-01231A.zip"
+  },
+  "161afc9af0a894f5c4b3738838f72632ad2acafd293a73b0fc1ef5827331949e": {
+   "board": "BA4100959A",
+   "name": "BA41-00959A GCE BA92-05219B-A.zip"
+  },
+  "e09571b34f32b253f3fb2a6061989f0255f70678eafb52474854996c90aa654b": {
+   "board": "ASUSX555LD",
+   "name": "ASUS X555LD (REV 3.1).ZIP"
+  },
+  "08ec29dbb215de7bc91c96a17f2861a3f479400981e12d6c28c376941f4b0a95": {
+   "board": "122951",
+   "name": "HP FOLIO 1040 WISTRON BULLET 12295-1 PHOTO.rar"
+  },
+  "efd2bc5e9876d5902f449cd4c559360a08d9754e5baf2c02718dc2711ef7dca7": {
+   "board": "TOSHIBASATELLITEPROA200",
+   "name": "toshiba satellite pro a200.rar"
+  },
+  "b3bd4db24d2908f7c5fff8341c76322aaa92c6acc472e567250a910ebc085805": {
+   "board": "TOSHIBATECRAA2",
+   "name": "toshiba TECRA A2.rar"
+  },
+  "a8b53e4ece55fd16e63d8d688e136869ae16d101dca2f77881cca247b2524b30": {
+   "board": "TOSHIBATECRAA3",
+   "name": "toshiba tecra a3.rar"
+  },
+  "12c40d8d8c5b0b778d9a94ee4f2e98581639f6d6b03148a93c66ffa048164a10": {
+   "board": "LENOVOS415",
+   "name": "LenovoS415.rar"
+  },
+  "8721367c9c1323c637bec7a647e9af35dfe193c91cf8eef7710070b2a9a6d4da": {
+   "board": "EE25FX",
+   "name": "sony EE25FX.rar"
+  },
+  "a08923b52158a6e80ace83d420fd124eab51f7ae0a9e7cb7770aeccda891545c": {
+   "board": "MBX239",
+   "name": "sony vpc ca ( mbx 239 ).rar"
+  },
+  "b1e02187f9e5f88e2bbe96f0884c347f00d1db849a93dc05f380baabbde9c540": {
+   "board": "ASUSX550LD",
+   "name": "ASUS X550LD REV 2 TEST OK.bin"
+  },
+  "5994faa57203823c934565ca152227708bdd811b4dda58d6794810004f4ce489": {
+   "board": "VPCEE23FX",
+   "name": "VPCEE23FX.rom"
+  },
+  "9f75ed8d97c31f2773c4b7b84428c3ee55594a03dd84a92e5a612dcea0f72a83": {
+   "board": "LENOVOZ570",
+   "name": "lenovo z570-OOOOOOOKKKKKKKK.bin"
+  },
+  "58c4810bac7cecd7a0a3653cbd28a5070da8664bbc84d0cedafc2084abc5ae3b": {
+   "board": "LENOVOZ500",
+   "name": "lenovo-Z500 4M OK.bin"
+  },
+  "1abcb29e3a7044d3621fa75722011e7c744cb4374cd4a95f9453991b555666f8": {
+   "board": "LENOVOZ500",
+   "name": "lenovo-Z500 2M OK.bin"
+  },
+  "517befea11bc3ea4abf17e5079d775d7771e3837f126724119235ff5ecfc671b": {
+   "board": "LENOVOIDEAPADZ480",
+   "name": "Lenovo IdeaPad Z480.rar"
+  },
+  "9cfc6c5e240b4aabc1df9d7630877e5f20fea1d59617b5cefd45911f529f880e": {
+   "board": "LENOVOZ410",
+   "name": "lenovo z410 SMAL OOOOKKKKK.bin"
+  },
+  "65b4f42b4148b2db250e858669e12119d1c1bbe2d5bae51a548b765c4212fbd9": {
+   "board": "LENOVOZ410",
+   "name": "lenovo z410 ok.bin"
+  },
+  "daf59cd79feb5834c1d407de0130e7ab9ded27664b17c82f97e27a03efdf02e5": {
+   "board": "HPZ400",
+   "name": "z400.rar"
+  },
+  "03eea0be0ef14f83e255443589e1cd44104fb44f754fcbe5943d0a764ed20ba2": {
+   "board": "082123",
+   "name": "Dell Inspiron 1545=2=DR1 UMA MB 08212-3.zip"
+  },
+  "36ff96d76b1a5b2ee41d93f2c3fcdae3bba24df5d978c3f11e8d4228f3943646": {
+   "board": "ASUSX450CC",
+   "name": "Asus X450CC BoardView.rar"
+  },
+  "ac3a72923ccbf198146a74abed4809dbfa98bcf171b10df25d18ea67933bfb38": {
+   "board": "MBX215",
+   "name": "VPCF1-I7_MX25L320_MBX215 M930.bin"
+  },
+  "9105bdfda40c3c41dc14e7d2bf0a0583f71020bf31774455381b2d4d6a6b457f": {
+   "board": "LZ57",
+   "name": "Lenovo_B570e=4=20173_Wistron_LZ57.zip"
+  },
+  "d0b9b819c70658af8814196d334c61fcbc11ff16cc87930a6001c39e2e77dc8a": {
+   "board": "HPPAVILIONG61152SX",
+   "name": "hp pavilion g6-1152sx.rar"
+  },
+  "2f824804a19c0e369d888a6842d3744d34d1e791c095e4dcb74549881d7419a8": {
+   "board": "HP630",
+   "name": "HP 630=4=CHICAGO_CP_HPC_MV_MB_V2 (Corei3_UMA).zip"
+  },
+  "9c62fcbf8b0b39860eec6c93a1356c7c2fc7fd922d2e41457c6d9eee95dbfded": {
+   "board": "XEROXXL775K",
+   "name": "LCD XEROX  (MODEL NO   XL775K)100%OK.bin"
+  },
+  "4fcd540710cd02ac4576d7cdf7d5f9034323b54c472513498384ecd40fad578a": {
+   "board": "EPROM100",
+   "name": "LCD XEROX  (MODEL NO   XL775K)EPROM100%OK.bin"
+  },
+  "81f45a8e44daf211498b52b6f4aed4464b6e6e957ed226f533ab67fcf8640234": {
+   "board": "N56JN",
+   "name": "n56jn.bin"
+  },
+  "02362807d59b5b43eea4039b06dee42e1a45184d32f4108b0a65b30f58ef15e7": {
+   "board": "TDW8951ND",
+   "name": "TD-W8951ND_V5_141114.zip"
+  },
+  "820d2609543a2849c34dba9cd0eff35da438bbc1177c9de73fb0dbf921ba3d37": {
+   "board": "TDW8951ND",
+   "name": "td-w8951nd ver5.1(en25qh16).bin"
+  },
+  "8c6ff9d48cf6aa43902c15134ac60e771d3c93f65372f3845f216ed7f5dc43c6": {
+   "board": "TDW8951ND",
+   "name": "tplink TD-W8951ND.BIN"
+  },
+  "3698fc82a63d10f076f3a477d482e07d01b862fa78f2cc54b351cb2615b326a7": {
+   "board": "TPLINKTDW8901N",
+   "name": "TP-lik TD-W8901N Ver =1.0  read 1.BIN"
+  },
+  "8f579488bfb4bcdd28167e5fd0bf2b370bbb68047285d187214ff8e149fd32bb": {
+   "board": "5P945CGLI",
+   "name": "conroe-5P945C GLI.BIN"
+  },
+  "d150a42ef3a41a5f5ad94392eb3dd89de30a870d1b0b7ed7839f9109ee45c20c": {
+   "board": "Z530N",
+   "name": "z530n .bin"
+  },
+  "400d88849e04c51a8fbbfdc4be2175622a9a41b9f49d3fe568a66df7f251b03d": {
+   "board": "Z530N",
+   "name": "z530n.bin"
+  },
+  "af6aa43dabc0e8fffe3f5bf27c5428da7f6b31bee2ffe9a7872bca2c039a316d": {
+   "board": "5040SMALL",
+   "name": "5040 SMALL 100% OKOK.bin"
+  },
+  "f156184680b9f951b8dbbca0e6b700d6611f82724be450b11dde02cd395b3de6": {
+   "board": "5040BIG",
+   "name": "5040 BIG 100% OK OK.bin"
+  },
+  "bc006182d83c35a6154d4fec7a6888c2f0e3aab010bd35f9b536039147ecb0b3": {
+   "board": "K52F",
+   "name": "K52F OK.bin"
+  },
+  "c93e8e3a4823d2467602732043e25b08906e49bbe28709e8506fd5e64f86a67f": {
+   "board": "5110",
+   "name": "5110 ATI 100% OK.bin"
+  },
+  "1c780c6282a4ad198a0de3c5554387ca2fe3f1567f21e7eb17875e11623c8a4b": {
+   "board": "ACERASPIREV3551",
+   "name": "Acer Aspire V3-551-64404G50Makk.zip"
+  },
+  "73840df64650bf221ef85ee60d5449174f5290bb3ba71c0ef8e5d3ed2eda8e65": {
+   "board": "LA9531P",
+   "name": "AcerE1-572GCOMPALV5WE2-LA-9531P.rar"
+  },
+  "c9eb0a0abc554da95954cbaa752c8b03c719a7e46db4dbd6419286896fc28906": {
+   "board": "X553MA",
+   "name": "AUSU _ X553MA _rev__ 2.0 W25Q64F.BIN"
+  },
+  "a042ebe07a97244d80bd4e6058bc10671d303e5b65d9a64d3d23b336a12c22b7": {
+   "board": "ASUSX553MA",
+   "name": "Asus X553MA 2.0.bin"
+  },
+  "f00a2805541f38551e23c372559e7cc85620f80b59ea0b618330b433f998342b": {
+   "board": "DA0HK1",
+   "name": "sony_vaio_vpceh3f1r - Rev F (DA0HK1MB6E0 MBX-247.rar"
+  },
+  "3be827170b9536968d36b20fce796921f866e9386bb41f2e3e440aa638bf2218": {
+   "board": "ACERASPIRE5542G",
+   "name": "acer_aspire_5542g-303g25mi.rar"
+  },
+  "4f4a21fb0ce4e4f3a1d45c30219378f18a5b6c39a11303f3a163ebce9e187f41": {
+   "board": "DA0LX8",
+   "name": "DV6-3056ER - DA0LX8MB6D0 REV D.rar"
+  },
+  "be199e39e10c144e6d616da7577a96cbae0940f8bdc2fcad6e2eb1550c34be5c": {
+   "board": "X450CP",
+   "name": "x450cp backup.bin"
+  },
+  "1d57f1d21f62f3d1071b1c8380c9fc018ae1089f2247eec3a0b6a994ee2645a7": {
+   "board": "1530",
+   "name": "1530.rar"
+  },
+  "61a2c7b3adc7380be0413fed303d6ee97ae003482bb43a757fae4b34ee1875a5": {
+   "board": "484EK01021",
+   "name": "N4030  48.4EK01.021.rar"
+  },
+  "7a8e9acbb5c6a846e4bd0e9e6a2da7c01a8941d60275d4a611bee763f3d4d6d8": {
+   "board": "DA0HK8",
+   "name": "25Q64FVSIG DA0HK8MB6E0 REV E ok.zip"
+  },
+  "99bc7923ba5e67ff1dafc84d84bfd9eb5289ec701f740d64acb6ceb0b00d97df": {
+   "board": "LA6582P",
+   "name": "la-6582p.rar"
+  },
+  "4d88bf6474f35aa6a6cb1fb244e7092bc0d7b741b7edf766a015ba66c461a221": {
+   "board": "K54C",
+   "name": "K54C_MB_K54C_REV_2.1.rar"
+  },
+  "d98a1ceb306fd5a384eb297f13f08da678bb8d170d62029901a9798d322fbbe9": {
+   "board": "K54C",
+   "name": "k54c rev=2.1.BIN"
+  },
+  "b08d0f17df1e4c1f93bf3e1eb5b5c524693bd0eb2efb72149ff595dc3cf5a589": {
+   "board": "DA0FJ8",
+   "name": "Fujitsu Lifebook LH532=4=DA0FJ8MB6F0.zip"
+  },
+  "1b40fc32ce13b5e90c356a7f46ab840abb706502ccda5f30b5f198bc31ad1804": {
+   "board": "X555LD",
+   "name": "X555LD.bin"
+  },
+  "bb845c7aafb25746024d5da855dd1f661f24e3b6aa45ea5bac7a8f905e3a389a": {
+   "board": "G60JX",
+   "name": "G60JX.ROM"
+  },
+  "6d3a72c70b8f08f7ed91d33cb2b94573448077f506eaa766d32960b399375394": {
+   "board": "G60JX",
+   "name": "G60JX REV 2.0.rar"
+  },
+  "6faf6cb996bd38b7df1ac37abe2abc4ade383d2b9e893480fea8a9c705ab4658": {
+   "board": "G480",
+   "name": "G480,G580 my edit.rar"
+  },
+  "da01473f78be4989411e540b29a4391ab457c881f4373e67a8924b4bbc61f3ee": {
+   "board": "G405",
+   "name": "G505-G405.zip"
+  },
+  "6a118720dd710a764be6917b9db87da8e99e2275aa0f62c71ff5a84328378bd2": {
+   "board": "LENOVOG500",
+   "name": "LENOVO G500 .rom"
+  },
+  "71cf856be4341e5b1841409e51e68f44a75e976b48e643ed74bfc591da9ae810": {
+   "board": "LA9982P",
+   "name": "dell - 15r - LA-9982P.zip"
+  },
+  "7933b5199888aafa5f0e9546ea6a9760190f881bee43873a21afc9af31b500c0": {
+   "board": "LENOVOZ500",
+   "name": "LENOVO Z500.BIN"
+  },
+  "9c46414504360fd262cc6eb4296e06850e0173b3ce7400a5d7df06608103f60d": {
+   "board": "LENOVOZ500",
+   "name": "Lenovo_201501071818_Z500 MAINREAD.rar"
+  },
+  "d998c0d213ea1fdc4e055edb530066de62beff453b7ff2368a52a82cf46b77cf": {
+   "board": "HPELITEBOOK8440P",
+   "name": "HP Elitebook 84540p.zip"
+  },
+  "bf43d68e1f72d35e7fec1e0de93f124c83e073761830d166976b355f5bffd47c": {
+   "board": "ACERASPIREE1571",
+   "name": "E1-571-INTEL-IVY-SL8JC-BIG-OK.bin"
+  },
+  "105b7737a57aa11ab6685f5fdf1db4efb8f0011f05f77916d80f8929bd6a00d6": {
+   "board": "E1571",
+   "name": "E1-571-INTEL-IVY-SL8JC-SMALL-OK.bin"
+  },
+  "357d2a49c51a2228a882b8c0483548d5991dd9892d284de0384ebc39140bf80e": {
+   "board": "ASUSK43SV",
+   "name": "ASUS K43SV i5 GT520M Rev 3.0_25Q32BV_OK.bin"
+  },
+  "b0f424a5ade0ec2c54dad9d36baaf8b42588d8bb896d4033f86679f9154d9a69": {
+   "board": "LA7552P",
+   "name": "asus k53t QBL60 LA-7552P- REV1 MX25L1605A.bin"
+  },
+  "bea6cceab25b046489ed59e1777b26230259cc211a74d71eda54a13c5d92d76d": {
+   "board": "YA4A1",
+   "name": "asus x551ma rev2.0 ya-4a 1 94v-0.bin"
+  },
+  "f88b98529b6bf22f12fb5797a1ba38957a013148867a1f98f4f4c9ef5bec3ee2": {
+   "board": "6050A2371701",
+   "name": "DV3-4105TX(6050A2371701-MB-A01).bin"
+  },
+  "976d4395541327f6c8b9fa5aecea796871fbe38218e0b31a48477ed10cd680da": {
+   "board": "112431",
+   "name": "Laptop HP Probook 4540s  Rocky INTEL_MB 11243-1 48.4SI01.011.rar"
+  },
+  "6c6e80b01f6b50005828a9b4fa026435133cef1f4bd993a85d8957b6dc20292f": {
+   "board": "DA0XY1",
+   "name": "k45d amd -da0xy1mb6e0 rev.e.bin"
+  },
+  "1de80f5d79a801417914864bed83d92e51384b915c66a0dbc7b85fd4f9868cb4": {
+   "board": "K43SV",
+   "name": "k43sv-min k43sv-n12p-gs-a1-slj4p-volipoor.bin"
+  },
+  "670f7d49d514eb63d593e25bcf2f45b78211b27e7c925d47d2c7c05799cc0dcc": {
+   "board": "K43LY",
+   "name": "K43LY rev. 2.0 okokok.bin"
+  },
+  "09c4ae7390f63e424b1bd9217520a21adcb58b3372425798814fcc11ce95ca63": {
+   "board": "K53SV",
+   "name": "K53SV Rev 3.0.rar"
+  },
+  "c559f2f74120e67bb5a9c6e75f8f7fb9c58a89d22308b59041016c0461a3cf6a": {
+   "board": "NMA281",
+   "name": "Lenovo G50-45MB ACLU5ACLU6 NM-A281 .rar"
+  },
+  "85d9fcd0ca908a6156cebfa8199108e249f03fe5c337c4b16a825f37e1f3fd75": {
+   "board": "THINKPADT60",
+   "name": "ThinkPad t60.zip"
+  },
+  "8bcc13385977db0109b6f951c06b775dec3c311e4ff2a5a532613f442b1aaabc": {
+   "board": "X555LD",
+   "name": "x555ld. n15v-gm-s-a2.ok.ok.bin"
+  },
+  "98bb160c683ebd9fcdff7bf2841db8c3e8676158276a0281d7a28db4ea740420": {
+   "board": "X555LD",
+   "name": "x555ld _ok 3.3_ n15v-gm-s-a2_8M.BIN"
+  },
+  "b689e03543dc4dc6036cfb80c175d5b0b08f3ea76d2e6970ddd1052a3c1b7d2a": {
+   "board": "X555LD",
+   "name": "x555ld rev 2.0 ok.bin"
+  },
+  "fd5404d6857c3464534a7e40654aa28c05f4e232003ca44030bd71641985a059": {
+   "board": "X550LC",
+   "name": "ec x550lc rev2.0 ok.bin"
+  },
+  "784c2d531e1db57cac3d00f1ca0ac54d077f96e20aba1295979bd3aefd6c7653": {
+   "board": "K55L",
+   "name": "K55l.bin"
+  },
+  "4811becbc596a60017fbd7efa0a0fb943982f3e2a46db6f82b6f5d0e9c23aa11": {
+   "board": "X450LC",
+   "name": "ec x450lc rev 2.2 ok.bin"
+  },
+  "fd16017818164373c925d3c3504870a33bc2edbdfd8d2860bcf5455576c10354": {
+   "board": "X450LC",
+   "name": "X450LC ok REV 2.2_cl_me.bin"
+  },
+  "3f0d1170cd84a5bc87cd555bfa102c98c7fa9ea986e58dff78f5a8396e739dff": {
+   "board": "10028",
+   "name": "c850 sabz. 10028.okok.bin"
+  },
+  "37706c29327d965fc47ba4cdd511f99706a533b66dcaba1e9bc98722c44b88a6": {
+   "board": "TOSHIBASATELLITEC850",
+   "name": "c850.10028 i7 ok.bin"
+  },
+  "bfc2342ac30983284c561ff9fa9128ad19506c3094018c9faebfb180cc222011": {
+   "board": "MBX218",
+   "name": "sony_vaio_vgn-nw20ef_mbx-218_m851_bios.bin"
+  },
+  "4d0a5554d400b2b1bbf6fc63931f25a298467f70787842b05cfcbeedf399d59b": {
+   "board": "N550JV",
+   "name": "N550JV N14P-GT-A2.bin"
+  },
+  "378883311ad2282374b3fb170a20e7ffc1f1f67cb9a49cbbeab08b1f3847c1f7": {
+   "board": "NMA044",
+   "name": "E531-VILE2 NM-A044-1.0-U6.BIN"
+  },
+  "cc076c5eaa8517b92b2e68472e7a3ce280d37f31a200a89429fa0e6377fe18e2": {
+   "board": "LA9632P",
+   "name": "la-9632p_G500_ok.bin"
+  },
+  "e5570f47b49bada67851eb8379877b542e6b65ca6f766a2829d216e683ccdd9e": {
+   "board": "LA9632P",
+   "name": "Lenovo_G500_La-9632P_BIOS.rar"
+  },
+  "20b703ca64f3792904c99428a0251714044a0eb0a0cb526dd0b8645c87743961": {
+   "board": "ACERASPIRE5542G",
+   "name": "acer_aspire_5542g-303g25mi.rar"
+  },
+  "a53d67f57dc84fc2f40a2c95e0ebbba523b74566ed0516a84cafbffb1984af6c": {
+   "board": "LENOVOV310",
+   "name": "lenovo v310.zip"
+  },
+  "888fcf66e43f8feca250f93fd65ff5f3b4656d9ff3eedc237f8f12718200570f": {
+   "board": "NPN102S",
+   "name": "np-n102s. chip nm10.bin"
+  },
+  "d5885d5eefe04122b910b90dd48034a52a11aae0d9fc1b0d739e144d85991c85": {
+   "board": "MBX235",
+   "name": "f13 -mbx-235-n11p-gs-a1-i7.bin"
+  },
+  "fd058fe2b47123488bf78f2a0af4bcde0cb40c03d96979882391902852414f19": {
+   "board": "MBX235",
+   "name": "f13 -mbx-235-n11p-gs-a1-i7small.bin"
+  },
+  "feb7c1f16a97bfb5593005c15ae614da01730e9910a863b18e01a0d25b9cd7ac": {
+   "board": "SONYVGNAR",
+   "name": "SONY VGN-AR.bin"
+  },
+  "32f86b4b0a74a380eda0ce8f337e3d6a9c2475728a1485e05c34f13624c8e787": {
+   "board": "HP630",
+   "name": "HP 630 HM55 BIG.bin"
+  },
+  "af9270c7c1a6d35bce61daa7c38148a17288ad70bcbcc1067528262c682a0814": {
+   "board": "HP630",
+   "name": "HP 630 HM55 SMALL.bin"
+  },
+  "096c40d5831bd54ce1d92c896d0222eaec96241368eb6cb2562a5076b77a7077": {
+   "board": "Y5070",
+   "name": "y50-70.ok.bin"
+  },
+  "0ae2c4f304458af56b3fd9151a6d35adc1f78f70017f121fa4204df596f90dc6": {
+   "board": "S300",
+   "name": "S300 GM.bin"
+  },
+  "959e124ef31ff0ad62471e9fd871e01baed568da4121f10e9e015612c98e6d99": {
+   "board": "X451",
+   "name": "X451 GM CELERON SJNV.bin"
+  },
+  "5405927571a4a01c15cec79253428733318f680ce7bd51dc116cf60f449d2abe": {
+   "board": "NB200",
+   "name": "NB200-205.rar"
+  },
+  "4ab1e764d35bee5b7cdde89a50a3461d217ba0bed6cd323a5edbb3bf864df6de": {
+   "board": "TOSHIBATECRAA9S9015X",
+   "name": "ta93v190_amt.iso"
+  },
+  "db574f7b5d673135876db96df46368d9243d34ce4d55cf2ec80e45118f3f0a60": {
+   "board": "SATELLITEC50",
+   "name": "satellite c50.rar"
+  },
+  "4f4b5e97d78f9020f232825672c81515e4fa0e2ef71b1d497adc03325efce8bc": {
+   "board": "TOSHIBASATELLITEA135",
+   "name": "Toshiba Satellite A135.rar"
+  },
+  "2b20be2240f57e8bb2d2207e16fd3bb2c2510e18d45e5141ab43b3866773f181": {
+   "board": "ACERV3571G",
+   "name": "Acer-v3-571g-V1.07.rom"
+  },
+  "56cd72630d1967f9b294fa10609fa299ef7e12c2178c26bf1b070d50bba42f6a": {
+   "board": "ACERASPIRE5750G",
+   "name": "Acer Aspire 5750G-2434G50=4=.zip"
+  },
+  "dabb7f0796db5e829c33d126bce6825e3d46a6dc8e80ff979f64d66c77595fd8": {
+   "board": "K42JR",
+   "name": "k42jr.okok.bin"
+  },
+  "5d0c851d6cd5708d73fcc839f1625d539db57d88aa14f6d4b7c8d20d64d97488": {
+   "board": "K42JR",
+   "name": "X42J min K42JR -AMD 216-0809000-HM55-OK-2-.bin"
+  },
+  "ecbd3dab8b9f126f0971c06674284377c5ec9fce28dc322ccbbce1cb85ce9a6a": {
+   "board": "X42J",
+   "name": "X42J min K42JR-AMD-216-089000-HM55-OK-2.bin"
+  },
+  "1eb6666af4b626842134519b1a0d0437aea5a787152c90b0ffa18461ee10ad2f": {
+   "board": "A53S",
+   "name": "A53S  K53SV  REV 3.0    7.bin"
+  },
+  "0f89978ff652e39c73fa165cd0c944d369d2ad67f3bc6e35f305d7caddcc6fdb": {
+   "board": "DELLSTUDIO1558",
+   "name": "dell studio 1558(model  no  PP39L)EPROM   100%OK.bin"
+  },
+  "773549f5054016e7f1b8c1e420719d4f7e722e23d09f7dbc17db64ba61591034": {
+   "board": "DELLSTUDIO1558",
+   "name": "dell studio 1558(model  no  PP39L)100%OK.bin"
+  },
+  "6711898804563f0652722e6df0f5efb94d75e4d965b18939b0adf76ce9cfb449": {
+   "board": "1510",
+   "name": "1510-A05.rar"
+  },
+  "a1f9b287d90aa8c357a6ded2315629324405867527496602308a8710308d351b": {
+   "board": "LA7912P",
+   "name": "aecer e1-[q5wph]q5wvh LA-7912P REV 1.bin"
+  },
+  "c6cf5906a6baa196520457ed0eb29ee9089791bb2457a0367bdd87734ad9a2a6": {
+   "board": "LA7912P",
+   "name": "aecer e1-[q5wph]q5wvh LA-7912P REV 1 epram.bin"
+  },
+  "d82f2d4fcd9cb987c54946dc2b5f3079f3d4025c67f95243a38775aa2e426b25": {
+   "board": "LA4735P",
+   "name": "HP DV3 LA-4735P.BIN"
+  },
+  "36194388281f8edff7e8e9ea84d36cecbfaa8a161bd5f9fb9a9c95b4577b5674": {
+   "board": "LA6552P",
+   "name": "5252-pew76(pew96 la-6552p REV 1).bin"
+  },
+  "049e8aa29d317eec55d5eb990000250d52f2e1806c747da6ecb5d6eea575c7ee": {
+   "board": "K53SM",
+   "name": "BIOS-K53SM-214.BIN"
+  },
+  "54aef958c8f88db23e1cf7f698dfd296e0218fa75fcc20fab9adb626e97954fa": {
+   "board": "HPCOMPAQ6735S",
+   "name": "HP Compacq 6735S Bos.bin"
+  },
+  "298b829e4505d07e72e51277e22cfb227bc9833eeef49db610284466211edb06": {
+   "board": "HPCOMPAQ6735S",
+   "name": "HP Compacq 6735S Epiram.bin"
+  },
+  "07793d41b376068f9a61a16f49794435fd821f8f8089e52fe8f609cee97f4a87": {
+   "board": "G53SX",
+   "name": "G53SX ASUS REV.2.0  OKOKOK.bin"
+  },
+  "bf197d815368aeff9de50b64f1786b73674c699651f841ca2d98ff97d369f00e": {
+   "board": "TOSHIBASATELLITEA100",
+   "name": "bios a100-105.zip"
+  },
+  "348479e708de11c3bd6f291350bfa9f63d260f42ee5c60d33545a8fbb3f044b4": {
+   "board": "ACERASPIRE571G",
+   "name": "571g.zip"
+  },
+  "731f8670fc1dfb5181d4e8acd623666e410b0db391330f4b2a95aa61eff69876": {
+   "board": "NMA273",
+   "name": "nm-a273.bin"
+  },
+  "16aad2b398b8319e10fb359803010f3546e36cb90d5f64e81e80b186db515bd7": {
+   "board": "DELL1510",
+   "name": "DELL 1510 BIG KEY ENTER.bin"
+  },
+  "1a60e2b77336f56656e9be1d331c9f3dd240ecdcbc47b24b1f9e925cdef966eb": {
+   "board": "X550LC",
+   "name": "asus_x550l_x550lc_xx032h_mainboard.bin"
+  },
+  "c01f186dc2499268a40b60bee520c1464aa6727e68c89728852e84472c08b816": {
+   "board": "ACER4230",
+   "name": "acer 4230.bin"
+  },
+  "612a6f46a32be778433ce5ead2c63f372c6d0b91a38a006bb873f08068f1c55c": {
+   "board": "M5030",
+   "name": "M5030.rar"
+  },
+  "efc555be49d93c2b5468bb60f792acdbfc705c10fa3c6a5b28e26f8d165a310b": {
+   "board": "HPDV6",
+   "name": "HP-DV6(GM45).bin"
+  },
+  "322e75022b91dc466d7fdaedfe2377811cd991a2eec83a160e1b963dc90edd7f": {
+   "board": "SEAGATEF3SERIES",
+   "name": "Seagate-F3-Series-Common-Short-Circuit.pdf"
+  },
+  "692e4ee4c1dfe3b860dd53cab81f0445085917ce3a4df624e1701f6e6b746c36": {
+   "board": "DA0LX8",
+   "name": "sheme-hp-pavilion-dv6-quanta-lx89 - DA0LX8MB6D1 REV.D.pdf"
+  },
+  "89e9f070010eeed4b534ab82d3e992d3251ba02dbd2eb2e121b09ea23eddee05": {
+   "board": "MBX177A",
+   "name": "SONY VGN-CR MBX-177A - QUANTA GD1B - REV 2A.pdf"
+  },
+  "a2e4bbd98bdb603d8d2605689d081887e2921a5432ac84d31d66a959e1441313": {
+   "board": "MBX189",
+   "name": "Sony_MBX-189_-_M760_-_REV_1.0.pdf"
+  },
+  "de0459af934b891419d989d3b1c6d59d574a30794a549f6a7244af9749ac821f": {
+   "board": "MS91MBX165",
+   "name": "sony_vaio_vgn-fz25_foxconn_ms91_mbx165_rev_1.0_sch.pdf"
+  },
+  "11d7322906fc77a1f94e26b49aaeb04a8af3836a4f73408d7b21c8bd51a30003": {
+   "board": "DA0HK8",
+   "name": "sony-142a25tsvf14-series-schematic-da0hk8mb6e0.pdf"
+  },
+  "69e3886401a01ee913e22ce0ca0c97964391cbb83e278b876f3577f67021802e": {
+   "board": "VOSTRO3300",
+   "name": "VOSTRO_3300.pdf"
+  },
+  "5163205538bc45b8c026f2653573c6e961a1d6dc01253db9a1f154abb599c76a": {
+   "board": "KITTY14I",
+   "name": "681ab_hp_pavilion_dv4-4000_inventec_kitty14i_uma_rev_a02_sch.pdf"
+  },
+  "3ce542b7cebd4100d3697bd287c93c6d64fdc843e0b19b5513c4e58409882985": {
+   "board": "FM9B",
+   "name": "a4f3b_Quanta_fm9b-d3a_uma_091012.pdf"
+  },
+  "383921ad88678c52864576bac61e317c6d986865ecc7bd522b9383b676eb8ba9": {
+   "board": "WISTRONJE50CP",
+   "name": "acer_aspire_5742_5742z_5736_5736.pdf"
   }
  },
  "doc_ids": {
@@ -110,7 +1222,298 @@
   "5861618022363435002": "e7b33149022fdc8daefdd5aa470a2127bc409fe5776bfffdf746c9920cda71f7",
   "5861712777931918842": "13c8b1a5684fa6c8578bceb52a5e1fca81d54dac2db6060c6d4f8b835654be36",
   "5861712777931918890": "20ec7e125b139548ba569291154e328bfb48abed4c709ce7b1e54001934af728",
-  "5861712777931918899": "c57635a45e2ce75a6b0860dd3d1d6f1f85a7c2f00223385144e9675db7a1873d"
+  "5861712777931918899": "c57635a45e2ce75a6b0860dd3d1d6f1f85a7c2f00223385144e9675db7a1873d",
+  "5863964577745604229": "8fd0108bfbcfd6fcd5e84f8ff45d220ef3d03ddac2c659beb48c30d6aaaa0ada",
+  "5863964577745604233": "45a96063053eba43a73d49f200079a5882d28a1d7f9f3b06286057b2e0b6202c",
+  "5863964577745604234": "f0150c47cf5d831946c4568638af3dbb3f34006ee905c5af5b33eabcad9bd018",
+  "5863964577745604235": "f89eed87a54c0b6d35e21b07bc8f9257c9981ec437618b6f2646a9bbb4708c74",
+  "5863964577745604237": "d999a05347c5c245a997a4caf7b0596d7248d8b1ec52a14e82087d655e254091",
+  "5863964577745604238": "ea1f607f6b53b88bea73ea8d0e8223e07c6815d382fe6a7bea330c53bf8411df",
+  "5863964577745604240": "6ec551f28dae92996e44d2fe918e216b5172f51b631f7df561b97026aadf7857",
+  "5863964577745604241": "6fa7f8b3a86c60eb746a7453cc47dea9f6d8008e80ce74a5c308ffc2f633364d",
+  "5863964577745604242": "54e8f8bf9d0c9d2085888290d0964db80438e03201d967641df9b9606137c4a7",
+  "5863964577745604243": "efb8e13684b8a12191e6466a5af6847167ea9833502df7d12ccf60539f3f6c55",
+  "5863964577745604244": "54e8f8bf9d0c9d2085888290d0964db80438e03201d967641df9b9606137c4a7",
+  "5863964577745604245": "51e723d7d8228687c1a7e0fa9a089a8ca61615d41e7381aa939b9c3154bf7649",
+  "5863964577745604246": "08113bd50125eee467ebd47729389798b029f1d2cbbd9f78a796c71fb1c483b4",
+  "5863964577745604247": "428a65aee8866d56ec9702db11d0d77e1786c3dea60d64bc466273a545453fd7",
+  "5863964577745604248": "94085f30efa89e7065ee3f1574f54585a30e0be33445457042192bb79326c969",
+  "5863964577745604249": "408bb12db40e43afb785b64789d0af460483996bd3a08383ca5af993d29fc5c4",
+  "5863964577745604250": "40f0ee9595cde7d09687a0623b6e68c40544fbc6dd160750a73cd858252f2a70",
+  "5863964577745604252": "b360d73d80361659f74ff5954f101c57a0f1535dfc3000ce8b96a739ba35f585",
+  "5863964577745604254": "ad50521751c41323fab788d2f1c4a308888d97344cbd328de081a8bca177d22e",
+  "5863964577745604255": "69809d527ff79cd63dcfaa345ff9ab187bcdd83425caa177cd65eafd653966e1",
+  "5863964577745604256": "a6f523bcd1b3f58eb0f7904e49145f8fd1f1b3ed878d5bf10e0c89ede35bd9e6",
+  "5863964577745604257": "f1aa6a1cd47f4e681ad206273649ef63a8a58ef5e537c4711d9f8d27269529de",
+  "5863964577745604258": "2de99c2c49c6c4c91bc0ec05e1ed2722a83ab09a94fdeee5301dd197bf51b0b4",
+  "5863964577745604259": "01bca4097722220c921db73147e793996c76cd3af59dedcb310e9ebdbf266889",
+  "5863964577745604260": "b0da1e586662df304354f42b7dfcab6b7fb78b04d73301a6ba25763171d58842",
+  "5863964577745604261": "03d57990380a3a93d80db6fd02a39bfb0e22ea9c7c98afcc7f2764d8e6022843",
+  "5863964577745604265": "1545d4a1b3cad08d13477335ca129b41e7d299af6274b4e692b8c3731ba1c9c4",
+  "5870575777954663721": "4e69b0c25fc978b81339ecda62103c18e3c4736a992de229658ee393b8e4919a",
+  "5870575777954663724": "d219982175c8e4355ce96123f5ef7151ba47cfee70139a9f74e3ed0f8b23c771",
+  "5870575777954663734": "9d16c3516d94454a3b84bd93bad12852205ed1aa182af9f5affd92748a666a91",
+  "5870575777954663742": "88c0ecb17b80e38cbeeeb8fdbc8877e0ca197bd5a538ed572e385857b11c7779",
+  "5870575777954663745": "69c18c63ec3364a90ab7a6c3ea3c24fb5c875cec16d445681374cc41bb9b2fad",
+  "5870575777954663753": "ff6facb3f6a48dceb0e036c132306136650514392cf738443c0cc417113f87e0",
+  "5870575777954663754": "e33ee7555e7329e6bf4e7b1a9a58346f5e81f285aed5f778f5ca46c1d9e3ec07",
+  "5870575777954663759": "d039bc9a61b9571c7534dab7fad704af954fcc46046a4755da3c1b74ca820dcf",
+  "5877560283836190606": "18a44c7e58b2cf9621560d093d453f0fa33a3e01358c297e948c7e3eec3dd14c",
+  "5877560283836190607": "79fd71c146aa15d1c49ba35f62c07f1ee04d543eb73a0af2cf6e31429d52cbbc",
+  "5877560283836190608": "59c37f53f6a3b11f222189143254c5cf3cd1f3b21bebc3c0a7d734a6ad29622d",
+  "5877560283836190609": "96ea42c0d58f7cfb7c75ec3da7f2659990e73cebc424b36dd578ae4abc825d60",
+  "5877560283836190611": "4cb08a38f591248934892c0fb37df756e22af0d6d8721a1f77eea8daf6901d3c",
+  "5890749497042014070": "8a6fe48ac599a82f07ca93587c4665012a74bdf001b821ca5a9b2eb7b07402c4",
+  "5877560283836190637": "90a7ef019ed7954022aafcff2dc30939798687e1fd36e94bef29e7c05c26c529",
+  "5879593366735294002": "55e263ab76f6decc406467de66f35206cbfac710bd512600cd15f2d8c43e5de4",
+  "5881845166548979338": "fc364ff91106149321f9323ac80ee1c190474b2b02e5eb666193656b83b787bd",
+  "5886651342327385887": "58e24361bbc5d75a088aa7111b9b06ce2248b9712379582ffb0ab80aea994dfa",
+  "5886651342327385913": "3b1c39919bdebec71dea84efdd43eba878f9f366a10271c0109bc9e4b3a1c0a4",
+  "5890749497042014073": "8e503db1ff97ff9eceb485d19d1563d1cc355f2bb8012573326d4543ff5d4d34",
+  "5890749497042014074": "51bfe7efb226b54e3161a464d77eb059bbabc827e22a7c055541b82dd6a5f384",
+  "5902374904065429751": "e85eede1f8e08305a4f7c15d0a864ba0363f09d093949fef66f4db50db5b2e3a",
+  "5911341060612689273": "40045d4703b5b1a195c4f9162484e28922cd19b4c308f46f5c16fc10e70d9e59",
+  "5915844660240059936": "81d9de7eb2fc8c93a2a2b61d3331ab54f0b0ca59b5ac93f60a72b53729a7c89b",
+  "5917923445886160291": "f2544fae4dacb40f641ca33f30cc50c5c6a097c9dcc144e4076a7ef3c72b6d7b",
+  "5924949290827910401": "b71e2f3179e98e73198b4b4c4a7ec69d9789fae788d4169b8fa9f649913e9b4a",
+  "5936097797567680635": "160fabf40eddd3edd177b52f13002967b11e96b94adca04f40735b4e7adce847",
+  "5936097797567680636": "bf3d2b84176bcdaa05f0d2fcea1de0bb60ce780018becbb6de80e876bb176da7",
+  "5942523506729160120": "ffc3d73ff24150d401b8468cd4210978fffa4be4b298623f487cb40383368783",
+  "5942523506729160123": "23a60398584b10fc861863e0d4bb2b9d344ac99fcc02860a24defce31d880aee",
+  "5953825008793947806": "e1235015f432142992605f3bad1cea33b8d6f7a26e5d643ec9bacf9a2a87539b",
+  "5953825008793947807": "cf0c46440775ed8d434f7cf0f6be60a51f472275e739cdcc71dd77a60361eccd",
+  "5956441288122305953": "d5b9e418081001cad165e6043a3b75ee4b927beb3e11740da130c2d0a0a19bdf",
+  "5963070759122243129": "7a997fe655b9aac6e921f64fcb5b1f48fea345b51596348359c6e6ebdefea509",
+  "5974365415009160615": "66490500f79723b175f2f78a97e2d38834a89f4fe5c700e5e9ade7042a64428c",
+  "5976636881478094570": "a19bd860754736a482c956b82c09abb51fe3fc7661e665cede7586cb5f3d40fb",
+  "5985578165869744542": "cec9b15a189cd4fd28b18fe129608a156f8ef1767e1c0034719349e572a18c44",
+  "5985578165869744545": "5bfc8e8ec03169c0da4bd85e07d64a3a53685779311715e701eb3b3536f25aa7",
+  "5998891125673298836": "6b8f318159166528a136fc0c51d8cb2b0b9fa19efa7af611515f1b5f63fcbf9b",
+  "5998891125673298838": "cdca650ab6f82015f431471f9914f335dc154160099e67767e6c313c610fe336",
+  "6001559026213588156": "f5416a7cf3b31d879d355735ad209f7296c49b25b3425313aa5c64659e94402f",
+  "6001559026213588165": "00463e4bb0cdb19b56c4827b377f4ceadc980cb0f45d433b3f669cebc69dca45",
+  "6007875488586927252": "167aa9636c09a153a56b5b6bfc9ec7e15e17a90945d732c80dbab415b9cb0da6",
+  "6019518122724167092": "e13b52acafbd4b6c5f90ba0e5cc3b7b3f7d4912781cf358ab7a95a4fdaa75833",
+  "6024073399398042898": "bec8890b36183c11649b53e42dd8c2bf3eb2c3ea449ac6de7836422e0cc3aba0",
+  "6024073399398042903": "04cf54edc45fe97ebe8814514b3e5f8a574558ff1232c6888defa64dfe41de3f",
+  "6037350302951148304": "75cb0ce48b5273b53890d11608ad2fe03d8105c0b7d19d5373d60c67b6e48ba3",
+  "6042005347420345281": "4f2e572139ec2774e536ae51b42f9d6bc61e9d0e06576c0ea0d0793ddce77da3",
+  "5769558873002216831": "3d926ad829953ba174ab11f7356fb0580c6bcf463a521cb96a57b65fd79c7613",
+  "5778502167438560914": "ff7cd9c52a90996fba8a08bc701e002394774f38bcb38868e79fde5da4cfbb12",
+  "5778502167438560916": "7ff55b7abdbba3f1c8bf65e5c9def4e62524f4b362cde3fbc1e21d771bee9601",
+  "5780890779140492793": "a7458abf96222b17abba7f638f56aff2be619e6805ae748427bff9f41a824026",
+  "5780890779140492798": "1a82d34b2b7cc09d761cda1ab6fc7fa7ebc6d5a467c4ed42ff4ee2c64ae10e51",
+  "5798425816350068516": "3d2c6f3ab6254aa83cc88d9be8448d3b54488a269f15cfb253c107c2000dff68",
+  "5798425816350068518": "602021d6705a18dd04f409cc3309b6af9d5f323367c1ff34dde6f2ad32cf62db",
+  "5812442077048343945": "6c369215296ede23e301b4720c272a4fcff82b38fccf96a5885ed47cdac6a9e2",
+  "5825465298358111847": "85ccd92ab0e04bc0fb44e76e3f1d8df7a76ef6c4c101d66fa751898bfd1433b6",
+  "5838992315036733478": "611dff61673cc19e46562a1c78c46cd5687fb7be192e4759f9df53b4e2aa41ae",
+  "5838992315036733480": "1966a67a691ad149be12b7368024d6eb7881e71313b332bf1591f4ea9cdb6b02",
+  "5854818874385501568": "cb4de04c465a74cf56791b9659a0162400686c39994ce240b864c3f23f95479a",
+  "5868223239683051624": "b45187093c77d692b389384e11e16ae91b19ff66a0e6c9b385c9452958478662",
+  "5879969343877418356": "704a63865fc9bf31597d271f9036fb8eb1b83166e9a61bb3ccd65a7ef47cee5e",
+  "5882221143691104517": "b71a63c606228a00f9cab6e3bb53c14891a0626ec56f9a2adc2cfb44d76287fb",
+  "5897523652605251225": "0636b2da7cdedcc708480495b7210053de8d2a76232d5e60661c89746fcc6067",
+  "5906794949399022986": "ed6d572ff6bd1edb34970b7cd677f8be6dcaca40b8830264da3b8d70d5f79ae1",
+  "5906794949399022989": "53054a6818bb35021d08e6b85910a93042e66545b910716e7d1fabffec6cc57c",
+  "5924963829292207563": "b3f6f07ef8aad0be3769425c7c7f49eb1ca3117df0d217b5c9e7caffc3277a52",
+  "5929112230829231808": "9b7778ade941ab9c3f6a464f939033847dc4e8c419ef9ed70a5e20b13aba5e0a",
+  "5960624483189394935": "7b6acf5392b0812a57c5ce9c296df1a974f53f828ebdf794d48e061d20d35f23",
+  "5960624483189394953": "175256fae18aaf94a34af65867a380be6040c36b9e7e7dc5a109b30772917ced",
+  "5962876283003079639": "843e3b5404481f0af72ef177b24196650bf3d7b9c469608518dc3cee5ad008a7",
+  "5971883198789979417": "351300d2fc49880c552aaebf046f68b58a05a40ae4f865b36d8e16d4c5ca4af6",
+  "5981023924282986747": "d1cf7e41f7c4f27097ca56f336711346de67b21aa8596a368d7ee5fca3bdd0b1",
+  "5981023924282986748": "f4325343e4ddaffb1788cd3509dc84d978e043d48c23258f161fff3f3c677523",
+  "5983275724096671602": "3158a30ccc022a70b15433f4f263f979e27fbc09461f48983eb75acfee68db9d",
+  "6001252026246238304": "18bdf4fe28ec11c1016648291b909f61eb998623743f182b7e24269a28ab711e",
+  "6001252026246238305": "a7cf293161def49da5021ee0397cab44e6c7a845681208a6b4565ffe1ad4f2fa",
+  "6023750654080586245": "7472b99d855fcd253b022753654c2e44034fb71dcbd9e0b791bce562adde98f6",
+  "6023750654080586246": "a6e1f16e93f4d63b9397b3df9ade7260f09ebc3166d496096ee46761edcd55fb",
+  "5780451700338855846": "b25e22652bbd8b2eb020f2d90193c87139bb3fe6b9fcdf49bb6f114f0d3e7ce8",
+  "5780451700338855849": "2886260adc97d06e6d229afbe17f6e8346bd423690f195b23231c24b9df2b327",
+  "5782703500152541109": "167be1429613a960d1de96a00d4a291298e26c1d2d0f3acf796e07d17fa63835",
+  "5836828970074508988": "ea60462519cce9523485afe6e36323679cb963bf5da8af240d810c55806930be",
+  "5836828970074509047": "fdca290784315cd17ffc59d42f1a25b266772d3e079c9d75da246b2ab0eb2847",
+  "5868695132034830347": "d2c6c30143eb58f6db520f7a5bc53e125b3aa59b2bf9ec38d710d30f08a13f0b",
+  "5881812331524001839": "38955e61267272e1e19ce03c67575d74397414b63e451af43d73458a4f985213",
+  "5881812331524001841": "5a79638ed35ff2dd8d3f7e2cb52465a1546106e2da598420f5bbb42ef87afe76",
+  "5881812331524001849": "f581cabe1a3d4fc5da15d5bcc98ea7bb8c833a2a819ec2fb7976f3c850d7ef5d",
+  "5902502666457583884": "2b24926849dc870c1cf51da11e1dccacaa56acc21f83253326e429e8ac941cdf",
+  "5911399639671640276": "7bad69452d8735c318ecd75807c9ff1de2c4380c87527e45833477acc18eae5a",
+  "5929519767391047070": "1e1177e8a8017eb52816e00da8b3b3db815672894ec1bf1790edb796dd964f56",
+  "5929519767391047071": "bdadccd67bc62b8796494771624a9a48a32dbedc7b978942be3051fd1b3739ae",
+  "5942652909798821668": "8c0cca3286f69feaf3e94f5e396c968dd1564c9548d0e7ea1b93ee56ad7297f8",
+  "5958591155477155255": "08c743d2b427a302f50b1e6c456362825c9bf590b0e28da5d073e2cf33d6adb2",
+  "5962773586040065334": "9b16e264da7ea2783c724faad71a5ff2b0ef39a88c7fc9ebb0627bf411bec6bd",
+  "5962773586040065335": "d418f1638beaa19c0c77d7753e2301254cfd3038a37b5614422fd448db1c6a53",
+  "6001109085439659512": "53116c19d40d9a468f3d02629773d640402577814ec02878a8b4e5be56b868e7",
+  "6003360885253345130": "8addb085e98e4b1cae22c172d02624ada2b2755f4528416aebc4a34e896742bc",
+  "6005630010965101874": "99273169f6950365b129f82e1159e1d50c7446c18533036803ba16da3bdb7f58",
+  "6037373839371931375": "e0bde0003ad892b706373973f4bcf47b0568945d89430bd4bf605fbe21895870",
+  "5778656807736053896": "5f7bbc931aa91274ab7a979e82d947146487308c79a738c6bbbbff9341f2cf0b",
+  "5778656807736053932": "44248c483e1d9a81d2edb6c96308840dcc1657ae7e84b97aae8d507b09a0f936",
+  "5814409687465988127": "2d66dfec9e59924c6955ee82ba6b49b00a1ee9261c4c7d8705da80fb93cb4615",
+  "5816661487279673556": "70a9982ef255629cdae589d557e91451b0e199c38f74716ac45590fbc25555af",
+  "5852640733260943182": "4952300a0cd961527662cbf4883d6ffe5788983774df29443756182794e1ee52",
+  "5852528269542297859": "eca37c1224214d057196ce0630e052abec8bbe97c6099e37b2b21abb0b1e3218",
+  "5902397340974583013": "766d71ad3b2574c0765e41e541d1856d696a029f35b0ddaa60e1607e128c9d27",
+  "5902397340974583014": "c810900675d3d0a43b8c8a308dd9c432da7432d4e9e55d4a9371296fff26de07",
+  "5908773984429673990": "678e63f4970805a328098cccb01221f8b600a917207d877c7088a44091845975",
+  "5933532770084064465": "2b09bdf8a01b82edd1bb33311f43142290c2e46ea8d34aa1ee975e2db5ae2983",
+  "5933532770084064467": "161afc9af0a894f5c4b3738838f72632ad2acafd293a73b0fc1ef5827331949e",
+  "5951612963197554909": "e09571b34f32b253f3fb2a6061989f0255f70678eafb52474854996c90aa654b",
+  "5974341453386616584": "08ec29dbb215de7bc91c96a17f2861a3f479400981e12d6c28c376941f4b0a95",
+  "5350596083271605987": "unsorted",
+  "191932635235221685": "efd2bc5e9876d5902f449cd4c559360a08d9754e5baf2c02718dc2711ef7dca7",
+  "191932635235221686": "b3bd4db24d2908f7c5fff8341c76322aaa92c6acc472e567250a910ebc085805",
+  "191932635235221687": "a8b53e4ece55fd16e63d8d688e136869ae16d101dca2f77881cca247b2524b30",
+  "191932635235221688": "12c40d8d8c5b0b778d9a94ee4f2e98581639f6d6b03148a93c66ffa048164a10",
+  "191932635235221689": "8721367c9c1323c637bec7a647e9af35dfe193c91cf8eef7710070b2a9a6d4da",
+  "191932635235221690": "a08923b52158a6e80ace83d420fd124eab51f7ae0a9e7cb7770aeccda891545c",
+  "479211581641589172": "b1e02187f9e5f88e2bbe96f0884c347f00d1db849a93dc05f380baabbde9c540",
+  "446929250235187259": "5994faa57203823c934565ca152227708bdd811b4dda58d6794810004f4ce489",
+  "181215721169092748": "9f75ed8d97c31f2773c4b7b84428c3ee55594a03dd84a92e5a612dcea0f72a83",
+  "181215721169092749": "58c4810bac7cecd7a0a3653cbd28a5070da8664bbc84d0cedafc2084abc5ae3b",
+  "181215721169092756": "unsorted",
+  "181215721169092750": "1abcb29e3a7044d3621fa75722011e7c744cb4374cd4a95f9453991b555666f8",
+  "181215721169092751": "517befea11bc3ea4abf17e5079d775d7771e3837f126724119235ff5ecfc671b",
+  "181215721169092752": "9cfc6c5e240b4aabc1df9d7630877e5f20fea1d59617b5cefd45911f529f880e",
+  "181215721169092753": "65b4f42b4148b2db250e858669e12119d1c1bbe2d5bae51a548b765c4212fbd9",
+  "181215721169092754": "daf59cd79feb5834c1d407de0130e7ab9ded27664b17c82f97e27a03efdf02e5",
+  "181215721169092757": "03eea0be0ef14f83e255443589e1cd44104fb44f754fcbe5943d0a764ed20ba2",
+  "355324306550426583": "36ff96d76b1a5b2ee41d93f2c3fcdae3bba24df5d978c3f11e8d4228f3943646",
+  "411117486503625012": "ac3a72923ccbf198146a74abed4809dbfa98bcf171b10df25d18ea67933bfb38",
+  "223828943570993236": "9105bdfda40c3c41dc14e7d2bf0a0583f71020bf31774455381b2d4d6a6b457f",
+  "570078177498497196": "d0b9b819c70658af8814196d334c61fcbc11ff16cc87930a6001c39e2e77dc8a",
+  "181215721169092760": "2f824804a19c0e369d888a6842d3744d34d1e791c095e4dcb74549881d7419a8",
+  "220394069245820949": "9c62fcbf8b0b39860eec6c93a1356c7c2fc7fd922d2e41457c6d9eee95dbfded",
+  "220394069245820950": "4fcd540710cd02ac4576d7cdf7d5f9034323b54c472513498384ecd40fad578a",
+  "479211581641589175": "81f45a8e44daf211498b52b6f4aed4464b6e6e957ed226f533ab67fcf8640234",
+  "355324306550426598": "02362807d59b5b43eea4039b06dee42e1a45184d32f4108b0a65b30f58ef15e7",
+  "597337802350264725": "820d2609543a2849c34dba9cd0eff35da438bbc1177c9de73fb0dbf921ba3d37",
+  "597337802350264726": "8c6ff9d48cf6aa43902c15134ac60e771d3c93f65372f3845f216ed7f5dc43c6",
+  "597337802350264727": "3698fc82a63d10f076f3a477d482e07d01b862fa78f2cc54b351cb2615b326a7",
+  "597337802350264730": "8f579488bfb4bcdd28167e5fd0bf2b370bbb68047285d187214ff8e149fd32bb",
+  "329503134965563468": "unsorted",
+  "329503134965563470": "unsorted",
+  "329503134965563472": "d150a42ef3a41a5f5ad94392eb3dd89de30a870d1b0b7ed7839f9109ee45c20c",
+  "329503134965563473": "400d88849e04c51a8fbbfdc4be2175622a9a41b9f49d3fe568a66df7f251b03d",
+  "329503134965563484": "af6aa43dabc0e8fffe3f5bf27c5428da7f6b31bee2ffe9a7872bca2c039a316d",
+  "329503134965563485": "f156184680b9f951b8dbbca0e6b700d6611f82724be450b11dde02cd395b3de6",
+  "329503134965563490": "bc006182d83c35a6154d4fec7a6888c2f0e3aab010bd35f9b536039147ecb0b3",
+  "329503134965563488": "c93e8e3a4823d2467602732043e25b08906e49bbe28709e8506fd5e64f86a67f",
+  "597337802350264644": "1c780c6282a4ad198a0de3c5554387ca2fe3f1567f21e7eb17875e11623c8a4b",
+  "327769265258102974": "73840df64650bf221ef85ee60d5449174f5290bb3ba71c0ef8e5d3ed2eda8e65",
+  "411117486503624935": "unsorted",
+  "570078177498497171": "junk",
+  "570078177498497172": "junk",
+  "526387523895689278": "c9eb0a0abc554da95954cbaa752c8b03c719a7e46db4dbd6419286896fc28906",
+  "526387523895689279": "a042ebe07a97244d80bd4e6058bc10671d303e5b65d9a64d3d23b336a12c22b7",
+  "355324306550426484": "f00a2805541f38551e23c372559e7cc85620f80b59ea0b618330b433f998342b",
+  "355324306550426488": "3be827170b9536968d36b20fce796921f866e9386bb41f2e3e440aa638bf2218",
+  "355324306550426500": "4f4a21fb0ce4e4f3a1d45c30219378f18a5b6c39a11303f3a163ebce9e187f41",
+  "446929250235187257": "be199e39e10c144e6d616da7577a96cbae0940f8bdc2fcad6e2eb1550c34be5c",
+  "981377104895541298": "1d57f1d21f62f3d1071b1c8380c9fc018ae1089f2247eec3a0b6a994ee2645a7",
+  "355324306550424588": "61a2c7b3adc7380be0413fed303d6ee97ae003482bb43a757fae4b34ee1875a5",
+  "355324306550426490": "7a8e9acbb5c6a846e4bd0e9e6a2da7c01a8941d60275d4a611bee763f3d4d6d8",
+  "981377104895541297": "99bc7923ba5e67ff1dafc84d84bfd9eb5289ec701f740d64acb6ceb0b00d97df",
+  "597337802350264635": "4d88bf6474f35aa6a6cb1fb244e7092bc0d7b741b7edf766a015ba66c461a221",
+  "597337802350264637": "d98a1ceb306fd5a384eb297f13f08da678bb8d170d62029901a9798d322fbbe9",
+  "526387523895689280": "b08d0f17df1e4c1f93bf3e1eb5b5c524693bd0eb2efb72149ff595dc3cf5a589",
+  "411117486503624850": "1b40fc32ce13b5e90c356a7f46ab840abb706502ccda5f30b5f198bc31ad1804",
+  "411117486503624883": "bb845c7aafb25746024d5da855dd1f661f24e3b6aa45ea5bac7a8f905e3a389a",
+  "396089258495967388": "6d3a72c70b8f08f7ed91d33cb2b94573448077f506eaa766d32960b399375394",
+  "223828943570993209": "junk",
+  "216252900433723540": "6faf6cb996bd38b7df1ac37abe2abc4ade383d2b9e893480fea8a9c705ab4658",
+  "411117486503624940": "da01473f78be4989411e540b29a4391ab457c881f4373e67a8924b4bbc61f3ee",
+  "405396791928816154": "6a118720dd710a764be6917b9db87da8e99e2275aa0f62c71ff5a84328378bd2",
+  "597337802350264640": "71cf856be4341e5b1841409e51e68f44a75e976b48e643ed74bfc591da9ae810",
+  "437009121321943089": "7933b5199888aafa5f0e9546ea6a9760190f881bee43873a21afc9af31b500c0",
+  "437009121321943090": "9c46414504360fd262cc6eb4296e06850e0173b3ce7400a5d7df06608103f60d",
+  "479211581641589146": "d998c0d213ea1fdc4e055edb530066de62beff453b7ff2368a52a82cf46b77cf",
+  "1148588410886160391": "bf43d68e1f72d35e7fec1e0de93f124c83e073761830d166976b355f5bffd47c",
+  "1148588410886160392": "105b7737a57aa11ab6685f5fdf1db4efb8f0011f05f77916d80f8929bd6a00d6",
+  "587682419516112939": "357d2a49c51a2228a882b8c0483548d5991dd9892d284de0384ebc39140bf80e",
+  "587682419516112940": "b0f424a5ade0ec2c54dad9d36baaf8b42588d8bb896d4033f86679f9154d9a69",
+  "587682419516112941": "bea6cceab25b046489ed59e1777b26230259cc211a74d71eda54a13c5d92d76d",
+  "587682419516112942": "f88b98529b6bf22f12fb5797a1ba38957a013148867a1f98f4f4c9ef5bec3ee2",
+  "587682419516112943": "976d4395541327f6c8b9fa5aecea796871fbe38218e0b31a48477ed10cd680da",
+  "587682419516112944": "6c6e80b01f6b50005828a9b4fa026435133cef1f4bd993a85d8957b6dc20292f",
+  "587682419516112945": "1de80f5d79a801417914864bed83d92e51384b915c66a0dbc7b85fd4f9868cb4",
+  "587682419516112946": "670f7d49d514eb63d593e25bcf2f45b78211b27e7c925d47d2c7c05799cc0dcc",
+  "587682419516112947": "09c4ae7390f63e424b1bd9217520a21adcb58b3372425798814fcc11ce95ca63",
+  "587682419516112948": "c559f2f74120e67bb5a9c6e75f8f7fb9c58a89d22308b59041016c0461a3cf6a",
+  "587682419516112949": "85d9fcd0ca908a6156cebfa8199108e249f03fe5c337c4b16a825f37e1f3fd75",
+  "538869699585245266": "8bcc13385977db0109b6f951c06b775dec3c311e4ff2a5a532613f442b1aaabc",
+  "538869699585245267": "98bb160c683ebd9fcdff7bf2841db8c3e8676158276a0281d7a28db4ea740420",
+  "538869699585245272": "b689e03543dc4dc6036cfb80c175d5b0b08f3ea76d2e6970ddd1052a3c1b7d2a",
+  "538869699585245268": "fd5404d6857c3464534a7e40654aa28c05f4e232003ca44030bd71641985a059",
+  "538869699585245269": "784c2d531e1db57cac3d00f1ca0ac54d077f96e20aba1295979bd3aefd6c7653",
+  "538869699585245270": "4811becbc596a60017fbd7efa0a0fb943982f3e2a46db6f82b6f5d0e9c23aa11",
+  "538869699585245271": "fd16017818164373c925d3c3504870a33bc2edbdfd8d2860bcf5455576c10354",
+  "1148588410886160395": "3f0d1170cd84a5bc87cd555bfa102c98c7fa9ea986e58dff78f5a8396e739dff",
+  "1148588410886160396": "37706c29327d965fc47ba4cdd511f99706a533b66dcaba1e9bc98722c44b88a6",
+  "479211581641589147": "bfc2342ac30983284c561ff9fa9128ad19506c3094018c9faebfb180cc222011",
+  "1148588410886160397": "4d0a5554d400b2b1bbf6fc63931f25a298467f70787842b05cfcbeedf399d59b",
+  "1148588410886160398": "378883311ad2282374b3fb170a20e7ffc1f1f67cb9a49cbbeab08b1f3847c1f7",
+  "479211581641589148": "cc076c5eaa8517b92b2e68472e7a3ce280d37f31a200a89429fa0e6377fe18e2",
+  "479211581641589149": "e5570f47b49bada67851eb8379877b542e6b65ca6f766a2829d216e683ccdd9e",
+  "479211581641589150": "20b703ca64f3792904c99428a0251714044a0eb0a0cb526dd0b8645c87743961",
+  "479211581641589152": "a53d67f57dc84fc2f40a2c95e0ebbba523b74566ed0516a84cafbffb1984af6c",
+  "1148588410886160401": "888fcf66e43f8feca250f93fd65ff5f3b4656d9ff3eedc237f8f12718200570f",
+  "1148588410886160402": "d5885d5eefe04122b910b90dd48034a52a11aae0d9fc1b0d739e144d85991c85",
+  "1148588410886160403": "fd058fe2b47123488bf78f2a0af4bcde0cb40c03d96979882391902852414f19",
+  "1148588410886160404": "feb7c1f16a97bfb5593005c15ae614da01730e9910a863b18e01a0d25b9cd7ac",
+  "1148588410886160405": "32f86b4b0a74a380eda0ce8f337e3d6a9c2475728a1485e05c34f13624c8e787",
+  "1148588410886160406": "af9270c7c1a6d35bce61daa7c38148a17288ad70bcbcc1067528262c682a0814",
+  "1148588410886160407": "096c40d5831bd54ce1d92c896d0222eaec96241368eb6cb2562a5076b77a7077",
+  "1148588410886160408": "0ae2c4f304458af56b3fd9151a6d35adc1f78f70017f121fa4204df596f90dc6",
+  "1148588410886160409": "959e124ef31ff0ad62471e9fd871e01baed568da4121f10e9e015612c98e6d99",
+  "411117486503624955": "5405927571a4a01c15cec79253428733318f680ce7bd51dc116cf60f449d2abe",
+  "411117486503624956": "4ab1e764d35bee5b7cdde89a50a3461d217ba0bed6cd323a5edbb3bf864df6de",
+  "411117486503624957": "db574f7b5d673135876db96df46368d9243d34ce4d55cf2ec80e45118f3f0a60",
+  "411117486503624958": "4f4b5e97d78f9020f232825672c81515e4fa0e2ef71b1d497adc03325efce8bc",
+  "411117486503624960": "2b20be2240f57e8bb2d2207e16fd3bb2c2510e18d45e5141ab43b3866773f181",
+  "534277559207067698": "56cd72630d1967f9b294fa10609fa299ef7e12c2178c26bf1b070d50bba42f6a",
+  "1148588410886160412": "dabb7f0796db5e829c33d126bce6825e3d46a6dc8e80ff979f64d66c77595fd8",
+  "1148588410886160414": "5d0c851d6cd5708d73fcc839f1625d539db57d88aa14f6d4b7c8d20d64d97488",
+  "1148588410886160413": "ecbd3dab8b9f126f0971c06674284377c5ec9fce28dc322ccbbce1cb85ce9a6a",
+  "181215721169092628": "1eb6666af4b626842134519b1a0d0437aea5a787152c90b0ffa18461ee10ad2f",
+  "446929250235187214": "0f89978ff652e39c73fa165cd0c944d369d2ad67f3bc6e35f305d7caddcc6fdb",
+  "446929250235187215": "773549f5054016e7f1b8c1e420719d4f7e722e23d09f7dbc17db64ba61591034",
+  "526387523895689225": "6711898804563f0652722e6df0f5efb94d75e4d965b18939b0adf76ce9cfb449",
+  "446929250235187220": "a1f9b287d90aa8c357a6ded2315629324405867527496602308a8710308d351b",
+  "587682419516112900": "357d2a49c51a2228a882b8c0483548d5991dd9892d284de0384ebc39140bf80e",
+  "479211581641588938": "junk",
+  "446929250235187221": "c6cf5906a6baa196520457ed0eb29ee9089791bb2457a0367bdd87734ad9a2a6",
+  "479211581641588940": "d82f2d4fcd9cb987c54946dc2b5f3079f3d4025c67f95243a38775aa2e426b25",
+  "446929250235187223": "36194388281f8edff7e8e9ea84d36cecbfaa8a161bd5f9fb9a9c95b4577b5674",
+  "526387523895689235": "049e8aa29d317eec55d5eb990000250d52f2e1806c747da6ecb5d6eea575c7ee",
+  "446929250235187225": "54aef958c8f88db23e1cf7f698dfd296e0218fa75fcc20fab9adb626e97954fa",
+  "446929250235187226": "298b829e4505d07e72e51277e22cfb227bc9833eeef49db610284466211edb06",
+  "587682419516112905": "07793d41b376068f9a61a16f49794435fd821f8f8089e52fe8f609cee97f4a87",
+  "479211581641588973": "bf197d815368aeff9de50b64f1786b73674c699651f841ca2d98ff97d369f00e",
+  "587682419516112908": "unsorted",
+  "479211581641588977": "unsorted",
+  "479211581641588991": "b1e02187f9e5f88e2bbe96f0884c347f00d1db849a93dc05f380baabbde9c540",
+  "479211581641588976": "348479e708de11c3bd6f291350bfa9f63d260f42ee5c60d33545a8fbb3f044b4",
+  "479211581641588978": "731f8670fc1dfb5181d4e8acd623666e410b0db391330f4b2a95aa61eff69876",
+  "479211581641588985": "16aad2b398b8319e10fb359803010f3546e36cb90d5f64e81e80b186db515bd7",
+  "446929250235187230": "1a60e2b77336f56656e9be1d331c9f3dd240ecdcbc47b24b1f9e925cdef966eb",
+  "479211581641588994": "c01f186dc2499268a40b60bee520c1464aa6727e68c89728852e84472c08b816",
+  "356934773257535511": "612a6f46a32be778433ce5ead2c63f372c6d0b91a38a006bb873f08068f1c55c",
+  "479211581641588995": "efc555be49d93c2b5468bb60f792acdbfc705c10fa3c6a5b28e26f8d165a310b",
+  "294423358215291092": "junk",
+  "5868422779568652758": "322e75022b91dc466d7fdaedfe2377811cd991a2eec83a160e1b963dc90edd7f",
+  "5868422779568652759": "692e4ee4c1dfe3b860dd53cab81f0445085917ce3a4df624e1701f6e6b746c36",
+  "5868422779568652760": "89e9f070010eeed4b534ab82d3e992d3251ba02dbd2eb2e121b09ea23eddee05",
+  "5868422779568652761": "a2e4bbd98bdb603d8d2605689d081887e2921a5432ac84d31d66a959e1441313",
+  "5868422779568652763": "de0459af934b891419d989d3b1c6d59d574a30794a549f6a7244af9749ac821f",
+  "5868422779568652764": "11d7322906fc77a1f94e26b49aaeb04a8af3836a4f73408d7b21c8bd51a30003",
+  "5868422779568652765": "69e3886401a01ee913e22ce0ca0c97964391cbb83e278b876f3577f67021802e",
+  "5868422779568652766": "5163205538bc45b8c026f2653573c6e961a1d6dc01253db9a1f154abb599c76a",
+  "5868422779568652767": "3ce542b7cebd4100d3697bd287c93c6d64fdc843e0b19b5513c4e58409882985",
+  "5868422779568652768": "383921ad88678c52864576bac61e317c6d986865ecc7bd522b9383b676eb8ba9"
  },
  "boards": {
   "NMA331": {
@@ -243,28 +1646,42 @@
   "LA6552P": {
    "board": "LA-6552P",
    "models": [
-    "Acer"
+    "Acer",
+    "Acer Aspire 5252",
+    "PEW76",
+    "PEW96"
    ],
    "files": [
+    {
+     "name": "5252-pew76(pew96 la-6552p REV 1).bin",
+     "kind": "bios",
+     "rev": "REV 1",
+     "sha": "36194388281f8edff7e8e9ea84d36cecbfaa8a161bd5f9fb9a9c95b4577b5674",
+     "msg_id": 303
+    },
     {
      "name": "Acer la-6552p rev 1.0 LA-6552P REV 1.0 2010-07-07  photo HD.zip",
      "kind": "other",
      "rev": "REV 1.0",
      "sha": "32a99b55b6e0c76cc7117f12767433f05265e5a10b2611ef269dd6bd2a89eb67",
-     "msg_id": 9
+     "msg_id": 304
     }
    ],
    "notes": [
-    "Фото платы Acer LA-6552P rev 1.0"
+    "Фото платы Acer LA-6552P rev 1.0",
+    "Дамп BIOS для материнской платы LA-6552P"
    ],
    "post_ids": [
-    9
+    303,
+    304
    ]
   },
   "CA4DB10L": {
    "board": "CA4DB-10L",
    "models": [
-    "Acer Swift 3 SF314"
+    "Acer Swift 3 SF314",
+    "ACER SWIFT SF314-51",
+    "SF314"
    ],
    "files": [
     {
@@ -272,14 +1689,22 @@
      "kind": "other",
      "rev": "REV 2.2",
      "sha": "79ef78b26eab2ba8e2bae8ce04527f9824a747ce7f040238bfc3b3f5dfe72b80",
-     "msg_id": 10
+     "msg_id": 113
+    },
+    {
+     "name": "ACER SWIFT SF314-51 3 SF314 CA4DB-10L_Rev2.2 photo.zip",
+     "kind": "other",
+     "rev": "REV 2.2",
+     "sha": "b45187093c77d692b389384e11e16ae91b19ff66a0e6c9b385c9452958478662",
+     "msg_id": 114
     }
    ],
    "notes": [
     "Фото платы Acer Swift 3"
    ],
    "post_ids": [
-    10
+    113,
+    114
    ]
   },
   "82000923": {
@@ -532,6 +1957,5273 @@
    "post_ids": [
     22
    ]
+  },
+  "6050A0066801": {
+   "board": "6050A0066801",
+   "models": [],
+   "files": [
+    {
+     "name": "6050A0066801-MB-A02.ZIP",
+     "kind": "bios",
+     "rev": "REV A02",
+     "sha": "8fd0108bfbcfd6fcd5e84f8ff45d220ef3d03ddac2c659beb48c30d6aaaa0ada",
+     "msg_id": 23
+    }
+   ],
+   "notes": [
+    "Дамп BIOS и фото платы"
+   ],
+   "post_ids": [
+    23
+   ]
+  },
+  "6050A2371701": {
+   "board": "6050A2371701",
+   "models": [
+    "DV3-4105TX"
+   ],
+   "files": [
+    {
+     "name": "DV3-4105TX(6050A2371701-MB-A01).bin",
+     "kind": "bios",
+     "rev": "REV A01",
+     "sha": "f88b98529b6bf22f12fb5797a1ba38957a013148867a1f98f4f4c9ef5bec3ee2",
+     "msg_id": 245
+    },
+    {
+     "name": "6050A2371701-MB-A01.zip",
+     "kind": "other",
+     "rev": "REV A01",
+     "sha": "45a96063053eba43a73d49f200079a5882d28a1d7f9f3b06286057b2e0b6202c",
+     "msg_id": 246
+    }
+   ],
+   "notes": [
+    "Фото платы в высоком качестве",
+    "Дамп BIOS для HP DV3-4105TX"
+   ],
+   "post_ids": [
+    245,
+    246
+   ]
+  },
+  "6050A2466401": {
+   "board": "6050A2466401",
+   "models": [
+    "HP 6470b"
+   ],
+   "files": [
+    {
+     "name": "6050A2466401-MB-A0.zip",
+     "kind": "other",
+     "rev": "REV A0",
+     "sha": "f0150c47cf5d831946c4568638af3dbb3f34006ee905c5af5b33eabcad9bd018",
+     "msg_id": 25
+    }
+   ],
+   "notes": [
+    "Фото платы HP 6470b"
+   ],
+   "post_ids": [
+    25
+   ]
+  },
+  "6050A2489901": {
+   "board": "6050A2489901",
+   "models": [],
+   "files": [
+    {
+     "name": "6050A2489901 MB-A02.ZIP",
+     "kind": "other",
+     "rev": "REV A02",
+     "sha": "f89eed87a54c0b6d35e21b07bc8f9257c9981ec437618b6f2646a9bbb4708c74",
+     "msg_id": 26
+    }
+   ],
+   "notes": [
+    "Фото платы"
+   ],
+   "post_ids": [
+    26
+   ]
+  },
+  "6050A2559101": {
+   "board": "6050A2559101",
+   "models": [],
+   "files": [
+    {
+     "name": "6050A2559101-MB-A03.zip",
+     "kind": "other",
+     "rev": "REV A03",
+     "sha": "d999a05347c5c245a997a4caf7b0596d7248d8b1ec52a14e82087d655e254091",
+     "msg_id": 27
+    }
+   ],
+   "notes": [
+    "Фото платы с обеих сторон"
+   ],
+   "post_ids": [
+    27
+   ]
+  },
+  "112532": {
+   "board": "11253-2",
+   "models": [],
+   "files": [
+    {
+     "name": "11253-2 (4ST06).ZIP",
+     "kind": "other",
+     "rev": "",
+     "sha": "ea1f607f6b53b88bea73ea8d0e8223e07c6815d382fe6a7bea330c53bf8411df",
+     "msg_id": 28
+    }
+   ],
+   "notes": [
+    "Фото платы 11253-2"
+   ],
+   "post_ids": [
+    28
+   ]
+  },
+  "132831": {
+   "board": "13283-1",
+   "models": [],
+   "files": [
+    {
+     "name": "13283-1 XY1KC.ZIP",
+     "kind": "other",
+     "rev": "REV XY1KC",
+     "sha": "6ec551f28dae92996e44d2fe918e216b5172f51b631f7df561b97026aadf7857",
+     "msg_id": 29
+    }
+   ],
+   "notes": [
+    "Фотографии материнской платы 13283-1"
+   ],
+   "post_ids": [
+    29
+   ]
+  },
+  "142051": {
+   "board": "14205-1",
+   "models": [],
+   "files": [
+    {
+     "name": "14205-1 (02F04).ZIP",
+     "kind": "other",
+     "rev": "REV 02F04",
+     "sha": "6fa7f8b3a86c60eb746a7453cc47dea9f6d8008e80ce74a5c308ffc2f633364d",
+     "msg_id": 30
+    }
+   ],
+   "notes": [
+    "Фото платы 14205-1"
+   ],
+   "post_ids": [
+    30
+   ]
+  },
+  "153411": {
+   "board": "15341-1",
+   "models": [],
+   "files": [
+    {
+     "name": "15341-1(91N85).ZIP",
+     "kind": "other",
+     "rev": "REV 91N85",
+     "sha": "54e8f8bf9d0c9d2085888290d0964db80438e03201d967641df9b9606137c4a7",
+     "msg_id": 31
+    }
+   ],
+   "notes": [
+    "Фото платы 15341-1 ревизии 91N85"
+   ],
+   "post_ids": [
+    31
+   ]
+  },
+  "152501": {
+   "board": "15250-1",
+   "models": [],
+   "files": [
+    {
+     "name": "15250-1 RXDMV.ZIP",
+     "kind": "other",
+     "rev": "",
+     "sha": "efb8e13684b8a12191e6466a5af6847167ea9833502df7d12ccf60539f3f6c55",
+     "msg_id": 32
+    }
+   ],
+   "notes": [
+    "Фото платы 15250-1 RXDMV"
+   ],
+   "post_ids": [
+    32
+   ]
+  },
+  "A15HC": {
+   "board": "A15HC",
+   "models": [],
+   "files": [
+    {
+     "name": "A15HC (REV 2.0).zip",
+     "kind": "other",
+     "rev": "REV 2.0",
+     "sha": "51e723d7d8228687c1a7e0fa9a089a8ca61615d41e7381aa939b9c3154bf7649",
+     "msg_id": 33
+    }
+   ],
+   "notes": [
+    "Фото платы A15HC ревизии 2.0"
+   ],
+   "post_ids": [
+    33
+   ]
+  },
+  "8203115A": {
+   "board": "820-3115-A",
+   "models": [
+    "A1278"
+   ],
+   "files": [
+    {
+     "name": "A1278 (820-3115-A).zip",
+     "kind": "other",
+     "rev": "",
+     "sha": "08113bd50125eee467ebd47729389798b029f1d2cbbd9f78a796c71fb1c483b4",
+     "msg_id": 34
+    }
+   ],
+   "notes": [
+    "Фотографии материнской платы ноутбука MacBook Pro"
+   ],
+   "post_ids": [
+    34
+   ]
+  },
+  "LAB843P": {
+   "board": "LA-B843P",
+   "models": [
+    "AAL10"
+   ],
+   "files": [
+    {
+     "name": "AAL10 LA-B843P (REV 1.0) (A00) 2015-07-29.zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "428a65aee8866d56ec9702db11d0d77e1786c3dea60d64bc466273a545453fd7",
+     "msg_id": 35
+    }
+   ],
+   "notes": [
+    "Фото платы AAL10 LA-B843P"
+   ],
+   "post_ids": [
+    35
+   ]
+  },
+  "LAB912P": {
+   "board": "LA-B912P",
+   "models": [
+    "AAL11"
+   ],
+   "files": [
+    {
+     "name": "AAL11 LA-B912P (REV 1.0) (A00) 2015-01-21.zip",
+     "kind": "bios",
+     "rev": "REV 1.0",
+     "sha": "94085f30efa89e7065ee3f1574f54585a30e0be33445457042192bb79326c969",
+     "msg_id": 36
+    }
+   ],
+   "notes": [
+    "Дамп BIOS и фото платы"
+   ],
+   "post_ids": [
+    36
+   ]
+  },
+  "LAC451P": {
+   "board": "LA-C451P",
+   "models": [
+    "AAZ50"
+   ],
+   "files": [
+    {
+     "name": "AAZ50 LA-C451P (REV 1.0) 2019-09-25.ZIP",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "408bb12db40e43afb785b64789d0af460483996bd3a08383ca5af993d29fc5c4",
+     "msg_id": 37
+    }
+   ],
+   "notes": [
+    "Фото платы AAZ50 LA-C451P"
+   ],
+   "post_ids": [
+    37
+   ]
+  },
+  "LAC781P": {
+   "board": "LA-C781P",
+   "models": [
+    "ABL51"
+   ],
+   "files": [
+    {
+     "name": "ABL51 LA-C781P (REV 1.0) 2015-03-20 .zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "40f0ee9595cde7d09687a0623b6e68c40544fbc6dd160750a73cd858252f2a70",
+     "msg_id": 38
+    }
+   ],
+   "notes": [
+    "Фото платы и архив"
+   ],
+   "post_ids": [
+    38
+   ]
+  },
+  "LAC811P": {
+   "board": "LA-C811P",
+   "models": [
+    "ABQ52"
+   ],
+   "files": [
+    {
+     "name": "ABQ52 LA-C811P (REV 1.0) 2015-04-02 .zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "b360d73d80361659f74ff5954f101c57a0f1535dfc3000ce8b96a739ba35f585",
+     "msg_id": 39
+    }
+   ],
+   "notes": [
+    "Фото платы ABQ52 LA-C811P ревизии 1.0"
+   ],
+   "post_ids": [
+    39
+   ]
+  },
+  "NMA272": {
+   "board": "NM-A272",
+   "models": [
+    "ACLI1",
+    "ACLU2"
+   ],
+   "files": [
+    {
+     "name": "ACLI1-ACLU2 NM-A272 (REV 1.0).ZIP",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "ad50521751c41323fab788d2f1c4a308888d97344cbd328de081a8bca177d22e",
+     "msg_id": 40
+    }
+   ],
+   "notes": [
+    "Фото платы ACLI1-ACLU2 NM-A272 REV 1.0"
+   ],
+   "post_ids": [
+    40
+   ]
+  },
+  "NMA362": {
+   "board": "NM-A362",
+   "models": [
+    "ACLU3",
+    "ACLU4"
+   ],
+   "files": [
+    {
+     "name": "ACLU1 ACLU NM-A271 (REV 1.0).ZIP",
+     "kind": "bios",
+     "rev": "REV 1.0",
+     "sha": "69809d527ff79cd63dcfaa345ff9ab187bcdd83425caa177cd65eafd653966e1",
+     "msg_id": 42
+    },
+    {
+     "name": "ACLU3 ACLU4 UMA NM-A362 (REV 1.0).zip",
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "f1aa6a1cd47f4e681ad206273649ef63a8a58ef5e537c4711d9f8d27269529de",
+     "msg_id": 43
+    },
+    {
+     "name": "ACLU3 ACLU4 NM-A362 (REV 1.0).zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "a6f523bcd1b3f58eb0f7904e49145f8fd1f1b3ed878d5bf10e0c89ede35bd9e6",
+     "msg_id": 44
+    }
+   ],
+   "notes": [
+    "Фото платы и файлы прошивки BIOS",
+    "Дамп или фото платы NM-A362",
+    "Схема и фото платы NM-A362 UMA"
+   ],
+   "post_ids": [
+    42,
+    43,
+    44
+   ]
+  },
+  "NMA281": {
+   "board": "NM-A281",
+   "models": [
+    "ACLU5",
+    "ACLU6",
+    "Lenovo G50-45"
+   ],
+   "files": [
+    {
+     "name": "ACLU5 ACLU6 NM-A281 (REV 1.0).zip",
+     "kind": "bios",
+     "rev": "REV 1.0",
+     "sha": "2de99c2c49c6c4c91bc0ec05e1ed2722a83ab09a94fdeee5301dd197bf51b0b4",
+     "msg_id": 253
+    },
+    {
+     "name": "Lenovo G50-45MB ACLU5ACLU6 NM-A281 .rar",
+     "kind": "bios",
+     "rev": "",
+     "sha": "c559f2f74120e67bb5a9c6e75f8f7fb9c58a89d22308b59041016c0461a3cf6a",
+     "msg_id": 254
+    },
+    {
+     "name": "ACLU5 ACLU6 NM-A281 REV 1.0 PHOTO.rar",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "f4325343e4ddaffb1788cd3509dc84d978e043d48c23258f161fff3f3c677523",
+     "msg_id": 255
+    }
+   ],
+   "notes": [
+    "Дамп BIOS и фото платы",
+    "Фото платы NM-A281 ревизии 1.0",
+    "Дамп BIOS для Lenovo G50-45"
+   ],
+   "post_ids": [
+    253,
+    254,
+    255
+   ]
+  },
+  "NMA291": {
+   "board": "NM-A291",
+   "models": [
+    "ACLU8",
+    "ACLU9"
+   ],
+   "files": [
+    {
+     "name": "ACLU8 ACLU9 NM-A291 (REV 1.0).zip",
+     "kind": "bios",
+     "rev": "REV 1.0",
+     "sha": "01bca4097722220c921db73147e793996c76cd3af59dedcb310e9ebdbf266889",
+     "msg_id": 46
+    }
+   ],
+   "notes": [
+    "Дамп BIOS платы NM-A291 ревизии 1.0"
+   ],
+   "post_ids": [
+    46
+   ]
+  },
+  "NMA311": {
+   "board": "NM-A311",
+   "models": [
+    "ACLU9",
+    "ACLU0"
+   ],
+   "files": [
+    {
+     "name": "ACLU9 ACLU0 NM-A311 (REV 1.0).zip",
+     "kind": "bios",
+     "rev": "REV 1.0",
+     "sha": "b0da1e586662df304354f42b7dfcab6b7fb78b04d73301a6ba25763171d58842",
+     "msg_id": 47
+    }
+   ],
+   "notes": [
+    "Дамп BIOS и фото платы"
+   ],
+   "post_ids": [
+    47
+   ]
+  },
+  "MBX266": {
+   "board": "MBX-266",
+   "models": [
+    "Z50CR"
+   ],
+   "files": [
+    {
+     "name": "Z50CR  (S1202-2 4RM01) (MBX-266).zip",
+     "kind": "bios",
+     "rev": "",
+     "sha": "03d57990380a3a93d80db6fd02a39bfb0e22ea9c7c98afcc7f2764d8e6022843",
+     "msg_id": 48
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для платы MBX-266"
+   ],
+   "post_ids": [
+    48
+   ]
+  },
+  "NMC221": {
+   "board": "NM-C221",
+   "models": [
+    "FY515",
+    "FY516",
+    "FY517",
+    "FY518"
+   ],
+   "files": [
+    {
+     "name": "FY515_516_517_518_FY523_524_525_526_NM_C221_REV_1_0.zip",
+     "kind": "bios",
+     "rev": "REV 1.0",
+     "sha": "1545d4a1b3cad08d13477335ca129b41e7d299af6274b4e692b8c3731ba1c9c4",
+     "msg_id": 49
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для платформ NM-C221"
+   ],
+   "post_ids": [
+    49
+   ]
+  },
+  "LAG712P": {
+   "board": "LA-G712P",
+   "models": [
+    "EDI54"
+   ],
+   "files": [
+    {
+     "name": "EDI54 LA-G712P (REV 1.0) (A00) PHOTO.zip",
+     "kind": "measurements",
+     "rev": "REV 1.0",
+     "sha": "4e69b0c25fc978b81339ecda62103c18e3c4736a992de229658ee393b8e4919a",
+     "msg_id": 50
+    }
+   ],
+   "notes": [
+    "Фото платы с замерами"
+   ],
+   "post_ids": [
+    50
+   ]
+  },
+  "LAK321P": {
+   "board": "LA-K321P",
+   "models": [
+    "GLMS1"
+   ],
+   "files": [
+    {
+     "name": "GLMS1 LA-K321P (REV 1B) 2020-08-17.zip",
+     "kind": "other",
+     "rev": "REV 1B",
+     "sha": "d219982175c8e4355ce96123f5ef7151ba47cfee70139a9f74e3ed0f8b23c771",
+     "msg_id": 51
+    }
+   ],
+   "notes": [
+    "Фото платы GLMS1 LA-K321P REV 1B"
+   ],
+   "post_ids": [
+    51
+   ]
+  },
+  "NMA273": {
+   "board": "NM-A273",
+   "models": [],
+   "files": [
+    {
+     "name": "nm-a273.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "731f8670fc1dfb5181d4e8acd623666e410b0db391330f4b2a95aa61eff69876",
+     "msg_id": 311
+    },
+    {
+     "name": "ACLUA-ACLUB NM-A273 (REV 1.0) 2013-12-27 PHOTO .zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "9d16c3516d94454a3b84bd93bad12852205ed1aa182af9f5affd92748a666a91",
+     "msg_id": 312
+    }
+   ],
+   "notes": [
+    "Фото платы ACXUA-ACLUB NM-A273",
+    "Дамп BIOS платы NM-A273"
+   ],
+   "post_ids": [
+    311,
+    312
+   ]
+  },
+  "LAC841P": {
+   "board": "LA-C841P",
+   "models": [
+    "ADP80"
+   ],
+   "files": [
+    {
+     "name": "ADP80 LA-C841P (REV 3.0) (A02) 2015-11-19 .zip",
+     "kind": "other",
+     "rev": "REV 3.0",
+     "sha": "88c0ecb17b80e38cbeeeb8fdbc8877e0ca197bd5a538ed572e385857b11c7779",
+     "msg_id": 53
+    }
+   ],
+   "notes": [
+    "Фото платы ADP80 LA-C841P"
+   ],
+   "post_ids": [
+    53
+   ]
+  },
+  "LAC701P": {
+   "board": "LA-C701P",
+   "models": [
+    "AHL50",
+    "ABL520"
+   ],
+   "files": [
+    {
+     "name": "AHL50-ABL520 LA-C701P (REV 1.0) 2015-09-15.ZIP",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "69c18c63ec3364a90ab7a6c3ea3c24fb5c875cec16d445681374cc41bb9b2fad",
+     "msg_id": 54
+    }
+   ],
+   "notes": [
+    "Фото платы LA-C701P REV 1.0"
+   ],
+   "post_ids": [
+    54
+   ]
+  },
+  "NMA161": {
+   "board": "NM-A161",
+   "models": [
+    "AILE2"
+   ],
+   "files": [
+    {
+     "name": "AILE2 NM-A161 (REV 1.0) 2013-12-12 .zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "ff6facb3f6a48dceb0e036c132306136650514392cf738443c0cc417113f87e0",
+     "msg_id": 55
+    }
+   ],
+   "notes": [
+    "Фото платы AILE2 NM-A161"
+   ],
+   "post_ids": [
+    55
+   ]
+  },
+  "NMA151": {
+   "board": "NM-A151",
+   "models": [],
+   "files": [
+    {
+     "name": "AILEI NM-A151 (REV 1.0) 2013-12-12 .ZIP",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "e33ee7555e7329e6bf4e7b1a9a58346f5e81f285aed5f778f5ca46c1d9e3ec07",
+     "msg_id": 56
+    }
+   ],
+   "notes": [
+    "Фото платы AILEI NM-A151"
+   ],
+   "post_ids": [
+    56
+   ]
+  },
+  "X421FL": {
+   "board": "X421FL",
+   "models": [
+    "X421FL"
+   ],
+   "files": [
+    {
+     "name": "X421FL Rev2.0_DISCRETE photo.zip",
+     "kind": "other",
+     "rev": "REV 2",
+     "sha": "d039bc9a61b9571c7534dab7fad704af954fcc46046a4755da3c1b74ca820dcf",
+     "msg_id": 57
+    }
+   ],
+   "notes": [
+    "Фото платы дискретной версии"
+   ],
+   "post_ids": [
+    57
+   ]
+  },
+  "NMA221": {
+   "board": "NM-A221",
+   "models": [
+    "AITE1"
+   ],
+   "files": [
+    {
+     "name": "AITE1 NM-A221 (REV 1.0) 2014-08-07.zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "18a44c7e58b2cf9621560d093d453f0fa33a3e01358c297e948c7e3eec3dd14c",
+     "msg_id": 58
+    }
+   ],
+   "notes": [
+    "Фото платы AITE1 NM-A221"
+   ],
+   "post_ids": [
+    58
+   ]
+  },
+  "LAC771P": {
+   "board": "LA-C771P",
+   "models": [
+    "AIVP1",
+    "AIVP2"
+   ],
+   "files": [
+    {
+     "name": "AIVP1-AIVP2 LA-C771P (REV 1.0) 2015-03-13.zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "79fd71c146aa15d1c49ba35f62c07f1ee04d543eb73a0af2cf6e31429d52cbbc",
+     "msg_id": 59
+    }
+   ],
+   "notes": [
+    "Фото платы LA-C771P ревизии 1.0"
+   ],
+   "post_ids": [
+    59
+   ]
+  },
+  "LAC291P": {
+   "board": "LA-C291P",
+   "models": [
+    "AIWB0 B1"
+   ],
+   "files": [
+    {
+     "name": "AIWB0 B1 LA-C291P (REV 1.0) 2015-07-08.ZIP",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "59c37f53f6a3b11f222189143254c5cf3cd1f3b21bebc3c0a7d734a6ad29622d",
+     "msg_id": 60
+    }
+   ],
+   "notes": [
+    "Фото платы LA-C291P REV 1.0"
+   ],
+   "post_ids": [
+    60
+   ]
+  },
+  "LAC292P": {
+   "board": "LA-C292P",
+   "models": [
+    "AIWB0-B1"
+   ],
+   "files": [
+    {
+     "name": "AIWB0-B1 LA-C292P (REV 1.0) 2015-07-08.ZIP",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "96ea42c0d58f7cfb7c75ec3da7f2659990e73cebc424b36dd578ae4abc825d60",
+     "msg_id": 104
+    },
+    {
+     "name": "AIWB0-B1 LA-C292P (REV 1.0) PHOTO .ZIP",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "1a82d34b2b7cc09d761cda1ab6fc7fa7ebc6d5a467c4ed42ff4ee2c64ae10e51",
+     "msg_id": 105
+    }
+   ],
+   "notes": [
+    "Фото платы AIWB0-B1 LA-C292P"
+   ],
+   "post_ids": [
+    104,
+    105
+   ]
+  },
+  "LAB972P": {
+   "board": "LA-B972P",
+   "models": [
+    "AS056",
+    "ASO56"
+   ],
+   "files": [
+    {
+     "name": "AS056 LA-B972P (REV 1.0) 2014-10-17.zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "4cb08a38f591248934892c0fb37df756e22af0d6d8721a1f77eea8daf6901d3c",
+     "msg_id": 62
+    },
+    {
+     "name": "ASO56 LA-B972P (REV 1.0) 2014-10-17 .zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "8a6fe48ac599a82f07ca93587c4665012a74bdf001b821ca5a9b2eb7b07402c4",
+     "msg_id": 63
+    }
+   ],
+   "notes": [
+    "Фото платы AS056 LA-B972P",
+    "Фото платы ASO56 LA-B972P"
+   ],
+   "post_ids": [
+    62,
+    63
+   ]
+  },
+  "DA0X8M": {
+   "board": "DA0X8MMB6D0",
+   "models": [
+    "X8M-D",
+    "HP 450 G7"
+   ],
+   "files": [
+    {
+     "name": "DA0X8MMB6D0 REV D (X8M-D) PHOTO.zip",
+     "kind": "other",
+     "rev": "REV D",
+     "sha": "90a7ef019ed7954022aafcff2dc30939798687e1fd36e94bef29e7c05c26c529",
+     "msg_id": 115
+    },
+    {
+     "name": "HP Hp 450 G7 da0x8mmb6d0 rev.d photo.zip",
+     "kind": "other",
+     "rev": "REV D",
+     "sha": "704a63865fc9bf31597d271f9036fb8eb1b83166e9a61bb3ccd65a7ef47cee5e",
+     "msg_id": 116
+    }
+   ],
+   "notes": [
+    "Фото платы DA0X8MMB6D0 ревизии D",
+    "Фото платы ноутбука HP 450 G7"
+   ],
+   "post_ids": [
+    115,
+    116
+   ]
+  },
+  "LAB211P": {
+   "board": "LA-B211P",
+   "models": [
+    "Z5WAL"
+   ],
+   "files": [
+    {
+     "name": "Z5WAL LA-B211P (REV 1.0) 2014-03-26 PHOTO.rar",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "55e263ab76f6decc406467de66f35206cbfac710bd512600cd15f2d8c43e5de4",
+     "msg_id": 65
+    }
+   ],
+   "notes": [
+    "Фото платы Z5WAL LA-B211P"
+   ],
+   "post_ids": [
+    65
+   ]
+  },
+  "LAE903P": {
+   "board": "LA-E903P",
+   "models": [
+    "Acer Aspire A515-41G"
+   ],
+   "files": [
+    {
+     "name": "Acer Aspire A515-41G C5V08 LA-E903P REV 1A 2017-05-09 PHOTO .zip",
+     "kind": "other",
+     "rev": "REV 1A",
+     "sha": "fc364ff91106149321f9323ac80ee1c190474b2b02e5eb666193656b83b787bd",
+     "msg_id": 66
+    }
+   ],
+   "notes": [
+    "Фото платы Acer Aspire A515-41G"
+   ],
+   "post_ids": [
+    66
+   ]
+  },
+  "DA0LI5": {
+   "board": "DA0LI5MB6H0",
+   "models": [
+    "LENOVO 11E",
+    "LI5"
+   ],
+   "files": [
+    {
+     "name": "LENOVO 11E DA0LI5MB6H0 LI5 PHOTO.zip",
+     "kind": "other",
+     "rev": "",
+     "sha": "58e24361bbc5d75a088aa7111b9b06ce2248b9712379582ffb0ab80aea994dfa",
+     "msg_id": 74
+    },
+    {
+     "name": "LENOVO 11E DA0LI5MB6H0 LI5 photo.zip",
+     "kind": "other",
+     "rev": "",
+     "sha": "f2544fae4dacb40f641ca33f30cc50c5c6a097c9dcc144e4076a7ef3c72b6d7b",
+     "msg_id": 75
+    }
+   ],
+   "notes": [
+    "Фото платы Lenovo 11e DA0LI5MB6H0"
+   ],
+   "post_ids": [
+    74,
+    75
+   ]
+  },
+  "4480EC050021": {
+   "board": "448.0EC05.0021",
+   "models": [
+    "HP Envy X360"
+   ],
+   "files": [
+    {
+     "name": "HP_Envy_X360_CINNA_13_AMD_RR_448_0EC05_0021_Rev_17885_2_photo.zip",
+     "kind": "other",
+     "rev": "REV 178852",
+     "sha": "3b1c39919bdebec71dea84efdd43eba878f9f366a10271c0109bc9e4b3a1c0a4",
+     "msg_id": 68
+    }
+   ],
+   "notes": [
+    "Фото платы HP Envy X360 CINNA-13"
+   ],
+   "post_ids": [
+    68
+   ]
+  },
+  "ASUS1215N": {
+   "board": "",
+   "models": [
+    "ASUS 1215N",
+    "ASUS VX6"
+   ],
+   "files": [
+    {
+     "name": "ASUS 1215N VX6 (REV 1.5).ZIP",
+     "kind": "other",
+     "rev": "REV X6",
+     "sha": "8e503db1ff97ff9eceb485d19d1563d1cc355f2bb8012573326d4543ff5d4d34",
+     "msg_id": 69
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS 1215N VX6 ревизии 1.5"
+   ],
+   "post_ids": [
+    69
+   ]
+  },
+  "ASUSFX505DY": {
+   "board": "",
+   "models": [
+    "ASUS FX505DY"
+   ],
+   "files": [
+    {
+     "name": "ASUS FX505DY (REV 2.1).zip",
+     "kind": "other",
+     "rev": "REV 2.1",
+     "sha": "51bfe7efb226b54e3161a464d77eb059bbabc827e22a7c055541b82dd6a5f384",
+     "msg_id": 121
+    },
+    {
+     "name": "ASUS FX505DY PHOTO.rar",
+     "kind": "other",
+     "rev": "",
+     "sha": "b3f6f07ef8aad0be3769425c7c7f49eb1ca3117df0d217b5c9e7caffc3277a52",
+     "msg_id": 122
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS FX505DY ревизии 2.1",
+    "Фото платы ноутбука ASUS FX505DY"
+   ],
+   "post_ids": [
+    121,
+    122
+   ]
+  },
+  "LAK661P": {
+   "board": "LA-K661P",
+   "models": [
+    "DELL G15 5510"
+   ],
+   "files": [
+    {
+     "name": "DELL G15 5510 GDL55 LA-K661P REV 1.0(A00) 2021-02-04 photo.zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "e85eede1f8e08305a4f7c15d0a864ba0363f09d093949fef66f4db50db5b2e3a",
+     "msg_id": 71
+    }
+   ],
+   "notes": [
+    "Фото платы DELL G15 5510 LA-K661P"
+   ],
+   "post_ids": [
+    71
+   ]
+  },
+  "ASUSX513EA": {
+   "board": "",
+   "models": [
+    "ASUS X513EA"
+   ],
+   "files": [
+    {
+     "name": "ASUS X513EA R5.3.rar",
+     "kind": "bios",
+     "rev": "REV R5.3",
+     "sha": "40045d4703b5b1a195c4f9162484e28922cd19b4c308f46f5c16fc10e70d9e59",
+     "msg_id": 72
+    }
+   ],
+   "notes": [
+    "Дамп BIOS ASUS X513EA rev R5.3"
+   ],
+   "post_ids": [
+    72
+   ]
+  },
+  "HONOR7APRO": {
+   "board": "",
+   "models": [
+    "Honor 7A Pro",
+    "AUM-L29"
+   ],
+   "files": [
+    {
+     "name": "Honor 7A Pro (AUM-L29) PHOTO.rar",
+     "kind": "other",
+     "rev": "",
+     "sha": "81d9de7eb2fc8c93a2a2b61d3331ab54f0b0ca59b5ac93f60a72b53729a7c89b",
+     "msg_id": 73
+    }
+   ],
+   "notes": [
+    "Фото платы Honor 7A Pro"
+   ],
+   "post_ids": [
+    73
+   ]
+  },
+  "CUREUMAHRHPBMV": {
+   "board": "CURE-UMA-HR-HPB_MV-MB-V1",
+   "models": [
+    "HP ProBook 6560b"
+   ],
+   "files": [
+    {
+     "name": "HP ProBook 6560b CURE-UMA-HR-HPB_MV-MB-V1 photo.zip",
+     "kind": "other",
+     "rev": "REV 1",
+     "sha": "b71e2f3179e98e73198b4b4c4a7ec69d9789fae788d4169b8fa9f649913e9b4a",
+     "msg_id": 76
+    }
+   ],
+   "notes": [
+    "Фотографии материнской платы"
+   ],
+   "post_ids": [
+    76
+   ]
+  },
+  "072413": {
+   "board": "07241-3",
+   "models": [
+    "HP Compaq Presario CQ60-205EL"
+   ],
+   "files": [
+    {
+     "name": "photo 07241-3 48.4J103.031 -  Wistron Astrosphre MCP.zip",
+     "kind": "other",
+     "rev": "",
+     "sha": "160fabf40eddd3edd177b52f13002967b11e96b94adca04f40735b4e7adce847",
+     "msg_id": 77
+    }
+   ],
+   "notes": [
+    "Фото платы Wistron Astrosphre MCP"
+   ],
+   "post_ids": [
+    77
+   ]
+  },
+  "DABLQ": {
+   "board": "DABLQMB16B0",
+   "models": [
+    "Satellite L50-C-20H"
+   ],
+   "files": [
+    {
+     "name": "Satellite_L50_C_20H_PSKWNE_074016EN_BLQ_DABLQMB16B0_Rev_B_photo.zip",
+     "kind": "other",
+     "rev": "REV .B",
+     "sha": "bf3d2b84176bcdaa05f0d2fcea1de0bb60ce780018becbb6de80e876bb176da7",
+     "msg_id": 78
+    }
+   ],
+   "notes": [
+    "Фото платы ноутбука Satellite L50-C"
+   ],
+   "post_ids": [
+    78
+   ]
+  },
+  "ASUSGL553VD": {
+   "board": "",
+   "models": [
+    "ASUS GL553VD"
+   ],
+   "files": [
+    {
+     "name": "ASUS GL553VD (REV 2.0).zip",
+     "kind": "other",
+     "rev": "REV 2.0",
+     "sha": "ffc3d73ff24150d401b8468cd4210978fffa4be4b298623f487cb40383368783",
+     "msg_id": 79
+    }
+   ],
+   "notes": [
+    "Фото платы ноутбука ASUS GL553VD"
+   ],
+   "post_ids": [
+    79
+   ]
+  },
+  "ASUSGU502DU": {
+   "board": "",
+   "models": [
+    "ASUS GU502DU"
+   ],
+   "files": [
+    {
+     "name": "ASUS GU502DU (REV 2.0).zip",
+     "kind": "other",
+     "rev": "REV 2.0",
+     "sha": "23a60398584b10fc861863e0d4bb2b9d344ac99fcc02860a24defce31d880aee",
+     "msg_id": 80
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS GU502DU ревизии 2.0"
+   ],
+   "post_ids": [
+    80
+   ]
+  },
+  "ASUSK42F": {
+   "board": "",
+   "models": [
+    "ASUS K42F"
+   ],
+   "files": [
+    {
+     "name": "ASUS K42F (REV 3.2).ZIP",
+     "kind": "other",
+     "rev": "REV 3.2",
+     "sha": "e1235015f432142992605f3bad1cea33b8d6f7a26e5d643ec9bacf9a2a87539b",
+     "msg_id": 81
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS K42F"
+   ],
+   "post_ids": [
+    81
+   ]
+  },
+  "K42JR": {
+   "board": "K42JR",
+   "models": [
+    "ASUS K42JR",
+    "X42J",
+    "K42JR"
+   ],
+   "files": [
+    {
+     "name": "k42jr.okok.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "dabb7f0796db5e829c33d126bce6825e3d46a6dc8e80ff979f64d66c77595fd8",
+     "msg_id": 291
+    },
+    {
+     "name": "X42J min K42JR -AMD 216-0809000-HM55-OK-2-.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "5d0c851d6cd5708d73fcc839f1625d539db57d88aa14f6d4b7c8d20d64d97488",
+     "msg_id": 292
+    },
+    {
+     "name": "ASUS K42JR (REV 3.0).zip",
+     "kind": "other",
+     "rev": "REV 3.0",
+     "sha": "cf0c46440775ed8d434f7cf0f6be60a51f472275e739cdcc71dd77a60361eccd",
+     "msg_id": 293
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS K42JR ревизии 3.0",
+    "Дамп BIOS для ноутбука Asus K42JR",
+    "Дамп BIOS X42J K42JR, AMD 216-0809000, HM55"
+   ],
+   "post_ids": [
+    291,
+    292,
+    293
+   ]
+  },
+  "NMD601": {
+   "board": "NM-D601",
+   "models": [
+    "HY560",
+    "HY562",
+    "HY664",
+    "HY547"
+   ],
+   "files": [
+    {
+     "name": "HY560_HY562_HY664_HY547_HY56B_HY57H_HY665_NM_D601_REV_1_0_2021_03.rar",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "d5b9e418081001cad165e6043a3b75ee4b927beb3e11740da130c2d0a0a19bdf",
+     "msg_id": 83
+    }
+   ],
+   "notes": [
+    "Фото платы NM-D601 rev 1.0"
+   ],
+   "post_ids": [
+    83
+   ]
+  },
+  "X542BP": {
+   "board": "X542BP",
+   "models": [
+    "ASUS X542B",
+    "ASUS X542BP"
+   ],
+   "files": [
+    {
+     "name": "ASUS  X542B X542BP_REV.2.0 photo.rar",
+     "kind": "other",
+     "rev": "REV 2.0",
+     "sha": "7a997fe655b9aac6e921f64fcb5b1f48fea345b51596348359c6e6ebdefea509",
+     "msg_id": 84
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS X542BP rev 2.0"
+   ],
+   "post_ids": [
+    84
+   ]
+  },
+  "6050A3147201": {
+   "board": "6050A3147201",
+   "models": [
+    "HP 835 G7",
+    "HP Aero G7"
+   ],
+   "files": [
+    {
+     "name": "HP 835 G7 Aero G7 LINDEN-6050A3147201-MB-A01 PHOTO.rar",
+     "kind": "other",
+     "rev": "REV A01",
+     "sha": "66490500f79723b175f2f78a97e2d38834a89f4fe5c700e5e9ade7042a64428c",
+     "msg_id": 85
+    }
+   ],
+   "notes": [
+    "Фото платы HP 835 G7"
+   ],
+   "post_ids": [
+    85
+   ]
+  },
+  "142161": {
+   "board": "14216-1",
+   "models": [
+    "Dell Inspiron 15-3558",
+    "Dell Inspiron 14-3458"
+   ],
+   "files": [
+    {
+     "name": "Dell Inspiron 15-3558 (14-3458)  IRIS HSW_BDW 14216-1 PHOTO.rar",
+     "kind": "other",
+     "rev": "",
+     "sha": "a19bd860754736a482c956b82c09abb51fe3fc7661e665cede7586cb5f3d40fb",
+     "msg_id": 86
+    }
+   ],
+   "notes": [
+    "Фото платы IRIS HSW_BDW"
+   ],
+   "post_ids": [
+    86
+   ]
+  },
+  "ASUSK43L": {
+   "board": "",
+   "models": [
+    "ASUS K43L"
+   ],
+   "files": [
+    {
+     "name": "ASUS K43L (REV 3.1).rar",
+     "kind": "other",
+     "rev": "REV 3.1",
+     "sha": "cec9b15a189cd4fd28b18fe129608a156f8ef1767e1c0034719349e572a18c44",
+     "msg_id": 87
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS K43L ревизии 3.1"
+   ],
+   "post_ids": [
+    87
+   ]
+  },
+  "ASUSK50IJ": {
+   "board": "",
+   "models": [
+    "ASUS K50IJ"
+   ],
+   "files": [
+    {
+     "name": "ASUS K50IJ (REV 2.3).rar",
+     "kind": "other",
+     "rev": "REV 2.3",
+     "sha": "5bfc8e8ec03169c0da4bd85e07d64a3a53685779311715e701eb3b3536f25aa7",
+     "msg_id": 88
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS K50IJ REV 2.3"
+   ],
+   "post_ids": [
+    88
+   ]
+  },
+  "ASUSK501UX": {
+   "board": "",
+   "models": [
+    "ASUS K501UX"
+   ],
+   "files": [
+    {
+     "name": "ASUS K501UX (REV 2.0).rar",
+     "kind": "other",
+     "rev": "REV 2.0",
+     "sha": "6b8f318159166528a136fc0c51d8cb2b0b9fa19efa7af611515f1b5f63fcbf9b",
+     "msg_id": 89
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS K501UX REV 2.0"
+   ],
+   "post_ids": [
+    89
+   ]
+  },
+  "ASUSK54LY": {
+   "board": "",
+   "models": [
+    "ASUS K54LY"
+   ],
+   "files": [
+    {
+     "name": "ASUS K54LY (REV 2.1).rar",
+     "kind": "other",
+     "rev": "REV 2.1",
+     "sha": "cdca650ab6f82015f431471f9914f335dc154160099e67767e6c313c610fe336",
+     "msg_id": 90
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS K54LY"
+   ],
+   "post_ids": [
+    90
+   ]
+  },
+  "DA0X8C": {
+   "board": "DA0X8CMB6E",
+   "models": [
+    "HP X8C",
+    "X8C"
+   ],
+   "files": [
+    {
+     "name": "HP X8C DA0X8CMB6E REV E Photo.rar",
+     "kind": "other",
+     "rev": "REV E",
+     "sha": "f5416a7cf3b31d879d355735ad209f7296c49b25b3425313aa5c64659e94402f",
+     "msg_id": 167
+    },
+    {
+     "name": "DA0X8CMB6E0 X8C _REV_E_ PHOTO .rar",
+     "kind": "other",
+     "rev": "REV E",
+     "sha": "eca37c1224214d057196ce0630e052abec8bbe97c6099e37b2b21abb0b1e3218",
+     "msg_id": 168
+    }
+   ],
+   "notes": [
+    "Фото платы HP X8C",
+    "Фото платы"
+   ],
+   "post_ids": [
+    167,
+    168
+   ]
+  },
+  "LAE801P": {
+   "board": "LA-E801P",
+   "models": [
+    "HP 15-BS"
+   ],
+   "files": [
+    {
+     "name": "HP 15-BS LA-E801P_CKL50_Rev1.0_2017.03.10_UMA photo.zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "00463e4bb0cdb19b56c4827b377f4ceadc980cb0f45d433b3f669cebc69dca45",
+     "msg_id": 92
+    }
+   ],
+   "notes": [
+    "Фото платы HP 15-BS LA-E801P"
+   ],
+   "post_ids": [
+    92
+   ]
+  },
+  "DA0P5D": {
+   "board": "DA0P5DMB8C0",
+   "models": [
+    "HP 15-DY"
+   ],
+   "files": [
+    {
+     "name": "HP 15-DY DA0P5DMB8C0 - P5D photo.zip",
+     "kind": "other",
+     "rev": "",
+     "sha": "167aa9636c09a153a56b5b6bfc9ec7e15e17a90945d732c80dbab415b9cb0da6",
+     "msg_id": 95
+    },
+    {
+     "name": "HP 15-DY DA0P5DMB8C0 - P5D photo.zip",
+     "kind": "other",
+     "rev": "",
+     "sha": "bec8890b36183c11649b53e42dd8c2bf3eb2c3ea449ac6de7836422e0cc3aba0",
+     "msg_id": 96
+    }
+   ],
+   "notes": [
+    "Фотографии платы HP 15-DY",
+    "Фото платы HP 15-DY"
+   ],
+   "post_ids": [
+    95,
+    96
+   ]
+  },
+  "X54L": {
+   "board": "X54L",
+   "models": [
+    "ASUS X54L"
+   ],
+   "files": [
+    {
+     "name": "ASUS X54L REV 2.0  PHOTO.rar",
+     "kind": "other",
+     "rev": "REV 2.0",
+     "sha": "e13b52acafbd4b6c5f90ba0e5cc3b7b3f7d4912781cf358ab7a95a4fdaa75833",
+     "msg_id": 94
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS X54L"
+   ],
+   "post_ids": [
+    94
+   ]
+  },
+  "NMC361": {
+   "board": "NM-C361",
+   "models": [
+    "FG541",
+    "FG741"
+   ],
+   "files": [
+    {
+     "name": "FG541 FG741 NM-C361 (REV 1.0) PHOTO.zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "04cf54edc45fe97ebe8814514b3e5f8a574558ff1232c6888defa64dfe41de3f",
+     "msg_id": 97
+    }
+   ],
+   "notes": [
+    "Фото платы FG541 FG741 NM-C361"
+   ],
+   "post_ids": [
+    97
+   ]
+  },
+  "NMC531": {
+   "board": "NM-C531",
+   "models": [
+    "Lenovo Legion Y540-17IRH"
+   ],
+   "files": [
+    {
+     "name": "Lenovo Legion Y540-17IRH NM-C531 FY710 FY714 Rev2.0 photo.zip",
+     "kind": "other",
+     "rev": "REV 2.0",
+     "sha": "75cb0ce48b5273b53890d11608ad2fe03d8105c0b7d19d5373d60c67b6e48ba3",
+     "msg_id": 98
+    }
+   ],
+   "notes": [
+    "Фотографии платы Lenovo Legion Y540-17IRH"
+   ],
+   "post_ids": [
+    98
+   ]
+  },
+  "NMB461": {
+   "board": "NM-B461",
+   "models": [
+    "EL480",
+    "EL580"
+   ],
+   "files": [
+    {
+     "name": "NM-B461_EL480_EL580_Rev1.0_UMA photo.zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "4f2e572139ec2774e536ae51b42f9d6bc61e9d0e06576c0ea0d0793ddce77da3",
+     "msg_id": 125
+    },
+    {
+     "name": "NM-B461_EL480_EL580_Rev1.0_2017.11.17_UMA photo.zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "7b6acf5392b0812a57c5ce9c296df1a974f53f828ebdf794d48e061d20d35f23",
+     "msg_id": 126
+    }
+   ],
+   "notes": [
+    "Фото платы NM-B461 UMA",
+    "Фото платы переделки в UMA"
+   ],
+   "post_ids": [
+    125,
+    126
+   ]
+  },
+  "LAC503P": {
+   "board": "LA-C503P",
+   "models": [
+    "ASW50"
+   ],
+   "files": [
+    {
+     "name": "LA-C503P ASW50 photo.rar",
+     "kind": "other",
+     "rev": "",
+     "sha": "3d926ad829953ba174ab11f7356fb0580c6bcf463a521cb96a57b65fd79c7613",
+     "msg_id": 100
+    }
+   ],
+   "notes": [
+    "Фото платы LA-C503P ASW50"
+   ],
+   "post_ids": [
+    100
+   ]
+  },
+  "ASUSUX302": {
+   "board": "",
+   "models": [
+    "ASUS UX302"
+   ],
+   "files": [
+    {
+     "name": "ASUS UX302 (REV 2.0).zip",
+     "kind": "other",
+     "rev": "REV 2.0",
+     "sha": "ff7cd9c52a90996fba8a08bc701e002394774f38bcb38868e79fde5da4cfbb12",
+     "msg_id": 101
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS UX302 ревизии 2.0"
+   ],
+   "post_ids": [
+    101
+   ]
+  },
+  "ASUSUX32VD": {
+   "board": "",
+   "models": [
+    "ASUS UX32VD"
+   ],
+   "files": [
+    {
+     "name": "ASUS UX32VD (REV 2.4).zip",
+     "kind": "other",
+     "rev": "REV 2.4",
+     "sha": "7ff55b7abdbba3f1c8bf65e5c9def4e62524f4b362cde3fbc1e21d771bee9601",
+     "msg_id": 102
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS UX32VD ревизии 2.4"
+   ],
+   "post_ids": [
+    102
+   ]
+  },
+  "NMC871": {
+   "board": "NM-C871",
+   "models": [
+    "GY530",
+    "GY531",
+    "GY532"
+   ],
+   "files": [
+    {
+     "name": "GY530 GY531 GY532 NM-C871 photo.zip",
+     "kind": "other",
+     "rev": "",
+     "sha": "a7458abf96222b17abba7f638f56aff2be619e6805ae748427bff9f41a824026",
+     "msg_id": 164
+    },
+    {
+     "name": "GY530 GY531 GY532 NM-C871 PHOTO.rar",
+     "kind": "other",
+     "rev": "",
+     "sha": "70a9982ef255629cdae589d557e91451b0e199c38f74716ac45590fbc25555af",
+     "msg_id": 165
+    }
+   ],
+   "notes": [
+    "Фото платы NM-C871"
+   ],
+   "post_ids": [
+    164,
+    165
+   ]
+  },
+  "UX561UAR": {
+   "board": "UX561UAR",
+   "models": [
+    "ASUS UX561UAR"
+   ],
+   "files": [
+    {
+     "name": "ASUS UX561UAR (REV 2.0).ZIP",
+     "kind": "other",
+     "rev": "REV 2.0",
+     "sha": "3d2c6f3ab6254aa83cc88d9be8448d3b54488a269f15cfb253c107c2000dff68",
+     "msg_id": 106
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS UX561UAR ревизии 2.0"
+   ],
+   "post_ids": [
+    106
+   ]
+  },
+  "X55VD": {
+   "board": "X55VD",
+   "models": [
+    "ASUS X55VD"
+   ],
+   "files": [
+    {
+     "name": "ASUS X55VD (REV 2.1).zip",
+     "kind": "other",
+     "rev": "REV 2.1",
+     "sha": "602021d6705a18dd04f409cc3309b6af9d5f323367c1ff34dde6f2ad32cf62db",
+     "msg_id": 107
+    }
+   ],
+   "notes": [
+    "Фотографии материнской платы ASUS X55VD"
+   ],
+   "post_ids": [
+    107
+   ]
+  },
+  "ASUSX55U": {
+   "board": "",
+   "models": [
+    "ASUS X55U"
+   ],
+   "files": [
+    {
+     "name": "ASUS X55U (REV 1.2).zip",
+     "kind": "other",
+     "rev": "REV 1.2",
+     "sha": "6c369215296ede23e301b4720c272a4fcff82b38fccf96a5885ed47cdac6a9e2",
+     "msg_id": 108
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS X55U"
+   ],
+   "post_ids": [
+    108
+   ]
+  },
+  "6050A2983401": {
+   "board": "6050A2983401",
+   "models": [
+    "HP 14-cm0005la"
+   ],
+   "files": [
+    {
+     "name": "HP 14-cm0005la 6050A2983401_HAGRID_RevA02_UMA photo.rar",
+     "kind": "other",
+     "rev": "REV A02",
+     "sha": "85ccd92ab0e04bc0fb44e76e3f1d8df7a76ef6c4c101d66fa751898bfd1433b6",
+     "msg_id": 109
+    }
+   ],
+   "notes": [
+    "Фото платы HP 14-cm0005la"
+   ],
+   "post_ids": [
+    109
+   ]
+  },
+  "ASUSX205TA": {
+   "board": "",
+   "models": [
+    "ASUS X205TA"
+   ],
+   "files": [
+    {
+     "name": "ASUS X205TA (REV 2.0).ZIP",
+     "kind": "other",
+     "rev": "REV 2.0",
+     "sha": "611dff61673cc19e46562a1c78c46cd5687fb7be192e4759f9df53b4e2aa41ae",
+     "msg_id": 110
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS X205TA"
+   ],
+   "post_ids": [
+    110
+   ]
+  },
+  "ASUSX401A": {
+   "board": "",
+   "models": [
+    "ASUS X401A"
+   ],
+   "files": [
+    {
+     "name": "ASUS X401A (REV 2.0).zip",
+     "kind": "other",
+     "rev": "REV 2.0",
+     "sha": "1966a67a691ad149be12b7368024d6eb7881e71313b332bf1591f4ea9cdb6b02",
+     "msg_id": 111
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS X401A ревизии 2.0"
+   ],
+   "post_ids": [
+    111
+   ]
+  },
+  "LAE841P": {
+   "board": "LA-E841P",
+   "models": [
+    "CTL51",
+    "CTL53"
+   ],
+   "files": [
+    {
+     "name": "CTL51 53 LA-E841P (REV 2.0) PHOTO.zip",
+     "kind": "other",
+     "rev": "REV 2.0",
+     "sha": "cb4de04c465a74cf56791b9659a0162400686c39994ce240b864c3f23f95479a",
+     "msg_id": 112
+    }
+   ],
+   "notes": [
+    "Фото платы LA-E841P ревизии 2.0"
+   ],
+   "post_ids": [
+    112
+   ]
+  },
+  "NMA681": {
+   "board": "NM-A681",
+   "models": [
+    "CG410",
+    "CG510"
+   ],
+   "files": [
+    {
+     "name": "CG410 CG510 NM-A681 (REV 1.0).zip",
+     "kind": "bios",
+     "rev": "REV 1.0",
+     "sha": "b71a63c606228a00f9cab6e3bb53c14891a0626ec56f9a2adc2cfb44d76287fb",
+     "msg_id": 117
+    }
+   ],
+   "notes": [
+    "Фото платы и дампы BIOS"
+   ],
+   "post_ids": [
+    117
+   ]
+  },
+  "LV315KB4480DC04003M": {
+   "board": "LV315KB_448.0DC04.003M",
+   "models": [
+    "Lenovo V130-15IKB"
+   ],
+   "files": [
+    {
+     "name": "LENOVO_V130_15IKB_LV315KB_448_0DC04_003M_Rev_17807_3M_DISCRETE_photo.zip",
+     "kind": "other",
+     "rev": "REV 178073M",
+     "sha": "0636b2da7cdedcc708480495b7210053de8d2a76232d5e60661c89746fcc6067",
+     "msg_id": 118
+    }
+   ],
+   "notes": [
+    "Фото платы дискретной модификации"
+   ],
+   "post_ids": [
+    118
+   ]
+  },
+  "NMA181": {
+   "board": "NM-A181",
+   "models": [],
+   "files": [
+    {
+     "name": "NM-A181 REV 1.0.rar",
+     "kind": "bios",
+     "rev": "REV 1.0",
+     "sha": "ed6d572ff6bd1edb34970b7cd677f8be6dcaca40b8830264da3b8d70d5f79ae1",
+     "msg_id": 119
+    }
+   ],
+   "notes": [
+    "Дамп BIOS платы NM-A181"
+   ],
+   "post_ids": [
+    119
+   ]
+  },
+  "LAK051P": {
+   "board": "LA-K051P",
+   "models": [
+    "FLV34"
+   ],
+   "files": [
+    {
+     "name": "FLV34 LA-K051P REV 1B.rar",
+     "kind": "bios",
+     "rev": "REV 1B",
+     "sha": "53054a6818bb35021d08e6b85910a93042e66545b910716e7d1fabffec6cc57c",
+     "msg_id": 120
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для материнской платы LA-K051P."
+   ],
+   "post_ids": [
+    120
+   ]
+  },
+  "6050A363130": {
+   "board": "6050A363130",
+   "models": [
+    "HSTNN-I20C"
+   ],
+   "files": [
+    {
+     "name": "HSTNN-I20C 6050A363130 PHOTO.rar",
+     "kind": "other",
+     "rev": "",
+     "sha": "9b7778ade941ab9c3f6a464f939033847dc4e8c419ef9ed70a5e20b13aba5e0a",
+     "msg_id": 123
+    }
+   ],
+   "notes": [
+    "Фото платы"
+   ],
+   "post_ids": [
+    123
+   ]
+  },
+  "NB2593": {
+   "board": "NB2593_MB_V1",
+   "models": [
+    "ACER Aspire A514-53-51AZ"
+   ],
+   "files": [
+    {
+     "name": "photo_190.jpg",
+     "kind": "bios",
+     "rev": "",
+     "sha": "0de332d628864e009187c45215dc5da99c08f150d27fe7cda178b97443071f0d",
+     "msg_id": 124
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для ACER Aspire A514"
+   ],
+   "post_ids": [
+    124
+   ]
+  },
+  "LV315KB": {
+   "board": "LV315KB",
+   "models": [
+    "Lenovo V130-15IKB"
+   ],
+   "files": [
+    {
+     "name": "LENOVO_V130_15IKB_LV315KB_448_0DC04_003M_Rev_17807_3M_DISCRETE_photo.zip",
+     "kind": "other",
+     "rev": "REV 17807",
+     "sha": "175256fae18aaf94a34af65867a380be6040c36b9e7e7dc5a109b30772917ced",
+     "msg_id": 127
+    }
+   ],
+   "notes": [
+    "Фото платы дискретной версии"
+   ],
+   "post_ids": [
+    127
+   ]
+  },
+  "DA0U82": {
+   "board": "DA0U82MB6D0",
+   "models": [],
+   "files": [
+    {
+     "name": "DA0U82MB6D0 REV D PHOTO.rar",
+     "kind": "other",
+     "rev": "REV D",
+     "sha": "843e3b5404481f0af72ef177b24196650bf3d7b9c469608518dc3cee5ad008a7",
+     "msg_id": 128
+    }
+   ],
+   "notes": [
+    "Фото платы DA0U82MB6D0 ревизии D"
+   ],
+   "post_ids": [
+    128
+   ]
+  },
+  "NM321": {
+   "board": "NM-321",
+   "models": [
+    "LENOVO IDEAPAD 320",
+    "DG425",
+    "DG525",
+    "DG725"
+   ],
+   "files": [
+    {
+     "name": "LENOVO IDEAPAD 320 DG425 DG525 DG725 NM-321 REV 1.0 PHOTO.rar",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "351300d2fc49880c552aaebf046f68b58a05a40ae4f865b36d8e16d4c5ca4af6",
+     "msg_id": 129
+    }
+   ],
+   "notes": [
+    "Фото платы Lenovo IdeaPad 320"
+   ],
+   "post_ids": [
+    129
+   ]
+  },
+  "NMB531": {
+   "board": "NM-B531",
+   "models": [
+    "EE485",
+    "EE585"
+   ],
+   "files": [
+    {
+     "name": "EE485 EE585 NM-B531 REV 1.0 2018-02-22 PHOTO.rar",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "d1cf7e41f7c4f27097ca56f336711346de67b21aa8596a368d7ee5fca3bdd0b1",
+     "msg_id": 130
+    }
+   ],
+   "notes": [
+    "Фото платы NM-B531 ревизии 1.0"
+   ],
+   "post_ids": [
+    130
+   ]
+  },
+  "K53SV": {
+   "board": "K53SV",
+   "models": [
+    "ASUS K53SV"
+   ],
+   "files": [
+    {
+     "name": "K53SV Rev 3.0.rar",
+     "kind": "bios",
+     "rev": "REV 3.0",
+     "sha": "09c4ae7390f63e424b1bd9217520a21adcb58b3372425798814fcc11ce95ca63",
+     "msg_id": 251
+    },
+    {
+     "name": "ASUS K53SV REV 3.0 PHOTO.rar",
+     "kind": "other",
+     "rev": "REV 3.0",
+     "sha": "3158a30ccc022a70b15433f4f263f979e27fbc09461f48983eb75acfee68db9d",
+     "msg_id": 252
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS K53SV",
+    "Дамп BIOS для материнской платы K53SV"
+   ],
+   "post_ids": [
+    251,
+    252
+   ]
+  },
+  "ASUSX409DL": {
+   "board": "",
+   "models": [
+    "ASUS X409DL"
+   ],
+   "files": [
+    {
+     "name": "ASUS X409DL (REV 2.0).zip",
+     "kind": "other",
+     "rev": "REV 2.0",
+     "sha": "18bdf4fe28ec11c1016648291b909f61eb998623743f182b7e24269a28ab711e",
+     "msg_id": 134
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS X409DL REV 2.0"
+   ],
+   "post_ids": [
+    134
+   ]
+  },
+  "ASUSX421IA": {
+   "board": "",
+   "models": [
+    "ASUS X421IA"
+   ],
+   "files": [
+    {
+     "name": "ASUS X421IA (R2.0).zip",
+     "kind": "other",
+     "rev": "REV R2.0",
+     "sha": "a7cf293161def49da5021ee0397cab44e6c7a845681208a6b4565ffe1ad4f2fa",
+     "msg_id": 135
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS X421IA ревизии 2.0"
+   ],
+   "post_ids": [
+    135
+   ]
+  },
+  "UX550GD": {
+   "board": "",
+   "models": [
+    "UX550GD",
+    "UX550"
+   ],
+   "files": [
+    {
+     "name": "photo_211.jpg",
+     "kind": "other",
+     "rev": "REV 2.2",
+     "sha": "0ae20bbc93b1abdab7f581a68bd1d45ce20bc01db99c5f5c720026829aefdb84",
+     "msg_id": 136
+    }
+   ],
+   "notes": [
+    "Asus UX550GD rev 2.2 фото платы"
+   ],
+   "post_ids": [
+    136
+   ]
+  },
+  "ASUSX550L": {
+   "board": "",
+   "models": [
+    "ASUS X550L",
+    "ASUS X550LC"
+   ],
+   "files": [
+    {
+     "name": "ASUS X550L X550LC (REV 2.0).zip",
+     "kind": "other",
+     "rev": "REV 2.0",
+     "sha": "7472b99d855fcd253b022753654c2e44034fb71dcbd9e0b791bce562adde98f6",
+     "msg_id": 137
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS X550L REV 2.0"
+   ],
+   "post_ids": [
+    137
+   ]
+  },
+  "ASUSX542BP": {
+   "board": "",
+   "models": [
+    "ASUS X542BP"
+   ],
+   "files": [
+    {
+     "name": "ASUS X542BP (REV 2.0).zip",
+     "kind": "other",
+     "rev": "REV 2.0",
+     "sha": "a6e1f16e93f4d63b9397b3df9ade7260f09ebc3166d496096ee46761edcd55fb",
+     "msg_id": 138
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS X542BP"
+   ],
+   "post_ids": [
+    138
+   ]
+  },
+  "ASUSX451CA": {
+   "board": "",
+   "models": [
+    "ASUS X451CA"
+   ],
+   "files": [
+    {
+     "name": "ASUS X451CA (REV 2.2).zip",
+     "kind": "other",
+     "rev": "REV 2.2",
+     "sha": "b25e22652bbd8b2eb020f2d90193c87139bb3fe6b9fcdf49bb6f114f0d3e7ce8",
+     "msg_id": 139
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS X451CA rev 2.2"
+   ],
+   "post_ids": [
+    139
+   ]
+  },
+  "X507MA": {
+   "board": "X507MA",
+   "models": [
+    "ASUS X507MA"
+   ],
+   "files": [
+    {
+     "name": "ASUS X507MA (REV 2.1).zip",
+     "kind": "other",
+     "rev": "REV 2.1",
+     "sha": "2886260adc97d06e6d229afbe17f6e8346bd423690f195b23231c24b9df2b327",
+     "msg_id": 140
+    }
+   ],
+   "notes": [
+    "Фотографии платы ASUS X507MA"
+   ],
+   "post_ids": [
+    140
+   ]
+  },
+  "152182": {
+   "board": "15218-2",
+   "models": [
+    "Lenovo ThinkPad X1"
+   ],
+   "files": [
+    {
+     "name": "LENOVO_THINKPAD_X1_WISTRON_LGF-1 15218-2 photo.zip",
+     "kind": "other",
+     "rev": "",
+     "sha": "167be1429613a960d1de96a00d4a291298e26c1d2d0f3acf796e07d17fa63835",
+     "msg_id": 141
+    }
+   ],
+   "notes": [
+    "Фото платы Wistron LGF-1"
+   ],
+   "post_ids": [
+    141
+   ]
+  },
+  "LAC752P": {
+   "board": "LA-C752P",
+   "models": [
+    "ASW70"
+   ],
+   "files": [
+    {
+     "name": "ASW70 LA-C752P (REV 1.0).zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "ea60462519cce9523485afe6e36323679cb963bf5da8af240d810c55806930be",
+     "msg_id": 142
+    }
+   ],
+   "notes": [
+    "Фото платы ASW70 LA-C752P"
+   ],
+   "post_ids": [
+    142
+   ]
+  },
+  "LA9061P": {
+   "board": "LA-9061P",
+   "models": [
+    "VIWZ1 Z2"
+   ],
+   "files": [
+    {
+     "name": "VIWZ1 Z2 LA-9061P REV 2A PHOTO.rar",
+     "kind": "other",
+     "rev": "REV 2A",
+     "sha": "fdca290784315cd17ffc59d42f1a25b266772d3e079c9d75da246b2ab0eb2847",
+     "msg_id": 143
+    }
+   ],
+   "notes": [
+    "Фото платы VIWZ1 Z2 LA-9061P"
+   ],
+   "post_ids": [
+    143
+   ]
+  },
+  "DAH98": {
+   "board": "DAH98MB38B0",
+   "models": [
+    "Quanta H98"
+   ],
+   "files": [
+    {
+     "name": "DAH98MB38B0 REV.B HF Quanta H98_ PHOTO.7z",
+     "kind": "other",
+     "rev": "REV .B",
+     "sha": "d2c6c30143eb58f6db520f7a5bc53e125b3aa59b2bf9ec38d710d30f08a13f0b",
+     "msg_id": 144
+    }
+   ],
+   "notes": [
+    "Фото платы Quanta H98"
+   ],
+   "post_ids": [
+    144
+   ]
+  },
+  "LAH461P": {
+   "board": "LA-H461P",
+   "models": [
+    "HP 15-DK0064UR"
+   ],
+   "files": [
+    {
+     "name": "HP15-DK0064UR LA-H461P Photo.zip",
+     "kind": "other",
+     "rev": "",
+     "sha": "38955e61267272e1e19ce03c67575d74397414b63e451af43d73458a4f985213",
+     "msg_id": 145
+    }
+   ],
+   "notes": [
+    "Фото платы ноутбука HP 15-DK0064UR"
+   ],
+   "post_ids": [
+    145
+   ]
+  },
+  "DA00PA": {
+   "board": "DA00PAMB6D0",
+   "models": [
+    "HP 14s-dq1033ur"
+   ],
+   "files": [
+    {
+     "name": "HP 14s-dq1033ur DA00PAMB6D0 0PAD REV G photo.zip",
+     "kind": "other",
+     "rev": "REV G",
+     "sha": "5a79638ed35ff2dd8d3f7e2cb52465a1546106e2da598420f5bbb42ef87afe76",
+     "msg_id": 146
+    }
+   ],
+   "notes": [
+    "Фото платы ноутбука"
+   ],
+   "post_ids": [
+    146
+   ]
+  },
+  "LAB092P": {
+   "board": "LA-B092P",
+   "models": [
+    "ZIWB2",
+    "ZIWB3",
+    "ZIWE1"
+   ],
+   "files": [
+    {
+     "name": "ZIWB2 ZIWB3 ZIWE1 LA-B092P (REV 1.0) PHOTO .zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "f581cabe1a3d4fc5da15d5bcc98ea7bb8c833a2a819ec2fb7976f3c850d7ef5d",
+     "msg_id": 147
+    }
+   ],
+   "notes": [
+    "Фото платы LA-B092P ревизии 1.0"
+   ],
+   "post_ids": [
+    147
+   ]
+  },
+  "6050A2637901": {
+   "board": "6050A2637901",
+   "models": [
+    "HP EliteBook 840 G2"
+   ],
+   "files": [
+    {
+     "name": "HP_EliteBook_840_G2_CHICLET_6050A2637901_MB_A02_UMA.rar",
+     "kind": "bios",
+     "rev": "REV A02",
+     "sha": "2b24926849dc870c1cf51da11e1dccacaa56acc21f83253326e429e8ac941cdf",
+     "msg_id": 148
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для HP EliteBook 840 G2"
+   ],
+   "post_ids": [
+    148
+   ]
+  },
+  "X512DK": {
+   "board": "X512DK",
+   "models": [
+    "ASUS X512DK"
+   ],
+   "files": [
+    {
+     "name": "ASUS X512DK REV 2.1 PHOTO.rar",
+     "kind": "other",
+     "rev": "REV 2.1",
+     "sha": "7bad69452d8735c318ecd75807c9ff1de2c4380c87527e45833477acc18eae5a",
+     "msg_id": 149
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS X512DK ревизии 2.1"
+   ],
+   "post_ids": [
+    149
+   ]
+  },
+  "ASUSX550LC": {
+   "board": "",
+   "models": [
+    "ASUS X550LC"
+   ],
+   "files": [
+    {
+     "name": "ASUS X550LC (REV 2.0).zip",
+     "kind": "other",
+     "rev": "REV 2.0",
+     "sha": "1e1177e8a8017eb52816e00da8b3b3db815672894ec1bf1790edb796dd964f56",
+     "msg_id": 150
+    }
+   ],
+   "notes": [
+    "Фото платы ноутбука ASUS X550LC."
+   ],
+   "post_ids": [
+    150
+   ]
+  },
+  "ASUSX550LD": {
+   "board": "",
+   "models": [
+    "ASUS X550LD"
+   ],
+   "files": [
+    {
+     "name": "ASUS X550LD REV 2 TEST OK.bin",
+     "kind": "bios",
+     "rev": "REV 2",
+     "sha": "b1e02187f9e5f88e2bbe96f0884c347f00d1db849a93dc05f380baabbde9c540",
+     "msg_id": 182
+    },
+    {
+     "name": "ASUS X550LD (REV 2.0).zip",
+     "kind": "other",
+     "rev": "REV 2.0",
+     "sha": "bdadccd67bc62b8796494771624a9a48a32dbedc7b978942be3051fd1b3739ae",
+     "msg_id": 183
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS X550LD ревизии 2.0",
+    "Дамп BIOS, проверен."
+   ],
+   "post_ids": [
+    182,
+    183
+   ]
+  },
+  "IT158TC": {
+   "board": "IT-158TC",
+   "models": [
+    "M5488"
+   ],
+   "files": [
+    {
+     "name": "M5488 (IT-158TC).ZIP",
+     "kind": "other",
+     "rev": "",
+     "sha": "8c0cca3286f69feaf3e94f5e396c968dd1564c9548d0e7ea1b93ee56ad7297f8",
+     "msg_id": 152
+    }
+   ],
+   "notes": [
+    "Фото платы M5488 IT-158TC"
+   ],
+   "post_ids": [
+    152
+   ]
+  },
+  "103161": {
+   "board": "10316-1",
+   "models": [
+    "DV15 HR"
+   ],
+   "files": [
+    {
+     "name": "DV15 HR (10316-1 4IP16).zip",
+     "kind": "bios",
+     "rev": "REV 4IP16",
+     "sha": "08c743d2b427a302f50b1e6c456362825c9bf590b0e28da5d073e2cf33d6adb2",
+     "msg_id": 153
+    }
+   ],
+   "notes": [
+    "Дамп BIOS и фото платы DV15 HR"
+   ],
+   "post_ids": [
+    153
+   ]
+  },
+  "LAD711P": {
+   "board": "LA-D711P",
+   "models": [
+    "HP 15-ba016ur",
+    "HP 15-ba055ur"
+   ],
+   "files": [
+    {
+     "name": "HP 15-ba016ur la-d711p rev 1.0 2016-03-01 UMA photo.zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "9b16e264da7ea2783c724faad71a5ff2b0ef39a88c7fc9ebb0627bf411bec6bd",
+     "msg_id": 155
+    },
+    {
+     "name": "HP_15_ba055ur_BDL51_LA_D711P_REV_1_0_2016_03_01_Discrete_photo.zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "d418f1638beaa19c0c77d7753e2301254cfd3038a37b5614422fd448db1c6a53",
+     "msg_id": 156
+    }
+   ],
+   "notes": [
+    "Фото платы HP 15-ba016ur UMA",
+    "Фотографии платы дискретной модификации"
+   ],
+   "post_ids": [
+    155,
+    156
+   ]
+  },
+  "NMA581": {
+   "board": "NM-A581",
+   "models": [
+    "ThinkPad T460"
+   ],
+   "files": [
+    {
+     "name": "ThinkPad T460 NM-A581_BT460_Rev3.0_2015.12.24_UMA photo.rar",
+     "kind": "other",
+     "rev": "REV 3.0",
+     "sha": "53116c19d40d9a468f3d02629773d640402577814ec02878a8b4e5be56b868e7",
+     "msg_id": 157
+    }
+   ],
+   "notes": [
+    "Фото платы ThinkPad T460"
+   ],
+   "post_ids": [
+    157
+   ]
+  },
+  "LAJ442P": {
+   "board": "LA-J442P",
+   "models": [
+    "HP EliteBook x360 1040 G7"
+   ],
+   "files": [
+    {
+     "name": "HP ELITEBOOK_X360_1040_G7_COMPAL_LA-J442P photo.zip",
+     "kind": "other",
+     "rev": "",
+     "sha": "8addb085e98e4b1cae22c172d02624ada2b2755f4528416aebc4a34e896742bc",
+     "msg_id": 158
+    }
+   ],
+   "notes": [
+    "Фото платы HP EliteBook x360 1040 G7"
+   ],
+   "post_ids": [
+    158
+   ]
+  },
+  "188481": {
+   "board": "18848-1",
+   "models": [
+    "ACER Swift SF314-41"
+   ],
+   "files": [
+    {
+     "name": "ACER Swift SF314-41 STRONGBOW_PK MB 18848-1 photo.zip",
+     "kind": "other",
+     "rev": "REV 18848",
+     "sha": "99273169f6950365b129f82e1159e1d50c7446c18533036803ba16da3bdb7f58",
+     "msg_id": 159
+    }
+   ],
+   "notes": [
+    "Фото платы Acer Swift SF314-41"
+   ],
+   "post_ids": [
+    159
+   ]
+  },
+  "DAX8J": {
+   "board": "DAX8JMB16E0",
+   "models": [
+    "X8J-6L"
+   ],
+   "files": [
+    {
+     "name": "DAX8JMB16E0 REV E X8J-6L PHOTO.rar",
+     "kind": "other",
+     "rev": "REV E",
+     "sha": "e0bde0003ad892b706373973f4bcf47b0568945d89430bd4bf605fbe21895870",
+     "msg_id": 160
+    }
+   ],
+   "notes": [
+    "Фото платы DAX8JMB16E0 ревизии E"
+   ],
+   "post_ids": [
+    160
+   ]
+  },
+  "MS16P71": {
+   "board": "MS-16P71",
+   "models": [],
+   "files": [
+    {
+     "name": "MS-16P71_Rev1.0  PHOTO.rar",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "5f7bbc931aa91274ab7a979e82d947146487308c79a738c6bbbbff9341f2cf0b",
+     "msg_id": 161
+    }
+   ],
+   "notes": [
+    "Фото платы MS-16P71 Rev 1.0"
+   ],
+   "post_ids": [
+    161
+   ]
+  },
+  "DA0PAD": {
+   "board": "DA0PADMB8G0",
+   "models": [
+    "HP 14s-dq1033ur"
+   ],
+   "files": [
+    {
+     "name": "HP 14s-dq1033ur DA0PADMB8G0  0PAD rev G photo.zip",
+     "kind": "other",
+     "rev": "REV G",
+     "sha": "44248c483e1d9a81d2edb6c96308840dcc1657ae7e84b97aae8d507b09a0f936",
+     "msg_id": 162
+    }
+   ],
+   "notes": [
+    "Фото платы HP 14s-dq1033ur"
+   ],
+   "post_ids": [
+    162
+   ]
+  },
+  "DA0XKT": {
+   "board": "DA0XKTMB8C0",
+   "models": [
+    "ASUS F751G"
+   ],
+   "files": [
+    {
+     "name": "ASUS F751G Quanta DA0XKTMB8C0.zip",
+     "kind": "other",
+     "rev": "",
+     "sha": "2d66dfec9e59924c6955ee82ba6b49b00a1ee9261c4c7d8705da80fb93cb4615",
+     "msg_id": 163
+    }
+   ],
+   "notes": [
+    "Фотографии материнской платы Quanta DA0XKTMB8C0"
+   ],
+   "post_ids": [
+    163
+   ]
+  },
+  "BA4101609A": {
+   "board": "BA41-01609A",
+   "models": [],
+   "files": [
+    {
+     "name": "BA41-01609A.ZIP",
+     "kind": "other",
+     "rev": "",
+     "sha": "4952300a0cd961527662cbf4883d6ffe5788983774df29443756182794e1ee52",
+     "msg_id": 166
+    }
+   ],
+   "notes": [
+    "Фото платы BA41-01609A"
+   ],
+   "post_ids": [
+    166
+   ]
+  },
+  "BA4101944A": {
+   "board": "BA41-01944A",
+   "models": [],
+   "files": [
+    {
+     "name": "BA41-01944A.ZIP",
+     "kind": "other",
+     "rev": "",
+     "sha": "766d71ad3b2574c0765e41e541d1856d696a029f35b0ddaa60e1607e128c9d27",
+     "msg_id": 169
+    }
+   ],
+   "notes": [
+    "Фото платы BA41-01944A"
+   ],
+   "post_ids": [
+    169
+   ]
+  },
+  "BA4102030A": {
+   "board": "BA41-02030A",
+   "models": [],
+   "files": [
+    {
+     "name": "BA41-02030A.ZIP",
+     "kind": "other",
+     "rev": "",
+     "sha": "c810900675d3d0a43b8c8a308dd9c432da7432d4e9e55d4a9371296fff26de07",
+     "msg_id": 170
+    }
+   ],
+   "notes": [
+    "Фото платы BA41-02030A с двух сторон"
+   ],
+   "post_ids": [
+    170
+   ]
+  },
+  "G3MQ": {
+   "board": "G3MQ",
+   "models": [],
+   "files": [
+    {
+     "name": "Quanta G3MQ PHOTO.rar",
+     "kind": "other",
+     "rev": "",
+     "sha": "678e63f4970805a328098cccb01221f8b600a917207d877c7088a44091845975",
+     "msg_id": 171
+    }
+   ],
+   "notes": [
+    "Фото платы Quanta G3MQ"
+   ],
+   "post_ids": [
+    171
+   ]
+  },
+  "BA4101231A": {
+   "board": "BA41-01231A",
+   "models": [
+    "Samsung"
+   ],
+   "files": [
+    {
+     "name": "SAMSUNG _BA41-01231A.zip",
+     "kind": "other",
+     "rev": "",
+     "sha": "2b09bdf8a01b82edd1bb33311f43142290c2e46ea8d34aa1ee975e2db5ae2983",
+     "msg_id": 172
+    }
+   ],
+   "notes": [
+    "Фото платы Samsung BA41-01231A"
+   ],
+   "post_ids": [
+    172
+   ]
+  },
+  "BA4100959A": {
+   "board": "BA41-00959A",
+   "models": [
+    "BA92-05219B-A"
+   ],
+   "files": [
+    {
+     "name": "BA41-00959A GCE BA92-05219B-A.zip",
+     "kind": "other",
+     "rev": "",
+     "sha": "161afc9af0a894f5c4b3738838f72632ad2acafd293a73b0fc1ef5827331949e",
+     "msg_id": 173
+    }
+   ],
+   "notes": [
+    "Фото платы BA41-00959A GCE"
+   ],
+   "post_ids": [
+    173
+   ]
+  },
+  "ASUSX555LD": {
+   "board": "",
+   "models": [
+    "ASUS X555LD"
+   ],
+   "files": [
+    {
+     "name": "ASUS X555LD (REV 3.1).ZIP",
+     "kind": "other",
+     "rev": "REV 3.1",
+     "sha": "e09571b34f32b253f3fb2a6061989f0255f70678eafb52474854996c90aa654b",
+     "msg_id": 174
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS X555LD ревизии 3.1"
+   ],
+   "post_ids": [
+    174
+   ]
+  },
+  "122951": {
+   "board": "12295-1",
+   "models": [
+    "HP Folio 1040"
+   ],
+   "files": [
+    {
+     "name": "HP FOLIO 1040 WISTRON BULLET 12295-1 PHOTO.rar",
+     "kind": "other",
+     "rev": "",
+     "sha": "08ec29dbb215de7bc91c96a17f2861a3f479400981e12d6c28c376941f4b0a95",
+     "msg_id": 175
+    }
+   ],
+   "notes": [
+    "Фото платы Wistron Bullet"
+   ],
+   "post_ids": [
+    175
+   ]
+  },
+  "TOSHIBASATELLITEPROA200": {
+   "board": "",
+   "models": [
+    "Toshiba Satellite Pro A200"
+   ],
+   "files": [
+    {
+     "name": "toshiba satellite pro a200.rar",
+     "kind": "bios",
+     "rev": "",
+     "sha": "efd2bc5e9876d5902f449cd4c559360a08d9754e5baf2c02718dc2711ef7dca7",
+     "msg_id": 176
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для Toshiba Satellite Pro A200"
+   ],
+   "post_ids": [
+    176
+   ]
+  },
+  "TOSHIBATECRAA2": {
+   "board": "",
+   "models": [
+    "Toshiba Tecra A2"
+   ],
+   "files": [
+    {
+     "name": "toshiba TECRA A2.rar",
+     "kind": "bios",
+     "rev": "",
+     "sha": "b3bd4db24d2908f7c5fff8341c76322aaa92c6acc472e567250a910ebc085805",
+     "msg_id": 177
+    }
+   ],
+   "notes": [
+    "BIOS для ноутбука Toshiba Tecra A2"
+   ],
+   "post_ids": [
+    177
+   ]
+  },
+  "TOSHIBATECRAA3": {
+   "board": "",
+   "models": [
+    "Toshiba Tecra A3"
+   ],
+   "files": [
+    {
+     "name": "toshiba tecra a3.rar",
+     "kind": "bios",
+     "rev": "",
+     "sha": "a8b53e4ece55fd16e63d8d688e136869ae16d101dca2f77881cca247b2524b30",
+     "msg_id": 178
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука Toshiba Tecra A3"
+   ],
+   "post_ids": [
+    178
+   ]
+  },
+  "LENOVOS415": {
+   "board": "",
+   "models": [
+    "Lenovo S415"
+   ],
+   "files": [
+    {
+     "name": "LenovoS415.rar",
+     "kind": "bios",
+     "rev": "",
+     "sha": "12c40d8d8c5b0b778d9a94ee4f2e98581639f6d6b03148a93c66ffa048164a10",
+     "msg_id": 179
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для Lenovo S415"
+   ],
+   "post_ids": [
+    179
+   ]
+  },
+  "EE25FX": {
+   "board": "",
+   "models": [
+    "EE25FX"
+   ],
+   "files": [
+    {
+     "name": "sony EE25FX.rar",
+     "kind": "bios",
+     "rev": "",
+     "sha": "8721367c9c1323c637bec7a647e9af35dfe193c91cf8eef7710070b2a9a6d4da",
+     "msg_id": 180
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука Sony"
+   ],
+   "post_ids": [
+    180
+   ]
+  },
+  "MBX239": {
+   "board": "MBX-239",
+   "models": [
+    "Sony VPC-CA"
+   ],
+   "files": [
+    {
+     "name": "sony vpc ca ( mbx 239 ).rar",
+     "kind": "bios",
+     "rev": "",
+     "sha": "a08923b52158a6e80ace83d420fd124eab51f7ae0a9e7cb7770aeccda891545c",
+     "msg_id": 181
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для Sony VPC-CA MBX-239"
+   ],
+   "post_ids": [
+    181
+   ]
+  },
+  "VPCEE23FX": {
+   "board": "",
+   "models": [
+    "VPCEE23FX"
+   ],
+   "files": [
+    {
+     "name": "VPCEE23FX.rom",
+     "kind": "bios",
+     "rev": "",
+     "sha": "5994faa57203823c934565ca152227708bdd811b4dda58d6794810004f4ce489",
+     "msg_id": 184
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука Sony"
+   ],
+   "post_ids": [
+    184
+   ]
+  },
+  "LENOVOZ570": {
+   "board": "",
+   "models": [
+    "Lenovo Z570"
+   ],
+   "files": [
+    {
+     "name": "lenovo z570-OOOOOOOKKKKKKKK.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "9f75ed8d97c31f2773c4b7b84428c3ee55594a03dd84a92e5a612dcea0f72a83",
+     "msg_id": 185
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука Lenovo Z570"
+   ],
+   "post_ids": [
+    185
+   ]
+  },
+  "LENOVOZ500": {
+   "board": "",
+   "models": [
+    "Lenovo Z500"
+   ],
+   "files": [
+    {
+     "name": "lenovo-Z500 4M OK.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "58c4810bac7cecd7a0a3653cbd28a5070da8664bbc84d0cedafc2084abc5ae3b",
+     "msg_id": 235
+    },
+    {
+     "name": "lenovo-Z500 2M OK.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "1abcb29e3a7044d3621fa75722011e7c744cb4374cd4a95f9453991b555666f8",
+     "msg_id": 236
+    },
+    {
+     "name": "LENOVO Z500.BIN",
+     "kind": "bios",
+     "rev": "",
+     "sha": "7933b5199888aafa5f0e9546ea6a9760190f881bee43873a21afc9af31b500c0",
+     "msg_id": 237
+    },
+    {
+     "name": "Lenovo_201501071818_Z500 MAINREAD.rar",
+     "kind": "bios",
+     "rev": "",
+     "sha": "9c46414504360fd262cc6eb4296e06850e0173b3ce7400a5d7df06608103f60d",
+     "msg_id": 238
+    }
+   ],
+   "notes": [
+    "Дамп BIOS Lenovo Z500",
+    "Дамп BIOS для Lenovo Z500"
+   ],
+   "post_ids": [
+    235,
+    236,
+    237,
+    238
+   ]
+  },
+  "LENOVOIDEAPADZ480": {
+   "board": "",
+   "models": [
+    "Lenovo IdeaPad Z480"
+   ],
+   "files": [
+    {
+     "name": "Lenovo IdeaPad Z480.rar",
+     "kind": "bios",
+     "rev": "",
+     "sha": "517befea11bc3ea4abf17e5079d775d7771e3837f126724119235ff5ecfc671b",
+     "msg_id": 189
+    }
+   ],
+   "notes": [
+    "Дамп BIOS Lenovo IdeaPad Z480"
+   ],
+   "post_ids": [
+    189
+   ]
+  },
+  "LENOVOZ410": {
+   "board": "",
+   "models": [
+    "Lenovo Z410"
+   ],
+   "files": [
+    {
+     "name": "lenovo z410 SMAL OOOOKKKKK.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "9cfc6c5e240b4aabc1df9d7630877e5f20fea1d59617b5cefd45911f529f880e",
+     "msg_id": 190
+    },
+    {
+     "name": "lenovo z410 ok.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "65b4f42b4148b2db250e858669e12119d1c1bbe2d5bae51a548b765c4212fbd9",
+     "msg_id": 191
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для Lenovo Z410",
+    "Дамп BIOS Lenovo Z410"
+   ],
+   "post_ids": [
+    190,
+    191
+   ]
+  },
+  "HPZ400": {
+   "board": "",
+   "models": [
+    "HP Z400"
+   ],
+   "files": [
+    {
+     "name": "z400.rar",
+     "kind": "bios",
+     "rev": "",
+     "sha": "daf59cd79feb5834c1d407de0130e7ab9ded27664b17c82f97e27a03efdf02e5",
+     "msg_id": 192
+    }
+   ],
+   "notes": [
+    "Дамп BIOS HP Z400"
+   ],
+   "post_ids": [
+    192
+   ]
+  },
+  "082123": {
+   "board": "08212-3",
+   "models": [
+    "Dell Inspiron 1545"
+   ],
+   "files": [
+    {
+     "name": "Dell Inspiron 1545=2=DR1 UMA MB 08212-3.zip",
+     "kind": "bios",
+     "rev": "REV 08212",
+     "sha": "03eea0be0ef14f83e255443589e1cd44104fb44f754fcbe5943d0a764ed20ba2",
+     "msg_id": 193
+    }
+   ],
+   "notes": [
+    "BIOS dump Dell Inspiron 1545 DR1 UMA MB"
+   ],
+   "post_ids": [
+    193
+   ]
+  },
+  "ASUSX450CC": {
+   "board": "",
+   "models": [
+    "Asus X450CC"
+   ],
+   "files": [
+    {
+     "name": "Asus X450CC BoardView.rar",
+     "kind": "boardview",
+     "rev": "",
+     "sha": "36ff96d76b1a5b2ee41d93f2c3fcdae3bba24df5d978c3f11e8d4228f3943646",
+     "msg_id": 194
+    }
+   ],
+   "notes": [
+    "Boardview для ноутбука Asus X450CC"
+   ],
+   "post_ids": [
+    194
+   ]
+  },
+  "MBX215": {
+   "board": "MBX-215",
+   "models": [
+    "VPCF1"
+   ],
+   "files": [
+    {
+     "name": "VPCF1-I7_MX25L320_MBX215 M930.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "ac3a72923ccbf198146a74abed4809dbfa98bcf171b10df25d18ea67933bfb38",
+     "msg_id": 195
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для материнской платы MBX-215"
+   ],
+   "post_ids": [
+    195
+   ]
+  },
+  "LZ57": {
+   "board": "LZ57",
+   "models": [
+    "Lenovo B570e"
+   ],
+   "files": [
+    {
+     "name": "Lenovo_B570e=4=20173_Wistron_LZ57.zip",
+     "kind": "bios",
+     "rev": "",
+     "sha": "9105bdfda40c3c41dc14e7d2bf0a0583f71020bf31774455381b2d4d6a6b457f",
+     "msg_id": 196
+    }
+   ],
+   "notes": [
+    "BIOS Wistron LZ57 для Lenovo B570e"
+   ],
+   "post_ids": [
+    196
+   ]
+  },
+  "HPPAVILIONG61152SX": {
+   "board": "",
+   "models": [
+    "HP Pavilion g6-1152sx"
+   ],
+   "files": [
+    {
+     "name": "hp pavilion g6-1152sx.rar",
+     "kind": "bios",
+     "rev": "",
+     "sha": "d0b9b819c70658af8814196d334c61fcbc11ff16cc87930a6001c39e2e77dc8a",
+     "msg_id": 197
+    }
+   ],
+   "notes": [
+    "Дамп BIOS HP Pavilion g6-1152sx"
+   ],
+   "post_ids": [
+    197
+   ]
+  },
+  "HP630": {
+   "board": "",
+   "models": [
+    "HP 630"
+   ],
+   "files": [
+    {
+     "name": "HP 630=4=CHICAGO_CP_HPC_MV_MB_V2 (Corei3_UMA).zip",
+     "kind": "bios",
+     "rev": "REV V2",
+     "sha": "2f824804a19c0e369d888a6842d3744d34d1e791c095e4dcb74549881d7419a8",
+     "msg_id": 279
+    },
+    {
+     "name": "HP 630 HM55 BIG.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "32f86b4b0a74a380eda0ce8f337e3d6a9c2475728a1485e05c34f13624c8e787",
+     "msg_id": 280
+    },
+    {
+     "name": "HP 630 HM55 SMALL.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "af9270c7c1a6d35bce61daa7c38148a17288ad70bcbcc1067528262c682a0814",
+     "msg_id": 281
+    }
+   ],
+   "notes": [
+    "Дамп BIOS HP 630 UMA Core i3",
+    "Дамп BIOS для ноутбука HP 630"
+   ],
+   "post_ids": [
+    279,
+    280,
+    281
+   ]
+  },
+  "XEROXXL775K": {
+   "board": "",
+   "models": [
+    "XEROX XL775K"
+   ],
+   "files": [
+    {
+     "name": "LCD XEROX  (MODEL NO   XL775K)100%OK.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "9c62fcbf8b0b39860eec6c93a1356c7c2fc7fd922d2e41457c6d9eee95dbfded",
+     "msg_id": 199
+    }
+   ],
+   "notes": [
+    "Дамп BIOS монитора Xerox XL775K"
+   ],
+   "post_ids": [
+    199
+   ]
+  },
+  "EPROM100": {
+   "board": "EPROM100",
+   "models": [
+    "XL775K"
+   ],
+   "files": [
+    {
+     "name": "LCD XEROX  (MODEL NO   XL775K)EPROM100%OK.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "4fcd540710cd02ac4576d7cdf7d5f9034323b54c472513498384ecd40fad578a",
+     "msg_id": 200
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для монитора Xerox XL775K"
+   ],
+   "post_ids": [
+    200
+   ]
+  },
+  "N56JN": {
+   "board": "",
+   "models": [
+    "N56JN"
+   ],
+   "files": [
+    {
+     "name": "n56jn.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "81f45a8e44daf211498b52b6f4aed4464b6e6e957ed226f533ab67fcf8640234",
+     "msg_id": 201
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для Asus N56JN"
+   ],
+   "post_ids": [
+    201
+   ]
+  },
+  "TDW8951ND": {
+   "board": "",
+   "models": [
+    "TD-W8951ND"
+   ],
+   "files": [
+    {
+     "name": "TD-W8951ND_V5_141114.zip",
+     "kind": "bios",
+     "rev": "REV V5",
+     "sha": "02362807d59b5b43eea4039b06dee42e1a45184d32f4108b0a65b30f58ef15e7",
+     "msg_id": 202
+    },
+    {
+     "name": "td-w8951nd ver5.1(en25qh16).bin",
+     "kind": "bios",
+     "rev": "REV 5.1",
+     "sha": "820d2609543a2849c34dba9cd0eff35da438bbc1177c9de73fb0dbf921ba3d37",
+     "msg_id": 203
+    },
+    {
+     "name": "tplink TD-W8951ND.BIN",
+     "kind": "bios",
+     "rev": "",
+     "sha": "8c6ff9d48cf6aa43902c15134ac60e771d3c93f65372f3845f216ed7f5dc43c6",
+     "msg_id": 204
+    }
+   ],
+   "notes": [
+    "Прошивка TP-LINK TD-W8951ND V5",
+    "Дамп BIOS роутера TP-Link TD-W8951ND ver 5.1",
+    "Дамп BIOS роутера TP-Link TD-W8951ND"
+   ],
+   "post_ids": [
+    202,
+    203,
+    204
+   ]
+  },
+  "TPLINKTDW8901N": {
+   "board": "",
+   "models": [
+    "TP-Link TD-W8901N"
+   ],
+   "files": [
+    {
+     "name": "TP-lik TD-W8901N Ver =1.0  read 1.BIN",
+     "kind": "bios",
+     "rev": "REV 1.0",
+     "sha": "3698fc82a63d10f076f3a477d482e07d01b862fa78f2cc54b351cb2615b326a7",
+     "msg_id": 205
+    }
+   ],
+   "notes": [
+    "Дамп памяти роутера TP-Link TD-W8901N"
+   ],
+   "post_ids": [
+    205
+   ]
+  },
+  "5P945CGLI": {
+   "board": "5P945C GLI",
+   "models": [
+    "conroe-5P945C GLI"
+   ],
+   "files": [
+    {
+     "name": "conroe-5P945C GLI.BIN",
+     "kind": "bios",
+     "rev": "",
+     "sha": "8f579488bfb4bcdd28167e5fd0bf2b370bbb68047285d187214ff8e149fd32bb",
+     "msg_id": 206
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для платы 5P945C GLI"
+   ],
+   "post_ids": [
+    206
+   ]
+  },
+  "Z530N": {
+   "board": "",
+   "models": [
+    "z530n"
+   ],
+   "files": [
+    {
+     "name": "z530n .bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "d150a42ef3a41a5f5ad94392eb3dd89de30a870d1b0b7ed7839f9109ee45c20c",
+     "msg_id": 207
+    },
+    {
+     "name": "z530n.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "400d88849e04c51a8fbbfdc4be2175622a9a41b9f49d3fe568a66df7f251b03d",
+     "msg_id": 208
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука Z530N",
+    "Дамп BIOS для Z530N"
+   ],
+   "post_ids": [
+    207,
+    208
+   ]
+  },
+  "5040SMALL": {
+   "board": "",
+   "models": [
+    "5040 SMALL"
+   ],
+   "files": [
+    {
+     "name": "5040 SMALL 100% OKOK.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "af6aa43dabc0e8fffe3f5bf27c5428da7f6b31bee2ffe9a7872bca2c039a316d",
+     "msg_id": 209
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для 5040 SMALL"
+   ],
+   "post_ids": [
+    209
+   ]
+  },
+  "5040BIG": {
+   "board": "",
+   "models": [
+    "5040 BIG"
+   ],
+   "files": [
+    {
+     "name": "5040 BIG 100% OK OK.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "f156184680b9f951b8dbbca0e6b700d6611f82724be450b11dde02cd395b3de6",
+     "msg_id": 210
+    }
+   ],
+   "notes": [
+    "Рабочий дамп BIOS"
+   ],
+   "post_ids": [
+    210
+   ]
+  },
+  "K52F": {
+   "board": "",
+   "models": [
+    "K52F"
+   ],
+   "files": [
+    {
+     "name": "K52F OK.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "bc006182d83c35a6154d4fec7a6888c2f0e3aab010bd35f9b536039147ecb0b3",
+     "msg_id": 211
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука Asus K52F"
+   ],
+   "post_ids": [
+    211
+   ]
+  },
+  "5110": {
+   "board": "",
+   "models": [
+    "5110"
+   ],
+   "files": [
+    {
+     "name": "5110 ATI 100% OK.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "c93e8e3a4823d2467602732043e25b08906e49bbe28709e8506fd5e64f86a67f",
+     "msg_id": 212
+    }
+   ],
+   "notes": [
+    "Рабочий дамп BIOS ATI"
+   ],
+   "post_ids": [
+    212
+   ]
+  },
+  "ACERASPIREV3551": {
+   "board": "",
+   "models": [
+    "Acer Aspire V3-551"
+   ],
+   "files": [
+    {
+     "name": "Acer Aspire V3-551-64404G50Makk.zip",
+     "kind": "bios",
+     "rev": "REV 3",
+     "sha": "1c780c6282a4ad198a0de3c5554387ca2fe3f1567f21e7eb17875e11623c8a4b",
+     "msg_id": 213
+    }
+   ],
+   "notes": [
+    "Дамп BIOS Acer Aspire V3-551"
+   ],
+   "post_ids": [
+    213
+   ]
+  },
+  "LA9531P": {
+   "board": "LA-9531P",
+   "models": [
+    "Acer E1-572G"
+   ],
+   "files": [
+    {
+     "name": "AcerE1-572GCOMPALV5WE2-LA-9531P.rar",
+     "kind": "bios",
+     "rev": "",
+     "sha": "73840df64650bf221ef85ee60d5449174f5290bb3ba71c0ef8e5d3ed2eda8e65",
+     "msg_id": 214
+    }
+   ],
+   "notes": [
+    "Дамп BIOS Acer E1-572G LA-9531P"
+   ],
+   "post_ids": [
+    214
+   ]
+  },
+  "X553MA": {
+   "board": "",
+   "models": [
+    "X553MA"
+   ],
+   "files": [
+    {
+     "name": "AUSU _ X553MA _rev__ 2.0 W25Q64F.BIN",
+     "kind": "bios",
+     "rev": "REV 2.0",
+     "sha": "c9eb0a0abc554da95954cbaa752c8b03c719a7e46db4dbd6419286896fc28906",
+     "msg_id": 215
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для ASUS X553MA"
+   ],
+   "post_ids": [
+    215
+   ]
+  },
+  "ASUSX553MA": {
+   "board": "",
+   "models": [
+    "Asus X553MA"
+   ],
+   "files": [
+    {
+     "name": "Asus X553MA 2.0.bin",
+     "kind": "bios",
+     "rev": "REV 2.0",
+     "sha": "a042ebe07a97244d80bd4e6058bc10671d303e5b65d9a64d3d23b336a12c22b7",
+     "msg_id": 216
+    }
+   ],
+   "notes": [
+    "Дамп BIOS Asus X553MA"
+   ],
+   "post_ids": [
+    216
+   ]
+  },
+  "DA0HK1": {
+   "board": "DA0HK1MB6E0",
+   "models": [
+    "Sony Vaio VPC-EH3F1R",
+    "MBX-247"
+   ],
+   "files": [
+    {
+     "name": "sony_vaio_vpceh3f1r - Rev F (DA0HK1MB6E0 MBX-247.rar",
+     "kind": "bios",
+     "rev": "REV F",
+     "sha": "f00a2805541f38551e23c372559e7cc85620f80b59ea0b618330b433f998342b",
+     "msg_id": 217
+    }
+   ],
+   "notes": [
+    "Дамп BIOS Sony Vaio VPC-EH3F1R"
+   ],
+   "post_ids": [
+    217
+   ]
+  },
+  "ACERASPIRE5542G": {
+   "board": "",
+   "models": [
+    "Acer Aspire 5542G"
+   ],
+   "files": [
+    {
+     "name": "acer_aspire_5542g-303g25mi.rar",
+     "kind": "bios",
+     "rev": "",
+     "sha": "3be827170b9536968d36b20fce796921f866e9386bb41f2e3e440aa638bf2218",
+     "msg_id": 272
+    },
+    {
+     "name": "acer_aspire_5542g-303g25mi.rar",
+     "kind": "bios",
+     "rev": "",
+     "sha": "20b703ca64f3792904c99428a0251714044a0eb0a0cb526dd0b8645c87743961",
+     "msg_id": 273
+    }
+   ],
+   "notes": [
+    "Дамп BIOS Acer Aspire 5542G",
+    "дамп прошивки bios acer aspire 5542g"
+   ],
+   "post_ids": [
+    272,
+    273
+   ]
+  },
+  "DA0LX8": {
+   "board": "DA0LX8MB6D0",
+   "models": [
+    "DV6-3056ER",
+    "HP Pavilion dv6"
+   ],
+   "files": [
+    {
+     "name": "DV6-3056ER - DA0LX8MB6D0 REV D.rar",
+     "kind": "bios",
+     "rev": "REV D",
+     "sha": "4f4a21fb0ce4e4f3a1d45c30219378f18a5b6c39a11303f3a163ebce9e187f41",
+     "msg_id": 320
+    },
+    {
+     "name": "sheme-hp-pavilion-dv6-quanta-lx89 - DA0LX8MB6D1 REV.D.pdf",
+     "kind": "schematic",
+     "rev": "REV .D",
+     "sha": "692e4ee4c1dfe3b860dd53cab81f0445085917ce3a4df624e1701f6e6b746c36",
+     "msg_id": 321
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука HP DV6-3056ER",
+    "Схема материнской платы Quanta LX89"
+   ],
+   "post_ids": [
+    320,
+    321
+   ]
+  },
+  "X450CP": {
+   "board": "X450CP",
+   "models": [
+    "Asus X450CP"
+   ],
+   "files": [
+    {
+     "name": "x450cp backup.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "be199e39e10c144e6d616da7577a96cbae0940f8bdc2fcad6e2eb1550c34be5c",
+     "msg_id": 220
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука Asus X450CP"
+   ],
+   "post_ids": [
+    220
+   ]
+  },
+  "1530": {
+   "board": "1530",
+   "models": [],
+   "files": [
+    {
+     "name": "1530.rar",
+     "kind": "bios",
+     "rev": "",
+     "sha": "1d57f1d21f62f3d1071b1c8380c9fc018ae1089f2247eec3a0b6a994ee2645a7",
+     "msg_id": 221
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для устройства 1530"
+   ],
+   "post_ids": [
+    221
+   ]
+  },
+  "484EK01021": {
+   "board": "48.4EK01.021",
+   "models": [
+    "N4030"
+   ],
+   "files": [
+    {
+     "name": "N4030  48.4EK01.021.rar",
+     "kind": "bios",
+     "rev": "",
+     "sha": "61a2c7b3adc7380be0413fed303d6ee97ae003482bb43a757fae4b34ee1875a5",
+     "msg_id": 222
+    }
+   ],
+   "notes": [
+    "Дамп BIOS ноутбука N4030"
+   ],
+   "post_ids": [
+    222
+   ]
+  },
+  "DA0HK8": {
+   "board": "DA0HK8MB6E0",
+   "models": [
+    "Sony 142A25T",
+    "Sony SVF14"
+   ],
+   "files": [
+    {
+     "name": "25Q64FVSIG DA0HK8MB6E0 REV E ok.zip",
+     "kind": "bios",
+     "rev": "REV E",
+     "sha": "7a8e9acbb5c6a846e4bd0e9e6a2da7c01a8941d60275d4a611bee763f3d4d6d8",
+     "msg_id": 325
+    },
+    {
+     "name": "sony-142a25tsvf14-series-schematic-da0hk8mb6e0.pdf",
+     "kind": "schematic",
+     "rev": "",
+     "sha": "11d7322906fc77a1f94e26b49aaeb04a8af3836a4f73408d7b21c8bd51a30003",
+     "msg_id": 326
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для платы DA0HK8MB6E0",
+    "Схема ноутбука Sony SVF14 (DA0HK8MB6E0)"
+   ],
+   "post_ids": [
+    325,
+    326
+   ]
+  },
+  "LA6582P": {
+   "board": "LA-6582P",
+   "models": [],
+   "files": [
+    {
+     "name": "la-6582p.rar",
+     "kind": "bios",
+     "rev": "",
+     "sha": "99bc7923ba5e67ff1dafc84d84bfd9eb5289ec701f740d64acb6ceb0b00d97df",
+     "msg_id": 224
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для платы LA-6582P"
+   ],
+   "post_ids": [
+    224
+   ]
+  },
+  "K54C": {
+   "board": "K54C",
+   "models": [
+    "K54C"
+   ],
+   "files": [
+    {
+     "name": "K54C_MB_K54C_REV_2.1.rar",
+     "kind": "bios",
+     "rev": "REV 2.1",
+     "sha": "4d88bf6474f35aa6a6cb1fb244e7092bc0d7b741b7edf766a015ba66c461a221",
+     "msg_id": 225
+    },
+    {
+     "name": "k54c rev=2.1.BIN",
+     "kind": "bios",
+     "rev": "REV 2.1",
+     "sha": "d98a1ceb306fd5a384eb297f13f08da678bb8d170d62029901a9798d322fbbe9",
+     "msg_id": 226
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для платы K54C",
+    "Дамп BIOS ASUS K54C"
+   ],
+   "post_ids": [
+    225,
+    226
+   ]
+  },
+  "DA0FJ8": {
+   "board": "DA0FJ8MB6F0",
+   "models": [
+    "Fujitsu Lifebook LH532"
+   ],
+   "files": [
+    {
+     "name": "Fujitsu Lifebook LH532=4=DA0FJ8MB6F0.zip",
+     "kind": "bios",
+     "rev": "",
+     "sha": "b08d0f17df1e4c1f93bf3e1eb5b5c524693bd0eb2efb72149ff595dc3cf5a589",
+     "msg_id": 227
+    }
+   ],
+   "notes": [
+    "Дамп BIOS и EC для Fujitsu Lifebook LH532"
+   ],
+   "post_ids": [
+    227
+   ]
+  },
+  "X555LD": {
+   "board": "",
+   "models": [
+    "X555LD"
+   ],
+   "files": [
+    {
+     "name": "X555LD.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "1b40fc32ce13b5e90c356a7f46ab840abb706502ccda5f30b5f198bc31ad1804",
+     "msg_id": 257
+    },
+    {
+     "name": "x555ld. n15v-gm-s-a2.ok.ok.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "8bcc13385977db0109b6f951c06b775dec3c311e4ff2a5a532613f442b1aaabc",
+     "msg_id": 258
+    },
+    {
+     "name": "x555ld _ok 3.3_ n15v-gm-s-a2_8M.BIN",
+     "kind": "bios",
+     "rev": "",
+     "sha": "98bb160c683ebd9fcdff7bf2841db8c3e8676158276a0281d7a28db4ea740420",
+     "msg_id": 259
+    },
+    {
+     "name": "x555ld rev 2.0 ok.bin",
+     "kind": "bios",
+     "rev": "REV 2.0",
+     "sha": "b689e03543dc4dc6036cfb80c175d5b0b08f3ea76d2e6970ddd1052a3c1b7d2a",
+     "msg_id": 260
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука ASUS X555LD",
+    "Дамп BIOS ASUS X555LD.",
+    "Дамп BIOS ASUS X555LD rev 2.0"
+   ],
+   "post_ids": [
+    257,
+    258,
+    259,
+    260
+   ]
+  },
+  "G60JX": {
+   "board": "",
+   "models": [
+    "G60JX"
+   ],
+   "files": [
+    {
+     "name": "G60JX.ROM",
+     "kind": "bios",
+     "rev": "",
+     "sha": "bb845c7aafb25746024d5da855dd1f661f24e3b6aa45ea5bac7a8f905e3a389a",
+     "msg_id": 229
+    },
+    {
+     "name": "G60JX REV 2.0.rar",
+     "kind": "bios",
+     "rev": "REV 2.0",
+     "sha": "6d3a72c70b8f08f7ed91d33cb2b94573448077f506eaa766d32960b399375394",
+     "msg_id": 230
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для Asus G60JX"
+   ],
+   "post_ids": [
+    229,
+    230
+   ]
+  },
+  "G480": {
+   "board": "",
+   "models": [
+    "G480",
+    "G580"
+   ],
+   "files": [
+    {
+     "name": "G480,G580 my edit.rar",
+     "kind": "bios",
+     "rev": "",
+     "sha": "6faf6cb996bd38b7df1ac37abe2abc4ade383d2b9e893480fea8a9c705ab4658",
+     "msg_id": 231
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбуков Lenovo"
+   ],
+   "post_ids": [
+    231
+   ]
+  },
+  "G405": {
+   "board": "",
+   "models": [
+    "G405",
+    "G505"
+   ],
+   "files": [
+    {
+     "name": "G505-G405.zip",
+     "kind": "bios",
+     "rev": "",
+     "sha": "da01473f78be4989411e540b29a4391ab457c881f4373e67a8924b4bbc61f3ee",
+     "msg_id": 232
+    }
+   ],
+   "notes": [
+    "Дамп BIOS и мультиконтроллера"
+   ],
+   "post_ids": [
+    232
+   ]
+  },
+  "LENOVOG500": {
+   "board": "",
+   "models": [
+    "LENOVO G500"
+   ],
+   "files": [
+    {
+     "name": "LENOVO G500 .rom",
+     "kind": "bios",
+     "rev": "",
+     "sha": "6a118720dd710a764be6917b9db87da8e99e2275aa0f62c71ff5a84328378bd2",
+     "msg_id": 233
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука Lenovo G500"
+   ],
+   "post_ids": [
+    233
+   ]
+  },
+  "LA9982P": {
+   "board": "LA-9982P",
+   "models": [
+    "Dell 15R"
+   ],
+   "files": [
+    {
+     "name": "dell - 15r - LA-9982P.zip",
+     "kind": "bios",
+     "rev": "",
+     "sha": "71cf856be4341e5b1841409e51e68f44a75e976b48e643ed74bfc591da9ae810",
+     "msg_id": 234
+    }
+   ],
+   "notes": [
+    "Дамп BIOS, непроверенный"
+   ],
+   "post_ids": [
+    234
+   ]
+  },
+  "HPELITEBOOK8440P": {
+   "board": "",
+   "models": [
+    "HP Elitebook 8440p"
+   ],
+   "files": [
+    {
+     "name": "HP Elitebook 84540p.zip",
+     "kind": "bios",
+     "rev": "",
+     "sha": "d998c0d213ea1fdc4e055edb530066de62beff453b7ff2368a52a82cf46b77cf",
+     "msg_id": 239
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для HP Elitebook 8440p"
+   ],
+   "post_ids": [
+    239
+   ]
+  },
+  "ACERASPIREE1571": {
+   "board": "",
+   "models": [
+    "Acer Aspire E1-571"
+   ],
+   "files": [
+    {
+     "name": "E1-571-INTEL-IVY-SL8JC-BIG-OK.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "bf43d68e1f72d35e7fec1e0de93f124c83e073761830d166976b355f5bffd47c",
+     "msg_id": 240
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для материнской платы Intel Ivy"
+   ],
+   "post_ids": [
+    240
+   ]
+  },
+  "E1571": {
+   "board": "",
+   "models": [
+    "E1-571"
+   ],
+   "files": [
+    {
+     "name": "E1-571-INTEL-IVY-SL8JC-SMALL-OK.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "105b7737a57aa11ab6685f5fdf1db4efb8f0011f05f77916d80f8929bd6a00d6",
+     "msg_id": 241
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для Acer Aspire E1-571"
+   ],
+   "post_ids": [
+    241
+   ]
+  },
+  "ASUSK43SV": {
+   "board": "",
+   "models": [
+    "ASUS K43SV"
+   ],
+   "files": [
+    {
+     "name": "ASUS K43SV i5 GT520M Rev 3.0_25Q32BV_OK.bin",
+     "kind": "bios",
+     "rev": "REV 3",
+     "sha": "357d2a49c51a2228a882b8c0483548d5991dd9892d284de0384ebc39140bf80e",
+     "msg_id": 242
+    }
+   ],
+   "notes": [
+    "Дамп BIOS ASUS K43SV"
+   ],
+   "post_ids": [
+    242
+   ]
+  },
+  "LA7552P": {
+   "board": "LA-7552P",
+   "models": [
+    "ASUS K53T"
+   ],
+   "files": [
+    {
+     "name": "asus k53t QBL60 LA-7552P- REV1 MX25L1605A.bin",
+     "kind": "bios",
+     "rev": "REV 1",
+     "sha": "b0f424a5ade0ec2c54dad9d36baaf8b42588d8bb896d4033f86679f9154d9a69",
+     "msg_id": 243
+    }
+   ],
+   "notes": [
+    "Дамп BIOS ASUS K53T LA-7552P"
+   ],
+   "post_ids": [
+    243
+   ]
+  },
+  "YA4A1": {
+   "board": "YA-4A 1",
+   "models": [
+    "ASUS X551MA"
+   ],
+   "files": [
+    {
+     "name": "asus x551ma rev2.0 ya-4a 1 94v-0.bin",
+     "kind": "bios",
+     "rev": "REV 2.0",
+     "sha": "bea6cceab25b046489ed59e1777b26230259cc211a74d71eda54a13c5d92d76d",
+     "msg_id": 244
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для ASUS X551MA"
+   ],
+   "post_ids": [
+    244
+   ]
+  },
+  "112431": {
+   "board": "11243-1",
+   "models": [
+    "HP Probook 4540s"
+   ],
+   "files": [
+    {
+     "name": "Laptop HP Probook 4540s  Rocky INTEL_MB 11243-1 48.4SI01.011.rar",
+     "kind": "bios",
+     "rev": "",
+     "sha": "976d4395541327f6c8b9fa5aecea796871fbe38218e0b31a48477ed10cd680da",
+     "msg_id": 247
+    }
+   ],
+   "notes": [
+    "BIOS dump for HP Probook 4540s"
+   ],
+   "post_ids": [
+    247
+   ]
+  },
+  "DA0XY1": {
+   "board": "DA0XY1MB6E0",
+   "models": [
+    "K45D"
+   ],
+   "files": [
+    {
+     "name": "k45d amd -da0xy1mb6e0 rev.e.bin",
+     "kind": "bios",
+     "rev": "REV E",
+     "sha": "6c6e80b01f6b50005828a9b4fa026435133cef1f4bd993a85d8957b6dc20292f",
+     "msg_id": 248
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука Asus K45D"
+   ],
+   "post_ids": [
+    248
+   ]
+  },
+  "K43SV": {
+   "board": "K43SV",
+   "models": [
+    "Asus K43SV"
+   ],
+   "files": [
+    {
+     "name": "k43sv-min k43sv-n12p-gs-a1-slj4p-volipoor.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "1de80f5d79a801417914864bed83d92e51384b915c66a0dbc7b85fd4f9868cb4",
+     "msg_id": 249
+    }
+   ],
+   "notes": [
+    "BIOS dump for Asus K43SV"
+   ],
+   "post_ids": [
+    249
+   ]
+  },
+  "K43LY": {
+   "board": "K43LY",
+   "models": [],
+   "files": [
+    {
+     "name": "K43LY rev. 2.0 okokok.bin",
+     "kind": "bios",
+     "rev": "REV 2.0",
+     "sha": "670f7d49d514eb63d593e25bcf2f45b78211b27e7c925d47d2c7c05799cc0dcc",
+     "msg_id": 250
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для материнской платы K43LY"
+   ],
+   "post_ids": [
+    250
+   ]
+  },
+  "THINKPADT60": {
+   "board": "",
+   "models": [
+    "ThinkPad T60"
+   ],
+   "files": [
+    {
+     "name": "ThinkPad t60.zip",
+     "kind": "bios",
+     "rev": "",
+     "sha": "85d9fcd0ca908a6156cebfa8199108e249f03fe5c337c4b16a825f37e1f3fd75",
+     "msg_id": 256
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука ThinkPad T60"
+   ],
+   "post_ids": [
+    256
+   ]
+  },
+  "X550LC": {
+   "board": "X550LC",
+   "models": [
+    "ASUS X550LC",
+    "Asus X550L"
+   ],
+   "files": [
+    {
+     "name": "ec x550lc rev2.0 ok.bin",
+     "kind": "bios",
+     "rev": "REV 2.0",
+     "sha": "fd5404d6857c3464534a7e40654aa28c05f4e232003ca44030bd71641985a059",
+     "msg_id": 314
+    },
+    {
+     "name": "asus_x550l_x550lc_xx032h_mainboard.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "1a60e2b77336f56656e9be1d331c9f3dd240ecdcbc47b24b1f9e925cdef966eb",
+     "msg_id": 315
+    }
+   ],
+   "notes": [
+    "Дамп прошивки EC контроллера",
+    "Дамп BIOS для ноутбука Asus X550LC"
+   ],
+   "post_ids": [
+    314,
+    315
+   ]
+  },
+  "K55L": {
+   "board": "",
+   "models": [
+    "K55L"
+   ],
+   "files": [
+    {
+     "name": "K55l.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "784c2d531e1db57cac3d00f1ca0ac54d077f96e20aba1295979bd3aefd6c7653",
+     "msg_id": 262
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука Asus K55L"
+   ],
+   "post_ids": [
+    262
+   ]
+  },
+  "X450LC": {
+   "board": "X450LC",
+   "models": [
+    "Asus X450LC"
+   ],
+   "files": [
+    {
+     "name": "ec x450lc rev 2.2 ok.bin",
+     "kind": "bios",
+     "rev": "REV 2.2",
+     "sha": "4811becbc596a60017fbd7efa0a0fb943982f3e2a46db6f82b6f5d0e9c23aa11",
+     "msg_id": 263
+    },
+    {
+     "name": "X450LC ok REV 2.2_cl_me.bin",
+     "kind": "bios",
+     "rev": "REV 2",
+     "sha": "fd16017818164373c925d3c3504870a33bc2edbdfd8d2860bcf5455576c10354",
+     "msg_id": 264
+    }
+   ],
+   "notes": [
+    "Прошивка EC контроллера",
+    "Дамп BIOS с очищенным регионом ME"
+   ],
+   "post_ids": [
+    263,
+    264
+   ]
+  },
+  "10028": {
+   "board": "10028",
+   "models": [
+    "Toshiba Satellite C850"
+   ],
+   "files": [
+    {
+     "name": "c850 sabz. 10028.okok.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "3f0d1170cd84a5bc87cd555bfa102c98c7fa9ea986e58dff78f5a8396e739dff",
+     "msg_id": 265
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для Toshiba Satellite C850"
+   ],
+   "post_ids": [
+    265
+   ]
+  },
+  "TOSHIBASATELLITEC850": {
+   "board": "",
+   "models": [
+    "Toshiba Satellite C850"
+   ],
+   "files": [
+    {
+     "name": "c850.10028 i7 ok.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "37706c29327d965fc47ba4cdd511f99706a533b66dcaba1e9bc98722c44b88a6",
+     "msg_id": 266
+    }
+   ],
+   "notes": [
+    "Рабочий дамп BIOS для C850 (i7)"
+   ],
+   "post_ids": [
+    266
+   ]
+  },
+  "MBX218": {
+   "board": "MBX-218",
+   "models": [
+    "VGN-NW20EF"
+   ],
+   "files": [
+    {
+     "name": "sony_vaio_vgn-nw20ef_mbx-218_m851_bios.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "bfc2342ac30983284c561ff9fa9128ad19506c3094018c9faebfb180cc222011",
+     "msg_id": 267
+    }
+   ],
+   "notes": [
+    "BIOS dump Sony Vaio VGN-NW20EF"
+   ],
+   "post_ids": [
+    267
+   ]
+  },
+  "N550JV": {
+   "board": "",
+   "models": [
+    "N550JV"
+   ],
+   "files": [
+    {
+     "name": "N550JV N14P-GT-A2.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "4d0a5554d400b2b1bbf6fc63931f25a298467f70787842b05cfcbeedf399d59b",
+     "msg_id": 268
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука Asus N550JV"
+   ],
+   "post_ids": [
+    268
+   ]
+  },
+  "NMA044": {
+   "board": "NM-A044",
+   "models": [
+    "Lenovo ThinkPad E531"
+   ],
+   "files": [
+    {
+     "name": "E531-VILE2 NM-A044-1.0-U6.BIN",
+     "kind": "bios",
+     "rev": "REV 1.0",
+     "sha": "378883311ad2282374b3fb170a20e7ffc1f1f67cb9a49cbbeab08b1f3847c1f7",
+     "msg_id": 269
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для Lenovo ThinkPad E531"
+   ],
+   "post_ids": [
+    269
+   ]
+  },
+  "LA9632P": {
+   "board": "LA-9632P",
+   "models": [
+    "Lenovo G500"
+   ],
+   "files": [
+    {
+     "name": "la-9632p_G500_ok.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "cc076c5eaa8517b92b2e68472e7a3ce280d37f31a200a89429fa0e6377fe18e2",
+     "msg_id": 270
+    },
+    {
+     "name": "Lenovo_G500_La-9632P_BIOS.rar",
+     "kind": "bios",
+     "rev": "",
+     "sha": "e5570f47b49bada67851eb8379877b542e6b65ca6f766a2829d216e683ccdd9e",
+     "msg_id": 271
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для Lenovo G500",
+    "Дамп BIOS для ноутбука Lenovo G500"
+   ],
+   "post_ids": [
+    270,
+    271
+   ]
+  },
+  "LENOVOV310": {
+   "board": "",
+   "models": [
+    "lenovo v310"
+   ],
+   "files": [
+    {
+     "name": "lenovo v310.zip",
+     "kind": "bios",
+     "rev": "REV 310",
+     "sha": "a53d67f57dc84fc2f40a2c95e0ebbba523b74566ed0516a84cafbffb1984af6c",
+     "msg_id": 274
+    }
+   ],
+   "notes": [
+    "дамп прошивки bios для lenovo v310"
+   ],
+   "post_ids": [
+    274
+   ]
+  },
+  "NPN102S": {
+   "board": "NP-N102S",
+   "models": [],
+   "files": [
+    {
+     "name": "np-n102s. chip nm10.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "888fcf66e43f8feca250f93fd65ff5f3b4656d9ff3eedc237f8f12718200570f",
+     "msg_id": 275
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука NP-N102S"
+   ],
+   "post_ids": [
+    275
+   ]
+  },
+  "MBX235": {
+   "board": "MBX-235",
+   "models": [],
+   "files": [
+    {
+     "name": "f13 -mbx-235-n11p-gs-a1-i7.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "d5885d5eefe04122b910b90dd48034a52a11aae0d9fc1b0d739e144d85991c85",
+     "msg_id": 276
+    },
+    {
+     "name": "f13 -mbx-235-n11p-gs-a1-i7small.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "fd058fe2b47123488bf78f2a0af4bcde0cb40c03d96979882391902852414f19",
+     "msg_id": 277
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для MBX-235 N11P-GS-A1-I7",
+    "Дамп BIOS для MBX-235"
+   ],
+   "post_ids": [
+    276,
+    277
+   ]
+  },
+  "SONYVGNAR": {
+   "board": "",
+   "models": [
+    "SONY VGN-AR"
+   ],
+   "files": [
+    {
+     "name": "SONY VGN-AR.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "feb7c1f16a97bfb5593005c15ae614da01730e9910a863b18e01a0d25b9cd7ac",
+     "msg_id": 278
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука Sony VGN-AR"
+   ],
+   "post_ids": [
+    278
+   ]
+  },
+  "Y5070": {
+   "board": "",
+   "models": [
+    "Y50-70"
+   ],
+   "files": [
+    {
+     "name": "y50-70.ok.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "096c40d5831bd54ce1d92c896d0222eaec96241368eb6cb2562a5076b77a7077",
+     "msg_id": 282
+    }
+   ],
+   "notes": [
+    "Дамп BIOS Lenovo Y50-70"
+   ],
+   "post_ids": [
+    282
+   ]
+  },
+  "S300": {
+   "board": "",
+   "models": [
+    "S300"
+   ],
+   "files": [
+    {
+     "name": "S300 GM.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "0ae2c4f304458af56b3fd9151a6d35adc1f78f70017f121fa4204df596f90dc6",
+     "msg_id": 283
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для S300 GM"
+   ],
+   "post_ids": [
+    283
+   ]
+  },
+  "X451": {
+   "board": "",
+   "models": [
+    "X451"
+   ],
+   "files": [
+    {
+     "name": "X451 GM CELERON SJNV.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "959e124ef31ff0ad62471e9fd871e01baed568da4121f10e9e015612c98e6d99",
+     "msg_id": 284
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для Asus X451"
+   ],
+   "post_ids": [
+    284
+   ]
+  },
+  "NB200": {
+   "board": "",
+   "models": [
+    "NB200",
+    "NB205"
+   ],
+   "files": [
+    {
+     "name": "NB200-205.rar",
+     "kind": "bios",
+     "rev": "",
+     "sha": "5405927571a4a01c15cec79253428733318f680ce7bd51dc116cf60f449d2abe",
+     "msg_id": 285
+    }
+   ],
+   "notes": [
+    "Дамп BIOS Toshiba NB200 NB205"
+   ],
+   "post_ids": [
+    285
+   ]
+  },
+  "TOSHIBATECRAA9S9015X": {
+   "board": "",
+   "models": [
+    "Toshiba Tecra A9-S9015X"
+   ],
+   "files": [
+    {
+     "name": "ta93v190_amt.iso",
+     "kind": "bios",
+     "rev": "",
+     "sha": "4ab1e764d35bee5b7cdde89a50a3461d217ba0bed6cd323a5edbb3bf864df6de",
+     "msg_id": 286
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для Toshiba Tecra A9"
+   ],
+   "post_ids": [
+    286
+   ]
+  },
+  "SATELLITEC50": {
+   "board": "",
+   "models": [
+    "Satellite C50"
+   ],
+   "files": [
+    {
+     "name": "satellite c50.rar",
+     "kind": "bios",
+     "rev": "",
+     "sha": "db574f7b5d673135876db96df46368d9243d34ce4d55cf2ec80e45118f3f0a60",
+     "msg_id": 287
+    }
+   ],
+   "notes": [
+    "Дамп BIOS Toshiba Satellite C50"
+   ],
+   "post_ids": [
+    287
+   ]
+  },
+  "TOSHIBASATELLITEA135": {
+   "board": "",
+   "models": [
+    "Toshiba Satellite A135"
+   ],
+   "files": [
+    {
+     "name": "Toshiba Satellite A135.rar",
+     "kind": "bios",
+     "rev": "",
+     "sha": "4f4b5e97d78f9020f232825672c81515e4fa0e2ef71b1d497adc03325efce8bc",
+     "msg_id": 288
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для Toshiba Satellite A135"
+   ],
+   "post_ids": [
+    288
+   ]
+  },
+  "ACERV3571G": {
+   "board": "",
+   "models": [
+    "Acer V3-571G"
+   ],
+   "files": [
+    {
+     "name": "Acer-v3-571g-V1.07.rom",
+     "kind": "bios",
+     "rev": "REV 3",
+     "sha": "2b20be2240f57e8bb2d2207e16fd3bb2c2510e18d45e5141ab43b3866773f181",
+     "msg_id": 289
+    }
+   ],
+   "notes": [
+    "BIOS V1.07 для Acer V3-571G"
+   ],
+   "post_ids": [
+    289
+   ]
+  },
+  "ACERASPIRE5750G": {
+   "board": "",
+   "models": [
+    "Acer Aspire 5750G"
+   ],
+   "files": [
+    {
+     "name": "Acer Aspire 5750G-2434G50=4=.zip",
+     "kind": "bios",
+     "rev": "",
+     "sha": "56cd72630d1967f9b294fa10609fa299ef7e12c2178c26bf1b070d50bba42f6a",
+     "msg_id": 290
+    }
+   ],
+   "notes": [
+    "Дамп BIOS Acer Aspire 5750G"
+   ],
+   "post_ids": [
+    290
+   ]
+  },
+  "X42J": {
+   "board": "",
+   "models": [
+    "X42J",
+    "K42JR"
+   ],
+   "files": [
+    {
+     "name": "X42J min K42JR-AMD-216-089000-HM55-OK-2.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "ecbd3dab8b9f126f0971c06674284377c5ec9fce28dc322ccbbce1cb85ce9a6a",
+     "msg_id": 294
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука ASUS K42JR"
+   ],
+   "post_ids": [
+    294
+   ]
+  },
+  "A53S": {
+   "board": "",
+   "models": [
+    "A53S",
+    "K53SV"
+   ],
+   "files": [
+    {
+     "name": "A53S  K53SV  REV 3.0    7.bin",
+     "kind": "bios",
+     "rev": "REV 3.0",
+     "sha": "1eb6666af4b626842134519b1a0d0437aea5a787152c90b0ffa18461ee10ad2f",
+     "msg_id": 295
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для плат ревизии 3.0"
+   ],
+   "post_ids": [
+    295
+   ]
+  },
+  "DELLSTUDIO1558": {
+   "board": "",
+   "models": [
+    "Dell Studio 1558",
+    "PP39L"
+   ],
+   "files": [
+    {
+     "name": "dell studio 1558(model  no  PP39L)EPROM   100%OK.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "0f89978ff652e39c73fa165cd0c944d369d2ad67f3bc6e35f305d7caddcc6fdb",
+     "msg_id": 296
+    },
+    {
+     "name": "dell studio 1558(model  no  PP39L)100%OK.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "773549f5054016e7f1b8c1e420719d4f7e722e23d09f7dbc17db64ba61591034",
+     "msg_id": 297
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для Dell Studio 1558"
+   ],
+   "post_ids": [
+    296,
+    297
+   ]
+  },
+  "1510": {
+   "board": "1510",
+   "models": [],
+   "files": [
+    {
+     "name": "1510-A05.rar",
+     "kind": "bios",
+     "rev": "REV A05",
+     "sha": "6711898804563f0652722e6df0f5efb94d75e4d965b18939b0adf76ce9cfb449",
+     "msg_id": 298
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для материнской платы 1510"
+   ],
+   "post_ids": [
+    298
+   ]
+  },
+  "LA7912P": {
+   "board": "LA-7912P",
+   "models": [
+    "Acer E1-531",
+    "Acer E1-571",
+    "Acer E1",
+    "Q5WPH",
+    "Q5WVH"
+   ],
+   "files": [
+    {
+     "name": "aecer e1-[q5wph]q5wvh LA-7912P REV 1.bin",
+     "kind": "bios",
+     "rev": "REV 1",
+     "sha": "a1f9b287d90aa8c357a6ded2315629324405867527496602308a8710308d351b",
+     "msg_id": 300
+    },
+    {
+     "name": "aecer e1-[q5wph]q5wvh LA-7912P REV 1 epram.bin",
+     "kind": "bios",
+     "rev": "REV 1",
+     "sha": "c6cf5906a6baa196520457ed0eb29ee9089791bb2457a0367bdd87734ad9a2a6",
+     "msg_id": 301
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для материнской платы LA-7912P",
+    "Дамп EEPROM (epram.bin) для платы LA-7912P"
+   ],
+   "post_ids": [
+    300,
+    301
+   ]
+  },
+  "LA4735P": {
+   "board": "LA-4735P",
+   "models": [
+    "HP DV3"
+   ],
+   "files": [
+    {
+     "name": "HP DV3 LA-4735P.BIN",
+     "kind": "bios",
+     "rev": "",
+     "sha": "d82f2d4fcd9cb987c54946dc2b5f3079f3d4025c67f95243a38775aa2e426b25",
+     "msg_id": 302
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука HP DV3"
+   ],
+   "post_ids": [
+    302
+   ]
+  },
+  "K53SM": {
+   "board": "K53SM",
+   "models": [
+    "Asus K53SM"
+   ],
+   "files": [
+    {
+     "name": "BIOS-K53SM-214.BIN",
+     "kind": "bios",
+     "rev": "",
+     "sha": "049e8aa29d317eec55d5eb990000250d52f2e1806c747da6ecb5d6eea575c7ee",
+     "msg_id": 305
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука Asus K53SM"
+   ],
+   "post_ids": [
+    305
+   ]
+  },
+  "HPCOMPAQ6735S": {
+   "board": "",
+   "models": [
+    "HP Compaq 6735s"
+   ],
+   "files": [
+    {
+     "name": "HP Compacq 6735S Bos.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "54aef958c8f88db23e1cf7f698dfd296e0218fa75fcc20fab9adb626e97954fa",
+     "msg_id": 306
+    },
+    {
+     "name": "HP Compacq 6735S Epiram.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "298b829e4505d07e72e51277e22cfb227bc9833eeef49db610284466211edb06",
+     "msg_id": 307
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для HP Compaq 6735s",
+    "Дамп BIOS для ноутбука HP Compaq 6735s"
+   ],
+   "post_ids": [
+    306,
+    307
+   ]
+  },
+  "G53SX": {
+   "board": "G53SX",
+   "models": [
+    "ASUS G53SX"
+   ],
+   "files": [
+    {
+     "name": "G53SX ASUS REV.2.0  OKOKOK.bin",
+     "kind": "bios",
+     "rev": "REV 2.0",
+     "sha": "07793d41b376068f9a61a16f49794435fd821f8f8089e52fe8f609cee97f4a87",
+     "msg_id": 308
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука ASUS G53SX"
+   ],
+   "post_ids": [
+    308
+   ]
+  },
+  "TOSHIBASATELLITEA100": {
+   "board": "",
+   "models": [
+    "Toshiba Satellite A100",
+    "Toshiba Satellite A105"
+   ],
+   "files": [
+    {
+     "name": "bios a100-105.zip",
+     "kind": "bios",
+     "rev": "",
+     "sha": "bf197d815368aeff9de50b64f1786b73674c699651f841ca2d98ff97d369f00e",
+     "msg_id": 309
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для Toshiba Satellite A100-A105"
+   ],
+   "post_ids": [
+    309
+   ]
+  },
+  "ACERASPIRE571G": {
+   "board": "",
+   "models": [
+    "Acer Aspire 571G"
+   ],
+   "files": [
+    {
+     "name": "571g.zip",
+     "kind": "bios",
+     "rev": "",
+     "sha": "348479e708de11c3bd6f291350bfa9f63d260f42ee5c60d33545a8fbb3f044b4",
+     "msg_id": 310
+    }
+   ],
+   "notes": [
+    "Дамп BIOS и прошивка EC Acer 571G"
+   ],
+   "post_ids": [
+    310
+   ]
+  },
+  "DELL1510": {
+   "board": "",
+   "models": [
+    "DELL 1510"
+   ],
+   "files": [
+    {
+     "name": "DELL 1510 BIG KEY ENTER.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "16aad2b398b8319e10fb359803010f3546e36cb90d5f64e81e80b186db515bd7",
+     "msg_id": 313
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для Dell 1510."
+   ],
+   "post_ids": [
+    313
+   ]
+  },
+  "ACER4230": {
+   "board": "",
+   "models": [
+    "acer 4230"
+   ],
+   "files": [
+    {
+     "name": "acer 4230.bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "c01f186dc2499268a40b60bee520c1464aa6727e68c89728852e84472c08b816",
+     "msg_id": 316
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука Acer 4230"
+   ],
+   "post_ids": [
+    316
+   ]
+  },
+  "M5030": {
+   "board": "",
+   "models": [
+    "M5030"
+   ],
+   "files": [
+    {
+     "name": "M5030.rar",
+     "kind": "bios",
+     "rev": "",
+     "sha": "612a6f46a32be778433ce5ead2c63f372c6d0b91a38a006bb873f08068f1c55c",
+     "msg_id": 317
+    }
+   ],
+   "notes": [
+    "BIOS для M5030"
+   ],
+   "post_ids": [
+    317
+   ]
+  },
+  "HPDV6": {
+   "board": "",
+   "models": [
+    "HP DV6"
+   ],
+   "files": [
+    {
+     "name": "HP-DV6(GM45).bin",
+     "kind": "bios",
+     "rev": "",
+     "sha": "efc555be49d93c2b5468bb60f792acdbfc705c10fa3c6a5b28e26f8d165a310b",
+     "msg_id": 318
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для HP DV6 (GM45)"
+   ],
+   "post_ids": [
+    318
+   ]
+  },
+  "SEAGATEF3SERIES": {
+   "board": "",
+   "models": [
+    "Seagate F3 Series"
+   ],
+   "files": [
+    {
+     "name": "Seagate-F3-Series-Common-Short-Circuit.pdf",
+     "kind": "schematic",
+     "rev": "",
+     "sha": "322e75022b91dc466d7fdaedfe2377811cd991a2eec83a160e1b963dc90edd7f",
+     "msg_id": 319
+    }
+   ],
+   "notes": [
+    "Типовые короткие замыкания HDD Seagate F3"
+   ],
+   "post_ids": [
+    319
+   ]
+  },
+  "MBX177A": {
+   "board": "MBX-177A",
+   "models": [
+    "SONY VGN-CR"
+   ],
+   "files": [
+    {
+     "name": "SONY VGN-CR MBX-177A - QUANTA GD1B - REV 2A.pdf",
+     "kind": "schematic",
+     "rev": "REV 2A",
+     "sha": "89e9f070010eeed4b534ab82d3e992d3251ba02dbd2eb2e121b09ea23eddee05",
+     "msg_id": 322
+    }
+   ],
+   "notes": [
+    "Схема материнской платы Quanta GD1B"
+   ],
+   "post_ids": [
+    322
+   ]
+  },
+  "MBX189": {
+   "board": "MBX-189",
+   "models": [
+    "Sony M760"
+   ],
+   "files": [
+    {
+     "name": "Sony_MBX-189_-_M760_-_REV_1.0.pdf",
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "a2e4bbd98bdb603d8d2605689d081887e2921a5432ac84d31d66a959e1441313",
+     "msg_id": 323
+    }
+   ],
+   "notes": [
+    "Схема материнской платы Sony M760"
+   ],
+   "post_ids": [
+    323
+   ]
+  },
+  "MS91MBX165": {
+   "board": "MS91 MBX-165",
+   "models": [
+    "Sony VAIO VGN-FZ25"
+   ],
+   "files": [
+    {
+     "name": "sony_vaio_vgn-fz25_foxconn_ms91_mbx165_rev_1.0_sch.pdf",
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "de0459af934b891419d989d3b1c6d59d574a30794a549f6a7244af9749ac821f",
+     "msg_id": 324
+    }
+   ],
+   "notes": [
+    "Принципиальная схема материнской платы Foxconn"
+   ],
+   "post_ids": [
+    324
+   ]
+  },
+  "VOSTRO3300": {
+   "board": "VOSTRO 3300",
+   "models": [
+    "Dell Vostro 3300"
+   ],
+   "files": [
+    {
+     "name": "VOSTRO_3300.pdf",
+     "kind": "schematic",
+     "rev": "",
+     "sha": "69e3886401a01ee913e22ce0ca0c97964391cbb83e278b876f3577f67021802e",
+     "msg_id": 327
+    }
+   ],
+   "notes": [
+    "Схема ноутбука Dell Vostro 3300"
+   ],
+   "post_ids": [
+    327
+   ]
+  },
+  "KITTY14I": {
+   "board": "KITTY14I",
+   "models": [
+    "HP Pavilion DV4-4000"
+   ],
+   "files": [
+    {
+     "name": "681ab_hp_pavilion_dv4-4000_inventec_kitty14i_uma_rev_a02_sch.pdf",
+     "kind": "schematic",
+     "rev": "REV A02",
+     "sha": "5163205538bc45b8c026f2653573c6e961a1d6dc01253db9a1f154abb599c76a",
+     "msg_id": 328
+    }
+   ],
+   "notes": [
+    "Схема ноутбука HP Pavilion DV4-4000"
+   ],
+   "post_ids": [
+    328
+   ]
+  },
+  "FM9B": {
+   "board": "FM9B",
+   "models": [],
+   "files": [
+    {
+     "name": "a4f3b_Quanta_fm9b-d3a_uma_091012.pdf",
+     "kind": "schematic",
+     "rev": "REV D3A",
+     "sha": "3ce542b7cebd4100d3697bd287c93c6d64fdc843e0b19b5513c4e58409882985",
+     "msg_id": 329
+    }
+   ],
+   "notes": [
+    "Схема ноутбука Quanta FM9B"
+   ],
+   "post_ids": [
+    329
+   ]
+  },
+  "WISTRONJE50CP": {
+   "board": "WISTRON JE50_CP",
+   "models": [
+    "Acer Aspire 5742",
+    "Acer Aspire 5742Z",
+    "Acer Aspire 5736",
+    "Acer Aspire 5736Z"
+   ],
+   "files": [
+    {
+     "name": "acer_aspire_5742_5742z_5736_5736.pdf",
+     "kind": "schematic",
+     "rev": "",
+     "sha": "383921ad88678c52864576bac61e317c6d986865ecc7bd522b9383b676eb8ba9",
+     "msg_id": 330
+    }
+   ],
+   "notes": [
+    "Схема ноутбука Acer Aspire 5742"
+   ],
+   "post_ids": [
+    330
+   ]
   }
  },
  "unsorted": [
@@ -549,6 +7241,51 @@
    "channel": "schematicslaptop",
    "msg_id": 6,
    "name": "power mosfet - eq.pdf"
+  },
+  {
+   "channel": "BIOSARCHIVE_PHOTOS",
+   "msg_id": 143,
+   "name": "photo_143.jpg"
+  },
+  {
+   "channel": "BIOSARCHIVE_PHOTOS",
+   "msg_id": 271,
+   "name": "photo_271.jpg"
+  },
+  {
+   "channel": "videocard_notebook_resistance",
+   "msg_id": 45,
+   "name": "AsusMB_RepairGuide_PowerSeq.rar"
+  },
+  {
+   "channel": "biosarchive",
+   "msg_id": 590,
+   "name": "1545.rom"
+  },
+  {
+   "channel": "biosarchive",
+   "msg_id": 607,
+   "name": "CW.bin"
+  },
+  {
+   "channel": "biosarchive",
+   "msg_id": 608,
+   "name": "1510.bin"
+  },
+  {
+   "channel": "biosarchive",
+   "msg_id": 635,
+   "name": "How to Extracting DATA from (.cap) Bios File.rar"
+  },
+  {
+   "channel": "biosarchive",
+   "msg_id": 725,
+   "name": "W25Q64f vsig(SO8).bin"
+  },
+  {
+   "channel": "biosarchive",
+   "msg_id": 727,
+   "name": "lcd fw.rar"
   }
  ]
 }
