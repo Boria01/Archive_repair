@@ -60,14 +60,14 @@ STATE_FILE = Path(require_str_env("STATE_FILE", "archive_state_v2.json"))
 MAX_MESSAGES_PER_RUN = require_int_env("MAX_MESSAGES_PER_RUN", 300)
 MAX_RUNTIME_MIN = require_float_env("MAX_RUNTIME_MIN", 300.0)
 MAX_HASH_MB = require_int_env("MAX_HASH_MB", 150)
-FLUSH_EVERY = 15
+FLUSH_EVERY = 25
 CAPTION_LIMIT = 1024
 ALBUM_SIZE = 10
 
 SKIP_MODEL_SUBSTRINGS = (
     "embedding", "imagen", "veo", "tts", "audio", "aqa",
     "image", "computer-use", "pro", "live", "transcribe", "omni", "genie",
-    "nano-banana", "gemini-2.5",
+    "nano-banana",
 )
 
 CHANNELS = [
@@ -142,9 +142,9 @@ def init_gemini_models() -> list[str]:
 
     def model_rank(name: str) -> tuple[int, str]:
         low = name.lower()
-        if "3.1-flash-lite" in low:
-            return (0, name)
         if "3.5-flash-lite" in low:
+            return (0, name)
+        if "3.1-flash-lite" in low:
             return (1, name)
         if "flash-lite" in low:
             return (2, name)
@@ -294,7 +294,10 @@ async def classify(caption: str, names: list[str], channel: str) -> dict:
         if "gemma" not in m.lower():
             kwargs["config"] = types.GenerateContentConfig(response_mime_type="application/json")
         try:
-            resp = await asyncio.wait_for(ai.aio.models.generate_content(**kwargs), timeout=40.0)
+            resp = await asyncio.wait_for(
+                asyncio.to_thread(ai.models.generate_content, **kwargs),
+                timeout=45.0,
+            )
             txt = re.sub(r"^```(?:json)?\s*|\s*```$", "", (resp.text or "").strip(), flags=re.DOTALL).strip()
             data = json.loads(txt)
             if isinstance(data, list):
@@ -309,8 +312,8 @@ async def classify(caption: str, names: list[str], channel: str) -> dict:
                     GEMINI_MODELS.remove(m)
                 continue
             if any(code in err_s for code in ("429", "RESOURCE_EXHAUSTED", "503", "504", "DEADLINE_EXCEEDED", "Timeout")):
-                log(f"Модель {m} недоступна/таймаут ({err_s[:70]}), кулдаун 30 сек")
-                MODEL_COOLDOWN[m] = time.monotonic() + 30
+                log(f"Модель {m} недоступна/таймаут ({err_s[:80]}), кулдаун 45 сек")
+                MODEL_COOLDOWN[m] = time.monotonic() + 45
                 continue
             log(f"Ошибка Gemini на модели {m}: {str(e)[:120]}")
 
@@ -596,7 +599,7 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> None:
         save_state(state)
 
     for idx, unit in enumerate(units, start=1):
-        if idx % 15 == 0:
+        if idx % 25 == 0:
             log(f"   [{ch_key}] единица {idx}/{len(units)}, в очереди плат: {len(pending)}")
         if time.monotonic() > deadline:
             log("   лимит времени, останавливаюсь")
