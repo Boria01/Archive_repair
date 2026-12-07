@@ -1,25 +1,36 @@
 import asyncio
+import copy
 import hashlib
 import io
 import json
 import os
 import re
+import sys
+import time
+import traceback
+import zipfile
 from pathlib import Path
+
 from google import genai
-from telegram import Bot
+from google.genai import types
 from telethon import TelegramClient
+from telethon.errors import FloodWaitError
 from telethon.sessions import StringSession
 
 TG_API_ID = int(os.environ["TG_API_ID"].strip())
 TG_API_HASH = os.environ["TG_API_HASH"].strip()
 TG_SESSION = os.environ["TG_SESSION"].strip()
-BOT_TOKEN = os.environ["BOT_TOKEN"].strip()
 GEMINI_API_KEY = os.environ["GEMINI_API_KEY"].strip()
 TARGET_CHANNEL_ID = int(os.environ.get("TARGET_CHANNEL_ID", "-1005684382147").strip())
 
-MODEL_NAME = "gemini-3-flash-preview"
-STATE_FILE = Path("archive_state.json")
-MAX_STORED_HASHES = 20000
+MODEL_NAME = os.environ.get("GEMINI_MODEL", "gemini-3-flash-preview")
+STATE_FILE = Path(os.environ.get("STATE_FILE", "archive_state_v2.json"))
+MAX_MESSAGES_PER_RUN = int(os.environ.get("MAX_MESSAGES_PER_RUN", "300"))
+MAX_RUNTIME_MIN = float(os.environ.get("MAX_RUNTIME_MIN", "300"))
+MAX_HASH_MB = int(os.environ.get("MAX_HASH_MB", "150"))
+FLUSH_EVERY = 40
+CAPTION_LIMIT = 1024
+ALBUM_SIZE = 10
 
 CHANNELS = [
     "https://t.me/BIOSARCHIVE_PHOTOS",
@@ -28,311 +39,523 @@ CHANNELS = [
     "https://t.me/schematicslaptop",
 ]
 
-BOARD_PATTERNS = [
-    r"\b6050A[A-Z0-9_-]{4,}\b",
-    r"\bLA-[A-Z0-9]{3,10}\b",
-    r"\bNM-[A-Z0-9]{3,10}\b",
-    r"\bMS-[A-Z0-9]{3,10}\b",
-    r"\bNB[0-9]{4}[A-Z0-9_-]*\b",
+KINDS = ("bios", "schematic", "boardview", "measurements", "other")
+KIND_ORDER = {k: i for i, k in enumerate(KINDS)}
+
+BIOS_EXT = {".bin", ".rom", ".cap", ".fd", ".wph", ".bio", ".efi", ".ec", ".fl1", ".fl2"}
+BV_EXT = {".brd", ".bv", ".fz", ".asc", ".cad", ".tvw", ".bdv", ".cst"}
+IMG_EXT = {".jpg", ".jpeg", ".png", ".webp"}
+
+BOARD_RE = [re.compile(p) for p in (
+    r"\b6050A\d{6,8}\b",
+    r"\bLA-?(?=[A-Z0-9]*\d)[A-Z0-9]{4,6}\b",
+    r"\bNM-?(?=[A-Z0-9]*\d)[A-Z0-9]{3,6}\b",
+    r"\bMS-?(?=[A-Z0-9]*\d)[A-Z0-9]{4,5}\b",
+    r"\bNB[0-9]{4}[A-Z0-9]*\b",
     r"\bDA0[A-Z0-9]{4,10}\b",
-    r"\bEP[A-Z0-9]{4,10}\b",
-    r"\b[A-Z]{2,5}[0-9]{3,5}[A-Z0-9_-]*\b",
-]
+    r"\bEP(?=[A-Z0-9]*\d)[A-Z0-9]{4,10}\b",
+)]
 
-REV_PATTERNS = [
-    r"(?i)\b(?:rev(?:ision)?|ver(?:sion)?|v)\s*[-_.:]?\s*([0-9]+(?:\.[0-9]+)?|[a-z][0-9]{1,2})\b",
-    r"(?i)\b(?:mb|pcb|board)[-_ ]*(rev[-_.]?[0-9a-z]+|[a-z][0-9]{1,2})\b",
-]
+REV_RE = [re.compile(p, re.I) for p in (
+    r"\b(?:rev(?:ision)?|ver(?:sion)?|v)\s*[-_.:]?\s*([0-9]+(?:\.[0-9]+)?|[a-z][0-9]{1,2})\b",
+    r"\b(?:mb|pcb|board)[-_ ]*(?:rev[-_.]?)?([a-z][0-9]{1,2}|[0-9]+(?:\.[0-9]+)?)\b",
+)]
 
-tg = TelegramClient(StringSession(TG_SESSION), TG_API_ID, TG_API_HASH)
+SKIP_ATTRS = ("video", "sticker", "voice", "audio", "gif", "video_note")
+
+tg = TelegramClient(
+    StringSession(TG_SESSION), TG_API_ID, TG_API_HASH, flood_sleep_threshold=300
+)
 ai = genai.Client(api_key=GEMINI_API_KEY)
+TARGET = None
+
+
+class TransientError(Exception):
+    """Временный сбой: останавливаем канал, last_id не двигаем, повторим в следующий раз."""
+
+
+def log(*a) -> None:
+    print(*a, flush=True)
 
 
 def load_state() -> dict:
+    data = {}
     if STATE_FILE.exists():
         data = json.loads(STATE_FILE.read_text(encoding="utf-8"))
-    else:
-        data = {}
     data.setdefault("last_ids", {})
-    data.setdefault("seen_hashes", [])
+    data.setdefault("files", {})      # sha -> {board, name}
+    data.setdefault("doc_ids", {})    # telegram document id -> sha или "processed"
     data.setdefault("boards", {})
+    data.setdefault("unsorted", [])
     return data
 
 
 def save_state(state: dict) -> None:
-    if len(state.get("seen_hashes", [])) > MAX_STORED_HASHES:
-        state["seen_hashes"] = state["seen_hashes"][-MAX_STORED_HASHES:]
-    STATE_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
+    tmp = STATE_FILE.with_suffix(".tmp")
+    tmp.write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
+    tmp.replace(STATE_FILE)
 
 
 def sha256_bytes(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
-def extract_board(text: str, filename: str) -> str:
-    blob = f"{filename} {text}".upper()
-    for pat in BOARD_PATTERNS:
-        m = re.search(pat, blob)
+def extract_board(blob: str) -> str:
+    blob = blob.upper()
+    for pat in BOARD_RE:
+        m = pat.search(blob)
         if m:
-            return m.group(0).strip("_-")
+            return m.group(0)
     return ""
 
 
-def extract_rev(text: str, filename: str) -> str:
-    blob = f"{filename} {text}"
-    for pat in REV_PATTERNS:
-        m = re.search(pat, blob)
+def norm_rev(val: str) -> str:
+    val = re.sub(r"[^A-Za-z0-9.]+", "", val or "").upper()
+    val = re.sub(r"^(?:REVISION|REV|VERSION|VER)", "", val)
+    return f"REV {val}" if val else ""
+
+
+def extract_rev(blob: str) -> str:
+    for pat in REV_RE:
+        m = pat.search(blob)
         if m:
-            val = re.sub(r"^(?:rev(?:ision)?|ver(?:sion)?|v)[-_:.\s]*", "", m.group(1) if m.lastindex else m.group(0), flags=re.I)
-            val = re.sub(r"[^A-Za-z0-9.]+", "", val).upper()
-            if val:
-                return val if val.startswith(("REV", "V")) else f"REV {val}"
+            r = norm_rev(m.group(1))
+            if r:
+                return r
     return ""
 
 
-def base_board_key(board_raw: str, model_raw: str) -> str:
-    src = (board_raw or model_raw or "").upper()
-    # Срезаем типичные суффиксы ревизий в конце строки маркировки, чтобы ревизии шли в одну карточку
-    src = re.sub(r"[-_ ]*(?:REV[-_.]?[A-Z0-9.]+|VER[-_.]?[A-Z0-9.]+|MB[-_.]?[A-Z0-9.]+)$", "", src)
-    key = re.sub(r"[^A-Z0-9]+", "_", src).strip("_")
-    return key[:80]
+def strip_rev_suffix(s: str) -> str:
+    return re.sub(r"[-_ ]*(?:REV[-_.]?|VER[-_.]?|MB[-_.]?)[A-Z0-9.]+$", "", s.upper())
 
 
-def fallback_kind(filename: str, text: str) -> str:
-    ext = Path(filename).suffix.lower()
-    blob = f"{filename} {text}".lower()
-    if ext in {".bin", ".rom", ".cap", ".fd", ".ec", ".wph"} or "bios" in blob or "ec " in blob or "дамп" in blob:
+def norm_key(s: str) -> str:
+    return re.sub(r"[^A-Z0-9]+", "", strip_rev_suffix(s or ""))[:60]
+
+
+def zip_names(data: bytes) -> list[str]:
+    try:
+        with zipfile.ZipFile(io.BytesIO(data)) as z:
+            return [n for n in z.namelist() if not n.endswith("/")][:60]
+    except Exception:
+        return []
+
+
+def kind_for(name: str, hint: str, inner: list[str]) -> str:
+    ext = Path(name).suffix.lower()
+    inner_ext = {Path(n).suffix.lower() for n in inner}
+    hint = hint if hint in KINDS else "other"
+    if ext in BIOS_EXT:
         return "bios"
-    if ext in {".brd", ".bv", ".fz", ".asc", ".cad", ".tvw"} or "boardview" in blob or "bv" in blob:
+    if ext in BV_EXT:
         return "boardview"
-    if ext == ".pdf" or "schematic" in blob or "схема" in blob:
+    if ext == ".pdf":
+        return "measurements" if hint == "measurements" else "schematic"
+    if ext in IMG_EXT:
+        return "measurements" if hint == "measurements" else hint
+    if inner_ext & BV_EXT:
+        return "boardview"
+    if inner_ext & BIOS_EXT:
+        return "bios"
+    if ".pdf" in inner_ext and hint in ("other", "schematic"):
         return "schematic"
-    if any(k in blob for k in ("замер", "сопротивл", "ом", "ohm", "gnd", "диал", "падение", "дроссел", "pl", "pq", "pu")):
-        return "measurements"
-    return "other"
+    return hint
 
 
-async def classify(text: str, filename: str, channel: str) -> dict:
+def safe_name(name: str, fallback: str) -> str:
+    return re.sub(r'[\\/:*?"<>|\r\n]+', "_", name).strip(" .") or fallback
+
+
+async def tg_call(fn, *a, **kw):
+    for attempt in range(5):
+        try:
+            return await fn(*a, **kw)
+        except FloodWaitError as e:
+            if e.seconds > 900:
+                raise TransientError(f"FloodWait {e.seconds}s")
+            log(f"FloodWait {e.seconds}s, жду")
+            await asyncio.sleep(e.seconds + 1)
+        except (ConnectionError, asyncio.TimeoutError, OSError):
+            await asyncio.sleep(2 ** attempt)
+    raise TransientError("Telegram недоступен после 5 попыток")
+
+
+async def classify(caption: str, names: list[str], channel: str) -> dict:
     prompt = f"""
-Разбери пост из канала ремонта ноутбуков и видеокарт.
-Верни ТОЛЬКО валидный JSON без markdown:
+Разбери пост из канала ремонта ноутбуков и видеокарт. Верни ТОЛЬКО JSON:
 {{
   "is_junk_or_request": false,
   "board": "",
   "rev": "",
-  "model": "",
-  "kind": "other",
+  "models": [],
+  "hint": "other",
   "note": ""
 }}
 Правила:
-- "is_junk_or_request": true — просьбы помочь/найти дамп/схему/замеры, вопросы, реклама, промо, призывы слать звёзды/ссылки без технического материала.
-- "board": базовая маркировка платы/чипа/платформы без хвоста ревизии (например "6050A2892401", "LA-1234P", "MS-16GJ", "NB6590B").
-- "rev": ревизия платы или прошивки, если указана (например "REV 1.0", "A01", "V1.2"), иначе "".
-- "model": модель ноутбука, видеокарты или устройства.
-- "kind": строго одно из:
-  * "bios" — дампы BIOS/EC/SPI/ME (.bin, .rom, .cap, .fd, прошивки);
-  * "schematic" — принципиальные схемы (.pdf, схемы питания/цепей);
-  * "boardview" — boardview / расположение элементов (.brd, .bv, .fz, .asc, .cad);
-  * "measurements" — карты/таблицы/фото замеров сопротивлений относительно GND, напряжений, падений в диодном режиме;
-  * "other" — прочее по теме.
-- "note": краткая техническая суть до 8 слов (например "замеры сопротивлений по дросселям" или "схема питания CPU"), без ссылок и промо.
+- is_junk_or_request: true для просьб помочь/найти дамп/схему/замеры, вопросов, рекламы,
+  промо, призывов слать звёзды/ссылки без технического материала.
+- board: базовая маркировка платы без ревизии (например "6050A2892401", "LA-1234P", "MS-16GJ").
+- rev: ревизия платы или прошивки, если указана ("REV 1.0", "A01"), иначе "".
+- models: список моделей ноутбуков/видеокарт/устройств, к которым относится материал.
+- hint: одно из bios | schematic | boardview | measurements | other
+  (measurements: таблицы/фото замеров сопротивлений, напряжений, диодного режима).
+- note: техническая суть до 8 слов, без ссылок и промо.
 
 Канал: {channel}
-Файл: {filename}
-Текст: {text[:1500]}
+Файлы: {", ".join(names[:40])}
+Текст: {caption[:1500]}
 """
-    resp = await ai.aio.models.generate_content(model=MODEL_NAME, contents=prompt)
-    raw = re.sub(r"^```(?:json)?\s*|\s*```$", "", (resp.text or "").strip(), flags=re.S)
-    return json.loads(raw)
+    cfg = types.GenerateContentConfig(response_mime_type="application/json", temperature=0)
+    for attempt in range(4):
+        try:
+            resp = await ai.aio.models.generate_content(
+                model=MODEL_NAME, contents=prompt, config=cfg
+            )
+            data = json.loads(resp.text)
+            if isinstance(data, list):
+                data = data[0]
+            if isinstance(data, dict):
+                return data
+        except Exception as e:
+            log(f"Gemini попытка {attempt + 1}: {e}")
+        await asyncio.sleep(2 * (attempt + 1) ** 2)
+    raise TransientError("Gemini не ответил")
 
 
-def build_caption(board_key: str, entry: dict) -> str:
-    model = entry.get("model", "")
-    board = entry.get("board", "")
-    files = entry.get("files", [])
-    notes = entry.get("notes", [])
-
-    tags = []
-    for f in files:
-        rev = f.get("rev", "")
-        tags.append(f"{f['kind']} ({rev})" if rev else f["kind"])
-    uniq_tags = list(dict.fromkeys(tags))
-
-    header_lines = []
-    if model:
-        header_lines.append(f"💻 Модель: {model}")
-    header_lines.append(f"🧩 Плата: {board or board_key}")
-    header_lines.append(f"📦 Файлов ({len(files)}): {', '.join(uniq_tags)}")
-
-    footer_lines = []
-    if notes:
-        footer_lines.append("")
-        for n in notes[-3:]:
-            footer_lines.append(f"• {n}")
-
-    file_lines = [""]
-    for f in reversed(files):
-        rev_part = f" | {f['rev']}" if f.get("rev") else ""
-        line = f"• [{f['kind']}{rev_part}] {f['name']}"
-        candidate_lines = header_lines + file_lines + [line] + footer_lines
-        if len("\n".join(candidate_lines)) > 1024:
-            break
-        file_lines.append(line)
-
-    return "\n".join(header_lines + file_lines + footer_lines)[:1024]
+def is_candidate(m) -> bool:
+    if not (m.document or m.photo):
+        return False
+    return not any(getattr(m, a, None) for a in SKIP_ATTRS)
 
 
-async def send_file_bytes(bot: Bot, file_meta: dict, raw_bytes: bytes, caption: str | None = None) -> int:
-    bio = io.BytesIO(raw_bytes)
-    bio.name = file_meta["name"]
-    if file_meta["is_photo"]:
-        m = await bot.send_photo(chat_id=TARGET_CHANNEL_ID, photo=bio, caption=caption)
+async def prepare_item(m, state: dict, run_hashes: set):
+    is_photo = bool(m.photo and not m.document)
+    doc_key = str(m.document.id) if m.document else None
+    if doc_key and doc_key in state["doc_ids"]:
+        return None
+
+    raw_name = m.file.name if (m.file and m.file.name) else ""
+    name = safe_name(raw_name, f"photo_{m.id}.jpg" if is_photo else f"file_{m.id}")
+    size = (m.file.size if m.file and m.file.size else 0)
+
+    data, inner = None, []
+    if is_photo or size <= MAX_HASH_MB * 1024 * 1024:
+        data = await tg_call(tg.download_media, m, file=bytes)
+        if not data:
+            return None
+        digest = sha256_bytes(data)
+        if name.lower().endswith(".zip"):
+            inner = zip_names(data)
     else:
-        m = await bot.send_document(
-            chat_id=TARGET_CHANNEL_ID,
-            document=bio,
-            filename=file_meta["name"],
-            caption=caption,
-        )
-    return m.message_id
+        digest = f"tgdoc-{doc_key}-{size}"
+
+    if digest in state["files"]:
+        if doc_key:
+            state["doc_ids"][doc_key] = digest
+        return None
+    if digest in run_hashes:
+        return None
+
+    return {
+        "name": name, "sha": digest, "doc_key": doc_key, "src": m,
+        "is_photo": is_photo, "data": data if is_photo else None, "inner": inner,
+    }
 
 
-async def republish_board(bot: Bot, state: dict, board_key: str, current_file: dict, raw_bytes: bytes) -> None:
-    entry = state["boards"][board_key]
-    for mid in entry.get("tg_msg_ids", []):
-        try:
-            await bot.delete_message(chat_id=TARGET_CHANNEL_ID, message_id=mid)
-        except Exception:
-            pass
+def build_units(msgs: list) -> list[list]:
+    units, cur, gid = [], [], None
+    for m in msgs:
+        g = m.grouped_id
+        if cur and g and g == gid:
+            cur.append(m)
+            continue
+        if cur:
+            units.append(cur)
+        cur, gid = [m], g
+    if cur:
+        units.append(cur)
+    return units
 
-    caption = build_caption(board_key, entry)
+
+async def handle_unit(state, ch_key, unit, pending, run_hashes) -> None:
+    cands = [m for m in unit if is_candidate(m)]
+    if not cands:
+        return
+
+    items = []
+    for m in cands:
+        it = await prepare_item(m, state, run_hashes)
+        if it:
+            items.append(it)
+            run_hashes.add(it["sha"])
+    if not items:
+        return
+
+    caption = "\n".join(m.message for m in unit if m.message).strip()
+    names = [i["name"] for i in items]
+    inner = [n for i in items for n in i["inner"]]
+
+    meta = await classify(caption, names + inner[:30], ch_key)
+    if meta.get("is_junk_or_request"):
+        for it in items:
+            if it["doc_key"]:
+                state["doc_ids"][it["doc_key"]] = "junk"
+        return
+
+    blob = " ".join([caption] + names + inner)
+    board_raw = (str(meta.get("board") or "").strip().upper()) or extract_board(blob)
+    if board_raw and not re.search(r"\d", board_raw):
+        board_raw = extract_board(blob)
+    models = meta.get("models") or []
+    if isinstance(models, str):
+        models = [models]
+    models = [str(x).strip() for x in models if str(x).strip()][:4]
+
+    key = norm_key(board_raw) if board_raw else ""
+    if len(key) < 4 and models:
+        key = norm_key(models[0])
+    if len(key) < 4:
+        for it in items:
+            state["unsorted"].append(
+                {"channel": ch_key, "msg_id": it["src"].id, "name": it["name"]}
+            )
+            if it["doc_key"]:
+                state["doc_ids"][it["doc_key"]] = "unsorted"
+        return
+
+    unit_rev = norm_rev(str(meta.get("rev") or "")) or extract_rev(caption)
+    hint = str(meta.get("hint") or "other")
+    note = str(meta.get("note") or "").strip()
+
+    p = pending.setdefault(key, {"board": board_raw, "models": [], "notes": [], "items": []})
+    for mo in models:
+        if mo.lower() not in [x.lower() for x in p["models"]]:
+            p["models"].append(mo)
+    if note and note not in p["notes"]:
+        p["notes"].append(note)
+    for it in items:
+        it["kind"] = kind_for(it["name"], hint, it["inner"])
+        it["rev"] = extract_rev(it["name"]) or unit_rev
+        p["items"].append(it)
+
+
+def build_caption(key: str, entry: dict, files: list[dict]) -> str:
+    kinds: dict[str, int] = {}
+    for f in files:
+        kinds[f["kind"]] = kinds.get(f["kind"], 0) + 1
+
+    head = []
+    if entry["models"]:
+        head.append("💻 " + " / ".join(entry["models"][:3]))
+    head.append(f"🧩 Плата: {entry.get('board') or key}")
+    head.append("📦 Файлов ({}): {}".format(
+        len(files), ", ".join(f"{k}×{n}" if n > 1 else k for k, n in kinds.items())
+    ))
+    head.append(" ".join([f"#{key}"] + [f"#{k}" for k in kinds]))
+    for n in entry["notes"][-3:]:
+        head.append(f"• {n}")
+
+    lines, base = [], "\n".join(head)
+    for i, f in enumerate(files):
+        rev = f" | {f['rev']}" if f.get("rev") else ""
+        line = f"▫️ [{f['kind']}{rev}] {f['name']}"
+        rest = len(files) - i
+        if len(base) + sum(len(x) + 1 for x in lines) + len(line) + 30 > CAPTION_LIMIT:
+            lines.append(f"…и ещё {rest}")
+            break
+        lines.append(line)
+    return ("\n".join(head + [""] + lines))[:CAPTION_LIMIT]
+
+
+async def source_file(s: dict, use_media: bool):
+    if s["data"] is not None:
+        data = s["data"]
+    elif use_media and s["src"].media:
+        return s["src"].media
+    else:
+        data = await tg_call(tg.download_media, s["src"], file=bytes)
+    bio = io.BytesIO(data)
+    bio.name = s["meta"]["name"]
+    return bio
+
+
+async def send_chunk(chunk: list[dict], first_caption: str) -> list:
+    async def attempt(use_media: bool) -> list:
+        files = [await source_file(s, use_media) for s in chunk]
+        if len(files) == 1:
+            r = await tg_call(tg.send_file, TARGET, files[0], caption=first_caption, force_document=True)
+            return [r]
+        caps = [first_caption] + [None] * (len(files) - 1) if first_caption else None
+        r = await tg_call(tg.send_file, TARGET, files, caption=caps, force_document=True)
+        return list(r)
+
+    try:
+        return await attempt(True)
+    except TransientError:
+        raise
+    except Exception as e:
+        log(f"Отправка по ссылке не удалась ({e}), пробую через байты")
+        return await attempt(False)
+
+
+async def publish_board(state: dict, key: str, pend: dict) -> None:
+    entry = copy.deepcopy(state["boards"].get(key)) or {
+        "board": "", "models": [], "files": [], "notes": [], "post_ids": []
+    }
+    if pend["board"] and not entry["board"]:
+        entry["board"] = pend["board"]
+    for mo in pend["models"]:
+        if mo.lower() not in [x.lower() for x in entry["models"]]:
+            entry["models"].append(mo)
+    entry["models"] = entry["models"][:6]
+    for n in pend["notes"]:
+        if n not in entry["notes"]:
+            entry["notes"].append(n)
+
+    old_ids = list(entry["post_ids"])
+    old_by_id = {}
+    if old_ids:
+        got = await tg_call(tg.get_messages, TARGET, ids=old_ids)
+        old_by_id = {m.id: m for m in got if m}
+
+    send_list = []
+    for f in entry["files"]:
+        om = old_by_id.get(f.get("msg_id"))
+        if om and om.media:
+            send_list.append({"meta": f, "src": om, "data": None})
+        else:
+            log(f"  [{key}] старое сообщение {f.get('msg_id')} пропало, файл {f['name']} убран из карточки")
+    for it in pend["items"]:
+        meta = {"name": it["name"], "kind": it["kind"], "rev": it["rev"], "sha": it["sha"], "msg_id": None}
+        send_list.append({"meta": meta, "src": it["src"], "data": it["data"]})
+    send_list.sort(key=lambda s: KIND_ORDER.get(s["meta"]["kind"], 99))
+
+    files_meta = [s["meta"] for s in send_list]
+    caption = build_caption(key, entry, files_meta)
+
     new_ids: list[int] = []
+    try:
+        for ci in range(0, len(send_list), ALBUM_SIZE):
+            chunk = send_list[ci:ci + ALBUM_SIZE]
+            cap = caption if ci == 0 else ""
+            msgs = await send_chunk(chunk, cap)
+            for s, m in zip(chunk, msgs):
+                s["meta"]["msg_id"] = m.id
+                new_ids.append(m.id)
+            await asyncio.sleep(1.5)
+    except Exception:
+        if new_ids:
+            try:
+                await tg.delete_messages(TARGET, new_ids)
+            except Exception:
+                pass
+        raise
 
-    for existing_mid in entry.get("archive_msg_ids", []):
+    if old_ids:
         try:
-            copied = await bot.copy_message(
-                chat_id=TARGET_CHANNEL_ID,
-                from_chat_id=TARGET_CHANNEL_ID,
-                message_id=existing_mid,
-            )
-            new_ids.append(copied.message_id)
-        except Exception:
-            pass
+            await tg_call(tg.delete_messages, TARGET, old_ids)
+        except Exception as e:
+            log(f"  не удалось удалить старую карточку: {e}")
 
-    fresh_id = await send_file_bytes(bot, current_file, raw_bytes, caption=caption if not new_ids else None)
-    if new_ids:
-        try:
-            await bot.edit_message_caption(
-                chat_id=TARGET_CHANNEL_ID,
-                message_id=new_ids[0],
-                caption=caption,
-            )
-        except Exception:
-            pass
-    new_ids.append(fresh_id)
-    entry["archive_msg_ids"] = new_ids
-    entry["tg_msg_ids"] = new_ids
+    entry["files"], entry["post_ids"] = files_meta, new_ids
+    state["boards"][key] = entry
+    for it in pend["items"]:
+        state["files"][it["sha"]] = {"board": key, "name": it["name"]}
+        if it["doc_key"]:
+            state["doc_ids"][it["doc_key"]] = it["sha"]
+    log(f"  [{key}] опубликовано файлов: {len(files_meta)}")
 
 
-async def process_channel(bot: Bot, state: dict, seen_hashes: set[str], ch_url: str) -> None:
-    entity = await tg.get_entity(ch_url)
+async def process_channel(state: dict, ch_url: str, deadline: float) -> None:
+    entity = await tg_call(tg.get_entity, ch_url)
     ch_key = getattr(entity, "username", None) or ch_url
     min_id = int(state["last_ids"].get(ch_key, 0))
-    max_id = min_id
+    log(f"== {ch_key}, с id {min_id}")
 
-    async for msg in tg.iter_messages(entity, min_id=min_id, reverse=True):
-        if msg.id > max_id:
-            max_id = msg.id
+    msgs = [m async for m in tg.iter_messages(
+        entity, min_id=min_id, reverse=True, limit=MAX_MESSAGES_PER_RUN)]
+    units = build_units(msgs)
+    if len(msgs) >= MAX_MESSAGES_PER_RUN and len(units) > 1:
+        units = units[:-1]
+    log(f"   сообщений: {len(msgs)}, единиц: {len(units)}")
 
-        if not (msg.document or msg.photo):
-            continue
+    pending: dict = {}
+    run_hashes: set = set()
+    last_done = min_id
+    since_flush = 0
+    stop_channel = False
 
-        text = msg.message or ""
-        fname = msg.file.name if (msg.document and msg.file and msg.file.name) else f"img_{msg.id}.jpg"
-        is_photo = bool(msg.photo and not msg.document)
-
-        try:
-            meta = await classify(text, fname, ch_key)
-        except Exception:
-            continue
-
-        if meta.get("is_junk_or_request"):
-            continue
-
-        board_raw = (meta.get("board") or "").strip() or extract_board(text, fname)
-        model_raw = (meta.get("model") or "").strip()
-        if not board_raw and not model_raw:
-            continue
-
-        rev_raw = (meta.get("rev") or "").strip().upper() or extract_rev(text, fname)
-        board_key = base_board_key(board_raw, model_raw)
-        if not board_key:
-            continue
-
-        raw_bytes = await msg.download_media(file=bytes)
-        if not raw_bytes:
-            continue
-
-        digest = sha256_bytes(raw_bytes)
-        if digest in seen_hashes:
-            continue
-
-        kind = (meta.get("kind") or "").strip()
-        if kind not in {"bios", "schematic", "boardview", "measurements", "other"}:
-            kind = fallback_kind(fname, text)
-
-        note = (meta.get("note") or "").strip()
-        if rev_raw and note and rev_raw.lower() not in note.lower():
-            note = f"{note} ({rev_raw})"
-
-        b_entry = state["boards"].setdefault(
-            board_key,
-            {
-                "model": model_raw,
-                "board": board_raw,
-                "files": [],
-                "notes": [],
-                "archive_msg_ids": [],
-                "tg_msg_ids": [],
-            },
-        )
-        if model_raw and not b_entry.get("model"):
-            b_entry["model"] = model_raw
-        if board_raw and not b_entry.get("board"):
-            b_entry["board"] = board_raw
-        if note and note not in b_entry["notes"]:
-            b_entry["notes"].append(note)
-
-        safe_name = re.sub(r'[\\/:*?"<>|\r\n]+', "_", fname).strip(" .") or f"file_{msg.id}"
-        file_meta = {
-            "name": f"{msg.id}_{safe_name}",
-            "kind": kind,
-            "rev": rev_raw,
-            "is_photo": is_photo,
-            "sha256": digest,
-        }
-        b_entry["files"].append(file_meta)
-
-        seen_hashes.add(digest)
-        state["seen_hashes"].append(digest)
-        state["last_ids"][ch_key] = max_id
-
-        await republish_board(bot, state, board_key, file_meta, raw_bytes)
+    async def flush() -> None:
+        nonlocal since_flush
+        for key in list(pending.keys()):
+            p = pending[key]
+            await publish_board(state, key, p)
+            del pending[key]
+            await asyncio.sleep(2)
+        since_flush = 0
+        state["last_ids"][ch_key] = last_done
         save_state(state)
 
-    state["last_ids"][ch_key] = max_id
+    for unit in units:
+        if time.monotonic() > deadline:
+            log("   лимит времени, останавливаюсь")
+            stop_channel = True
+            break
+        try:
+            await handle_unit(state, ch_key, unit, pending, run_hashes)
+        except TransientError as e:
+            log(f"   временный сбой, продолжу в следующий раз: {e}")
+            stop_channel = True
+            break
+        last_done = max(m.id for m in unit)
+        since_flush += 1
+        if since_flush >= FLUSH_EVERY:
+            try:
+                await flush()
+            except TransientError as e:
+                log(f"   временный сбой при публикации: {e}")
+                stop_channel = True
+                break
+            except Exception as e:
+                log(f"   сбой публикации: {e}")
+                stop_channel = True
+                break
+
+    if not stop_channel and pending:
+        try:
+            await flush()
+        except Exception as e:
+            log(f"   сбой финальной публикации: {e}")
+
+    state["last_ids"][ch_key] = last_done
     save_state(state)
 
 
 async def main() -> None:
+    global TARGET
     state = load_state()
-    seen_hashes = set(state.get("seen_hashes", []))
-    bot = Bot(token=BOT_TOKEN)
+    deadline = time.monotonic() + MAX_RUNTIME_MIN * 60
 
-    async with tg, bot:
+    await tg.connect()
+    try:
+        if not await tg.is_user_authorized():
+            sys.exit("TG_SESSION невалидна: сгенерируйте её заново")
+        async for _ in tg.iter_dialogs():
+            pass
+        TARGET = await tg.get_entity(TARGET_CHANNEL_ID)
+
         for ch in CHANNELS:
-            await process_channel(bot, state, seen_hashes, ch)
+            if time.monotonic() > deadline:
+                break
+            try:
+                await process_channel(state, ch, deadline)
+            except Exception:
+                log(f"Ошибка в канале {ch}:\n{traceback.format_exc()}")
+    finally:
+        save_state(state)
+        await tg.disconnect()
 
 
 if __name__ == "__main__":
     asyncio.run(main())
+        
