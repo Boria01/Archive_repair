@@ -64,11 +64,11 @@ FLUSH_EVERY = 40
 CAPTION_LIMIT = 1024
 ALBUM_SIZE = 10
 
-DEFAULT_GEMINI_MODELS = [
-    "gemini-3.8-flash",
-    "gemini-3.5-flash-lite",
-    "gemini-3.1-flash-lite",
-]
+SKIP_MODEL_SUBSTRINGS = (
+    "embedding", "imagen", "veo", "tts", "audio", "aqa",
+    "image", "computer-use", "pro", "live", "transcribe", "omni", "genie",
+    "gemini-2.5", "gemini-3.1-flash-lite",
+)
 
 CHANNELS = [
     "https://t.me/BIOSARCHIVE_PHOTOS",
@@ -134,26 +134,23 @@ def init_gemini_models() -> list[str]:
                 continue
             if not ("gemini" in low or "gemma-3" in low or "gemma-4" in low):
                 continue
-            if any(
-                bad in low
-                for bad in (
-                    "embedding", "imagen", "veo", "tts", "audio", "aqa",
-                    "image", "computer-use", "pro", "live", "transcribe", "omni", "genie",
-                )
-            ):
+            if any(bad in low for bad in SKIP_MODEL_SUBSTRINGS):
                 continue
             candidates.append(clean)
     except Exception as e:
         log(f"Не удалось получить список моделей через models.list(): {e}")
 
-    for fb in DEFAULT_GEMINI_MODELS:
-        if fb not in candidates:
-            candidates.append(fb)
+    def model_rank(name: str) -> tuple[int, str]:
+        low = name.lower()
+        if "3.5-flash-lite" in low:
+            return (0, name)
+        if "flash-lite" in low:
+            return (1, name)
+        if "flash" in low:
+            return (2, name)
+        return (3, name)
 
-    candidates.sort(key=lambda x: (
-        0 if "flash-lite" in x.lower() else (1 if "flash" in x.lower() else 2),
-        x,
-    ))
+    candidates.sort(key=model_rank)
     log(f"Кандидаты моделей Gemini: {candidates}")
     return candidates
 
@@ -308,8 +305,8 @@ async def classify(caption: str, names: list[str], channel: str) -> dict:
                     GEMINI_MODELS.remove(m)
                 continue
             if any(code in err_s for code in ("429", "RESOURCE_EXHAUSTED", "503", "504", "DEADLINE_EXCEEDED")):
-                log(f"Модель {m} временно недоступна ({err_s[:80]}), кулдаун 10 мин")
-                MODEL_COOLDOWN[m] = time.monotonic() + 600
+                log(f"Модель {m} временно недоступна ({err_s[:80]}), кулдаун 45 сек")
+                MODEL_COOLDOWN[m] = time.monotonic() + 45
                 continue
             log(f"Ошибка Gemini на модели {m}: {e}")
 
