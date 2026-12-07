@@ -1,17 +1,539 @@
 {
  "last_ids": {
-  "BIOSARCHIVE_PHOTOS": 3,
+  "BIOSARCHIVE_PHOTOS": 34,
   "videocard_notebook_resistance": 40,
   "biosarchive": 574,
   "schematicslaptop": 12
  },
- "files": {},
+ "files": {
+  "69c59ac25f5eb60cb9d24401ae5971bfcc6201980b10b22a0cf242a4ca9fab67": {
+   "board": "NMA331",
+   "name": "LENOVO G70-70 AILG1 NM-A331 Rev 1.0 2014-07-18 PHOTO HD.rar"
+  },
+  "446448ffba1c4e13eab34026553ff97d6a44bfd2908f056d38c2ad111977ddd8": {
+   "board": "ACERES1571",
+   "name": "Acer Es1-571 DOMINO-BA_448.09003.0011_Rev 153001-1 photo.zip"
+  },
+  "b638f1fd8f52ef6ad8f57edfd20d52b2942693839701533dafd4bf9fd576dc31": {
+   "board": "LAE791P",
+   "name": "15-BS057UR LA-E791P Rev1.0 2017-03-01(UMA) photo.zip"
+  },
+  "f73fa96c0f7b5c00e42959b332e2f6c17c0f712d9261df5f7ebc22d0f5610845": {
+   "board": "LAF943P",
+   "name": "Acer Aspire 3 A315-33 LA-F943P  REV 1A 2018-01-16 photo.zip"
+  },
+  "4a32d46426f195b9831b2cdff1cb1bbb8cdc799efceb959e87e84d28fe24a0d3": {
+   "board": "LAJ801P",
+   "name": "ACER Aspire A315 FH5LI LA-J801P REV 1.0 2020-02-24.zip"
+  },
+  "afd0b0fa4338733a5e5820a8adae7af73119063a8e92aa6bb202bd1141997dc5": {
+   "board": "LA5681P",
+   "name": "NALG0 LA-5681P REV 1A 2009-11-13.rar"
+  },
+  "32a99b55b6e0c76cc7117f12767433f05265e5a10b2611ef269dd6bd2a89eb67": {
+   "board": "LA6552P",
+   "name": "Acer la-6552p rev 1.0 LA-6552P REV 1.0 2010-07-07  photo HD.zip"
+  },
+  "79ef78b26eab2ba8e2bae8ce04527f9824a747ce7f040238bfc3b3f5dfe72b80": {
+   "board": "CA4DB10L",
+   "name": "Acer Swift 3 SF314 CA4DB-10L_Rev2.2 photo.zip"
+  },
+  "84d05b3dbaa00ecf4e0082b3dbdc06fbe02d33a21444c9d042d87847df6d56ae": {
+   "board": "82000923",
+   "name": "Apple_MacBook_Pro_13_inch,_2017,_Four_Thunderbolt_3_Ports_820_00923.zip"
+  },
+  "55e05b8b0b7a55771e427755120f19471a86bcd72a11d1d2380c4a5ed788ff9a": {
+   "board": "X551CA",
+   "name": "Asus_X551CA_rev_2.2 photo HD.zip"
+  },
+  "bdb1bdeab0cf9745fd8e2f646e24d4c54c790db446718a05dbd8d27d3473b473": {
+   "board": "LA9631P",
+   "name": "Compal LA-9631p VIWGP_GR Rev 1.0 - Gpu 216-0841000 photo HD.zip"
+  },
+  "e3f1ed449a30d0cf49ab20f23ec4f9ed099059b7ac5abaf4fb3f4bbcf2edb89d": {
+   "board": "LAE811P",
+   "name": "CSL50 CSL52 LA-E811P REV 2.0 2017-04-21 REV2.0 UMA Photo.zip"
+  },
+  "6b38670fcd3ebad11ba0e48836ba3b82a9408c174e6f803515a4916df69de995": {
+   "board": "LA7741P",
+   "name": "Dell_E6330_LA_7741P_QAL70_LA_7741P_REV_1_0A00_2012_03_21_photo_HD.zip"
+  },
+  "814642218fe4b1f0f12a24828f6c7a506c386c16e38afe4dae55ca9dcf23bad0": {
+   "board": "LAF115P",
+   "name": "Dell_Inspiron_15_5570_LA_F115P_CAL50_DAL10_REV_1_0_CAL50_DAL10_LA.zip"
+  },
+  "dee82f5a8acc12ec44ef2d315a74be663bf5fa71453d4079b50f41f600de1fd5": {
+   "board": "168521",
+   "name": "DELL Latitude 3480 MB Taos 16852-1 TAOS 16852-1 D5FVH  photo.zip"
+  },
+  "6c908502f3305460c61e6477cfd37a48c93b82a07b1342b4b8617ff3fc67fde2": {
+   "board": "LAA491P",
+   "name": "Dell_Latitude_3540_LA_A491P_ZAL00_Rev1_0_2013_06_24_UMA_photo.zip"
+  },
+  "e7b33149022fdc8daefdd5aa470a2127bc409fe5776bfffdf746c9920cda71f7": {
+   "board": "6050A2477601",
+   "name": "6050A2477601.A02.rar"
+  },
+  "13c8b1a5684fa6c8578bceb52a5e1fca81d54dac2db6060c6d4f8b835654be36": {
+   "board": "ASUSX512FF",
+   "name": "ASUS X512FF REV. 2.2 photo.zip"
+  },
+  "20ec7e125b139548ba569291154e328bfb48abed4c709ce7b1e54001934af728": {
+   "board": "LA9591P",
+   "name": "Dell_Latitude_E7440_VAUA0_LA_9591P_REV_1_0A00_2013_09_11_photo.zip"
+  },
+  "c57635a45e2ce75a6b0860dd3d1d6f1f85a7c2f00223385144e9675db7a1873d": {
+   "board": "092592",
+   "name": "DJ1 CP DISCRETE (09259-2 4EK01) PHOTO.zip"
+  }
+ },
  "doc_ids": {
   "5868422779568652744": "unsorted",
   "5868422779568652749": "unsorted",
-  "5868422779568652751": "unsorted"
+  "5868422779568652751": "unsorted",
+  "5861618022363434956": "69c59ac25f5eb60cb9d24401ae5971bfcc6201980b10b22a0cf242a4ca9fab67",
+  "5861618022363434962": "446448ffba1c4e13eab34026553ff97d6a44bfd2908f056d38c2ad111977ddd8",
+  "5861618022363434964": "b638f1fd8f52ef6ad8f57edfd20d52b2942693839701533dafd4bf9fd576dc31",
+  "5861618022363434966": "f73fa96c0f7b5c00e42959b332e2f6c17c0f712d9261df5f7ebc22d0f5610845",
+  "5861618022363434967": "4a32d46426f195b9831b2cdff1cb1bbb8cdc799efceb959e87e84d28fe24a0d3",
+  "5861618022363434968": "afd0b0fa4338733a5e5820a8adae7af73119063a8e92aa6bb202bd1141997dc5",
+  "5861618022363434983": "32a99b55b6e0c76cc7117f12767433f05265e5a10b2611ef269dd6bd2a89eb67",
+  "5861618022363434985": "79ef78b26eab2ba8e2bae8ce04527f9824a747ce7f040238bfc3b3f5dfe72b80",
+  "5861618022363434989": "84d05b3dbaa00ecf4e0082b3dbdc06fbe02d33a21444c9d042d87847df6d56ae",
+  "5861618022363434990": "55e05b8b0b7a55771e427755120f19471a86bcd72a11d1d2380c4a5ed788ff9a",
+  "5861618022363434992": "bdb1bdeab0cf9745fd8e2f646e24d4c54c790db446718a05dbd8d27d3473b473",
+  "5861618022363434995": "e3f1ed449a30d0cf49ab20f23ec4f9ed099059b7ac5abaf4fb3f4bbcf2edb89d",
+  "5861618022363434996": "6b38670fcd3ebad11ba0e48836ba3b82a9408c174e6f803515a4916df69de995",
+  "5861618022363434997": "814642218fe4b1f0f12a24828f6c7a506c386c16e38afe4dae55ca9dcf23bad0",
+  "5861618022363434998": "dee82f5a8acc12ec44ef2d315a74be663bf5fa71453d4079b50f41f600de1fd5",
+  "5861618022363435000": "6c908502f3305460c61e6477cfd37a48c93b82a07b1342b4b8617ff3fc67fde2",
+  "5861618022363435002": "e7b33149022fdc8daefdd5aa470a2127bc409fe5776bfffdf746c9920cda71f7",
+  "5861712777931918842": "13c8b1a5684fa6c8578bceb52a5e1fca81d54dac2db6060c6d4f8b835654be36",
+  "5861712777931918890": "20ec7e125b139548ba569291154e328bfb48abed4c709ce7b1e54001934af728",
+  "5861712777931918899": "c57635a45e2ce75a6b0860dd3d1d6f1f85a7c2f00223385144e9675db7a1873d"
  },
- "boards": {},
+ "boards": {
+  "NMA331": {
+   "board": "NM-A331",
+   "models": [
+    "LENOVO G70-70"
+   ],
+   "files": [
+    {
+     "name": "LENOVO G70-70 AILG1 NM-A331 Rev 1.0 2014-07-18 PHOTO HD.rar",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "69c59ac25f5eb60cb9d24401ae5971bfcc6201980b10b22a0cf242a4ca9fab67",
+     "msg_id": 3
+    }
+   ],
+   "notes": [
+    "Фото платы Lenovo G70-70"
+   ],
+   "post_ids": [
+    3
+   ]
+  },
+  "ACERES1571": {
+   "board": "",
+   "models": [
+    "Acer Es1-571"
+   ],
+   "files": [
+    {
+     "name": "Acer Es1-571 DOMINO-BA_448.09003.0011_Rev 153001-1 photo.zip",
+     "kind": "other",
+     "rev": "REV 1530011",
+     "sha": "446448ffba1c4e13eab34026553ff97d6a44bfd2908f056d38c2ad111977ddd8",
+     "msg_id": 4
+    }
+   ],
+   "notes": [
+    "Фото платы ноутбука Acer Es1-571"
+   ],
+   "post_ids": [
+    4
+   ]
+  },
+  "LAE791P": {
+   "board": "LA-E791P",
+   "models": [
+    "15-BS057UR"
+   ],
+   "files": [
+    {
+     "name": "15-BS057UR LA-E791P Rev1.0 2017-03-01(UMA) photo.zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "b638f1fd8f52ef6ad8f57edfd20d52b2942693839701533dafd4bf9fd576dc31",
+     "msg_id": 5
+    }
+   ],
+   "notes": [
+    "Фотографии платы HP 15-BS057UR"
+   ],
+   "post_ids": [
+    5
+   ]
+  },
+  "LAF943P": {
+   "board": "LA-F943P",
+   "models": [
+    "Acer Aspire 3 A315-33"
+   ],
+   "files": [
+    {
+     "name": "Acer Aspire 3 A315-33 LA-F943P  REV 1A 2018-01-16 photo.zip",
+     "kind": "other",
+     "rev": "REV 1A",
+     "sha": "f73fa96c0f7b5c00e42959b332e2f6c17c0f712d9261df5f7ebc22d0f5610845",
+     "msg_id": 6
+    }
+   ],
+   "notes": [
+    "Фотографии платы Acer Aspire 3 A315-33"
+   ],
+   "post_ids": [
+    6
+   ]
+  },
+  "LAJ801P": {
+   "board": "LA-J801P",
+   "models": [
+    "ACER Aspire A315",
+    "FH5LI"
+   ],
+   "files": [
+    {
+     "name": "ACER Aspire A315 FH5LI LA-J801P REV 1.0 2020-02-24.zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "4a32d46426f195b9831b2cdff1cb1bbb8cdc799efceb959e87e84d28fe24a0d3",
+     "msg_id": 7
+    }
+   ],
+   "notes": [
+    "Фото платы Acer Aspire A315"
+   ],
+   "post_ids": [
+    7
+   ]
+  },
+  "LA5681P": {
+   "board": "LA-5681P",
+   "models": [
+    "NALG0"
+   ],
+   "files": [
+    {
+     "name": "NALG0 LA-5681P REV 1A 2009-11-13.rar",
+     "kind": "other",
+     "rev": "REV 1A",
+     "sha": "afd0b0fa4338733a5e5820a8adae7af73119063a8e92aa6bb202bd1141997dc5",
+     "msg_id": 8
+    }
+   ],
+   "notes": [
+    "Фото платы LA-5681P ревизии 1A"
+   ],
+   "post_ids": [
+    8
+   ]
+  },
+  "LA6552P": {
+   "board": "LA-6552P",
+   "models": [
+    "Acer"
+   ],
+   "files": [
+    {
+     "name": "Acer la-6552p rev 1.0 LA-6552P REV 1.0 2010-07-07  photo HD.zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "32a99b55b6e0c76cc7117f12767433f05265e5a10b2611ef269dd6bd2a89eb67",
+     "msg_id": 9
+    }
+   ],
+   "notes": [
+    "Фото платы Acer LA-6552P rev 1.0"
+   ],
+   "post_ids": [
+    9
+   ]
+  },
+  "CA4DB10L": {
+   "board": "CA4DB-10L",
+   "models": [
+    "Acer Swift 3 SF314"
+   ],
+   "files": [
+    {
+     "name": "Acer Swift 3 SF314 CA4DB-10L_Rev2.2 photo.zip",
+     "kind": "other",
+     "rev": "REV 2.2",
+     "sha": "79ef78b26eab2ba8e2bae8ce04527f9824a747ce7f040238bfc3b3f5dfe72b80",
+     "msg_id": 10
+    }
+   ],
+   "notes": [
+    "Фото платы Acer Swift 3"
+   ],
+   "post_ids": [
+    10
+   ]
+  },
+  "82000923": {
+   "board": "820-00923",
+   "models": [
+    "MacBook Pro 13 2017"
+   ],
+   "files": [
+    {
+     "name": "Apple_MacBook_Pro_13_inch,_2017,_Four_Thunderbolt_3_Ports_820_00923.zip",
+     "kind": "other",
+     "rev": "REV A",
+     "sha": "84d05b3dbaa00ecf4e0082b3dbdc06fbe02d33a21444c9d042d87847df6d56ae",
+     "msg_id": 11
+    }
+   ],
+   "notes": [
+    "Фото платы MacBook Pro 820-00923"
+   ],
+   "post_ids": [
+    11
+   ]
+  },
+  "X551CA": {
+   "board": "X551CA",
+   "models": [
+    "Asus X551CA"
+   ],
+   "files": [
+    {
+     "name": "Asus_X551CA_rev_2.2 photo HD.zip",
+     "kind": "other",
+     "rev": "REV 2.2",
+     "sha": "55e05b8b0b7a55771e427755120f19471a86bcd72a11d1d2380c4a5ed788ff9a",
+     "msg_id": 12
+    }
+   ],
+   "notes": [
+    "Фото платы Asus X551CA"
+   ],
+   "post_ids": [
+    12
+   ]
+  },
+  "LA9631P": {
+   "board": "LA-9631P",
+   "models": [
+    "Lenovo G500"
+   ],
+   "files": [
+    {
+     "name": "Compal LA-9631p VIWGP_GR Rev 1.0 - Gpu 216-0841000 photo HD.zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "bdb1bdeab0cf9745fd8e2f646e24d4c54c790db446718a05dbd8d27d3473b473",
+     "msg_id": 13
+    }
+   ],
+   "notes": [
+    "Фото платы Compal LA-9631p"
+   ],
+   "post_ids": [
+    13
+   ]
+  },
+  "LAE811P": {
+   "board": "LA-E811P",
+   "models": [
+    "CSL50",
+    "CSL52"
+   ],
+   "files": [
+    {
+     "name": "CSL50 CSL52 LA-E811P REV 2.0 2017-04-21 REV2.0 UMA Photo.zip",
+     "kind": "other",
+     "rev": "REV 2.0",
+     "sha": "e3f1ed449a30d0cf49ab20f23ec4f9ed099059b7ac5abaf4fb3f4bbcf2edb89d",
+     "msg_id": 14
+    }
+   ],
+   "notes": [
+    "Фото платы CSL50/CSL52 LA-E811P Rev 2.0 UMA"
+   ],
+   "post_ids": [
+    14
+   ]
+  },
+  "LA7741P": {
+   "board": "LA-7741P",
+   "models": [
+    "Dell E6330"
+   ],
+   "files": [
+    {
+     "name": "Dell_E6330_LA_7741P_QAL70_LA_7741P_REV_1_0A00_2012_03_21_photo_HD.zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "6b38670fcd3ebad11ba0e48836ba3b82a9408c174e6f803515a4916df69de995",
+     "msg_id": 15
+    }
+   ],
+   "notes": [
+    "Фото платы Dell E6330 LA-7741P"
+   ],
+   "post_ids": [
+    15
+   ]
+  },
+  "LAF115P": {
+   "board": "LA-F115P",
+   "models": [
+    "Dell Inspiron 15 5570"
+   ],
+   "files": [
+    {
+     "name": "Dell_Inspiron_15_5570_LA_F115P_CAL50_DAL10_REV_1_0_CAL50_DAL10_LA.zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "814642218fe4b1f0f12a24828f6c7a506c386c16e38afe4dae55ca9dcf23bad0",
+     "msg_id": 16
+    }
+   ],
+   "notes": [
+    "Фото платы LA-F115P ревизии 1.0"
+   ],
+   "post_ids": [
+    16
+   ]
+  },
+  "168521": {
+   "board": "16852-1",
+   "models": [
+    "DELL Latitude 3480"
+   ],
+   "files": [
+    {
+     "name": "DELL Latitude 3480 MB Taos 16852-1 TAOS 16852-1 D5FVH  photo.zip",
+     "kind": "other",
+     "rev": "",
+     "sha": "dee82f5a8acc12ec44ef2d315a74be663bf5fa71453d4079b50f41f600de1fd5",
+     "msg_id": 17
+    }
+   ],
+   "notes": [
+    "Фото платы материнской"
+   ],
+   "post_ids": [
+    17
+   ]
+  },
+  "LAA491P": {
+   "board": "LA-A491P",
+   "models": [
+    "Dell Latitude 3540"
+   ],
+   "files": [
+    {
+     "name": "Dell_Latitude_3540_LA_A491P_ZAL00_Rev1_0_2013_06_24_UMA_photo.zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "6c908502f3305460c61e6477cfd37a48c93b82a07b1342b4b8617ff3fc67fde2",
+     "msg_id": 18
+    }
+   ],
+   "notes": [
+    "Фото платы Dell Latitude 3540"
+   ],
+   "post_ids": [
+    18
+   ]
+  },
+  "6050A2477601": {
+   "board": "6050A2477601",
+   "models": [],
+   "files": [
+    {
+     "name": "6050A2477601.A02.rar",
+     "kind": "bios",
+     "rev": "REV A02",
+     "sha": "e7b33149022fdc8daefdd5aa470a2127bc409fe5776bfffdf746c9920cda71f7",
+     "msg_id": 19
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для материнской платы"
+   ],
+   "post_ids": [
+    19
+   ]
+  },
+  "ASUSX512FF": {
+   "board": "",
+   "models": [
+    "ASUS X512FF"
+   ],
+   "files": [
+    {
+     "name": "ASUS X512FF REV. 2.2 photo.zip",
+     "kind": "other",
+     "rev": "REV 2.2",
+     "sha": "13c8b1a5684fa6c8578bceb52a5e1fca81d54dac2db6060c6d4f8b835654be36",
+     "msg_id": 20
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS X512FF ревизии 2.2"
+   ],
+   "post_ids": [
+    20
+   ]
+  },
+  "LA9591P": {
+   "board": "LA-9591P",
+   "models": [
+    "Dell Latitude E7440"
+   ],
+   "files": [
+    {
+     "name": "Dell_Latitude_E7440_VAUA0_LA_9591P_REV_1_0A00_2013_09_11_photo.zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "20ec7e125b139548ba569291154e328bfb48abed4c709ce7b1e54001934af728",
+     "msg_id": 21
+    }
+   ],
+   "notes": [
+    "Фотографии платы Dell Latitude E7440"
+   ],
+   "post_ids": [
+    21
+   ]
+  },
+  "092592": {
+   "board": "09259-2",
+   "models": [
+    "DJ1 CP"
+   ],
+   "files": [
+    {
+     "name": "DJ1 CP DISCRETE (09259-2 4EK01) PHOTO.zip",
+     "kind": "other",
+     "rev": "REV 4EK01",
+     "sha": "c57635a45e2ce75a6b0860dd3d1d6f1f85a7c2f00223385144e9675db7a1873d",
+     "msg_id": 22
+    }
+   ],
+   "notes": [
+    "Фото платы DJ1 CP Discrete"
+   ],
+   "post_ids": [
+    22
+   ]
+  }
+ },
  "unsorted": [
   {
    "channel": "schematicslaptop",
