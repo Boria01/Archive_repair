@@ -19,6 +19,7 @@ TARGET_CHANNEL_ID = int(os.environ.get("TARGET_CHANNEL_ID", "-1005684382147").st
 
 MODEL_NAME = "gemini-3-flash-preview"
 STATE_FILE = Path("archive_state.json")
+MAX_STORED_HASHES = 20000
 
 CHANNELS = [
     "https://t.me/BIOSARCHIVE_PHOTOS",
@@ -28,12 +29,19 @@ CHANNELS = [
 ]
 
 BOARD_PATTERNS = [
-    r"\b6050A[A-Z0-9_-]+\b",
-    r"\bLA-[A-Z0-9]+\b",
-    r"\bNM-[A-Z0-9]+\b",
-    r"\bMS-[A-Z0-9]+\b",
+    r"\b6050A[A-Z0-9_-]{4,}\b",
+    r"\bLA-[A-Z0-9]{3,10}\b",
+    r"\bNM-[A-Z0-9]{3,10}\b",
+    r"\bMS-[A-Z0-9]{3,10}\b",
     r"\bNB[0-9]{4}[A-Z0-9_-]*\b",
+    r"\bDA0[A-Z0-9]{4,10}\b",
+    r"\bEP[A-Z0-9]{4,10}\b",
     r"\b[A-Z]{2,5}[0-9]{3,5}[A-Z0-9_-]*\b",
+]
+
+REV_PATTERNS = [
+    r"(?i)\b(?:rev(?:ision)?|ver(?:sion)?|v)\s*[-_.:]?\s*([0-9]+(?:\.[0-9]+)?|[a-z][0-9]{1,2})\b",
+    r"(?i)\b(?:mb|pcb|board)[-_ ]*(rev[-_.]?[0-9a-z]+|[a-z][0-9]{1,2})\b",
 ]
 
 tg = TelegramClient(StringSession(TG_SESSION), TG_API_ID, TG_API_HASH)
@@ -52,24 +60,56 @@ def load_state() -> dict:
 
 
 def save_state(state: dict) -> None:
+    if len(state.get("seen_hashes", [])) > MAX_STORED_HASHES:
+        state["seen_hashes"] = state["seen_hashes"][-MAX_STORED_HASHES:]
     STATE_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=2), encoding="utf-8")
-
-
-def norm_key(s: str) -> str:
-    return re.sub(r"[^A-Za-z0-9]+", "_", (s or "").upper()).strip("_")[:80]
 
 
 def sha256_bytes(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
-def fallback_board(text: str, filename: str) -> str:
+def extract_board(text: str, filename: str) -> str:
     blob = f"{filename} {text}".upper()
     for pat in BOARD_PATTERNS:
         m = re.search(pat, blob)
         if m:
-            return m.group(0)
+            return m.group(0).strip("_-")
     return ""
+
+
+def extract_rev(text: str, filename: str) -> str:
+    blob = f"{filename} {text}"
+    for pat in REV_PATTERNS:
+        m = re.search(pat, blob)
+        if m:
+            val = re.sub(r"^(?:rev(?:ision)?|ver(?:sion)?|v)[-_:.\s]*", "", m.group(1) if m.lastindex else m.group(0), flags=re.I)
+            val = re.sub(r"[^A-Za-z0-9.]+", "", val).upper()
+            if val:
+                return val if val.startswith(("REV", "V")) else f"REV {val}"
+    return ""
+
+
+def base_board_key(board_raw: str, model_raw: str) -> str:
+    src = (board_raw or model_raw or "").upper()
+    # Срезаем типичные суффиксы ревизий в конце строки маркировки, чтобы ревизии шли в одну карточку
+    src = re.sub(r"[-_ ]*(?:REV[-_.]?[A-Z0-9.]+|VER[-_.]?[A-Z0-9.]+|MB[-_.]?[A-Z0-9.]+)$", "", src)
+    key = re.sub(r"[^A-Z0-9]+", "_", src).strip("_")
+    return key[:80]
+
+
+def fallback_kind(filename: str, text: str) -> str:
+    ext = Path(filename).suffix.lower()
+    blob = f"{filename} {text}".lower()
+    if ext in {".bin", ".rom", ".cap", ".fd", ".ec", ".wph"} or "bios" in blob or "ec " in blob or "дамп" in blob:
+        return "bios"
+    if ext in {".brd", ".bv", ".fz", ".asc", ".cad", ".tvw"} or "boardview" in blob or "bv" in blob:
+        return "boardview"
+    if ext == ".pdf" or "schematic" in blob or "схема" in blob:
+        return "schematic"
+    if any(k in blob for k in ("замер", "сопротивл", "ом", "ohm", "gnd", "диал", "падение", "дроссел", "pl", "pq", "pu")):
+        return "measurements"
+    return "other"
 
 
 async def classify(text: str, filename: str, channel: str) -> dict:
@@ -79,16 +119,23 @@ async def classify(text: str, filename: str, channel: str) -> dict:
 {{
   "is_junk_or_request": false,
   "board": "",
+  "rev": "",
   "model": "",
   "kind": "other",
   "note": ""
 }}
 Правила:
-- "is_junk_or_request": true — просьбы о помощи/поиске дампа/схемы/замеров, вопросы, реклама, промо, призывы слать звёзды/ссылки без технического материала.
-- "board": точная маркировка платы, чипа или платформы (например "6050A2892401-MB-A01", "MS-16GJ", "NB6590B", "SRVFG", "SRQAL").
-- "model": модель ноутбука, видеокарты, процессора или устройства.
-- "kind": строго одно из ["bios", "schematic", "boardview", "measurements", "other"].
-- "note": краткая техническая суть до 8 слов без ссылок и промо.
+- "is_junk_or_request": true — просьбы помочь/найти дамп/схему/замеры, вопросы, реклама, промо, призывы слать звёзды/ссылки без технического материала.
+- "board": базовая маркировка платы/чипа/платформы без хвоста ревизии (например "6050A2892401", "LA-1234P", "MS-16GJ", "NB6590B").
+- "rev": ревизия платы или прошивки, если указана (например "REV 1.0", "A01", "V1.2"), иначе "".
+- "model": модель ноутбука, видеокарты или устройства.
+- "kind": строго одно из:
+  * "bios" — дампы BIOS/EC/SPI/ME (.bin, .rom, .cap, .fd, прошивки);
+  * "schematic" — принципиальные схемы (.pdf, схемы питания/цепей);
+  * "boardview" — boardview / расположение элементов (.brd, .bv, .fz, .asc, .cad);
+  * "measurements" — карты/таблицы/фото замеров сопротивлений относительно GND, напряжений, падений в диодном режиме;
+  * "other" — прочее по теме.
+- "note": краткая техническая суть до 8 слов (например "замеры сопротивлений по дросселям" или "схема питания CPU"), без ссылок и промо.
 
 Канал: {channel}
 Файл: {filename}
@@ -104,35 +151,53 @@ def build_caption(board_key: str, entry: dict) -> str:
     board = entry.get("board", "")
     files = entry.get("files", [])
     notes = entry.get("notes", [])
-    kinds = sorted({f["kind"] for f in files})
 
-    lines = []
+    tags = []
+    for f in files:
+        rev = f.get("rev", "")
+        tags.append(f"{f['kind']} ({rev})" if rev else f["kind"])
+    uniq_tags = list(dict.fromkeys(tags))
+
+    header_lines = []
     if model:
-        lines.append(f"💻 Модель: {model}")
-    lines.append(f"🧩 Плата: {board or board_key}")
-    lines.append(f"📦 Файлов ({len(files)}): {', '.join(kinds)}")
-    lines.append("")
-    for f in files[-15:]:
-        lines.append(f"• [{f['kind']}] {f['name']}")
+        header_lines.append(f"💻 Модель: {model}")
+    header_lines.append(f"🧩 Плата: {board or board_key}")
+    header_lines.append(f"📦 Файлов ({len(files)}): {', '.join(uniq_tags)}")
+
+    footer_lines = []
     if notes:
-        lines.append("")
-        for n in notes[-4:]:
-            lines.append(f"• {n}")
-    return "\n".join(lines)[:1024]
+        footer_lines.append("")
+        for n in notes[-3:]:
+            footer_lines.append(f"• {n}")
+
+    file_lines = [""]
+    for f in reversed(files):
+        rev_part = f" | {f['rev']}" if f.get("rev") else ""
+        line = f"• [{f['kind']}{rev_part}] {f['name']}"
+        candidate_lines = header_lines + file_lines + [line] + footer_lines
+        if len("\n".join(candidate_lines)) > 1024:
+            break
+        file_lines.append(line)
+
+    return "\n".join(header_lines + file_lines + footer_lines)[:1024]
 
 
-async def send_stored_file(bot: Bot, file_item: dict, caption: str | None = None) -> int:
-    data = bytes.fromhex(file_item["hex_blob"])
-    bio = io.BytesIO(data)
-    bio.name = file_item["name"]
-    if file_item["is_photo"]:
+async def send_file_bytes(bot: Bot, file_meta: dict, raw_bytes: bytes, caption: str | None = None) -> int:
+    bio = io.BytesIO(raw_bytes)
+    bio.name = file_meta["name"]
+    if file_meta["is_photo"]:
         m = await bot.send_photo(chat_id=TARGET_CHANNEL_ID, photo=bio, caption=caption)
     else:
-        m = await bot.send_document(chat_id=TARGET_CHANNEL_ID, document=bio, filename=file_item["name"], caption=caption)
+        m = await bot.send_document(
+            chat_id=TARGET_CHANNEL_ID,
+            document=bio,
+            filename=file_meta["name"],
+            caption=caption,
+        )
     return m.message_id
 
 
-async def republish_board(bot: Bot, state: dict, board_key: str, current_file: dict) -> None:
+async def republish_board(bot: Bot, state: dict, board_key: str, current_file: dict, raw_bytes: bytes) -> None:
     entry = state["boards"][board_key]
     for mid in entry.get("tg_msg_ids", []):
         try:
@@ -143,7 +208,6 @@ async def republish_board(bot: Bot, state: dict, board_key: str, current_file: d
     caption = build_caption(board_key, entry)
     new_ids: list[int] = []
 
-    # Пересылаем уже опубликованные в целевом канале сообщения, а новый файл заливаем байтами
     for existing_mid in entry.get("archive_msg_ids", []):
         try:
             copied = await bot.copy_message(
@@ -155,7 +219,7 @@ async def republish_board(bot: Bot, state: dict, board_key: str, current_file: d
         except Exception:
             pass
 
-    fresh_id = await send_stored_file(bot, current_file, caption=caption if not new_ids else None)
+    fresh_id = await send_file_bytes(bot, current_file, raw_bytes, caption=caption if not new_ids else None)
     if new_ids:
         try:
             await bot.edit_message_caption(
@@ -195,9 +259,14 @@ async def process_channel(bot: Bot, state: dict, seen_hashes: set[str], ch_url: 
         if meta.get("is_junk_or_request"):
             continue
 
-        board_raw = (meta.get("board") or "").strip() or fallback_board(text, fname)
+        board_raw = (meta.get("board") or "").strip() or extract_board(text, fname)
         model_raw = (meta.get("model") or "").strip()
         if not board_raw and not model_raw:
+            continue
+
+        rev_raw = (meta.get("rev") or "").strip().upper() or extract_rev(text, fname)
+        board_key = base_board_key(board_raw, model_raw)
+        if not board_key:
             continue
 
         raw_bytes = await msg.download_media(file=bytes)
@@ -208,11 +277,13 @@ async def process_channel(bot: Bot, state: dict, seen_hashes: set[str], ch_url: 
         if digest in seen_hashes:
             continue
 
-        kind = (meta.get("kind") or "other").strip()
+        kind = (meta.get("kind") or "").strip()
+        if kind not in {"bios", "schematic", "boardview", "measurements", "other"}:
+            kind = fallback_kind(fname, text)
+
         note = (meta.get("note") or "").strip()
-        board_key = norm_key(board_raw or model_raw)
-        if not board_key:
-            continue
+        if rev_raw and note and rev_raw.lower() not in note.lower():
+            note = f"{note} ({rev_raw})"
 
         b_entry = state["boards"].setdefault(
             board_key,
@@ -236,6 +307,7 @@ async def process_channel(bot: Bot, state: dict, seen_hashes: set[str], ch_url: 
         file_meta = {
             "name": f"{msg.id}_{safe_name}",
             "kind": kind,
+            "rev": rev_raw,
             "is_photo": is_photo,
             "sha256": digest,
         }
@@ -245,8 +317,7 @@ async def process_channel(bot: Bot, state: dict, seen_hashes: set[str], ch_url: 
         state["seen_hashes"].append(digest)
         state["last_ids"][ch_key] = max_id
 
-        current_file_with_blob = {**file_meta, "hex_blob": raw_bytes.hex()}
-        await republish_board(bot, state, board_key, current_file_with_blob)
+        await republish_board(bot, state, board_key, file_meta, raw_bytes)
         save_state(state)
 
     state["last_ids"][ch_key] = max_id
@@ -265,3 +336,4 @@ async def main() -> None:
 
 if __name__ == "__main__":
     asyncio.run(main())
+    
