@@ -105,7 +105,7 @@ MODEL_COOLDOWN: dict[str, float] = {}
 tg = TelegramClient(
     StringSession(TG_SESSION), TG_API_ID, TG_API_HASH, flood_sleep_threshold=300
 )
-ai = genai.Client(api_key=GEMINI_API_KEY, http_options=types.HttpOptions(timeout=45000))
+ai = genai.Client(api_key=GEMINI_API_KEY, http_options=types.HttpOptions(timeout=25000))
 GEMINI_MODELS: list[str] = []
 TARGET = None
 
@@ -142,9 +142,9 @@ def init_gemini_models() -> list[str]:
 
     def model_rank(name: str) -> tuple[int, str]:
         low = name.lower()
-        if "3.5-flash-lite" in low:
-            return (0, name)
         if "3.1-flash-lite" in low:
+            return (0, name)
+        if "3.5-flash-lite" in low:
             return (1, name)
         if "flash-lite" in low:
             return (2, name)
@@ -245,8 +245,8 @@ def safe_name(name: str, fallback: str) -> str:
     return re.sub(r'[\\/:*?"<>|\r\n]+', "_", name).strip(" .") or fallback
 
 
-async def tg_call(fn, *a, timeout_sec: float = 90.0, **kw):
-    for attempt in range(3):
+async def tg_call(fn, *a, timeout_sec: float = 45.0, **kw):
+    for attempt in range(2):
         try:
             return await asyncio.wait_for(fn(*a, **kw), timeout=timeout_sec)
         except FloodWaitError as e:
@@ -255,9 +255,9 @@ async def tg_call(fn, *a, timeout_sec: float = 90.0, **kw):
             log(f"FloodWait {e.seconds}s, жду")
             await asyncio.sleep(e.seconds + 1)
         except (asyncio.TimeoutError, ConnectionError, OSError) as e:
-            if attempt == 2:
+            if attempt == 1:
                 raise TransientError(f"Telegram timeout/error: {type(e).__name__}")
-            await asyncio.sleep(2 ** attempt)
+            await asyncio.sleep(1)
     raise TransientError("Telegram недоступен после попыток")
 
 
@@ -296,7 +296,7 @@ async def classify(caption: str, names: list[str], channel: str) -> dict:
         try:
             resp = await asyncio.wait_for(
                 asyncio.to_thread(ai.models.generate_content, **kwargs),
-                timeout=45.0,
+                timeout=20.0,
             )
             txt = re.sub(r"^```(?:json)?\s*|\s*```$", "", (resp.text or "").strip(), flags=re.DOTALL).strip()
             data = json.loads(txt)
@@ -312,8 +312,8 @@ async def classify(caption: str, names: list[str], channel: str) -> dict:
                     GEMINI_MODELS.remove(m)
                 continue
             if any(code in err_s for code in ("429", "RESOURCE_EXHAUSTED", "503", "504", "DEADLINE_EXCEEDED", "Timeout")):
-                log(f"Модель {m} недоступна/таймаут ({err_s[:80]}), кулдаун 45 сек")
-                MODEL_COOLDOWN[m] = time.monotonic() + 45
+                log(f"Модель {m} недоступна/таймаут ({err_s[:80]}), кулдаун 30 сек")
+                MODEL_COOLDOWN[m] = time.monotonic() + 30
                 continue
             log(f"Ошибка Gemini на модели {m}: {str(e)[:120]}")
 
@@ -339,7 +339,7 @@ async def prepare_item(m, state: dict, run_hashes: set):
     data, inner = None, []
     if is_photo or size <= MAX_HASH_MB * 1024 * 1024:
         try:
-            data = await tg_call(tg.download_media, m, file=bytes, timeout_sec=90.0)
+            data = await tg_call(tg.download_media, m, file=bytes, timeout_sec=45.0)
         except TransientError as e:
             log(f"   пропускаю {name} (msg={m.id}) из-за таймаута скачивания: {e}")
             return None
@@ -475,7 +475,7 @@ async def source_file(s: dict, use_media: bool):
     elif use_media and s["src"].media:
         return s["src"].media
     else:
-        data = await tg_call(tg.download_media, s["src"], file=bytes, timeout_sec=90.0)
+        data = await tg_call(tg.download_media, s["src"], file=bytes, timeout_sec=45.0)
     bio = io.BytesIO(data)
     bio.name = s["meta"]["name"]
     return bio
@@ -569,7 +569,7 @@ async def publish_board(state: dict, key: str, pend: dict) -> None:
 
 
 async def process_channel(state: dict, ch_url: str, deadline: float) -> None:
-    entity = await tg_call(tg.get_entity, ch_url)
+    entity = await tg_call(tg.get_entity, ch_url, timeout_sec=30.0)
     ch_key = getattr(entity, "username", None) or ch_url
     min_id = int(state["last_ids"].get(ch_key, 0))
     log(f"== {ch_key}, с id {min_id}")
@@ -647,7 +647,7 @@ async def main() -> None:
             sys.exit("TG_SESSION невалидна: сгенерируйте её заново")
         async for _ in tg.iter_dialogs():
             pass
-        TARGET = await tg.get_entity(TARGET_CHANNEL_ID)
+        TARGET = await tg_call(tg.get_entity, TARGET_CHANNEL_ID, timeout_sec=30.0)
 
         for ch in CHANNELS:
             if time.monotonic() > deadline:
