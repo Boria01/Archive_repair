@@ -60,14 +60,14 @@ STATE_FILE = Path(require_str_env("STATE_FILE", "archive_state_v2.json"))
 MAX_MESSAGES_PER_RUN = require_int_env("MAX_MESSAGES_PER_RUN", 300)
 MAX_RUNTIME_MIN = require_float_env("MAX_RUNTIME_MIN", 300.0)
 MAX_HASH_MB = require_int_env("MAX_HASH_MB", 150)
-FLUSH_EVERY = 25
+FLUSH_EVERY = 15
 CAPTION_LIMIT = 1024
 ALBUM_SIZE = 10
 
 SKIP_MODEL_SUBSTRINGS = (
     "embedding", "imagen", "veo", "tts", "audio", "aqa",
     "image", "computer-use", "pro", "live", "transcribe", "omni", "genie",
-    "gemini-2.5", "gemini-3.1-flash-lite",
+    "nano-banana", "gemini-2.5",
 )
 
 CHANNELS = [
@@ -142,13 +142,15 @@ def init_gemini_models() -> list[str]:
 
     def model_rank(name: str) -> tuple[int, str]:
         low = name.lower()
-        if "3.5-flash-lite" in low:
+        if "3.1-flash-lite" in low:
             return (0, name)
-        if "flash-lite" in low:
+        if "3.5-flash-lite" in low:
             return (1, name)
-        if "flash" in low:
+        if "flash-lite" in low:
             return (2, name)
-        return (3, name)
+        if "flash" in low:
+            return (3, name)
+        return (4, name)
 
     candidates.sort(key=model_rank)
     log(f"Кандидаты моделей Gemini: {candidates}")
@@ -594,7 +596,7 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> None:
         save_state(state)
 
     for idx, unit in enumerate(units, start=1):
-        if idx % 25 == 0:
+        if idx % 15 == 0:
             log(f"   [{ch_key}] единица {idx}/{len(units)}, в очереди плат: {len(pending)}")
         if time.monotonic() > deadline:
             log("   лимит времени, останавливаюсь")
