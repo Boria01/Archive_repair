@@ -5,12 +5,17 @@ on:
   schedule:
     - cron: "*/30 * * * *"
 
+concurrency:
+  group: auto-sync-repair-archives
+  cancel-in-progress: true
+
 permissions:
   contents: write
 
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
 
