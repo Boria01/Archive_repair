@@ -59,7 +59,7 @@ GEMINI_API_KEY = require_str_env("GEMINI_API_KEY")
 _raw_models = (
     os.environ.get("GEMINI_MODELS")
     or os.environ.get("GEMINI_MODEL")
-    or "gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-3.6-flash,gemini-3.8-flash,gemini-4-hydrogen"
+    or "gemini-3.5-flash-lite"
 )
 GEMINI_MODELS = [m.strip().removeprefix("models/") for m in _raw_models.split(",") if m.strip()]
 
@@ -69,7 +69,7 @@ STATE_FILE = Path(require_str_env("STATE_FILE", "archive_state_v2.json"))
 MAX_MESSAGES_PER_RUN = require_int_env("MAX_MESSAGES_PER_RUN", 300)
 MAX_RUNTIME_MIN = require_float_env("MAX_RUNTIME_MIN", 24.0)
 MAX_HASH_MB = require_int_env("MAX_HASH_MB", 50)
-FLUSH_EVERY = 35
+FLUSH_EVERY = 25
 CAPTION_LIMIT = 1024
 ALBUM_SIZE = 10
 MAX_UNSORTED = 2000
@@ -106,21 +106,15 @@ REV_RE = [re.compile(p, re.I) for p in (
     r"-(?:mb|uma|dis)-([a-z][0-9]{1,2})\b",
 )]
 
-JUNK_RE = re.compile(
-    r"(?:помогите\s+найти|ищу\s+(?:дамп|схему|boardview|боардвью|прошивку)|кто\s+богат|поделитесь\s+(?:дампом|схемой)|куплю|продам)",
-    re.I,
-)
-
 SKIP_ATTRS = ("video", "sticker", "voice", "audio", "gif", "video_note")
-MODEL_COOLDOWN: dict[str, float] = {}
 
 CLASSIFY_SYSTEM_PROMPT = (
     "Разбери пост из канала ремонта ноутбуков и видеокарт. Верни ТОЛЬКО компактный JSON в одну строку:\n"
     '{"is_junk_or_request":false,"board":"","rev":"","models":[],"hint":"other","note":""}\n'
-    "Правила: is_junk_or_request=true для просьб найти дамп/схему, вопросов, рекламы. "
+    "Правила: is_junk_or_request=true для просьб найти дамп/схему, вопросов, рекламы, промо. "
     "board=маркировка платы без ревизии (6050A2892401, LA-1234P, NM-D011, MS-16GJ, DA0P5HMB6E0). "
-    "rev=ревизия (REV 1.0, A01) или пусто. models=до 3 моделей устройств. "
-    "hint=bios|schematic|boardview|measurements|other. note=суть до 6 слов."
+    "rev=ревизия (REV 1.0, A01) или пусто. models=до 3 моделей ноутбуков/видеокарт. "
+    "hint=bios|schematic|boardview|measurements|other. note=техническая суть до 6 слов."
 )
 
 tg = TelegramClient(
@@ -289,7 +283,8 @@ def parse_json_object(raw_text: str) -> dict | None:
     return data if isinstance(data, dict) else None
 
 
-def call_gemini_sync(system_prompt: str, user_text: str, max_tokens: int = 450) -> str | None:
+def call_gemini_until_ok(system_prompt: str, user_text: str, deadline: float, max_tokens: int = 450) -> dict:
+    """Долбит модели Gemini без пауз/фоллбэков, пока не получит валидный JSON или не выйдет время раннера."""
     headers = {"Content-Type": "application/json", "x-goog-api-key": GEMINI_API_KEY}
     payload = {
         "systemInstruction": {"parts": [{"text": system_prompt}]},
@@ -299,48 +294,49 @@ def call_gemini_sync(system_prompt: str, user_text: str, max_tokens: int = 450) 
             "maxOutputTokens": max_tokens,
         },
     }
-    now = time.monotonic()
-    for model in list(GEMINI_MODELS):
-        if MODEL_COOLDOWN.get(model, 0.0) > now:
-            continue
+    attempt = 0
+    while True:
+        if time.monotonic() > deadline:
+            raise TransientError("Вышло время раннера при ожидании ответа Gemini")
+        if not GEMINI_MODELS:
+            raise RuntimeError("Не осталось рабочих моделей Gemini (все вернули 404)")
+
+        model = GEMINI_MODELS[attempt % len(GEMINI_MODELS)]
+        attempt += 1
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         try:
-            r = requests.post(url, headers=headers, json=payload, timeout=15)
+            r = requests.post(url, headers=headers, json=payload, timeout=12)
             if r.status_code == 200:
                 parts = r.json().get("candidates", [{}])[0].get("content", {}).get("parts", [])
-                return "".join(p.get("text", "") for p in parts).strip()
-            if r.status_code == 404:
-                log(f"Модель {model} вернула 404 — убираю из списка")
+                raw = "".join(p.get("text", "") for p in parts).strip()
+                data = parse_json_object(raw)
+                if data is not None:
+                    if attempt > 1:
+                        log(f"   Gemini ({model}) пробита с попытки #{attempt}")
+                    return data
+                log(f"   Gemini ({model}) попытка #{attempt}: невалидный JSON ({raw[:60]!r}), бью снова")
+            elif r.status_code == 404:
+                log(f"   Модель {model} вернула 404 — убираю из списка")
                 if model in GEMINI_MODELS:
                     GEMINI_MODELS.remove(model)
                 continue
-            if r.status_code in (429, 500, 502, 503, 504):
-                log(f"Модель {model}: HTTP {r.status_code}, пауза 60с")
-                MODEL_COOLDOWN[model] = time.monotonic() + 60
-                continue
-            log(f"Ошибка Gemini ({model}) HTTP {r.status_code}: {r.text[:150]}")
+            else:
+                if attempt == 1 or attempt % 5 == 0:
+                    log(f"   Gemini ({model}) попытка #{attempt}: HTTP {r.status_code}, бью снова")
         except Exception as e:
-            log(f"Исключение Gemini ({model}): {type(e).__name__}, пауза 30с")
-            MODEL_COOLDOWN[model] = time.monotonic() + 30
+            if attempt == 1 or attempt % 5 == 0:
+                log(f"   Gemini ({model}) попытка #{attempt}: {type(e).__name__}, бью снова")
 
-    return None
+        time.sleep(1.5)
 
 
-
-async def classify(caption: str, names: list[str], channel: str) -> dict:
+async def classify(caption: str, names: list[str], channel: str, deadline: float) -> dict:
     user_text = (
         f"Канал: {channel}\n"
         f"Файлы: {', '.join(names[:40])}\n"
         f"Текст: {caption[:1200]}"
     )
-    raw = await asyncio.to_thread(call_gemini_sync, CLASSIFY_SYSTEM_PROMPT, user_text, 600)
-    if raw:
-        data = parse_json_object(raw)
-        if data is not None:
-            return data
-        log(f"Gemini вернула невалидный JSON: {raw[:80]!r}")
-
-    return {"is_junk_or_request": False, "board": "", "rev": "", "models": [], "hint": "other", "note": ""}
+    return await asyncio.to_thread(call_gemini_until_ok, CLASSIFY_SYSTEM_PROMPT, user_text, deadline, 450)
 
 
 def is_candidate(m) -> bool:
@@ -415,7 +411,7 @@ def build_units(msgs: list) -> list[list]:
     return units
 
 
-async def handle_unit(state, ch_key, unit, pending, run_hashes, run_sigs) -> bool:
+async def handle_unit(state, ch_key, unit, pending, run_hashes, run_sigs, deadline: float) -> bool:
     cands = [m for m in unit if is_candidate(m)]
     if not cands:
         return False
@@ -436,30 +432,14 @@ async def handle_unit(state, ch_key, unit, pending, run_hashes, run_sigs) -> boo
     inner = [n for i in items for n in i["inner"]]
     blob = " ".join([caption] + names + inner)
 
-    if caption and JUNK_RE.search(caption) and len(caption) < 400:
+    meta = await classify(caption, names + inner[:30], ch_key, deadline)
+    if meta.get("is_junk_or_request"):
         for it in items:
             if it["doc_key"]:
                 state["doc_ids"][it["doc_key"]] = "junk"
         return False
 
     local_key, local_disp = extract_board(blob)
-    if local_key:
-        meta = {
-            "is_junk_or_request": False,
-            "board": local_disp,
-            "rev": extract_rev(blob),
-            "models": [],
-            "hint": "other",
-            "note": "",
-        }
-    else:
-        meta = await classify(caption, names + inner[:30], ch_key)
-        if meta.get("is_junk_or_request"):
-            for it in items:
-                if it["doc_key"]:
-                    state["doc_ids"][it["doc_key"]] = "junk"
-            return False
-
     ai_key, ai_disp = canonical_board(str(meta.get("board") or ""))
     key = local_key or ai_key
     board_disp = local_disp or ai_disp
@@ -669,10 +649,6 @@ async def publish_board(state: dict, key: str, pend: dict, extra_delete_ids: lis
 
 
 async def cleanup_and_merge_target_channel(state: dict, deadline: float) -> None:
-    """
-    Сканирует уже опубликованные посты в целевом канале, находит разрозненные дубли одной платы
-    и повторяющиеся файлы, пересобирает всё в один чистый пост на плату и удаляет старые дубли.
-    """
     log("== Проверка и склейка дублей в целевом канале...")
     all_msgs = [m async for m in tg.iter_messages(TARGET, reverse=True, limit=2000)]
     if not all_msgs:
@@ -680,7 +656,6 @@ async def cleanup_and_merge_target_channel(state: dict, deadline: float) -> None
 
     units = build_units(all_msgs)
     grouped: dict[str, dict] = {}
-    orphans_to_delete: list[int] = []
 
     for unit in units:
         if time.monotonic() > deadline:
@@ -695,7 +670,6 @@ async def cleanup_and_merge_target_channel(state: dict, deadline: float) -> None
 
         key, disp = extract_board(blob)
         if not key:
-            # Пробуем вытащить из строки "🧩 Плата: ..."
             m_board = re.search(r"Плата:\s*([A-Z0-9._-]+)", caption, re.I)
             if m_board:
                 key, disp = canonical_board(m_board.group(1))
@@ -716,7 +690,6 @@ async def cleanup_and_merge_target_channel(state: dict, deadline: float) -> None
         g["units"].append(unit)
         g["msg_ids"].extend(m.id for m in unit)
 
-        # Вытаскиваем модели и заметки из старой шапки
         for line in caption.splitlines():
             line_s = line.strip()
             if line_s.startswith("💻 "):
@@ -755,22 +728,10 @@ async def cleanup_and_merge_target_channel(state: dict, deadline: float) -> None
                 "rev": extract_rev(name) or extract_rev(caption),
             })
 
-    # Удаляем старые ключи из state["boards"], которые слились в канонический key
-    new_boards_state: dict = {}
-    for old_k, old_entry in state["boards"].items():
-        ck, cdisp = canonical_board(old_entry.get("board") or old_k)
-        if not ck:
-            new_boards_state[old_k] = old_entry
-            continue
-        if ck not in grouped:
-            old_entry["board"] = cdisp or old_entry.get("board") or ck
-            new_boards_state[ck] = old_entry
-
     merged_count = 0
     for key, g in grouped.items():
         if time.monotonic() > deadline:
             break
-        # Перепубликуем только если по плате было больше 1 поста в канале или внутри поста были дубли файлов
         total_raw_media = sum(len([m for m in u if (m.document or m.photo)]) for u in g["units"])
         has_dup_posts = len(g["units"]) > 1
         has_dup_files = len(g["items"]) < total_raw_media
@@ -791,7 +752,6 @@ async def cleanup_and_merge_target_channel(state: dict, deadline: float) -> None
             except Exception as e:
                 log(f"   [{key}] ошибка склейки: {e}")
         else:
-            # Актуализируем запись в state["boards"] под канонический ключ
             state["boards"][key] = {
                 "board": g["board"],
                 "models": g["models"][:6],
@@ -811,7 +771,6 @@ async def cleanup_and_merge_target_channel(state: dict, deadline: float) -> None
                 "post_ids": g["msg_ids"],
             }
 
-    # Чистим старые неканонические ключи из state["boards"]
     for k in list(state["boards"].keys()):
         ck, _ = canonical_board(k)
         if ck and ck != k and ck in state["boards"]:
@@ -871,7 +830,7 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> None:
             stop_channel = True
             break
         try:
-            queued = await handle_unit(state, ch_key, unit, pending, run_hashes, run_sigs)
+            queued = await handle_unit(state, ch_key, unit, pending, run_hashes, run_sigs, deadline)
         except TransientError as e:
             log(f"   временный сбой, продолжу в следующий раз: {e}")
             stop_channel = True
@@ -918,7 +877,6 @@ async def main() -> None:
             sys.exit("TG_SESSION невалидна: сгенерируйте её заново")
         TARGET = await resolve_entity(TARGET_CHANNEL_ID)
 
-        # Сначала автоматически склеиваем дубли постов и файлов в целевом канале
         await cleanup_and_merge_target_channel(state, deadline)
 
         for ch in CHANNELS:
