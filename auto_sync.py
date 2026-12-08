@@ -293,7 +293,7 @@ def call_gemini_sync(system_prompt: str, user_text: str, max_tokens: int = 350) 
                     GEMINI_MODELS.remove(model)
                 continue
             if r.status_code in (429, 500, 502, 503, 504):
-                log(f"Модель {model}: HTTP {r.status_code}, ставлю на паузу 60с и беру следующую")
+                log(f"Модель {model}: HTTP {r.status_code}, пауза 60с — переключаюсь на следующую")
                 MODEL_COOLDOWN[model] = time.monotonic() + 60
                 continue
             log(f"Ошибка Gemini ({model}) HTTP {r.status_code}: {r.text[:150]}")
@@ -301,20 +301,8 @@ def call_gemini_sync(system_prompt: str, user_text: str, max_tokens: int = 350) 
             log(f"Исключение Gemini ({model}): {e}")
             MODEL_COOLDOWN[model] = time.monotonic() + 30
 
-    # Если все модели на паузе — один контрольный повтор первой модели через 3 сек, иначе fallback на regex
-    if GEMINI_MODELS:
-        time.sleep(3)
-        model = GEMINI_MODELS[0]
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-        try:
-            r = requests.post(url, headers=headers, json=payload, timeout=20)
-            if r.status_code == 200:
-                MODEL_COOLDOWN.pop(model, None)
-                parts = r.json().get("candidates", [{}])[0].get("content", {}).get("parts", [])
-                return "".join(p.get("text", "") for p in parts).strip()
-        except Exception:
-            pass
     return None
+
 
 
 async def classify(caption: str, names: list[str], channel: str) -> dict:
