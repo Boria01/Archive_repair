@@ -5,6 +5,7 @@ import hashlib
 import io
 import json
 import os
+import random
 import re
 import sys
 import time
@@ -12,13 +13,15 @@ import traceback
 import zipfile
 from pathlib import Path
 
-print(f"[{datetime.datetime.now(datetime.timezone.utc).isoformat()}Z] auto_sync старт", flush=True)
+print(f"[{datetime.datetime.now(datetime.timezone.utc).isoformat()}] auto_sync старт", flush=True)
 
 import requests
 from telethon import TelegramClient
 from telethon.errors import FloodWaitError
 from telethon.sessions import StringSession
 
+
+# ------------------------------------------------------------------ конфиг
 
 def require_str_env(name: str, default: str | None = None) -> str:
     raw = os.environ.get(name, "").strip()
@@ -68,11 +71,18 @@ TARGET_CHANNEL_ID = require_int_env("TARGET_CHANNEL_ID", -1005684382147)
 STATE_FILE = Path(require_str_env("STATE_FILE", "archive_state_v2.json"))
 MAX_MESSAGES_PER_RUN = require_int_env("MAX_MESSAGES_PER_RUN", 300)
 MAX_RUNTIME_MIN = require_float_env("MAX_RUNTIME_MIN", 24.0)
-MAX_HASH_MB = require_int_env("MAX_HASH_MB", 50)
-FLUSH_EVERY = 25
+FULL_HASH_MB = require_int_env("FULL_HASH_MB", 64)       # до этого размера хэш по всему содержимому
+AI_TIMEOUT = require_int_env("AI_TIMEOUT", 60)           # сек на один HTTP-ответ Gemini
+MAX_AI_ATTEMPTS = require_int_env("MAX_AI_ATTEMPTS", 6)  # попыток на один запрос
+CLEANUP_MODE = require_str_env("CLEANUP_MODE", "off").lower()  # off | dry | apply
+ORPHAN_SCAN = require_int_env("ORPHAN_SCAN", 2000)
+AI_BATCH_SIZE = 20
+FLUSH_EVERY = 40
 CAPTION_LIMIT = 1024
 ALBUM_SIZE = 10
 MAX_UNSORTED = 2000
+MB = 1024 * 1024
+PART_BYTES = 1024 * 1024
 
 CHANNELS = [
     "https://t.me/BIOSARCHIVE_PHOTOS",
@@ -88,16 +98,21 @@ BIOS_EXT = {".bin", ".rom", ".cap", ".fd", ".wph", ".bio", ".efi", ".ec", ".fl1"
 BV_EXT = {".brd", ".bv", ".fz", ".asc", ".cad", ".tvw", ".bdv", ".cst"}
 IMG_EXT = {".jpg", ".jpeg", ".png", ".webp"}
 
-BOARD_PATTERNS: list[tuple[re.Pattern, callable]] = [
-    (re.compile(r"\b6050A\d{6,8}\b", re.I), lambda m: m.group(0).upper()),
-    (re.compile(r"\bLA[-\s_]?([A-Z0-9]{4,6})\b", re.I), lambda m: f"LA-{m.group(1).upper()}"),
-    (re.compile(r"\bNM[-\s_]?([A-Z0-9]{3,6})\b", re.I), lambda m: f"NM-{m.group(1).upper()}"),
-    (re.compile(r"\bMS[-\s_]?([A-Z0-9]{4,5})\b", re.I), lambda m: f"MS-{m.group(1).upper()}"),
-    (re.compile(r"\bDA0[A-Z0-9]{4,10}\b", re.I), lambda m: m.group(0).upper()),
-    (re.compile(r"\b6-71-([A-Z0-9]{4,6})(?:-[A-Z0-9]{2,4})?\b", re.I), lambda m: f"6-71-{m.group(1).upper()}"),
-    (re.compile(r"\b48\.[0-9A-Z]{4,6}\.[0-9A-Z]{3}\b", re.I), lambda m: m.group(0).upper()),
-    (re.compile(r"\bNB[0-9]{4}[A-Z0-9]{0,4}\b", re.I), lambda m: m.group(0).upper()),
-    (re.compile(r"\bEP(?=[A-Z0-9]*\d)[A-Z0-9]{4,10}\b", re.I), lambda m: m.group(0).upper()),
+# Границы через lookaround, а не \b: "_" считается символом слова, и "LA-1234P_rev1.bin" не находился бы.
+_B0 = r"(?<![A-Z0-9])"
+_B1 = r"(?![A-Z0-9])"
+
+# (regex, форматтер, номер группы, в которой обязана быть цифра | None). Порядок = приоритет.
+BOARD_PATTERNS: list[tuple] = [
+    (re.compile(_B0 + r"6050A\d{6,8}" + _B1), lambda m: m.group(0), None),
+    (re.compile(_B0 + r"LA[-_]?([A-Z0-9]{4,6})" + _B1), lambda m: f"LA-{m.group(1)}", 1),
+    (re.compile(_B0 + r"NM[-_]?([A-Z0-9]{3,6})" + _B1), lambda m: f"NM-{m.group(1)}", 1),
+    (re.compile(_B0 + r"MS-([A-Z0-9]{4,5})" + _B1), lambda m: f"MS-{m.group(1)}", 1),
+    (re.compile(_B0 + r"DA0[A-Z0-9]{4,10}" + _B1), lambda m: m.group(0), None),
+    (re.compile(_B0 + r"6-71-([A-Z0-9]{4,6})(?:-[A-Z0-9]{2,4})?" + _B1), lambda m: f"6-71-{m.group(1)}", None),
+    (re.compile(_B0 + r"48\.[0-9A-Z]{4,6}\.[0-9A-Z]{3}" + _B1), lambda m: m.group(0), None),
+    (re.compile(_B0 + r"NB[0-9]{4}[A-Z0-9]{0,4}" + _B1), lambda m: m.group(0), None),
+    (re.compile(_B0 + r"EP(?=[A-Z0-9]*\d)[A-Z0-9]{4,10}" + _B1), lambda m: m.group(0), None),
 ]
 
 REV_RE = [re.compile(p, re.I) for p in (
@@ -106,66 +121,93 @@ REV_RE = [re.compile(p, re.I) for p in (
     r"-(?:mb|uma|dis)-([a-z][0-9]{1,2})\b",
 )]
 
+BRAND_RE = re.compile(
+    r"\b(?:LENOVO|HP|HEWLETT|PACKARD|DELL|ASUS|ACER|MSI|APPLE|SAMSUNG|TOSHIBA|SONY|HUAWEI|XIAOMI|"
+    r"GIGABYTE|NVIDIA|GEFORCE|AMD|RADEON|INTEL|LAPTOP|NOTEBOOK|SERIES)\b"
+)
+
 SKIP_ATTRS = ("video", "sticker", "voice", "audio", "gif", "video_note")
 
-CLASSIFY_SYSTEM_PROMPT = (
-    "Разбери пост из канала ремонта ноутбуков и видеокарт. Верни ТОЛЬКО компактный JSON в одну строку:\n"
-    '{"is_junk_or_request":false,"board":"","rev":"","models":[],"hint":"other","note":""}\n'
-    "Правила: is_junk_or_request=true для просьб найти дамп/схему, вопросов, рекламы, промо. "
-    "board=маркировка платы без ревизии (6050A2892401, LA-1234P, NM-D011, MS-16GJ, DA0P5HMB6E0). "
-    "rev=ревизия (REV 1.0, A01) или пусто. models=до 3 моделей ноутбуков/видеокарт. "
-    "hint=bios|schematic|boardview|measurements|other. note=техническая суть до 6 слов."
+BATCH_SYSTEM_PROMPT = (
+    "Ты — технический редактор базы по ремонту ноутбуков и видеокарт.\n"
+    "На вход подаётся JSON-массив постов с полями id, files, text.\n"
+    "Верни ТОЛЬКО валидный JSON-массив объектов для каждого id:\n"
+    '[{"id":0,"is_junk_or_request":false,"board":"","rev":"","models":[],"hint":"other","note":""}]\n'
+    "Правила:\n"
+    "- is_junk_or_request: true только для просьб найти дамп/схему, вопросов, рекламы, промо без файла/замера.\n"
+    "- board: базовая маркировка платы без ревизии (6050A2892401, LA-1234P, NM-D011, MS-16GJ, DA0P5HMB6E0).\n"
+    "- rev: ревизия платы/прошивки (REV 1.0, A01) или пусто.\n"
+    "- models: до 3 моделей ноутбуков/видеокарт.\n"
+    "- hint: одно из bios | schematic | boardview | measurements | other.\n"
+    "- note: техническая суть до 6 слов без ссылок."
 )
+
+DEFAULT_META = {
+    "is_junk_or_request": False, "board": "", "rev": "", "models": [], "hint": "other", "note": "",
+}
 
 tg = TelegramClient(
     StringSession(TG_SESSION), TG_API_ID, TG_API_HASH, flood_sleep_threshold=300
 )
 TARGET = None
+DIALOGS_LOADED = False
 
 
 class TransientError(Exception):
-    """Временный сбой: останавливаем канал, last_id не двигаем, повторим в следующий раз."""
+    """Временный сбой: last_id не двигаем, повторим в следующий запуск."""
 
 
 def log(*a) -> None:
     print(*a, flush=True)
 
 
+# ------------------------------------------------------------------ платы / ревизии
+
+def key_of(disp: str) -> str:
+    return re.sub(r"[^A-Z0-9]+", "", disp.upper())[:60]
+
+
+def valid_key(key: str) -> bool:
+    return len(key) >= 4 and bool(re.search(r"\d", key))
+
+
 def strip_rev_suffix(s: str) -> str:
-    s = s.upper().strip()
-    s = re.sub(r"[-_ ]*(?:REV[-_.]?|VER[-_.]?|MB[-_.]?|PCB[-_.]?)[A-Z0-9.]+$", "", s)
-    return s
+    # Разделитель обязателен: иначе у DA0P5HMB6E0 отрезался бы "MB6E0" и получалась другая плата.
+    return re.sub(r"[-_ ]+(?:REV|VER|MB|PCB)[-_.]?[A-Z0-9.]+$", "", s.upper().strip())
+
+
+def find_board(text: str) -> tuple[str, str]:
+    """Первое ВАЛИДНОЕ вхождение маркировки (с перебором всех совпадений каждого паттерна)."""
+    up = (text or "").upper()
+    for pat, fmt, digit_group in BOARD_PATTERNS:
+        for m in pat.finditer(up):
+            if digit_group is not None and not re.search(r"\d", m.group(digit_group)):
+                continue
+            disp = fmt(m)
+            key = key_of(disp)
+            if valid_key(key):
+                return key, disp
+    return "", ""
 
 
 def canonical_board(raw: str) -> tuple[str, str]:
+    """Единая нормализация и для локального пути, и для ответа AI."""
     if not raw:
         return "", ""
     cleaned = strip_rev_suffix(raw)
-    for pat, fmt in BOARD_PATTERNS:
-        m = pat.search(cleaned)
-        if m:
-            disp = fmt(m)
-            key = re.sub(r"[^A-Z0-9]+", "", disp)[:60]
-            if len(key) >= 4 and re.search(r"\d", key):
-                return key, disp
-
-    disp = re.sub(r"\s+", "-", cleaned)
-    disp = re.sub(r"[^A-Z0-9.-]+", "", disp).strip("-.")
-    key = re.sub(r"[^A-Z0-9]+", "", disp)[:60]
-    if len(key) >= 4 and re.search(r"\d", key):
+    key, disp = find_board(cleaned)
+    if key:
         return key, disp
-    return "", ""
+    disp = re.sub(r"[^A-Z0-9.]+", "-", cleaned).strip("-.")
+    key = key_of(disp)
+    return (key, disp) if valid_key(key) else ("", "")
 
 
-def extract_board(blob: str) -> tuple[str, str]:
-    for pat, fmt in BOARD_PATTERNS:
-        m = pat.search(blob)
-        if m:
-            disp = fmt(m)
-            key = re.sub(r"[^A-Z0-9]+", "", disp)[:60]
-            if len(key) >= 4 and re.search(r"\d", key):
-                return key, disp
-    return "", ""
+def model_key(model: str) -> str:
+    """Ключ по модели без бренда: 'Lenovo G50-70' и 'G50-70' дают одну карточку."""
+    up = BRAND_RE.sub(" ", (model or "").upper())
+    key = key_of(up)
+    return key if valid_key(key) else ""
 
 
 def norm_rev(val: str) -> str:
@@ -176,7 +218,7 @@ def norm_rev(val: str) -> str:
 
 def extract_rev(blob: str) -> str:
     for pat in REV_RE:
-        m = pat.search(blob)
+        m = pat.search(blob or "")
         if m:
             r = norm_rev(m.group(1))
             if r:
@@ -184,13 +226,7 @@ def extract_rev(blob: str) -> str:
     return ""
 
 
-def norm_filename_sig(name: str, size: int) -> str:
-    stem = Path(name).stem.lower()
-    ext = Path(name).suffix.lower()
-    stem = re.sub(r"\(\d+\)$", "", stem)
-    stem = re.sub(r"[^a-zа-я0-9]+", "", stem)
-    return f"{stem}{ext}:{size}"
-
+# ------------------------------------------------------------------ state
 
 def load_state() -> dict:
     data = {}
@@ -198,10 +234,12 @@ def load_state() -> dict:
         data = json.loads(STATE_FILE.read_text(encoding="utf-8"))
     data.setdefault("last_ids", {})
     data.setdefault("files", {})
-    data.setdefault("file_sigs", {})
     data.setdefault("doc_ids", {})
     data.setdefault("boards", {})
     data.setdefault("unsorted", [])
+    data.setdefault("fails", {})
+    data.setdefault("orphans", [])
+    data.pop("file_sigs", None)  # (имя+размер) больше не используется для дедупа
     return data
 
 
@@ -248,8 +286,21 @@ def safe_name(name: str, fallback: str) -> str:
     return re.sub(r'[\\/:*?"<>|\r\n]+', "_", name).strip(" .") or fallback
 
 
-async def tg_call(fn, *a, timeout_sec: float = 120.0, **kw):
-    for attempt in range(2):
+def doc_id_of(m) -> str:
+    if m is None:
+        return ""
+    if getattr(m, "document", None):
+        return f"d{m.document.id}"
+    if getattr(m, "photo", None):
+        return f"p{m.photo.id}"
+    return ""
+
+
+# ------------------------------------------------------------------ Telegram
+
+async def tg_call(fn, *a, timeout_sec: float = 90.0, **kw):
+    """Для идемпотентных операций (чтение, скачивание, удаление): таймаут + повтор."""
+    for attempt in range(3):
         try:
             return await asyncio.wait_for(fn(*a, **kw), timeout=timeout_sec)
         except FloodWaitError as e:
@@ -258,86 +309,158 @@ async def tg_call(fn, *a, timeout_sec: float = 120.0, **kw):
             log(f"FloodWait {e.seconds}s, жду")
             await asyncio.sleep(e.seconds + 1)
         except (asyncio.TimeoutError, ConnectionError, OSError) as e:
-            if attempt == 1:
+            if attempt == 2:
                 raise TransientError(f"Telegram timeout/error: {type(e).__name__}")
-            await asyncio.sleep(1.5)
+            await asyncio.sleep(1.5 * (attempt + 1))
     raise TransientError("Telegram недоступен после попыток")
 
 
-def parse_json_object(raw_text: str) -> dict | None:
+async def tg_send(fn, *a, **kw):
+    """Для отправки: БЕЗ таймаута и БЕЗ повтора при обрыве (иначе дубли). Повторяем только FloodWait."""
+    for _ in range(3):
+        try:
+            return await fn(*a, **kw)
+        except FloodWaitError as e:
+            if e.seconds > 900:
+                raise TransientError(f"FloodWait {e.seconds}s")
+            log(f"FloodWait {e.seconds}s при отправке, жду")
+            await asyncio.sleep(e.seconds + 1)
+    raise TransientError("FloodWait при отправке")
+
+
+async def resolve_entity(target):
+    global DIALOGS_LOADED
+    try:
+        return await tg_call(tg.get_entity, target, timeout_sec=30.0)
+    except ValueError:
+        if DIALOGS_LOADED:
+            raise
+        async for _ in tg.iter_dialogs():  # весь список: канал по числовому id иначе не найдётся
+            pass
+        DIALOGS_LOADED = True
+        return await tg_call(tg.get_entity, target, timeout_sec=30.0)
+
+
+# ------------------------------------------------------------------ Gemini
+
+def parse_json_array(raw_text: str) -> list[dict] | None:
     txt = re.sub(r"^```(?:json)?\s*|\s*```$", "", (raw_text or "").strip(), flags=re.DOTALL).strip()
     if not txt:
         return None
     try:
         data = json.loads(txt)
     except json.JSONDecodeError:
-        m = re.search(r"\{.*\}", txt, flags=re.DOTALL)
+        m = re.search(r"\[.*\]", txt, flags=re.DOTALL)
         if not m:
             return None
         try:
             data = json.loads(m.group(0))
         except json.JSONDecodeError:
             return None
-    if isinstance(data, list):
-        data = data[0] if data else None
-    return data if isinstance(data, dict) else None
+    if isinstance(data, dict):
+        return [data]
+    return [x for x in data if isinstance(x, dict)] if isinstance(data, list) else None
 
 
-def call_gemini_until_ok(system_prompt: str, user_text: str, deadline: float, max_tokens: int = 450) -> dict:
-    """Долбит модели Gemini без пауз/фоллбэков, пока не получит валидный JSON или не выйдет время раннера."""
+def _backoff(attempt: int, retry_after: str | None = None) -> None:
+    delay = None
+    if retry_after:
+        try:
+            delay = min(120.0, float(retry_after))
+        except ValueError:
+            delay = None
+    if delay is None:
+        delay = min(60.0, 2.0 ** min(attempt, 6)) + random.random()
+    time.sleep(delay)
+
+
+def gemini_once(payload: list[dict], deadline: float) -> dict[int, dict] | None:
+    """Один логический запрос с ретраями.
+    dict   — успех;
+    None   — ответ дважды пришёл невалидным (вызывающий делит батч);
+    raise  — TransientError (сеть/429/5xx/дедлайн) или RuntimeError (ключ/доступ)."""
     headers = {"Content-Type": "application/json", "x-goog-api-key": GEMINI_API_KEY}
-    payload = {
-        "systemInstruction": {"parts": [{"text": system_prompt}]},
-        "contents": [{"role": "user", "parts": [{"text": user_text}]}],
+    body = {
+        "systemInstruction": {"parts": [{"text": BATCH_SYSTEM_PROMPT}]},
+        "contents": [{"role": "user", "parts": [{"text": json.dumps(payload, ensure_ascii=False)}]}],
         "generationConfig": {
-            "temperature": 0.2,
-            "maxOutputTokens": max_tokens,
+            "temperature": 0.1,
+            "maxOutputTokens": 8192,
+            "responseMimeType": "application/json",
         },
     }
+    invalid = 0
     attempt = 0
-    while True:
+    while attempt < MAX_AI_ATTEMPTS:
         if time.monotonic() > deadline:
-            raise TransientError("Вышло время раннера при ожидании ответа Gemini")
+            raise TransientError("Вышло время раннера при ожидании Gemini")
         if not GEMINI_MODELS:
-            raise RuntimeError("Не осталось рабочих моделей Gemini (все вернули 404)")
-
+            raise RuntimeError("Не осталось рабочих моделей Gemini")
         model = GEMINI_MODELS[attempt % len(GEMINI_MODELS)]
         attempt += 1
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         try:
-            r = requests.post(url, headers=headers, json=payload, timeout=12)
-            if r.status_code == 200:
-                parts = r.json().get("candidates", [{}])[0].get("content", {}).get("parts", [])
-                raw = "".join(p.get("text", "") for p in parts).strip()
-                data = parse_json_object(raw)
-                if data is not None:
-                    if attempt > 1:
-                        log(f"   Gemini ({model}) пробита с попытки #{attempt}")
-                    return data
-                log(f"   Gemini ({model}) попытка #{attempt}: невалидный JSON ({raw[:60]!r}), бью снова")
-            elif r.status_code == 404:
-                log(f"   Модель {model} вернула 404 — убираю из списка")
-                if model in GEMINI_MODELS:
-                    GEMINI_MODELS.remove(model)
-                continue
-            else:
-                if attempt == 1 or attempt % 5 == 0:
-                    log(f"   Gemini ({model}) попытка #{attempt}: HTTP {r.status_code}, бью снова")
-        except Exception as e:
-            if attempt == 1 or attempt % 5 == 0:
-                log(f"   Gemini ({model}) попытка #{attempt}: {type(e).__name__}, бью снова")
+            r = requests.post(url, headers=headers, json=body, timeout=(10, AI_TIMEOUT))
+        except requests.RequestException as e:
+            log(f"   Gemini ({model}) #{attempt}: {type(e).__name__}")
+            _backoff(attempt)
+            continue
 
-        time.sleep(1.5)
+        sc = r.status_code
+        if sc == 200:
+            try:
+                cands = r.json().get("candidates") or [{}]
+                parts = (cands[0].get("content") or {}).get("parts") or []
+                raw = "".join(p.get("text", "") for p in parts)
+            except Exception:
+                raw = ""
+            arr = parse_json_array(raw)
+            out: dict[int, dict] = {}
+            for item in arr or []:
+                try:
+                    out[int(item["id"])] = item
+                except Exception:
+                    pass
+            if out:
+                log(f"   Gemini ({model}): {len(out)}/{len(payload)} постов (попытка #{attempt})")
+                return out
+            invalid += 1
+            log(f"   Gemini ({model}) #{attempt}: невалидный/пустой JSON ({raw[:60]!r})")
+            if invalid >= 2:
+                return None
+            continue
+        if sc in (401, 403):
+            raise RuntimeError(f"Gemini HTTP {sc}: проверьте ключ/доступ: {r.text[:200]}")
+        if sc in (400, 404):
+            log(f"   Gemini модель {model}: HTTP {sc}, убираю из списка: {r.text[:150]}")
+            if model in GEMINI_MODELS:
+                GEMINI_MODELS.remove(model)
+            continue
+        log(f"   Gemini ({model}) #{attempt}: HTTP {sc}, жду")
+        _backoff(attempt, r.headers.get("Retry-After") if sc == 429 else None)
+    raise TransientError("Gemini недоступен после всех попыток")
 
 
-async def classify(caption: str, names: list[str], channel: str, deadline: float) -> dict:
-    user_text = (
-        f"Канал: {channel}\n"
-        f"Файлы: {', '.join(names[:40])}\n"
-        f"Текст: {caption[:1200]}"
-    )
-    return await asyncio.to_thread(call_gemini_until_ok, CLASSIFY_SYSTEM_PROMPT, user_text, deadline, 450)
+def classify_batch(payload: list[dict], deadline: float) -> dict[int, dict]:
+    """При невалидном ответе или пропавших id делит батч, а не крутит тот же запрос до дедлайна."""
+    if not payload:
+        return {}
+    res = gemini_once(payload, deadline)
+    if not res:
+        if len(payload) == 1:
+            log(f"   пост id={payload[0]['id']} не разобран AI, пойдёт по регуляркам")
+            return {}
+        mid = len(payload) // 2
+        out = classify_batch(payload[:mid], deadline)
+        out.update(classify_batch(payload[mid:], deadline))
+        return out
+    missing = [p for p in payload if p["id"] not in res]
+    if missing:
+        res.update(classify_batch(missing, deadline))
+    return res
 
+
+# ------------------------------------------------------------------ подготовка файлов
 
 def is_candidate(m) -> bool:
     if not (m.document or m.photo):
@@ -345,54 +468,64 @@ def is_candidate(m) -> bool:
     return not any(getattr(m, a, None) for a in SKIP_ATTRS)
 
 
-async def prepare_item(m, state: dict, run_hashes: set, run_sigs: set):
+async def _read_chunk(m, offset: int) -> bytes:
+    async def go() -> bytes:
+        buf = b""
+        async for c in tg.iter_download(m.document, offset=offset, limit=1, request_size=PART_BYTES):
+            buf += c
+        return buf
+    return await asyncio.wait_for(go(), timeout=60)
+
+
+async def partial_digest(m, size: int, doc_key: str | None) -> str:
+    """Для файлов больше FULL_HASH_MB: размер + первый и последний мегабайт."""
+    try:
+        h = hashlib.sha256(str(size).encode())
+        h.update(await _read_chunk(m, 0))
+        last_off = ((size - 1) // PART_BYTES) * PART_BYTES
+        if last_off:
+            h.update(await _read_chunk(m, last_off))
+        return "part-" + h.hexdigest()
+    except Exception as e:
+        log(f"   partial-hash не удался ({type(e).__name__}), беру id документа")
+        return f"tgdoc-{doc_key}-{size}"
+
+
+async def prepare_item(m, state: dict, run_hashes: set):
+    """None = дубликат/пропуск. TransientError = повторить в следующий запуск."""
     is_photo = bool(m.photo and not m.document)
     doc_key = str(m.document.id) if m.document else None
     if doc_key and doc_key in state["doc_ids"]:
-        return None
+        return None  # тот же документ, бесплатная проверка без скачивания
 
     raw_name = m.file.name if (m.file and m.file.name) else ""
     name = safe_name(raw_name, f"photo_{m.id}.jpg" if is_photo else f"file_{m.id}")
-    size = (m.file.size if m.file and m.file.size else 0)
-
-    sig = norm_filename_sig(name, size) if (not is_photo and raw_name and size > 0) else ""
-    if sig and (sig in state["file_sigs"] or sig in run_sigs):
-        if doc_key:
-            state["doc_ids"][doc_key] = state["file_sigs"].get(sig, "dup_sig")
-        return None
+    size = m.file.size if (m.file and m.file.size) else 0
 
     data, inner = None, []
-    if is_photo or (0 < size <= MAX_HASH_MB * 1024 * 1024):
-        try:
-            data = await tg_call(tg.download_media, m, file=bytes, timeout_sec=90.0)
-        except TransientError as e:
-            log(f"   пропускаю {name} (msg={m.id}) из-за таймаута скачивания: {e}")
-            return None
+    if is_photo:
+        data = await tg_call(tg.download_media, m, file=bytes, timeout_sec=45.0)
         if not data:
             return None
         digest = sha256_bytes(data)
+    elif 0 < size <= FULL_HASH_MB * MB:
+        blob = await tg_call(tg.download_media, m, file=bytes, timeout_sec=60.0 + size / (512 * 1024))
+        if not blob:
+            return None
+        digest = sha256_bytes(blob)
         if name.lower().endswith(".zip"):
-            inner = zip_names(data)
+            inner = zip_names(blob)
     else:
-        digest = f"tgdoc-{doc_key}-{size}"
+        digest = await partial_digest(m, size, doc_key)
 
     if digest in state["files"] or digest in run_hashes:
         if doc_key:
             state["doc_ids"][doc_key] = digest
-        if sig:
-            state["file_sigs"][sig] = digest
         return None
 
     return {
-        "name": name,
-        "size": size,
-        "sig": sig,
-        "sha": digest,
-        "doc_key": doc_key,
-        "src": m,
-        "is_photo": is_photo,
-        "data": data if is_photo else None,
-        "inner": inner,
+        "name": name, "size": size, "sha": digest, "doc_key": doc_key, "src": m,
+        "is_photo": is_photo, "data": data if is_photo else None, "inner": inner,
     }
 
 
@@ -411,80 +544,69 @@ def build_units(msgs: list) -> list[list]:
     return units
 
 
-async def handle_unit(state, ch_key, unit, pending, run_hashes, run_sigs, deadline: float) -> bool:
-    cands = [m for m in unit if is_candidate(m)]
-    if not cands:
-        return False
-
-    items = []
-    for m in cands:
-        it = await prepare_item(m, state, run_hashes, run_sigs)
-        if it:
-            items.append(it)
-            run_hashes.add(it["sha"])
-            if it["sig"]:
-                run_sigs.add(it["sig"])
-    if not items:
-        return False
-
-    caption = "\n".join(m.message for m in unit if m.message).strip()
-    names = [i["name"] for i in items]
-    inner = [n for i in items for n in i["inner"]]
-    blob = " ".join([caption] + names + inner)
-
-    meta = await classify(caption, names + inner[:30], ch_key, deadline)
+def apply_unit_meta(state: dict, ch_key: str, items: list[dict], caption: str,
+                    meta: dict, pending: dict) -> bool:
     if meta.get("is_junk_or_request"):
         for it in items:
             if it["doc_key"]:
                 state["doc_ids"][it["doc_key"]] = "junk"
         return False
 
-    local_key, local_disp = extract_board(blob)
-    ai_key, ai_disp = canonical_board(str(meta.get("board") or ""))
-    key = local_key or ai_key
-    board_disp = local_disp or ai_disp
-
     models = meta.get("models") or []
     if isinstance(models, str):
         models = [models]
     models = [str(x).strip() for x in models if str(x).strip()][:4]
 
-    if not key and models:
-        key, board_disp = canonical_board(models[0])
-
-    if not key:
-        existing_unsorted = {(u.get("channel"), u.get("msg_id")) for u in state["unsorted"]}
-        for it in items:
-            pair = (ch_key, it["src"].id)
-            if pair not in existing_unsorted:
-                state["unsorted"].append(
-                    {"channel": ch_key, "msg_id": it["src"].id, "name": it["name"]}
-                )
-                existing_unsorted.add(pair)
-            if it["doc_key"]:
-                state["doc_ids"][it["doc_key"]] = "unsorted"
-        if len(state["unsorted"]) > MAX_UNSORTED:
-            state["unsorted"] = state["unsorted"][-MAX_UNSORTED:]
-        return False
+    # ключ уровня поста: AI (через ту же нормализацию) -> регулярка по подписи -> модель
+    unit_key, unit_disp = canonical_board(str(meta.get("board") or ""))
+    if not unit_key:
+        unit_key, unit_disp = find_board(caption)
+    if not unit_key:
+        for mo in models:
+            k = model_key(mo)
+            if k:
+                unit_key, unit_disp = k, mo
+                break
 
     unit_rev = norm_rev(str(meta.get("rev") or "")) or extract_rev(caption)
     hint = str(meta.get("hint") or "other")
     note = str(meta.get("note") or "").strip()
 
-    p = pending.setdefault(key, {"board": board_disp, "models": [], "notes": [], "items": []})
-    if board_disp and len(board_disp) > len(p["board"]):
-        p["board"] = board_disp
-    for mo in models:
-        if mo.lower() not in [x.lower() for x in p["models"]]:
-            p["models"].append(mo)
-    if note and note not in p["notes"]:
-        p["notes"].append(note)
+    placed = False
+    existing_unsorted = {(u.get("channel"), u.get("msg_id")) for u in state["unsorted"]}
     for it in items:
+        # маркировка в имени файла точнее подписи: так альбом с разными платами разъезжается правильно
+        key, disp = find_board(" ".join([it["name"]] + it["inner"]))
+        if not key:
+            key, disp = unit_key, unit_disp
+        if not key:
+            pair = (ch_key, it["src"].id)
+            if pair not in existing_unsorted:
+                state["unsorted"].append({"channel": ch_key, "msg_id": it["src"].id, "name": it["name"]})
+                existing_unsorted.add(pair)
+            if it["doc_key"]:
+                state["doc_ids"][it["doc_key"]] = "unsorted"
+            continue
+
+        p = pending.setdefault(key, {"board": disp, "models": [], "notes": [], "items": []})
+        if disp and len(disp) > len(p["board"]):
+            p["board"] = disp
+        for mo in models:
+            if mo.lower() not in [x.lower() for x in p["models"]]:
+                p["models"].append(mo)
+        if note and note not in p["notes"]:
+            p["notes"].append(note)
         it["kind"] = kind_for(it["name"], hint, it["inner"])
         it["rev"] = extract_rev(it["name"]) or unit_rev
         p["items"].append(it)
-    return True
+        placed = True
 
+    if len(state["unsorted"]) > MAX_UNSORTED:
+        state["unsorted"] = state["unsorted"][-MAX_UNSORTED:]
+    return placed
+
+
+# ------------------------------------------------------------------ публикация
 
 def build_caption(key: str, entry: dict, files: list[dict]) -> str:
     kinds: dict[str, int] = {}
@@ -506,9 +628,8 @@ def build_caption(key: str, entry: dict, files: list[dict]) -> str:
     for i, f in enumerate(files):
         rev = f" | {f['rev']}" if f.get("rev") else ""
         line = f"▫️ [{f['kind']}{rev}] {f['name']}"
-        rest = len(files) - i
         if len(base) + sum(len(x) + 1 for x in lines) + len(line) + 30 > CAPTION_LIMIT:
-            lines.append(f"…и ещё {rest}")
+            lines.append(f"…и ещё {len(files) - i}")
             break
         lines.append(line)
     return ("\n".join(head + [""] + lines))[:CAPTION_LIMIT]
@@ -530,10 +651,10 @@ async def send_chunk(chunk: list[dict], first_caption: str) -> list:
     async def attempt(use_media: bool) -> list:
         files = [await source_file(s, use_media) for s in chunk]
         if len(files) == 1:
-            r = await tg_call(tg.send_file, TARGET, files[0], caption=first_caption, force_document=True)
+            r = await tg_send(tg.send_file, TARGET, files[0], caption=first_caption or None, force_document=True)
             return [r]
-        caps = [first_caption] + [None] * (len(files) - 1) if first_caption else None
-        r = await tg_call(tg.send_file, TARGET, files, caption=caps, force_document=True)
+        caps = [first_caption] + [""] * (len(files) - 1) if first_caption else None
+        r = await tg_send(tg.send_file, TARGET, files, caption=caps, force_document=True)
         return list(r)
 
     try:
@@ -545,7 +666,7 @@ async def send_chunk(chunk: list[dict], first_caption: str) -> list:
         return await attempt(False)
 
 
-async def publish_board(state: dict, key: str, pend: dict, extra_delete_ids: list[int] | None = None) -> None:
+async def publish_board(state: dict, key: str, pend: dict, force: bool = False) -> None:
     entry = copy.deepcopy(state["boards"].get(key)) or {
         "board": "", "models": [], "files": [], "notes": [], "post_ids": []
     }
@@ -559,57 +680,57 @@ async def publish_board(state: dict, key: str, pend: dict, extra_delete_ids: lis
         if n not in entry["notes"]:
             entry["notes"].append(n)
 
-    old_ids = list(dict.fromkeys(entry["post_ids"] + (extra_delete_ids or [])))
+    old_ids = list(dict.fromkeys(entry["post_ids"]))
     old_by_id = {}
     if old_ids:
         got = await tg_call(tg.get_messages, TARGET, ids=old_ids)
         old_by_id = {m.id: m for m in got if m}
 
-    existing_shas = set()
-    existing_sigs = set()
-    send_list = []
+    seen_docs: set[str] = set()
+    seen_shas: set[str] = set()
+    send_list: list[dict] = []
+    removed = 0
 
     for f in entry["files"]:
         om = old_by_id.get(f.get("msg_id"))
-        if om and om.media:
-            f_sha = f.get("sha")
-            f_sig = f.get("sig") or (norm_filename_sig(f["name"], f["size"]) if f.get("size") else "")
-            if (f_sha and f_sha in existing_shas) or (f_sig and f_sig in existing_sigs):
-                continue
-            send_list.append({"meta": f, "src": om, "data": None})
-            if f_sha:
-                existing_shas.add(f_sha)
-            if f_sig:
-                existing_sigs.add(f_sig)
-        else:
-            log(f"  [{key}] старое сообщение {f.get('msg_id')} пропало, файл {f['name']} убран из карточки")
-
-    for it in pend["items"]:
-        if it["sha"] in existing_shas or (it["sig"] and it["sig"] in existing_sigs):
+        if not (om and om.media):
+            log(f"  [{key}] сообщение {f.get('msg_id')} пропало, файл {f['name']} убран из карточки")
+            removed += 1
             continue
-        meta = {
-            "name": it["name"],
-            "size": it["size"],
-            "sig": it["sig"],
-            "kind": it["kind"],
-            "rev": it["rev"],
-            "sha": it["sha"],
-            "msg_id": None,
-        }
-        send_list.append({"meta": meta, "src": it["src"], "data": it["data"]})
-        existing_shas.add(it["sha"])
-        if it["sig"]:
-            existing_sigs.add(it["sig"])
+        did = doc_id_of(om)
+        # дубль только если это буквально тот же документ или тот же хэш содержимого, не по имени/размеру
+        if (did and did in seen_docs) or (f.get("sha") and f["sha"] in seen_shas):
+            removed += 1
+            continue
+        send_list.append({"meta": f, "src": om, "data": None})
+        if did:
+            seen_docs.add(did)
+        if f.get("sha"):
+            seen_shas.add(f["sha"])
 
+    added = 0
+    for it in pend["items"]:
+        if it["sha"] in seen_shas or (it["doc_key"] and f"d{it['doc_key']}" in seen_docs):
+            continue
+        meta = {"name": it["name"], "size": it["size"], "kind": it["kind"],
+                "rev": it["rev"], "sha": it["sha"], "msg_id": None}
+        send_list.append({"meta": meta, "src": it["src"], "data": it["data"]})
+        seen_shas.add(it["sha"])
+        if it["doc_key"]:
+            seen_docs.add(f"d{it['doc_key']}")
+        added += 1
+
+    if not added and not removed and not force:
+        return
     if not send_list:
+        if old_ids:
+            await tg_call(tg.delete_messages, TARGET, old_ids)
+        entry["files"], entry["post_ids"] = [], []
+        state["boards"][key] = entry
         return
 
     send_list.sort(key=lambda s: (
-        KIND_ORDER.get(s["meta"]["kind"], 99),
-        s["meta"].get("rev") or "",
-        s["meta"]["name"].lower(),
-    ))
-
+        KIND_ORDER.get(s["meta"]["kind"], 99), s["meta"].get("rev") or "", s["meta"]["name"].lower()))
     files_meta = [s["meta"] for s in send_list]
     caption = build_caption(key, entry, files_meta)
 
@@ -617,14 +738,13 @@ async def publish_board(state: dict, key: str, pend: dict, extra_delete_ids: lis
     try:
         for ci in range(0, len(send_list), ALBUM_SIZE):
             chunk = send_list[ci:ci + ALBUM_SIZE]
-            cap = caption if ci == 0 else ""
-            msgs = await send_chunk(chunk, cap)
+            msgs = await send_chunk(chunk, caption if ci == 0 else "")
             for s, m in zip(chunk, msgs):
                 s["meta"]["msg_id"] = m.id
                 new_ids.append(m.id)
             await asyncio.sleep(0.4)
     except Exception:
-        if new_ids:
+        if new_ids:  # откат частичной публикации; старая карточка остаётся нетронутой
             try:
                 await tg.delete_messages(TARGET, new_ids)
             except Exception:
@@ -641,153 +761,64 @@ async def publish_board(state: dict, key: str, pend: dict, extra_delete_ids: lis
     state["boards"][key] = entry
     for it in pend["items"]:
         state["files"][it["sha"]] = {"board": key, "name": it["name"]}
-        if it["sig"]:
-            state["file_sigs"][it["sig"]] = it["sha"]
         if it["doc_key"]:
             state["doc_ids"][it["doc_key"]] = it["sha"]
-    log(f"  [{key}] опубликовано файлов: {len(files_meta)}")
+    log(f"  [{key}] опубликовано файлов: {len(files_meta)} (новых {added}, убрано {removed})")
 
 
-async def cleanup_and_merge_target_channel(state: dict, deadline: float) -> None:
-    log("== Проверка и склейка дублей в целевом канале...")
-    all_msgs = [m async for m in tg.iter_messages(TARGET, reverse=True, limit=2000)]
-    if not all_msgs:
+# ------------------------------------------------------------------ cleanup (ручной)
+
+async def cleanup_target(state: dict, mode: str, deadline: float) -> None:
+    """Работает по state, а не по разбору канала. Удаляет только точные дубли (тот же document.id).
+    off — ничего, dry — только отчёт, apply — пересобирает затронутые карточки.
+    Сообщения вне state (сироты) никогда не удаляются автоматически, только перечисляются."""
+    if mode not in ("dry", "apply"):
         return
+    log(f"== Cleanup ({mode})")
+    referenced: set[int] = set()
+    touched = 0
 
-    units = build_units(all_msgs)
-    grouped: dict[str, dict] = {}
-
-    for unit in units:
+    for key, entry in list(state["boards"].items()):
         if time.monotonic() > deadline:
             break
-        media_msgs = [m for m in unit if (m.document or m.photo)]
-        if not media_msgs:
+        ids = entry.get("post_ids") or []
+        referenced.update(ids)
+        if not ids:
             continue
-
-        caption = "\n".join(m.message for m in unit if m.message).strip()
-        names = [safe_name(m.file.name, f"file_{m.id}") if (m.file and m.file.name) else f"photo_{m.id}.jpg" for m in media_msgs]
-        blob = " ".join([caption] + names)
-
-        key, disp = extract_board(blob)
-        if not key:
-            m_board = re.search(r"Плата:\s*([A-Z0-9._-]+)", caption, re.I)
-            if m_board:
-                key, disp = canonical_board(m_board.group(1))
-        if not key:
-            continue
-
-        g = grouped.setdefault(key, {
-            "board": disp,
-            "models": [],
-            "notes": [],
-            "units": [],
-            "msg_ids": [],
-            "items": [],
-            "sigs": set(),
-        })
-        if disp and len(disp) > len(g["board"]):
-            g["board"] = disp
-        g["units"].append(unit)
-        g["msg_ids"].extend(m.id for m in unit)
-
-        for line in caption.splitlines():
-            line_s = line.strip()
-            if line_s.startswith("💻 "):
-                for mo in line_s[2:].split("/"):
-                    mo = mo.strip()
-                    if mo and mo.lower() not in [x.lower() for x in g["models"]]:
-                        g["models"].append(mo)
-            elif line_s.startswith("• "):
-                note = line_s[2:].strip()
-                if note and note not in g["notes"]:
-                    g["notes"].append(note)
-
-        for m in media_msgs:
-            is_photo = bool(m.photo and not m.document)
-            raw_name = m.file.name if (m.file and m.file.name) else ""
-            name = safe_name(raw_name, f"photo_{m.id}.jpg" if is_photo else f"file_{m.id}")
-            size = (m.file.size if m.file and m.file.size else 0)
-            sig = norm_filename_sig(name, size) if (not is_photo and raw_name and size > 0) else ""
-
-            if sig and sig in g["sigs"]:
+        got = await tg_call(tg.get_messages, TARGET, ids=ids)
+        by_id = {m.id: m for m in got if m}
+        seen, dups, missing = set(), 0, 0
+        for f in entry["files"]:
+            om = by_id.get(f.get("msg_id"))
+            if not (om and om.media):
+                missing += 1
                 continue
-            if sig:
-                g["sigs"].add(sig)
-
-            g["items"].append({
-                "name": name,
-                "size": size,
-                "sig": sig,
-                "sha": f"chan-{m.id}-{size}",
-                "doc_key": str(m.document.id) if m.document else None,
-                "src": m,
-                "is_photo": is_photo,
-                "data": None,
-                "inner": [],
-                "kind": kind_for(name, "other", []),
-                "rev": extract_rev(name) or extract_rev(caption),
-            })
-
-    merged_count = 0
-    for key, g in grouped.items():
-        if time.monotonic() > deadline:
-            break
-        total_raw_media = sum(len([m for m in u if (m.document or m.photo)]) for u in g["units"])
-        has_dup_posts = len(g["units"]) > 1
-        has_dup_files = len(g["items"]) < total_raw_media
-
-        if has_dup_posts or has_dup_files:
-            log(f"   [{key}] склейка: постов было {len(g['units'])}, файлов {total_raw_media} -> {len(g['items'])}")
-            state["boards"].pop(key, None)
-            pend = {
-                "board": g["board"],
-                "models": g["models"],
-                "notes": g["notes"],
-                "items": g["items"],
-            }
+            did = doc_id_of(om)
+            if did and did in seen:
+                dups += 1
+            elif did:
+                seen.add(did)
+        if not (dups or missing):
+            continue
+        touched += 1
+        log(f"   [{key}] дублей: {dups}, пропавших: {missing}")
+        if mode == "apply":
             try:
-                await publish_board(state, key, pend, extra_delete_ids=g["msg_ids"])
-                merged_count += 1
+                await publish_board(state, key, {"board": "", "models": [], "notes": [], "items": []}, force=True)
                 await asyncio.sleep(0.8)
             except Exception as e:
-                log(f"   [{key}] ошибка склейки: {e}")
-        else:
-            state["boards"][key] = {
-                "board": g["board"],
-                "models": g["models"][:6],
-                "notes": g["notes"][-3:],
-                "files": [
-                    {
-                        "name": it["name"],
-                        "size": it["size"],
-                        "sig": it["sig"],
-                        "kind": it["kind"],
-                        "rev": it["rev"],
-                        "sha": it["sha"],
-                        "msg_id": it["src"].id,
-                    }
-                    for it in g["items"]
-                ],
-                "post_ids": g["msg_ids"],
-            }
+                log(f"   [{key}] ошибка пересборки: {e}")
 
-    for k in list(state["boards"].keys()):
-        ck, _ = canonical_board(k)
-        if ck and ck != k and ck in state["boards"]:
-            del state["boards"][k]
-
+    orphans = []
+    async for m in tg.iter_messages(TARGET, limit=ORPHAN_SCAN):  # новейшие первыми
+        if (m.document or m.photo) and m.id not in referenced:
+            orphans.append(m.id)
+    state["orphans"] = orphans[:1000]
+    log(f"== Cleanup: затронуто карточек {touched}; сообщений с файлами вне state: {len(orphans)} (см. state['orphans'])")
     save_state(state)
-    log(f"== Склейка завершена, объединено плат: {merged_count}")
 
 
-async def resolve_entity(target):
-    try:
-        return await tg_call(tg.get_entity, target, timeout_sec=30.0)
-    except ValueError:
-        async for _ in tg.iter_dialogs(limit=200):
-            pass
-        return await tg_call(tg.get_entity, target, timeout_sec=30.0)
-
+# ------------------------------------------------------------------ каналы
 
 async def process_channel(state: dict, ch_url: str, deadline: float) -> None:
     entity = await resolve_entity(ch_url)
@@ -799,76 +830,104 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> None:
         entity, min_id=min_id, reverse=True, limit=MAX_MESSAGES_PER_RUN)]
     units = build_units(msgs)
     if len(msgs) >= MAX_MESSAGES_PER_RUN and len(units) > 1:
-        units = units[:-1]
+        units = units[:-1]  # последний альбом мог обрезаться лимитом
     log(f"   сообщений: {len(msgs)}, единиц: {len(units)}")
 
     pending: dict = {}
     run_hashes: set = set()
-    run_sigs: set = set()
     committed_id = min_id
     latest_seen_id = min_id
-    since_flush = 0
+    ai_queue: list[dict] = []
     stop_channel = False
 
-    async def flush() -> None:
-        nonlocal since_flush, committed_id
+    async def flush_ai_and_publish(ai_deadline: float) -> None:
+        nonlocal committed_id
+        if ai_queue:
+            batch_req = [
+                {"id": q["uid"], "files": (q["names"] + q["inner"])[:20], "text": q["caption"][:600]}
+                for q in ai_queue
+            ]
+            ai_results = await asyncio.to_thread(classify_batch, batch_req, ai_deadline)
+            for q in ai_queue:
+                meta = ai_results.get(q["uid"]) or DEFAULT_META
+                apply_unit_meta(state, ch_key, q["items"], q["caption"], meta, pending)
+            ai_queue.clear()
+
         for key in list(pending.keys()):
-            p = pending[key]
-            await publish_board(state, key, p)
+            await publish_board(state, key, pending[key])
             del pending[key]
-            await asyncio.sleep(0.6)
-        since_flush = 0
+            await asyncio.sleep(0.5)
+
         committed_id = latest_seen_id
         state["last_ids"][ch_key] = committed_id
         save_state(state)
 
     for idx, unit in enumerate(units, start=1):
-        if idx % 20 == 0:
-            log(f"   [{ch_key}] единица {idx}/{len(units)}, в очереди плат: {len(pending)}")
+        if idx % 10 == 0:
+            log(f"   [{ch_key}] {idx}/{len(units)} (в AI-батче: {len(ai_queue)})")
         if time.monotonic() > deadline:
             log("   лимит времени, останавливаюсь")
             stop_channel = True
             break
-        try:
-            queued = await handle_unit(state, ch_key, unit, pending, run_hashes, run_sigs, deadline)
-        except TransientError as e:
-            log(f"   временный сбой, продолжу в следующий раз: {e}")
-            stop_channel = True
+
+        cands = [m for m in unit if is_candidate(m)]
+        unit_max = max(m.id for m in unit)
+        items = []
+        for m in cands:
+            try:
+                it = await prepare_item(m, state, run_hashes)
+            except TransientError as e:
+                fk = f"{ch_key}:{m.id}"
+                state["fails"][fk] = state["fails"].get(fk, 0) + 1
+                if state["fails"][fk] >= 3:
+                    log(f"   msg {m.id} падает {state['fails'][fk]} раза подряд, пропускаю: {e}")
+                    continue
+                log(f"   временный сбой Telegram (msg {m.id}): {e}")
+                stop_channel = True
+                break
+            if it:
+                items.append(it)
+                run_hashes.add(it["sha"])
+        if stop_channel:
             break
 
-        latest_seen_id = max(m.id for m in unit)
-        if not pending:
-            committed_id = latest_seen_id
-            state["last_ids"][ch_key] = committed_id
-        elif queued:
-            since_flush += 1
+        latest_seen_id = unit_max
+        if not items:
+            if not pending and not ai_queue:
+                committed_id = latest_seen_id
+                state["last_ids"][ch_key] = committed_id
+            continue
 
-        if since_flush >= FLUSH_EVERY:
+        ai_queue.append({
+            "uid": idx,
+            "items": items,
+            "caption": "\n".join(m.message for m in unit if m.message).strip(),
+            "names": [i["name"] for i in items],
+            "inner": [n for i in items for n in i["inner"]],
+        })
+
+        if len(ai_queue) >= AI_BATCH_SIZE:
             try:
-                await flush()
-            except TransientError as e:
-                log(f"   временный сбой при публикации: {e}")
-                stop_channel = True
-                break
+                await flush_ai_and_publish(deadline)
             except Exception as e:
-                log(f"   сбой публикации: {e}")
+                log(f"   сбой обработки/публикации: {e}")
                 stop_channel = True
                 break
 
-    if not stop_channel and pending:
+    # Всё, что собрано ДО сбоя/лимита времени, всё равно доводим до публикации (с небольшим запасом по времени).
+    if ai_queue or pending:
         try:
-            await flush()
+            await flush_ai_and_publish(deadline + 180)
         except Exception as e:
             log(f"   сбой финальной публикации: {e}")
 
-    state["last_ids"][ch_key] = committed_id
     save_state(state)
 
 
 async def main() -> None:
     global TARGET
     state = load_state()
-    log(f"Модели Gemini: {GEMINI_MODELS}")
+    log(f"Модели Gemini: {GEMINI_MODELS}; cleanup: {CLEANUP_MODE}")
     deadline = time.monotonic() + MAX_RUNTIME_MIN * 60
 
     await tg.connect()
@@ -877,7 +936,7 @@ async def main() -> None:
             sys.exit("TG_SESSION невалидна: сгенерируйте её заново")
         TARGET = await resolve_entity(TARGET_CHANNEL_ID)
 
-        await cleanup_and_merge_target_channel(state, deadline)
+        await cleanup_target(state, CLEANUP_MODE, deadline)
 
         for ch in CHANNELS:
             if time.monotonic() > deadline:
