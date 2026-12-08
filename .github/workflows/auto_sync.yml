@@ -5,18 +5,23 @@ on:
   schedule:
     - cron: "*/30 * * * *"
 
+concurrency:
+  group: archive-sync-lock
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 360
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+          cache: "pip"
       - run: |
           if [ -f requirements.txt ]; then
             pip install -r requirements.txt
@@ -30,8 +35,8 @@ jobs:
           TG_SESSION: ${{ secrets.TG_SESSION }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TARGET_CHANNEL_ID: ${{ secrets.TARGET_CHANNEL_ID }}
-          MAX_RUNTIME_MIN: "300"
-          MAX_MESSAGES_PER_RUN: "500"
+          MAX_RUNTIME_MIN: "24"
+          MAX_MESSAGES_PER_RUN: "300"
         run: python auto_sync.py
       - name: Commit state
         if: always()
@@ -39,6 +44,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add archive_state_v2.json
-          git diff --staged --quiet || git commit -m "Sync archive_state_v2.json"
-          git push
-          
+          if ! git diff --staged --quiet; then
+            git commit -m "Sync archive_state_v2.json"
+            git pull --rebase origin "${{ github.ref_name }}"
+            git push
+          fi
