@@ -33,7 +33,7 @@ jobs:
           TG_API_HASH: ${{ secrets.TG_API_HASH }}
           TG_SESSION: ${{ secrets.TG_SESSION }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: "gemini-3.5-flash-lite"
+          GEMINI_MODELS: "gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-3.6-flash,gemini-3.8-flash,gemini-4-hydrogen"
           TARGET_CHANNEL_ID: ${{ secrets.TARGET_CHANNEL_ID }}
           MAX_RUNTIME_MIN: "24"
           MAX_MESSAGES_PER_RUN: "300"
