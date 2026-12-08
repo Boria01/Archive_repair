@@ -1,6 +1,6 @@
 {
  "last_ids": {
-  "BIOSARCHIVE_PHOTOS": 379,
+  "BIOSARCHIVE_PHOTOS": 465,
   "videocard_notebook_resistance": 51,
   "biosarchive": 744,
   "schematicslaptop": 31
@@ -1305,6 +1305,126 @@
   "chan-336-48659706": {
    "board": "LAK453P",
    "name": "GDL56 LA-K453P Rev 1.0(A00) PHOTO.rar"
+  },
+  "2e7e7b6a7ed9274753922ee8d6c08a0f09c6b4430878a5e39e671852cd828c20": {
+   "board": "LAD704P",
+   "name": "BDL50 LA-D704P (REV 4.0).zip"
+  },
+  "2af60455d1084f7f87355b88a885d4e37be5a0e8927356bc87e2e138f3bcf0c5": {
+   "board": "178051",
+   "name": "Marble 17805-1 448.0CE07.0011 .rar"
+  },
+  "5885d755a52c2179c54be121665ef19b6741ca9df6cae75b143f3c77d3346840": {
+   "board": "LAF761P",
+   "name": "DKL50 CSL52 LA-F761P REV 1.0 2017-09-15 PHOTO.rar"
+  },
+  "290142233369455818de21f300688038f78ae158c27e0b44367f783a5c4e2732": {
+   "board": "NMA471",
+   "name": "BMWC1 BMWC2 NM-A471 REV 2.0 2015-07-10 PHOTO.rar"
+  },
+  "3f1219e4cad93db4b9392907b4cdc256709376918e320065e2488b169ba863c7": {
+   "board": "LAC831P",
+   "name": "DELL_Latitude_E5470_ADP70_LA_C831P_REV_3_0A02_2015_11_19_PHOTO.rar"
+  },
+  "09f310864f6f5f1c055533aed6d9aaaff940080a1934308141e2a1defe1e5168": {
+   "board": "MS16R5",
+   "name": "MSI GF63 THIN 10SC MS-16R5 VER 1.0 N18P-G61-A-A1  PHOTO.rar"
+  },
+  "9d4a82f6c51fa348425e3935703ddd2835188adcedaaaca44d991b91257b235a": {
+   "board": "NMB901",
+   "name": "LENOVO ThinkPad T490 NM-B901 FT490 FT492 FT590 FP531 photo.zip"
+  },
+  "74e06809542e11f72453cd62c0ff852ea602f70e147163eed86709be95f59dac": {
+   "board": "NMB501",
+   "name": "LENOVO THINKPAD T480 LCFC NM-B501 PHOTO.rar"
+  },
+  "part-2b03e487cc327cdec0e67ffd059717914637f9933c76d8bab941f5193bf13f02": {
+   "board": "MS16P71",
+   "name": "MSI MS-16P71 VER 1.0 N18E-G3-A1 PHOTO.rar"
+  },
+  "adaf5980377f79e9b595334de941ad6df46c9b90edfb13f43a5682bb90b64318": {
+   "board": "MS15821",
+   "name": "MS-15821 VER 2.0 PHOTO.rar"
+  },
+  "b9e2e8f856ddcbb783cae110012edf5e5b53302990b710dc3ecfbfb27773c846": {
+   "board": "187531M",
+   "name": "Slinky WHL MB 18753-1M PHOTO.rar"
+  },
+  "450b656974662177b74ec55aa82f38207f3af5e39fdcf918eb9723141b606d08": {
+   "board": "LAK491P",
+   "name": "DELL_LATITUDE_5420_COMPAL_LA-K491P HD  PHOTO.rar"
+  },
+  "80790e2fb1c507f28dc4901371aaf29dcf28f00176eb773a3545bfabc484957a": {
+   "board": "NMA931",
+   "name": "LENOVO Thinkpad CT470 T470 NM-A931 Rev2.0 PHOTO.rar"
+  },
+  "ef997636751e9cf458b6a848c2039594ebfee8749236405f5fe9162927c85a35": {
+   "board": "DANJJMB1AA0",
+   "name": "ASUS FX506H MB DANJJMB1AA0 Quanta NJJ PHOTO.rar"
+  },
+  "81ccca247f52b0668eb482a2e33eea5db4ab7b64dbf9f5340be7258f0469b437": {
+   "board": "DAH98AMBAD0",
+   "name": "QUANTA H95A REV D DAH98AMBAD0 REV D PHOTO.rar"
+  },
+  "e77675044728d418f5608100f1528799de855bf18a2397b3645ef8635f738f45": {
+   "board": "NMD362",
+   "name": "HT4B1 HX3B0 NM-D362 REV 3.0 PHOTO.rar"
+  },
+  "1828f26346a010e29eb218534c5134e5f4edcf14e48e441ead5f5f5d52e42b46": {
+   "board": "6050A3068501",
+   "name": "ASHMORE_6050A3068501_MB_A01_A1_19C1_Ashmore_Picasso_uma_PHOTO.rar"
+  },
+  "ca39ae10233232e586a6c9848f44ebeae3141ef0a33c0b2824acf50f81dd7a91": {
+   "board": "DA0NJNMBAD0",
+   "name": "QUANTA NJN DA0NJNMBAD0 REV D PHOTO.rar"
+  },
+  "dad90405168df181b2e0858da5e6c6fdcb0c2fc5272edec07a7271786c58ee21": {
+   "board": "NB8606",
+   "name": "HuaQin NB8606_MB_V4 PHOTO.rar"
+  },
+  "c65fc1a8a2e9294789c04125d265d8573d5d232e427daa402840711272bdfa2b": {
+   "board": "LAL247P",
+   "name": "DELL VOSTRO 3510_COMPAL LA-L247P PHOTO .zip"
+  },
+  "c211f2285dc39495f318e1beb936bf3baa2e359c41e3c807071e403e1ffeb3d8": {
+   "board": "UX434F",
+   "name": "ASUS UX434F UX334FL REV 2.0 PHOTO.rar"
+  },
+  "9bb4b42ce5e1ea96481a1e7a528c4f296d0a72b12750ffb2a638da838c16ad2b": {
+   "board": "178051",
+   "name": "Xiaomi Mi Notebook Air 13.3 (Marble 17805-1) PHOTO.rar"
+  },
+  "e80126cfc3a8a11fff5a378995a936a47310e197ab983ea8abc924868f5aee74": {
+   "board": "LA9933P",
+   "name": "COMPAL VAL90 LA-9933P REV 1.0 PHOTO.rar"
+  },
+  "7b76dd5dcaec15147cd8d18e9aa07f9199a6d7ec6403fc342dac41fb8cabe4ef": {
+   "board": "N156CCF01MB",
+   "name": "INTEL spirit 1 N156CCF01-MB PDF  .rar"
+  },
+  "097dc4377b5e100f3a6444cdecc4f001ee1b3fd8186fed87b2a1f27bae0a88c6": {
+   "board": "NMC821",
+   "name": "LCFC_NM-C821 PHOTO.rar"
+  },
+  "96063121551a7a7308e6e8212e4bb5a3e034269ed42e1b493f6bc93cdbffdf89": {
+   "board": "LAF031P",
+   "name": "HP 14-b DCM40 LA-F031P REV 1.0 PHOTO.rar"
+  },
+  "5a6760190f3d7549d45430b482934710e269f4b70809969277f67d45d9c158a0": {
+   "board": "X570ZD",
+   "name": "ASUS F570ZD - X570ZD REV 2.0 PHOTO.rar"
+  },
+  "3f674f7f4954eb491b33cec6cc51be5b8aa8b11fd6220f77a53363c645230fb8": {
+   "board": "DA0P5DMB8C0",
+   "name": "HP 15-DY DA0P5DMB8C0 - P5D PHOTO.rar"
+  },
+  "d00b5516d52c79d6073e996d7e61264a07511d73e2f56ca1adf04e71cb8ecd72": {
+   "board": "6050A3348801",
+   "name": "ASUS_G513R_G513R G513RM 6050A3348801-MB-A01 HD PHOTO.rar"
+  },
+  "504573ca144dc4a2c0379eeb1175123c1c91c2b62bef7dcbde6748188d33a56a": {
+   "board": "LAJ191P",
+   "name": "COMPAL LA-J191P PHOTO.rar"
   }
  },
  "doc_ids": {
@@ -1646,7 +1766,37 @@
   "5825718847457465227": "08e987ad973047fa8d30ea074131f42310deab2451132849a532edd166fd5d0d",
   "5875024509374829115": "86e3a75aa251ab6dd462179d40e82d95fc43e8565f18c842b9de4dec3c851039",
   "5972176983142962305": "f7bdf08ddb2e078420e2056793e0e096a5b1c356070a3680538fc8e8ef0b9ef7",
-  "6019527245234705200": "7afe8273611e29c856915cbf5815a11da9f8507feb390502ab93b6eea2c21b30"
+  "6019527245234705200": "7afe8273611e29c856915cbf5815a11da9f8507feb390502ab93b6eea2c21b30",
+  "6019527245234705212": "2e7e7b6a7ed9274753922ee8d6c08a0f09c6b4430878a5e39e671852cd828c20",
+  "6035264009702216043": "2af60455d1084f7f87355b88a885d4e37be5a0e8927356bc87e2e138f3bcf0c5",
+  "5778631037932277842": "5885d755a52c2179c54be121665ef19b6741ca9df6cae75b143f3c77d3346840",
+  "5785262188264428457": "290142233369455818de21f300688038f78ae158c27e0b44367f783a5c4e2732",
+  "5812066447798571153": "3f1219e4cad93db4b9392907b4cdc256709376918e320065e2488b169ba863c7",
+  "5812066447798571156": "09f310864f6f5f1c055533aed6d9aaaff940080a1934308141e2a1defe1e5168",
+  "5888680031474947341": "9d4a82f6c51fa348425e3935703ddd2835188adcedaaaca44d991b91257b235a",
+  "5890984285724218571": "74e06809542e11f72453cd62c0ff852ea602f70e147163eed86709be95f59dac",
+  "5900094078862759786": "part-2b03e487cc327cdec0e67ffd059717914637f9933c76d8bab941f5193bf13f02",
+  "5917773349664068510": "adaf5980377f79e9b595334de941ad6df46c9b90edfb13f43a5682bb90b64318",
+  "5922603800597631708": "b9e2e8f856ddcbb783cae110012edf5e5b53302990b710dc3ecfbfb27773c846",
+  "5922607322470814263": "450b656974662177b74ec55aa82f38207f3af5e39fdcf918eb9723141b606d08",
+  "5949594908389020495": "80790e2fb1c507f28dc4901371aaf29dcf28f00176eb773a3545bfabc484957a",
+  "5949594908389020504": "ef997636751e9cf458b6a848c2039594ebfee8749236405f5fe9162927c85a35",
+  "5949594908389020518": "81ccca247f52b0668eb482a2e33eea5db4ab7b64dbf9f5340be7258f0469b437",
+  "5958706153226506723": "e77675044728d418f5608100f1528799de855bf18a2397b3645ef8635f738f45",
+  "6034933511968789496": "1828f26346a010e29eb218534c5134e5f4edcf14e48e441ead5f5f5d52e42b46",
+  "5798759088632371455": "ca39ae10233232e586a6c9848f44ebeae3141ef0a33c0b2824acf50f81dd7a91",
+  "5825854916316371037": "dad90405168df181b2e0858da5e6c6fdcb0c2fc5272edec07a7271786c58ee21",
+  "5845933231295173956": "c65fc1a8a2e9294789c04125d265d8573d5d232e427daa402840711272bdfa2b",
+  "5854841611942369104": "c211f2285dc39495f318e1beb936bf3baa2e359c41e3c807071e403e1ffeb3d8",
+  "5859345211569740038": "9bb4b42ce5e1ea96481a1e7a528c4f296d0a72b12750ffb2a638da838c16ad2b",
+  "5992523136577313386": "e80126cfc3a8a11fff5a378995a936a47310e197ab983ea8abc924868f5aee74",
+  "6015064984667559495": "7b76dd5dcaec15147cd8d18e9aa07f9199a6d7ec6403fc342dac41fb8cabe4ef",
+  "5802972430074909861": "097dc4377b5e100f3a6444cdecc4f001ee1b3fd8186fed87b2a1f27bae0a88c6",
+  "5922645835442558419": "96063121551a7a7308e6e8212e4bb5a3e034269ed42e1b493f6bc93cdbffdf89",
+  "5987582008631498290": "5a6760190f3d7549d45430b482934710e269f4b70809969277f67d45d9c158a0",
+  "5999282006351942947": "3f674f7f4954eb491b33cec6cc51be5b8aa8b11fd6220f77a53363c645230fb8",
+  "5999282006351942951": "d00b5516d52c79d6073e996d7e61264a07511d73e2f56ca1adf04e71cb8ecd72",
+  "6026042822291887305": "504573ca144dc4a2c0379eeb1175123c1c91c2b62bef7dcbde6748188d33a56a"
  },
  "boards": {
   "NMA331": {
@@ -5031,7 +5181,8 @@
    "board": "MS-16P71",
    "models": [],
    "notes": [
-    "Фото платы MS-16P71 Rev 1.0"
+    "Фото платы MS-16P71 Rev 1.0",
+    "Фото материнской платы"
    ],
    "files": [
     {
@@ -5041,11 +5192,20 @@
      "kind": "other",
      "rev": "REV 1.0",
      "sha": "chan-161-67352985",
-     "msg_id": 161
+     "msg_id": 373
+    },
+    {
+     "name": "MSI MS-16P71 VER 1.0 N18E-G3-A1 PHOTO.rar",
+     "size": 67353240,
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "part-2b03e487cc327cdec0e67ffd059717914637f9933c76d8bab941f5193bf13f02",
+     "msg_id": 374
     }
    ],
    "post_ids": [
-    161
+    373,
+    374
    ]
   },
   "DA0PAD": {
@@ -7892,9 +8052,18 @@
    "board": "NM-C821",
    "models": [],
    "notes": [
-    "Фото платы NM-C821 ревизии 1.0"
+    "Фото платы NM-C821 ревизии 1.0",
+    "Фото платы"
    ],
    "files": [
+    {
+     "name": "LCFC_NM-C821 PHOTO.rar",
+     "size": 17514466,
+     "kind": "other",
+     "rev": "",
+     "sha": "097dc4377b5e100f3a6444cdecc4f001ee1b3fd8186fed87b2a1f27bae0a88c6",
+     "msg_id": 391
+    },
     {
      "name": "NM-C821 REV 1.0 PHOTO.rar",
      "size": 3603098,
@@ -7902,11 +8071,12 @@
      "kind": "other",
      "rev": "REV 1.0",
      "sha": "chan-332-3603098",
-     "msg_id": 332
+     "msg_id": 392
     }
    ],
    "post_ids": [
-    332
+    391,
+    392
    ]
   },
   "GARX5LKD": {
@@ -7978,9 +8148,12 @@
   },
   "NMB901": {
    "board": "NM-B901",
-   "models": [],
+   "models": [
+    "Lenovo ThinkPad T490"
+   ],
    "notes": [
-    "Дамп BIOS для платы NM-B901"
+    "Дамп BIOS для платы NM-B901",
+    "Фото материнской платы"
    ],
    "files": [
     {
@@ -7990,11 +8163,20 @@
      "kind": "other",
      "rev": "",
      "sha": "chan-337-186897",
-     "msg_id": 337
+     "msg_id": 370
+    },
+    {
+     "name": "LENOVO ThinkPad T490 NM-B901 FT490 FT492 FT590 FP531 photo.zip",
+     "size": 60559772,
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "9d4a82f6c51fa348425e3935703ddd2835188adcedaaaca44d991b91257b235a",
+     "msg_id": 371
     }
    ],
    "post_ids": [
-    337
+    370,
+    371
    ]
   },
   "NMD231": {
@@ -8050,9 +8232,18 @@
     "HP 15-BS161UR"
    ],
    "notes": [
-    "Фото платы HP 15-BS161UR"
+    "Фото платы HP 15-BS161UR",
+    "Фото платы DKL50 CSL52"
    ],
    "files": [
+    {
+     "name": "DKL50 CSL52 LA-F761P REV 1.0 2017-09-15 PHOTO.rar",
+     "size": 14478916,
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "5885d755a52c2179c54be121665ef19b6741ca9df6cae75b143f3c77d3346840",
+     "msg_id": 364
+    },
     {
      "name": "HP 15-BS161UR LA-F761P r1.0 PHOTO.rar",
      "size": 14525516,
@@ -8060,11 +8251,12 @@
      "kind": "other",
      "rev": "REV 1.0",
      "sha": "chan-341-14525516",
-     "msg_id": 341
+     "msg_id": 365
     }
    ],
    "post_ids": [
-    341
+    364,
+    365
    ]
   },
   "NME051": {
@@ -8224,7 +8416,8 @@
     "MSI GF63 Thin 10SC"
    ],
    "notes": [
-    "Фото платы MSI GF63 Thin"
+    "Фото платы MSI GF63 Thin",
+    "Фото материнской платы"
    ],
    "files": [
     {
@@ -8234,11 +8427,20 @@
      "kind": "other",
      "rev": "",
      "sha": "chan-349-52149992",
-     "msg_id": 349
+     "msg_id": 368
+    },
+    {
+     "name": "MSI GF63 THIN 10SC MS-16R5 VER 1.0 N18P-G61-A-A1  PHOTO.rar",
+     "size": 52072589,
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "09f310864f6f5f1c055533aed6d9aaaff940080a1934308141e2a1defe1e5168",
+     "msg_id": 369
     }
    ],
    "post_ids": [
-    349
+    368,
+    369
    ]
   },
   "NMD011": {
@@ -8498,6 +8700,522 @@
     358,
     359
    ]
+  },
+  "LAD704P": {
+   "board": "LA-D704P",
+   "models": [],
+   "files": [
+    {
+     "name": "BDL50 LA-D704P (REV 4.0).zip",
+     "size": 20746315,
+     "kind": "other",
+     "rev": "REV 4.0",
+     "sha": "2e7e7b6a7ed9274753922ee8d6c08a0f09c6b4430878a5e39e671852cd828c20",
+     "msg_id": 362
+    }
+   ],
+   "notes": [
+    "Фото платы BDL50"
+   ],
+   "post_ids": [
+    362
+   ]
+  },
+  "178051": {
+   "board": "17805-1",
+   "models": [
+    "Xiaomi Mi Notebook Air 13.3"
+   ],
+   "files": [
+    {
+     "name": "Marble 17805-1 448.0CE07.0011 .rar",
+     "size": 15841772,
+     "kind": "other",
+     "rev": "",
+     "sha": "2af60455d1084f7f87355b88a885d4e37be5a0e8927356bc87e2e138f3bcf0c5",
+     "msg_id": 387
+    },
+    {
+     "name": "Xiaomi Mi Notebook Air 13.3 (Marble 17805-1) PHOTO.rar",
+     "size": 10263762,
+     "kind": "other",
+     "rev": "",
+     "sha": "9bb4b42ce5e1ea96481a1e7a528c4f296d0a72b12750ffb2a638da838c16ad2b",
+     "msg_id": 388
+    }
+   ],
+   "notes": [
+    "Фото платы Marble",
+    "Фото платы"
+   ],
+   "post_ids": [
+    387,
+    388
+   ]
+  },
+  "NMA471": {
+   "board": "NM-A471",
+   "models": [],
+   "files": [
+    {
+     "name": "BMWC1 BMWC2 NM-A471 REV 2.0 2015-07-10 PHOTO.rar",
+     "size": 8833945,
+     "kind": "other",
+     "rev": "REV 2.0",
+     "sha": "290142233369455818de21f300688038f78ae158c27e0b44367f783a5c4e2732",
+     "msg_id": 366
+    }
+   ],
+   "notes": [
+    "Фото платы BMWC1 BMWC2"
+   ],
+   "post_ids": [
+    366
+   ]
+  },
+  "LAC831P": {
+   "board": "LA-C831P",
+   "models": [
+    "Dell Latitude E5470"
+   ],
+   "files": [
+    {
+     "name": "DELL_Latitude_E5470_ADP70_LA_C831P_REV_3_0A02_2015_11_19_PHOTO.rar",
+     "size": 18064763,
+     "kind": "other",
+     "rev": "REV 3.0",
+     "sha": "3f1219e4cad93db4b9392907b4cdc256709376918e320065e2488b169ba863c7",
+     "msg_id": 367
+    }
+   ],
+   "notes": [
+    "Фото платы ADP70"
+   ],
+   "post_ids": [
+    367
+   ]
+  },
+  "NMB501": {
+   "board": "NM-B501",
+   "models": [
+    "Lenovo ThinkPad T480"
+   ],
+   "files": [
+    {
+     "name": "LENOVO THINKPAD T480 LCFC NM-B501 PHOTO.rar",
+     "size": 25353617,
+     "kind": "other",
+     "rev": "",
+     "sha": "74e06809542e11f72453cd62c0ff852ea602f70e147163eed86709be95f59dac",
+     "msg_id": 372
+    }
+   ],
+   "notes": [
+    "Фото материнской платы"
+   ],
+   "post_ids": [
+    372
+   ]
+  },
+  "MS15821": {
+   "board": "MS-15821",
+   "models": [],
+   "files": [
+    {
+     "name": "MS-15821 VER 2.0 PHOTO.rar",
+     "size": 4036594,
+     "kind": "other",
+     "rev": "REV 2.0",
+     "sha": "adaf5980377f79e9b595334de941ad6df46c9b90edfb13f43a5682bb90b64318",
+     "msg_id": 375
+    }
+   ],
+   "notes": [
+    "Фото материнской платы"
+   ],
+   "post_ids": [
+    375
+   ]
+  },
+  "187531M": {
+   "board": "18753-1M",
+   "models": [],
+   "files": [
+    {
+     "name": "Slinky WHL MB 18753-1M PHOTO.rar",
+     "size": 30601337,
+     "kind": "other",
+     "rev": "REV 18753",
+     "sha": "b9e2e8f856ddcbb783cae110012edf5e5b53302990b710dc3ecfbfb27773c846",
+     "msg_id": 376
+    }
+   ],
+   "notes": [
+    "Фото платы Slinky WHL MB"
+   ],
+   "post_ids": [
+    376
+   ]
+  },
+  "LAK491P": {
+   "board": "LA-K491P",
+   "models": [
+    "Dell Latitude 5420"
+   ],
+   "files": [
+    {
+     "name": "DELL_LATITUDE_5420_COMPAL_LA-K491P HD  PHOTO.rar",
+     "size": 20428079,
+     "kind": "other",
+     "rev": "",
+     "sha": "450b656974662177b74ec55aa82f38207f3af5e39fdcf918eb9723141b606d08",
+     "msg_id": 377
+    }
+   ],
+   "notes": [
+    "Фото платы Compal LA-K491P"
+   ],
+   "post_ids": [
+    377
+   ]
+  },
+  "NMA931": {
+   "board": "NM-A931",
+   "models": [
+    "ThinkPad T470"
+   ],
+   "files": [
+    {
+     "name": "LENOVO Thinkpad CT470 T470 NM-A931 Rev2.0 PHOTO.rar",
+     "size": 50554736,
+     "kind": "other",
+     "rev": "REV 2.0",
+     "sha": "80790e2fb1c507f28dc4901371aaf29dcf28f00176eb773a3545bfabc484957a",
+     "msg_id": 378
+    }
+   ],
+   "notes": [
+    "Фото платы Lenovo NM-A931"
+   ],
+   "post_ids": [
+    378
+   ]
+  },
+  "DANJJMB1AA0": {
+   "board": "DANJJMB1AA0",
+   "models": [
+    "ASUS FX506H"
+   ],
+   "files": [
+    {
+     "name": "ASUS FX506H MB DANJJMB1AA0 Quanta NJJ PHOTO.rar",
+     "size": 51203537,
+     "kind": "other",
+     "rev": "",
+     "sha": "ef997636751e9cf458b6a848c2039594ebfee8749236405f5fe9162927c85a35",
+     "msg_id": 379
+    }
+   ],
+   "notes": [
+    "Фото платы Quanta NJJ"
+   ],
+   "post_ids": [
+    379
+   ]
+  },
+  "DAH98AMBAD0": {
+   "board": "DAH98AMBAD0",
+   "models": [],
+   "files": [
+    {
+     "name": "QUANTA H95A REV D DAH98AMBAD0 REV D PHOTO.rar",
+     "size": 31633737,
+     "kind": "other",
+     "rev": "REV D",
+     "sha": "81ccca247f52b0668eb482a2e33eea5db4ab7b64dbf9f5340be7258f0469b437",
+     "msg_id": 380
+    }
+   ],
+   "notes": [
+    "Фото платы Quanta H95A"
+   ],
+   "post_ids": [
+    380
+   ]
+  },
+  "NMD362": {
+   "board": "NM-D362",
+   "models": [],
+   "files": [
+    {
+     "name": "HT4B1 HX3B0 NM-D362 REV 3.0 PHOTO.rar",
+     "size": 38839190,
+     "kind": "other",
+     "rev": "REV 3.0",
+     "sha": "e77675044728d418f5608100f1528799de855bf18a2397b3645ef8635f738f45",
+     "msg_id": 381
+    }
+   ],
+   "notes": [
+    "Фото платы NM-D362"
+   ],
+   "post_ids": [
+    381
+   ]
+  },
+  "6050A3068501": {
+   "board": "6050A3068501",
+   "models": [],
+   "files": [
+    {
+     "name": "ASHMORE_6050A3068501_MB_A01_A1_19C1_Ashmore_Picasso_uma_PHOTO.rar",
+     "size": 18602146,
+     "kind": "other",
+     "rev": "REV A01",
+     "sha": "1828f26346a010e29eb218534c5134e5f4edcf14e48e441ead5f5f5d52e42b46",
+     "msg_id": 382
+    }
+   ],
+   "notes": [
+    "Фото платы Ashmore Picasso"
+   ],
+   "post_ids": [
+    382
+   ]
+  },
+  "DA0NJNMBAD0": {
+   "board": "DA0NJNMBAD0",
+   "models": [],
+   "files": [
+    {
+     "name": "QUANTA NJN DA0NJNMBAD0 REV D PHOTO.rar",
+     "size": 16106070,
+     "kind": "other",
+     "rev": "REV D",
+     "sha": "ca39ae10233232e586a6c9848f44ebeae3141ef0a33c0b2824acf50f81dd7a91",
+     "msg_id": 383
+    }
+   ],
+   "notes": [
+    "Фото платы Quanta NJN"
+   ],
+   "post_ids": [
+    383
+   ]
+  },
+  "NB8606": {
+   "board": "NB8606",
+   "models": [],
+   "files": [
+    {
+     "name": "HuaQin NB8606_MB_V4 PHOTO.rar",
+     "size": 22896176,
+     "kind": "other",
+     "rev": "REV V4",
+     "sha": "dad90405168df181b2e0858da5e6c6fdcb0c2fc5272edec07a7271786c58ee21",
+     "msg_id": 384
+    }
+   ],
+   "notes": [
+    "Фото платы HuaQin NB8606"
+   ],
+   "post_ids": [
+    384
+   ]
+  },
+  "LAL247P": {
+   "board": "LA-L247P",
+   "models": [
+    "Dell Vostro 3510"
+   ],
+   "files": [
+    {
+     "name": "DELL VOSTRO 3510_COMPAL LA-L247P PHOTO .zip",
+     "size": 15597917,
+     "kind": "other",
+     "rev": "",
+     "sha": "c65fc1a8a2e9294789c04125d265d8573d5d232e427daa402840711272bdfa2b",
+     "msg_id": 385
+    }
+   ],
+   "notes": [
+    "Фото платы Dell Vostro 3510"
+   ],
+   "post_ids": [
+    385
+   ]
+  },
+  "UX434F": {
+   "board": "ASUS UX434F",
+   "models": [
+    "ASUS UX434F",
+    "ASUS UX334FL"
+   ],
+   "files": [
+    {
+     "name": "ASUS UX434F UX334FL REV 2.0 PHOTO.rar",
+     "size": 13650802,
+     "kind": "other",
+     "rev": "REV 2.0",
+     "sha": "c211f2285dc39495f318e1beb936bf3baa2e359c41e3c807071e403e1ffeb3d8",
+     "msg_id": 386
+    }
+   ],
+   "notes": [
+    "Фото платы"
+   ],
+   "post_ids": [
+    386
+   ]
+  },
+  "LA9933P": {
+   "board": "LA-9933P",
+   "models": [],
+   "files": [
+    {
+     "name": "COMPAL VAL90 LA-9933P REV 1.0 PHOTO.rar",
+     "size": 48847272,
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "e80126cfc3a8a11fff5a378995a936a47310e197ab983ea8abc924868f5aee74",
+     "msg_id": 389
+    }
+   ],
+   "notes": [
+    "Фото платы"
+   ],
+   "post_ids": [
+    389
+   ]
+  },
+  "N156CCF01MB": {
+   "board": "N156CCF01-MB",
+   "models": [],
+   "files": [
+    {
+     "name": "INTEL spirit 1 N156CCF01-MB PDF  .rar",
+     "size": 2362292,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "7b76dd5dcaec15147cd8d18e9aa07f9199a6d7ec6403fc342dac41fb8cabe4ef",
+     "msg_id": 390
+    }
+   ],
+   "notes": [
+    "Документация"
+   ],
+   "post_ids": [
+    390
+   ]
+  },
+  "LAF031P": {
+   "board": "LA-F031P",
+   "models": [
+    "HP 14-b"
+   ],
+   "files": [
+    {
+     "name": "HP 14-b DCM40 LA-F031P REV 1.0 PHOTO.rar",
+     "size": 37284951,
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "96063121551a7a7308e6e8212e4bb5a3e034269ed42e1b493f6bc93cdbffdf89",
+     "msg_id": 393
+    }
+   ],
+   "notes": [
+    "Фото платы"
+   ],
+   "post_ids": [
+    393
+   ]
+  },
+  "X570ZD": {
+   "board": "X570ZD",
+   "models": [
+    "ASUS F570ZD"
+   ],
+   "files": [
+    {
+     "name": "ASUS F570ZD - X570ZD REV 2.0 PHOTO.rar",
+     "size": 24194054,
+     "kind": "other",
+     "rev": "REV 2.0",
+     "sha": "5a6760190f3d7549d45430b482934710e269f4b70809969277f67d45d9c158a0",
+     "msg_id": 394
+    }
+   ],
+   "notes": [
+    "Фото платы"
+   ],
+   "post_ids": [
+    394
+   ]
+  },
+  "DA0P5DMB8C0": {
+   "board": "DA0P5DMB8C0",
+   "models": [
+    "HP 15-DY"
+   ],
+   "files": [
+    {
+     "name": "HP 15-DY DA0P5DMB8C0 - P5D PHOTO.rar",
+     "size": 32952216,
+     "kind": "other",
+     "rev": "",
+     "sha": "3f674f7f4954eb491b33cec6cc51be5b8aa8b11fd6220f77a53363c645230fb8",
+     "msg_id": 395
+    }
+   ],
+   "notes": [
+    "Фото платы"
+   ],
+   "post_ids": [
+    395
+   ]
+  },
+  "6050A3348801": {
+   "board": "6050A3348801",
+   "models": [
+    "ASUS G513R",
+    "ASUS G513RM"
+   ],
+   "files": [
+    {
+     "name": "ASUS_G513R_G513R G513RM 6050A3348801-MB-A01 HD PHOTO.rar",
+     "size": 28656090,
+     "kind": "other",
+     "rev": "REV A01",
+     "sha": "d00b5516d52c79d6073e996d7e61264a07511d73e2f56ca1adf04e71cb8ecd72",
+     "msg_id": 396
+    }
+   ],
+   "notes": [
+    "Фото платы"
+   ],
+   "post_ids": [
+    396
+   ]
+  },
+  "LAJ191P": {
+   "board": "LA-J191P",
+   "models": [],
+   "files": [
+    {
+     "name": "COMPAL LA-J191P PHOTO.rar",
+     "size": 37189302,
+     "kind": "other",
+     "rev": "",
+     "sha": "504573ca144dc4a2c0379eeb1175123c1c91c2b62bef7dcbde6748188d33a56a",
+     "msg_id": 397
+    }
+   ],
+   "notes": [
+    "Фото платы"
+   ],
+   "post_ids": [
+    397
+   ]
   }
  },
  "unsorted": [
@@ -8597,8 +9315,6 @@
    "name": "photo_420.jpg"
   }
  ],
- "file_sigs": {
-  "aceraspire5542g303g25mi.rar:726298": "chan-272-726298",
-  "gdl56lak453prev10a00photo.rar:48659706": "chan-336-48659706"
- }
+ "fails": {},
+ "orphans": []
 }
