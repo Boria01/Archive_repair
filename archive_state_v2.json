@@ -1,6 +1,6 @@
 {
  "last_ids": {
-  "BIOSARCHIVE_PHOTOS": 319,
+  "BIOSARCHIVE_PHOTOS": 323,
   "videocard_notebook_resistance": 51,
   "biosarchive": 744,
   "schematicslaptop": 31
@@ -1197,6 +1197,26 @@
   "383921ad88678c52864576bac61e317c6d986865ecc7bd522b9383b676eb8ba9": {
    "board": "WISTRONJE50CP",
    "name": "acer_aspire_5742_5742z_5736_5736.pdf"
+  },
+  "1cf3cd2e756f3dc200831dfe0846f6812864e18f54d1872d646fb3907d89ae06": {
+   "board": "LAC381P",
+   "name": "APW50 LA-C381P - REV 1B - ZBOOK G3 PCB PHOTO.rar"
+  },
+  "85456b2046eee5ad201069bb784d01eb49ca00f7d20815591de26e77e8f7324a": {
+   "board": "NMC821",
+   "name": "NM-C821 REV 1.0 PHOTO.rar"
+  },
+  "095079380f9d6c3c2ec231b5ade8b2a9fad7dc25d4aa727edf59611d80e1cd1e": {
+   "board": "GARX5LKD",
+   "name": "Gigabyte GA-RX5LKD GA-RX5LXD PHOTO.rar"
+  },
+  "bdbb7c1e729abb1352cd761d10e33d801e2d550c36feecd1fb1f4c3622ab1f78": {
+   "board": "LAD731P",
+   "name": "BAWPA LA-D731P (REV 1.0).zip"
+  },
+  "dc9ee2892bd824504aec49551fec3600a683dbff9f5fd33c3094a2a852a5e8c3": {
+   "board": "LAK483P",
+   "name": "GLA41 LA-K483P Rev1A 2020-12-11 PHOTO.rar"
   }
  },
  "doc_ids": {
@@ -1513,7 +1533,12 @@
   "5868422779568652765": "69e3886401a01ee913e22ce0ca0c97964391cbb83e278b876f3577f67021802e",
   "5868422779568652766": "5163205538bc45b8c026f2653573c6e961a1d6dc01253db9a1f154abb599c76a",
   "5868422779568652767": "3ce542b7cebd4100d3697bd287c93c6d64fdc843e0b19b5513c4e58409882985",
-  "5868422779568652768": "383921ad88678c52864576bac61e317c6d986865ecc7bd522b9383b676eb8ba9"
+  "5868422779568652768": "383921ad88678c52864576bac61e317c6d986865ecc7bd522b9383b676eb8ba9",
+  "5816513701749985515": "1cf3cd2e756f3dc200831dfe0846f6812864e18f54d1872d646fb3907d89ae06",
+  "5827915182063490315": "85456b2046eee5ad201069bb784d01eb49ca00f7d20815591de26e77e8f7324a",
+  "5861518035524784578": "095079380f9d6c3c2ec231b5ade8b2a9fad7dc25d4aa727edf59611d80e1cd1e",
+  "5863769835338468726": "bdbb7c1e729abb1352cd761d10e33d801e2d550c36feecd1fb1f4c3622ab1f78",
+  "5882165798742528856": "dc9ee2892bd824504aec49551fec3600a683dbff9f5fd33c3094a2a852a5e8c3"
  },
  "boards": {
   "NMA331": {
@@ -7223,6 +7248,107 @@
    ],
    "post_ids": [
     330
+   ]
+  },
+  "LAC381P": {
+   "board": "LA-C381P",
+   "models": [
+    "ZBOOK G3"
+   ],
+   "files": [
+    {
+     "name": "APW50 LA-C381P - REV 1B - ZBOOK G3 PCB PHOTO.rar",
+     "kind": "other",
+     "rev": "REV 1B",
+     "sha": "1cf3cd2e756f3dc200831dfe0846f6812864e18f54d1872d646fb3907d89ae06",
+     "msg_id": 331
+    }
+   ],
+   "notes": [
+    "Фото платы HP ZBook G3"
+   ],
+   "post_ids": [
+    331
+   ]
+  },
+  "NMC821": {
+   "board": "NM-C821",
+   "models": [],
+   "files": [
+    {
+     "name": "NM-C821 REV 1.0 PHOTO.rar",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "85456b2046eee5ad201069bb784d01eb49ca00f7d20815591de26e77e8f7324a",
+     "msg_id": 332
+    }
+   ],
+   "notes": [
+    "Фото платы NM-C821 ревизии 1.0"
+   ],
+   "post_ids": [
+    332
+   ]
+  },
+  "GARX5LKD": {
+   "board": "GA-RX5LKD",
+   "models": [],
+   "files": [
+    {
+     "name": "Gigabyte GA-RX5LKD GA-RX5LXD PHOTO.rar",
+     "kind": "other",
+     "rev": "",
+     "sha": "095079380f9d6c3c2ec231b5ade8b2a9fad7dc25d4aa727edf59611d80e1cd1e",
+     "msg_id": 333
+    }
+   ],
+   "notes": [
+    "Фото платы Gigabyte GA-RX5LKD GA-RX5LXD"
+   ],
+   "post_ids": [
+    333
+   ]
+  },
+  "LAD731P": {
+   "board": "LA-D731P",
+   "models": [
+    "BAWPA"
+   ],
+   "files": [
+    {
+     "name": "BAWPA LA-D731P (REV 1.0).zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "bdbb7c1e729abb1352cd761d10e33d801e2d550c36feecd1fb1f4c3622ab1f78",
+     "msg_id": 334
+    }
+   ],
+   "notes": [
+    "Фотографии платы и архивы"
+   ],
+   "post_ids": [
+    334
+   ]
+  },
+  "LAK483P": {
+   "board": "LA-K483P",
+   "models": [
+    "GLA41"
+   ],
+   "files": [
+    {
+     "name": "GLA41 LA-K483P Rev1A 2020-12-11 PHOTO.rar",
+     "kind": "measurements",
+     "rev": "REV 1A",
+     "sha": "dc9ee2892bd824504aec49551fec3600a683dbff9f5fd33c3094a2a852a5e8c3",
+     "msg_id": 335
+    }
+   ],
+   "notes": [
+    "Фото платы и замеров"
+   ],
+   "post_ids": [
+    335
    ]
   }
  },
