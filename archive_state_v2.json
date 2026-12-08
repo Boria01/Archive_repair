@@ -8400,6 +8400,10 @@
    "models": [
     "Acer Aspire 5542G"
    ],
+   "notes": [
+    "Дамп BIOS Acer Aspire 5542G",
+    "дамп прошивки bios acer aspire 5542g"
+   ],
    "files": [
     {
      "name": "acer_aspire_5542g-303g25mi.rar",
@@ -8407,13 +8411,9 @@
      "sig": "aceraspire5542g303g25mi.rar:726298",
      "kind": "other",
      "rev": "",
-     "sha": "chan-272-726298",
+     "sha": "chan-360-726298",
      "msg_id": 360
     }
-   ],
-   "notes": [
-    "Дамп BIOS Acer Aspire 5542G",
-    "дамп прошивки bios acer aspire 5542g"
    ],
    "post_ids": [
     360
@@ -8447,6 +8447,9 @@
    "models": [
     "GDL56"
    ],
+   "notes": [
+    "Фото платы и замеров"
+   ],
    "files": [
     {
      "name": "GDL56 LA-K453P Rev 1.0(A00) PHOTO.rar",
@@ -8454,12 +8457,9 @@
      "sig": "gdl56lak453prev10a00photo.rar:48659706",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "chan-336-48659706",
+     "sha": "chan-361-48659706",
      "msg_id": 361
     }
-   ],
-   "notes": [
-    "Фото платы и замеров"
    ],
    "post_ids": [
     361
