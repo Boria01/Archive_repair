@@ -1,6 +1,6 @@
 {
  "last_ids": {
-  "BIOSARCHIVE_PHOTOS": 352,
+  "BIOSARCHIVE_PHOTOS": 378,
   "videocard_notebook_resistance": 51,
   "biosarchive": 744,
   "schematicslaptop": 31
@@ -1257,6 +1257,46 @@
   "1255b02c0378028f1e84bb65e441c85298c00f207456cf0e065bbfe6d056b90f": {
    "board": "DA0P5F",
    "name": "DA0P5FMB6A0 Rev. A AMD CPU.rar"
+  },
+  "03ace88960eed2bbb8d6f0fa3385daa74ebe101a2a1b7cf300cbe801eaf40c83": {
+   "board": "DA0P5H",
+   "name": "DA0P5HMB8I0 Rev. I Intel CPU​.rar"
+  },
+  "1276698ad3c4bd0153c5f0abf8a0a51cd6fcb38096e8d4d748c9ad803e558cef": {
+   "board": "187441",
+   "name": "HP TPN-W144 18744-1.rar"
+  },
+  "29708c609182a96018e9602b890654c21ff0f7acf22e994fddd1355693dde50c": {
+   "board": "MS16R5",
+   "name": "MSI GF63 THIN 10SC MS-16R5 photo.zip"
+  },
+  "6838e1a42f08b06dba605926703c9cfbaefdb0ff37d0c6add212e7e3b7d92988": {
+   "board": "LA5681P",
+   "name": "NALG0 LA-5681P REV 1A HD PHOTO.rar"
+  },
+  "1832461c31721fb1c278dc8c4e823952fc8101e1719bf759b4f1d752c581028a": {
+   "board": "NMD011",
+   "name": "GE4B0 GE5B0 NM-D011 REV 1.0.rar"
+  },
+  "468b5d985ccf73a7e1ebbb1d17908b1d239d6b427ee9ec34d48e098967328b8c": {
+   "board": "NMA074",
+   "name": "Lenovo_Yoga_2_Pro_Model_20266_NM_A074_VIUU3_Rev_1_0_2013_08_02_KONA.zip"
+  },
+  "08e987ad973047fa8d30ea074131f42310deab2451132849a532edd166fd5d0d": {
+   "board": "LAE791P",
+   "name": "HP_15_bs027nl_CSL50_CSL52_LA_E791P_REWV_2_0_2017_07_18_Core_i3_6006U.rar"
+  },
+  "86e3a75aa251ab6dd462179d40e82d95fc43e8565f18c842b9de4dec3c851039": {
+   "board": "MS16P11",
+   "name": "MSI GE73VR 7RE MSI MS-16P11 ver1.0 PHOTO.rar"
+  },
+  "f7bdf08ddb2e078420e2056793e0e096a5b1c356070a3680538fc8e8ef0b9ef7": {
+   "board": "LAL171P",
+   "name": "GOG20_LA_L171P_Rev_1A_Lenovo_IdeaPad_Gaming_3_15ACH6_REV_1A_2021.zip"
+  },
+  "7afe8273611e29c856915cbf5815a11da9f8507feb390502ab93b6eea2c21b30": {
+   "board": "112431",
+   "name": "HP ProBook 4540S Rocky_Intel 11243-1 48.4SI01.011 UMA photo.zip"
   }
  },
  "doc_ids": {
@@ -1587,7 +1627,18 @@
   "5965322975547756271": "c83c173325e3f293eed00599536e60fb5b19512f5aedf6a03fcf5ed639c0626d",
   "5974161176429334654": "fda1eda95118a748a0f3222b533f09c21926b460a9ac46f897d45c61049ed246",
   "6010601134962511942": "9e7fe40910546abbfacadad3f9a962b0b4668da7b913f2c19940cbcf0570921b",
-  "6019421799492619706": "1255b02c0378028f1e84bb65e441c85298c00f207456cf0e065bbfe6d056b90f"
+  "6019421799492619706": "1255b02c0378028f1e84bb65e441c85298c00f207456cf0e065bbfe6d056b90f",
+  "5904520154330436358": "unsorted",
+  "6019421799492619712": "03ace88960eed2bbb8d6f0fa3385daa74ebe101a2a1b7cf300cbe801eaf40c83",
+  "5764788890913215305": "1276698ad3c4bd0153c5f0abf8a0a51cd6fcb38096e8d4d748c9ad803e558cef",
+  "5785008278387823619": "29708c609182a96018e9602b890654c21ff0f7acf22e994fddd1355693dde50c",
+  "5800893141917634403": "6838e1a42f08b06dba605926703c9cfbaefdb0ff37d0c6add212e7e3b7d92988",
+  "5805524864714412753": "1832461c31721fb1c278dc8c4e823952fc8101e1719bf759b4f1d752c581028a",
+  "5807608696947086351": "468b5d985ccf73a7e1ebbb1d17908b1d239d6b427ee9ec34d48e098967328b8c",
+  "5825718847457465227": "08e987ad973047fa8d30ea074131f42310deab2451132849a532edd166fd5d0d",
+  "5875024509374829115": "86e3a75aa251ab6dd462179d40e82d95fc43e8565f18c842b9de4dec3c851039",
+  "5972176983142962305": "f7bdf08ddb2e078420e2056793e0e096a5b1c356070a3680538fc8e8ef0b9ef7",
+  "6019527245234705200": "7afe8273611e29c856915cbf5815a11da9f8507feb390502ab93b6eea2c21b30"
  },
  "boards": {
   "NMA331": {
@@ -1635,7 +1686,8 @@
   "LAE791P": {
    "board": "LA-E791P",
    "models": [
-    "15-BS057UR"
+    "15-BS057UR",
+    "HP 15-bs027nl"
    ],
    "files": [
     {
@@ -1643,14 +1695,23 @@
      "kind": "other",
      "rev": "REV 1.0",
      "sha": "b638f1fd8f52ef6ad8f57edfd20d52b2942693839701533dafd4bf9fd576dc31",
-     "msg_id": 5
+     "msg_id": 354
+    },
+    {
+     "name": "HP_15_bs027nl_CSL50_CSL52_LA_E791P_REWV_2_0_2017_07_18_Core_i3_6006U.rar",
+     "kind": "other",
+     "rev": "REV 2.0",
+     "sha": "08e987ad973047fa8d30ea074131f42310deab2451132849a532edd166fd5d0d",
+     "msg_id": 355
     }
    ],
    "notes": [
-    "Фотографии платы HP 15-BS057UR"
+    "Фотографии платы HP 15-BS057UR",
+    "Фото материнской платы ноутбука HP"
    ],
    "post_ids": [
-    5
+    354,
+    355
    ]
   },
   "LAF943P": {
@@ -1707,14 +1768,23 @@
      "kind": "other",
      "rev": "REV 1A",
      "sha": "afd0b0fa4338733a5e5820a8adae7af73119063a8e92aa6bb202bd1141997dc5",
-     "msg_id": 8
+     "msg_id": 350
+    },
+    {
+     "name": "NALG0 LA-5681P REV 1A HD PHOTO.rar",
+     "kind": "other",
+     "rev": "REV 1A",
+     "sha": "6838e1a42f08b06dba605926703c9cfbaefdb0ff37d0c6add212e7e3b7d92988",
+     "msg_id": 351
     }
    ],
    "notes": [
-    "Фото платы LA-5681P ревизии 1A"
+    "Фото платы LA-5681P ревизии 1A",
+    "Фото платы в высоком разрешении"
    ],
    "post_ids": [
-    8
+    350,
+    351
    ]
   },
   "LA6552P": {
@@ -6195,14 +6265,23 @@
      "kind": "bios",
      "rev": "",
      "sha": "976d4395541327f6c8b9fa5aecea796871fbe38218e0b31a48477ed10cd680da",
-     "msg_id": 247
+     "msg_id": 358
+    },
+    {
+     "name": "HP ProBook 4540S Rocky_Intel 11243-1 48.4SI01.011 UMA photo.zip",
+     "kind": "other",
+     "rev": "",
+     "sha": "7afe8273611e29c856915cbf5815a11da9f8507feb390502ab93b6eea2c21b30",
+     "msg_id": 359
     }
    ],
    "notes": [
-    "BIOS dump for HP Probook 4540s"
+    "BIOS dump for HP Probook 4540s",
+    "Фото платы HP ProBook 4540S Rocky_Intel UMA"
    ],
    "post_ids": [
-    247
+    358,
+    359
    ]
   },
   "DA0XY1": {
@@ -7606,6 +7685,144 @@
    "post_ids": [
     346
    ]
+  },
+  "DA0P5H": {
+   "board": "DA0P5HMB8I0",
+   "models": [],
+   "files": [
+    {
+     "name": "DA0P5HMB8I0 Rev. I Intel CPU​.rar",
+     "kind": "bios",
+     "rev": "REV I",
+     "sha": "03ace88960eed2bbb8d6f0fa3385daa74ebe101a2a1b7cf300cbe801eaf40c83",
+     "msg_id": 347
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для платы DA0P5HMB8I0 ревизии I"
+   ],
+   "post_ids": [
+    347
+   ]
+  },
+  "187441": {
+   "board": "18744-1",
+   "models": [
+    "HP TPN-W144"
+   ],
+   "files": [
+    {
+     "name": "HP TPN-W144 18744-1.rar",
+     "kind": "bios",
+     "rev": "",
+     "sha": "1276698ad3c4bd0153c5f0abf8a0a51cd6fcb38096e8d4d748c9ad803e558cef",
+     "msg_id": 348
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для HP TPN-W144"
+   ],
+   "post_ids": [
+    348
+   ]
+  },
+  "MS16R5": {
+   "board": "MS-16R5",
+   "models": [
+    "MSI GF63 Thin 10SC"
+   ],
+   "files": [
+    {
+     "name": "MSI GF63 THIN 10SC MS-16R5 photo.zip",
+     "kind": "other",
+     "rev": "",
+     "sha": "29708c609182a96018e9602b890654c21ff0f7acf22e994fddd1355693dde50c",
+     "msg_id": 349
+    }
+   ],
+   "notes": [
+    "Фото платы MSI GF63 Thin"
+   ],
+   "post_ids": [
+    349
+   ]
+  },
+  "NMD011": {
+   "board": "NM-D011",
+   "models": [
+    "GE4B0",
+    "GE5B0"
+   ],
+   "files": [
+    {
+     "name": "GE4B0 GE5B0 NM-D011 REV 1.0.rar",
+     "kind": "bios",
+     "rev": "REV 1.0",
+     "sha": "1832461c31721fb1c278dc8c4e823952fc8101e1719bf759b4f1d752c581028a",
+     "msg_id": 352
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для платформы NM-D011"
+   ],
+   "post_ids": [
+    352
+   ]
+  },
+  "NMA074": {
+   "board": "NM-A074",
+   "models": [],
+   "files": [
+    {
+     "name": "Lenovo_Yoga_2_Pro_Model_20266_NM_A074_VIUU3_Rev_1_0_2013_08_02_KONA.zip",
+     "kind": "other",
+     "rev": "",
+     "sha": "468b5d985ccf73a7e1ebbb1d17908b1d239d6b427ee9ec34d48e098967328b8c",
+     "msg_id": 353
+    }
+   ],
+   "notes": [],
+   "post_ids": [
+    353
+   ]
+  },
+  "MS16P11": {
+   "board": "MS-16P11",
+   "models": [],
+   "files": [
+    {
+     "name": "MSI GE73VR 7RE MSI MS-16P11 ver1.0 PHOTO.rar",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "86e3a75aa251ab6dd462179d40e82d95fc43e8565f18c842b9de4dec3c851039",
+     "msg_id": 356
+    }
+   ],
+   "notes": [],
+   "post_ids": [
+    356
+   ]
+  },
+  "LAL171P": {
+   "board": "LA-L171P",
+   "models": [
+    "Lenovo IdeaPad Gaming 3-15ACH6"
+   ],
+   "files": [
+    {
+     "name": "GOG20_LA_L171P_Rev_1A_Lenovo_IdeaPad_Gaming_3_15ACH6_REV_1A_2021.zip",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "f7bdf08ddb2e078420e2056793e0e096a5b1c356070a3680538fc8e8ef0b9ef7",
+     "msg_id": 357
+    }
+   ],
+   "notes": [
+    "Фото платы LA-L171P"
+   ],
+   "post_ids": [
+    357
+   ]
   }
  },
  "unsorted": [
@@ -7683,6 +7900,21 @@
    "channel": "BIOSARCHIVE_PHOTOS",
    "msg_id": 338,
    "name": "photo_338.jpg"
+  },
+  {
+   "channel": "BIOSARCHIVE_PHOTOS",
+   "msg_id": 370,
+   "name": "photo_370.jpg"
+  },
+  {
+   "channel": "BIOSARCHIVE_PHOTOS",
+   "msg_id": 371,
+   "name": "LENOVO G710 DUMBO 2 REV. 2.1 PHOTO.rar"
+  },
+  {
+   "channel": "BIOSARCHIVE_PHOTOS",
+   "msg_id": 372,
+   "name": "photo_372.jpg"
   }
  ]
 }
