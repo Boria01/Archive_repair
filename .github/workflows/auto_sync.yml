@@ -2,6 +2,16 @@ name: Automatic archive sync
 
 on:
   workflow_dispatch:
+    inputs:
+      cleanup_mode:
+        description: "Режим проверки дублей (off / dry / apply)"
+        required: false
+        default: "off"
+        type: choice
+        options:
+          - "off"
+          - "dry"
+          - "apply"
   schedule:
     - cron: "*/30 * * * *"
 
@@ -21,7 +31,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: |
+      - name: Install dependencies
+        run: |
           if [ -f requirements.txt ]; then
             pip install -r requirements.txt
           else
@@ -35,8 +46,14 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODELS: "gemini-3.5-flash-lite"
           TARGET_CHANNEL_ID: ${{ secrets.TARGET_CHANNEL_ID }}
+          STATE_FILE: "archive_state_v2.json"
           MAX_RUNTIME_MIN: "24"
           MAX_MESSAGES_PER_RUN: "300"
+          FULL_HASH_MB: "64"
+          AI_TIMEOUT: "60"
+          MAX_AI_ATTEMPTS: "6"
+          CLEANUP_MODE: ${{ inputs.cleanup_mode || 'off' }}
+          ORPHAN_SCAN: "2000"
         run: python auto_sync.py
       - name: Commit state
         if: always()
