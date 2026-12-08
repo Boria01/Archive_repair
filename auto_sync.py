@@ -14,8 +14,7 @@ from pathlib import Path
 
 print(f"[{datetime.datetime.now(datetime.timezone.utc).isoformat()}Z] auto_sync старт", flush=True)
 
-from google import genai
-from google.genai import types
+import requests
 from telethon import TelegramClient
 from telethon.errors import FloodWaitError
 from telethon.sessions import StringSession
@@ -56,9 +55,9 @@ TG_API_ID = require_int_env("TG_API_ID")
 TG_API_HASH = require_str_env("TG_API_HASH")
 TG_SESSION = require_str_env("TG_SESSION")
 GEMINI_API_KEY = require_str_env("GEMINI_API_KEY")
+GEMINI_MODEL = require_str_env("GEMINI_MODEL", "gemini-3.5-flash-lite").removeprefix("models/")
 TARGET_CHANNEL_ID = require_int_env("TARGET_CHANNEL_ID", -1005684382147)
 
-ENV_GEMINI_MODELS = os.environ.get("GEMINI_MODELS", "").strip()
 STATE_FILE = Path(require_str_env("STATE_FILE", "archive_state_v2.json"))
 MAX_MESSAGES_PER_RUN = require_int_env("MAX_MESSAGES_PER_RUN", 100)
 MAX_RUNTIME_MIN = require_float_env("MAX_RUNTIME_MIN", 20.0)
@@ -67,19 +66,6 @@ FLUSH_EVERY = 10
 CAPTION_LIMIT = 1024
 ALBUM_SIZE = 10
 MAX_UNSORTED = 2000
-
-SKIP_MODEL_SUBSTRINGS = (
-    "embedding", "imagen", "veo", "tts", "audio", "aqa",
-    "image", "computer-use", "pro", "live", "transcribe", "omni", "genie",
-    "nano-banana", "deep-research", "robotics", "learnlm", "exp", "preview-tts",
-)
-
-FALLBACK_GEMINI_MODELS = [
-    "gemini-2.5-flash-lite",
-    "gemini-2.5-flash",
-    "gemini-2.0-flash-lite",
-    "gemini-2.0-flash",
-]
 
 CHANNELS = [
     "https://t.me/BIOSARCHIVE_PHOTOS",
@@ -111,13 +97,32 @@ REV_RE = [re.compile(p, re.I) for p in (
 )]
 
 SKIP_ATTRS = ("video", "sticker", "voice", "audio", "gif", "video_note")
-MODEL_COOLDOWN: dict[str, float] = {}
+
+CLASSIFY_SYSTEM_PROMPT = (
+    "Ты — технический классификатор постов из каналов по ремонту ноутбуков и видеокарт.\n"
+    "Верни ТОЛЬКО валидный JSON без Markdown-обёртки и пояснений:\n"
+    "{\n"
+    '  "is_junk_or_request": false,\n'
+    '  "board": "",\n'
+    '  "rev": "",\n'
+    '  "models": [],\n'
+    '  "hint": "other",\n'
+    '  "note": ""\n'
+    "}\n"
+    "Правила:\n"
+    "- is_junk_or_request: true для просьб помочь/найти дамп/схему/замеры, вопросов, рекламы, "
+    "промо, призывов слать звёзды/ссылки без технического материала.\n"
+    '- board: базовая маркировка платы без ревизии (например "6050A2892401", "LA-1234P", "MS-16GJ").\n'
+    '- rev: ревизия платы или прошивки, если указана ("REV 1.0", "A01"), иначе "".\n'
+    "- models: список моделей ноутбуков/видеокарт/устройств, к которым относится материал.\n"
+    "- hint: одно из bios | schematic | boardview | measurements | other "
+    "(measurements: таблицы/фото замеров сопротивлений, напряжений, диодного режима).\n"
+    "- note: техническая суть до 8 слов, без ссылок и промо."
+)
 
 tg = TelegramClient(
     StringSession(TG_SESSION), TG_API_ID, TG_API_HASH, flood_sleep_threshold=300
 )
-ai = genai.Client(api_key=GEMINI_API_KEY, http_options=types.HttpOptions(timeout=20000))
-GEMINI_MODELS: list[str] = []
 TARGET = None
 
 
@@ -127,59 +132,6 @@ class TransientError(Exception):
 
 def log(*a) -> None:
     print(*a, flush=True)
-
-
-def init_gemini_models() -> list[str]:
-    if ENV_GEMINI_MODELS:
-        models = [m.strip().removeprefix("models/") for m in ENV_GEMINI_MODELS.split(",") if m.strip()]
-        log(f"Использую модели Gemini из ENV: {models}")
-        return models
-
-    candidates: list[str] = []
-    try:
-        for m in ai.models.list():
-            name = getattr(m, "name", "") or ""
-            clean = name.removeprefix("models/")
-            low = clean.lower()
-            if not clean:
-                continue
-            actions = getattr(m, "supported_actions", None) or []
-            if actions and "generateContent" not in actions:
-                continue
-            if not ("gemini" in low or "gemma-3" in low or "gemma-4" in low):
-                continue
-            if any(bad in low for bad in SKIP_MODEL_SUBSTRINGS):
-                continue
-            candidates.append(clean)
-    except Exception as e:
-        log(f"Не удалось получить список моделей через models.list(): {e}")
-
-    def model_rank(name: str) -> tuple[int, str]:
-        low = name.lower()
-        # Сначала быстрые и дешёвые lite-модели
-        if "flash-lite" in low:
-            if "latest" in low:
-                return (1, name)
-            if "preview" in low:
-                return (2, name)
-            return (0, name)
-        # Затем обычные flash-модели (стабильные выше preview)
-        if "flash" in low:
-            if "latest" in low:
-                return (4, name)
-            if "preview" in low:
-                return (5, name)
-            return (3, name)
-        if "gemma-4" in low or "gemma-3" in low:
-            return (6, name)
-        return (7, name)
-
-    # Убираем дубли, сортируем по приоритету
-    unique = sorted(set(candidates), key=model_rank)
-    if not unique:
-        unique = list(FALLBACK_GEMINI_MODELS)
-    log(f"Кандидаты моделей Gemini: {unique}")
-    return unique
 
 
 def load_state() -> dict:
@@ -305,74 +257,51 @@ def parse_json_object(raw_text: str) -> dict | None:
     return data if isinstance(data, dict) else None
 
 
-async def classify(caption: str, names: list[str], channel: str) -> dict:
-    prompt = f"""
-Разбери пост из канала ремонта ноутбуков и видеокарт. Верни ТОЛЬКО JSON:
-{{
-  "is_junk_or_request": false,
-  "board": "",
-  "rev": "",
-  "models": [],
-  "hint": "other",
-  "note": ""
-}}
-Правила:
-- is_junk_or_request: true для просьб помочь/найти дамп/схему/замеры, вопросов, рекламы,
-  промо, призывов слать звёзды/ссылки без технического материала.
-- board: базовая маркировка платы без ревизии (например "6050A2892401", "LA-1234P", "MS-16GJ").
-- rev: ревизия платы или прошивки, если указана ("REV 1.0", "A01"), иначе "".
-- models: список моделей ноутбуков/видеокарт/устройств, к которым относится материал.
-- hint: одно из bios | schematic | boardview | measurements | other
-  (measurements: таблицы/фото замеров сопротивлений, напряжений, диодного режима).
-- note: техническая суть до 8 слов, без ссылок и промо.
-
-Канал: {channel}
-Файлы: {", ".join(names[:40])}
-Текст: {caption[:1500]}
-"""
-    now = time.monotonic()
-    attempted = 0
-    bad_json_count = 0
-
-    for m in list(GEMINI_MODELS):
-        if MODEL_COOLDOWN.get(m, 0.0) > now:
-            continue
-        attempted += 1
-        kwargs: dict = {"model": m, "contents": prompt}
-        if "gemma" not in m.lower():
-            kwargs["config"] = types.GenerateContentConfig(
-                response_mime_type="application/json",
-                temperature=0.1,
-            )
+def call_gemini_sync(system_prompt: str, user_text: str, max_tokens: int = 350) -> str | None:
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
+    headers = {"Content-Type": "application/json", "x-goog-api-key": GEMINI_API_KEY}
+    payload = {
+        "systemInstruction": {"parts": [{"text": system_prompt}]},
+        "contents": [{"role": "user", "parts": [{"text": user_text}]}],
+        "generationConfig": {
+            "temperature": 0.2,
+            "maxOutputTokens": max_tokens,
+            "responseMimeType": "application/json",
+        },
+    }
+    for attempt in range(3):
         try:
-            resp = await asyncio.wait_for(
-                ai.aio.models.generate_content(**kwargs),
-                timeout=15.0,
-            )
-            data = parse_json_object(resp.text or "")
-            if data is not None:
-                return data
-            bad_json_count += 1
-            log(f"Модель {m} вернула невалидный JSON: {(resp.text or '')[:80]!r}")
+            r = requests.post(url, headers=headers, json=payload, timeout=20)
+            if r.status_code == 200:
+                parts = r.json().get("candidates", [{}])[0].get("content", {}).get("parts", [])
+                return "".join(p.get("text", "") for p in parts).strip()
+            if r.status_code in (429, 500, 502, 503, 504):
+                log(f"Gemini HTTP {r.status_code} (попытка {attempt + 1}/3): {r.text[:120]}")
+                time.sleep(2 * (attempt + 1))
+                continue
+            log(f"Ошибка Gemini HTTP {r.status_code}: {r.text[:150]}")
+            return None
         except Exception as e:
-            err_s = str(e)
-            if any(code in err_s for code in ("404", "NOT_FOUND", "400", "INVALID_ARGUMENT", "not supported")):
-                log(f"Модель {m} не подходит ({err_s[:80]}) — убираю из списка")
-                if m in GEMINI_MODELS:
-                    GEMINI_MODELS.remove(m)
-                continue
-            if any(code in err_s for code in ("429", "RESOURCE_EXHAUSTED", "503", "UNAVAILABLE", "504", "DEADLINE_EXCEEDED", "Timeout", "TimeoutError")):
-                log(f"Модель {m} недоступна/таймаут ({err_s[:80]}), кулдаун 45 сек")
-                MODEL_COOLDOWN[m] = time.monotonic() + 45
-                continue
-            log(f"Ошибка Gemini на модели {m}: {err_s[:120]}")
+            log(f"Исключение Gemini (попытка {attempt + 1}/3): {e}")
+            time.sleep(2 * (attempt + 1))
+    raise TransientError(f"Модель {GEMINI_MODEL} временно недоступна после 3 попыток")
 
-    # Если модели отвечали, но выдали кривой JSON — не валим весь канал, отдаём пустой fallback для regex-разбора
-    if bad_json_count > 0:
-        log("   использую локальный regex-разбор из-за невалидного JSON от Gemini")
-        return {"is_junk_or_request": False, "board": "", "rev": "", "models": [], "hint": "other", "note": ""}
 
-    raise TransientError(f"Нет доступных моделей Gemini в этом прогоне (проверено: {attempted})")
+async def classify(caption: str, names: list[str], channel: str) -> dict:
+    user_text = (
+        f"Канал: {channel}\n"
+        f"Файлы: {', '.join(names[:40])}\n"
+        f"Текст: {caption[:1500]}"
+    )
+    raw = await asyncio.to_thread(call_gemini_sync, CLASSIFY_SYSTEM_PROMPT, user_text, 350)
+    if raw:
+        data = parse_json_object(raw)
+        if data is not None:
+            return data
+        log(f"Gemini вернула невалидный JSON: {raw[:80]!r}")
+
+    # Безопасный fallback на локальный regex-разбор, если ответ не распарсился
+    return {"is_junk_or_request": False, "board": "", "rev": "", "models": [], "hint": "other", "note": ""}
 
 
 def is_candidate(m) -> bool:
@@ -435,7 +364,6 @@ def build_units(msgs: list) -> list[list]:
 
 
 async def handle_unit(state, ch_key, unit, pending, run_hashes) -> bool:
-    """Возвращает True, если единица добавлена в pending (требует публикации до сдвига last_id)."""
     cands = [m for m in unit if is_candidate(m)]
     if not cands:
         return False
@@ -674,7 +602,6 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> None:
             p = pending[key]
             await publish_board(state, key, p)
             del pending[key]
-            # Сохраняем промежуточный стейт по опубликованной плате, чтобы не плодить дубли при сбое на следующей
             save_state(state)
             await asyncio.sleep(2)
         since_flush = 0
@@ -698,7 +625,6 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> None:
 
         latest_seen_id = max(m.id for m in unit)
         if not pending:
-            # Если очередь пустая (пост был мусором/дублем/unsorted), можно сразу двигать курсор
             committed_id = latest_seen_id
             state["last_ids"][ch_key] = committed_id
         elif queued:
@@ -727,9 +653,9 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> None:
 
 
 async def main() -> None:
-    global TARGET, GEMINI_MODELS
+    global TARGET
     state = load_state()
-    GEMINI_MODELS = init_gemini_models()
+    log(f"Модель Gemini: {GEMINI_MODEL}")
     deadline = time.monotonic() + MAX_RUNTIME_MIN * 60
 
     await tg.connect()
