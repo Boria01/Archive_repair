@@ -1,6 +1,6 @@
 {
  "last_ids": {
-  "BIOSARCHIVE_PHOTOS": 465,
+  "BIOSARCHIVE_PHOTOS": 530,
   "videocard_notebook_resistance": 51,
   "biosarchive": 744,
   "schematicslaptop": 31
@@ -1425,6 +1425,90 @@
   "504573ca144dc4a2c0379eeb1175123c1c91c2b62bef7dcbde6748188d33a56a": {
    "board": "LAJ191P",
    "name": "COMPAL LA-J191P PHOTO.rar"
+  },
+  "bd86ad09ecec7237e45c7f5eecdd414e086784ba0570bd9b1692c60e7c600ed9": {
+   "board": "DABKXFMBAC0",
+   "name": "ASUS FX506LU DABKXFMBAC0_REV_C PHOTO.rar"
+  },
+  "0b84a9c23bb34985b59015a10e65d97d4ffd7eace3cc6dc1a2d4a8eb3f09a4ea": {
+   "board": "NMB452",
+   "name": "NM-B452 REV 1.0 PHOTO.rar"
+  },
+  "d9b9d4e241be726a9d31ad45968e6b103f533bea7159d4d1eebe22a92071bac8": {
+   "board": "6050A2892301",
+   "name": "6050A2892301-MB-A01 PHOTO.rar"
+  },
+  "3bd983d42add75f53df27d87c9fa0fc9df6372d6e140e7269d81069bf7d0af6a": {
+   "board": "DAH98NMB8C0",
+   "name": "QUANTA H98N DAH98NMB8C0 REV C HF PHOTO.rar"
+  },
+  "3dddf73fdfc512395f7ab3ce75247ea4d7aefbd98bb9e9dc736bda4f3f8f852a": {
+   "board": "NB8609",
+   "name": "NB8609_PCB_MB_V4 PHOTO.zip"
+  },
+  "e9c6aa92958666caad4f08770c9a4113bdbf52a0449ae43640b4b7b9ec41892b": {
+   "board": "DA0Z8GMB8D0",
+   "name": "QUANTA DA0Z8GMB8D0 REV D (Z8G-D) PHOTO HD.rar"
+  },
+  "89fc2f8bc3cfc3090bea0549cb2bcb610fc981377dad8ee2d1f8416dacbb150d": {
+   "board": "NMC433",
+   "name": "LCFC NM-C433 PHOTO.rar"
+  },
+  "7b70f8471eebdb6990cfaded25a64381eb4b6ce7e4fa829c0381180424d6712f": {
+   "board": "DA0NJFMBAD0",
+   "name": "ASUS FA506Q DA0NJFMBAD0 REVD PHOTO.rar"
+  },
+  "06ae4b74825d1ab905bbaefb0544019055d845eba71ac84f6859065c8f62c4bf": {
+   "board": "DAG3DDMB80C0",
+   "name": "HP OMEN 15-dc1007ua DAG3DDMB80C0 REV С PHOTO.rar"
+  },
+  "part-131367cb85ba2a6b25063fbf0d52f5ce576a63fbe0e933333b70c467b0cb5433": {
+   "board": "GARX5MSE4",
+   "name": "GIGABYTE GA-RX5MSE4 REV 1.0 PHOTO.rar"
+  },
+  "362733c3ec7e669ef77840c933fbf343118a4a9c94b76a3c5b81533836a6dea8": {
+   "board": "LAB181P",
+   "name": "ZP40 ZPL50 ZPL70 LA-B181P HD PHOTO.rar"
+  },
+  "bc99ba0d21ea85f6d32835cdb17176514bcbaf12cadaea15e490c575c11f1b11": {
+   "board": "152892",
+   "name": "SKL KBL UMADIS 15289-2 DIS HD PHOTO.rar"
+  },
+  "26ff83975a2390b742ef3a87e2a3bee65065d4ecafd6da29a5c3d613cf2e3a41": {
+   "board": "152892",
+   "name": "SKL KBL UMADIS 15289-2 UMA HD PHOTO.rar"
+  },
+  "c1262f56fb91a1aef02f67c2c1e588aaae5134f97c428bc74fecb7305dff5739": {
+   "board": "152892",
+   "name": "SKL KBL UMADIS 15289-2 DIS HD Photos.rar"
+  },
+  "97372d530ec841642b78f94b3200db5e07469451803a80729e5a2fcbc4315c72": {
+   "board": "152892",
+   "name": "SKL KBL UMADIS 15289-2 UMA HD Photos.rar"
+  },
+  "58d0075b750ee674b4f223d0d2a80584c66e4b972cc57681e91eeedb42f00f0c": {
+   "board": "6050A2489901",
+   "name": "HP ENVY17t-3200 6050A2489901-MB-A02 PHOTO.rar"
+  },
+  "a7c2cd5375d1928323a7ddf718e5b6d0651a11feb209c5da1a118a18507dc7d2": {
+   "board": "6050A2892401",
+   "name": "HP EliteBook 840 G3 6050A2892401-MB-A01 HD PHOTO.rar"
+  },
+  "cdf98851247c417b7c0a7f4f84323e5dbd42ab9f152351e3bac3227b6f44b6b7": {
+   "board": "DAH97AMBAD0",
+   "name": "HUAWEI_HONOR_MAGIC_BOOK_PRO_16_1_R7_QUANTA_H97A_DAH97AMBAD0_PHOTO.rar"
+  },
+  "4751fd52adfa8a99a77a6b2211056c833fe82f82ac639bcc6061cdf066e0ca37": {
+   "board": "6050A3216501",
+   "name": "HP SNAPE02-6050A3216501-MB-A02 UMA PHOTO.rar"
+  },
+  "c194a744fb6911938604cf0ec8e050e215f97ecb0468592bde22e720ac1ce8e8": {
+   "board": "DAH98AMBAD0",
+   "name": "DAH98AMBAD0 REV D MB PHOTO.rar"
+  },
+  "56d36c0a391b1206192a934a0645bf13072c45e2ba446adb31941e53bb76389a": {
+   "board": "MS15851",
+   "name": "MSI_Katana_17_MS_15851_rev1_0_SRMAQ_Intel_Core_i5_12450H_GN21_X2.rar"
   }
  },
  "doc_ids": {
@@ -1796,7 +1880,29 @@
   "5987582008631498290": "5a6760190f3d7549d45430b482934710e269f4b70809969277f67d45d9c158a0",
   "5999282006351942947": "3f674f7f4954eb491b33cec6cc51be5b8aa8b11fd6220f77a53363c645230fb8",
   "5999282006351942951": "d00b5516d52c79d6073e996d7e61264a07511d73e2f56ca1adf04e71cb8ecd72",
-  "6026042822291887305": "504573ca144dc4a2c0379eeb1175123c1c91c2b62bef7dcbde6748188d33a56a"
+  "6026042822291887305": "504573ca144dc4a2c0379eeb1175123c1c91c2b62bef7dcbde6748188d33a56a",
+  "5859527133499497327": "unsorted",
+  "5780884358164388259": "bd86ad09ecec7237e45c7f5eecdd414e086784ba0570bd9b1692c60e7c600ed9",
+  "5852795549652096431": "0b84a9c23bb34985b59015a10e65d97d4ffd7eace3cc6dc1a2d4a8eb3f09a4ea",
+  "5958646564850245130": "d9b9d4e241be726a9d31ad45968e6b103f533bea7159d4d1eebe22a92071bac8",
+  "5967704633697639477": "3bd983d42add75f53df27d87c9fa0fc9df6372d6e140e7269d81069bf7d0af6a",
+  "5999327983976848796": "3dddf73fdfc512395f7ab3ce75247ea4d7aefbd98bb9e9dc736bda4f3f8f852a",
+  "5800963995993119219": "e9c6aa92958666caad4f08770c9a4113bdbf52a0449ae43640b4b7b9ec41892b",
+  "5823242983494915864": "89fc2f8bc3cfc3090bea0549cb2bcb610fc981377dad8ee2d1f8416dacbb150d",
+  "5859527133499497355": "7b70f8471eebdb6990cfaded25a64381eb4b6ce7e4fa829c0381180424d6712f",
+  "5877323197346486523": "06ae4b74825d1ab905bbaefb0544019055d845eba71ac84f6859065c8f62c4bf",
+  "5895334499184547832": "part-131367cb85ba2a6b25063fbf0d52f5ce576a63fbe0e933333b70c467b0cb5433",
+  "5920322026207189831": "362733c3ec7e669ef77840c933fbf343118a4a9c94b76a3c5b81533836a6dea8",
+  "6035157365664257964": "bc99ba0d21ea85f6d32835cdb17176514bcbaf12cadaea15e490c575c11f1b11",
+  "6037434132122834571": "26ff83975a2390b742ef3a87e2a3bee65065d4ecafd6da29a5c3d613cf2e3a41",
+  "5764668090663050679": "c1262f56fb91a1aef02f67c2c1e588aaae5134f97c428bc74fecb7305dff5739",
+  "5767323561567985680": "97372d530ec841642b78f94b3200db5e07469451803a80729e5a2fcbc4315c72",
+  "5767323561567985818": "58d0075b750ee674b4f223d0d2a80584c66e4b972cc57681e91eeedb42f00f0c",
+  "5796513447801789517": "a7c2cd5375d1928323a7ddf718e5b6d0651a11feb209c5da1a118a18507dc7d2",
+  "5861987831932525084": "cdf98851247c417b7c0a7f4f84323e5dbd42ab9f152351e3bac3227b6f44b6b7",
+  "5899894410128137132": "4751fd52adfa8a99a77a6b2211056c833fe82f82ac639bcc6061cdf066e0ca37",
+  "5929542676746609104": "c194a744fb6911938604cf0ec8e050e215f97ecb0468592bde22e720ac1ce8e8",
+  "5951631435851896552": "56d36c0a391b1206192a934a0645bf13072c45e2ba446adb31941e53bb76389a"
  },
  "boards": {
   "NMA331": {
@@ -2387,11 +2493,21 @@
   },
   "6050A2489901": {
    "board": "6050A2489901",
-   "models": [],
+   "models": [
+    "HP ENVY17t-3200"
+   ],
    "notes": [
     "Фото платы"
    ],
    "files": [
+    {
+     "name": "HP ENVY17t-3200 6050A2489901-MB-A02 PHOTO.rar",
+     "size": 43985820,
+     "kind": "measurements",
+     "rev": "REV A02",
+     "sha": "58d0075b750ee674b4f223d0d2a80584c66e4b972cc57681e91eeedb42f00f0c",
+     "msg_id": 413
+    },
     {
      "name": "6050A2489901 MB-A02.ZIP",
      "size": 2843930,
@@ -2399,11 +2515,12 @@
      "kind": "other",
      "rev": "REV A02",
      "sha": "chan-26-2843930",
-     "msg_id": 26
+     "msg_id": 414
     }
    ],
    "post_ids": [
-    26
+    413,
+    414
    ]
   },
   "6050A2559101": {
@@ -8928,19 +9045,29 @@
    "models": [],
    "files": [
     {
+     "name": "DAH98AMBAD0 REV D MB PHOTO.rar",
+     "size": 31649473,
+     "kind": "other",
+     "rev": "REV D",
+     "sha": "c194a744fb6911938604cf0ec8e050e215f97ecb0468592bde22e720ac1ce8e8",
+     "msg_id": 418
+    },
+    {
      "name": "QUANTA H95A REV D DAH98AMBAD0 REV D PHOTO.rar",
      "size": 31633737,
      "kind": "other",
      "rev": "REV D",
      "sha": "81ccca247f52b0668eb482a2e33eea5db4ab7b64dbf9f5340be7258f0469b437",
-     "msg_id": 380
+     "msg_id": 419
     }
    ],
    "notes": [
-    "Фото платы Quanta H95A"
+    "Фото платы Quanta H95A",
+    "Фото материнской платы"
    ],
    "post_ids": [
-    380
+    418,
+    419
    ]
   },
   "NMD362": {
@@ -9216,6 +9343,372 @@
    "post_ids": [
     397
    ]
+  },
+  "DABKXFMBAC0": {
+   "board": "DABKXFMBAC0",
+   "models": [
+    "ASUS FX506LU"
+   ],
+   "files": [
+    {
+     "name": "ASUS FX506LU DABKXFMBAC0_REV_C PHOTO.rar",
+     "size": 2322747,
+     "kind": "other",
+     "rev": "REV C",
+     "sha": "bd86ad09ecec7237e45c7f5eecdd414e086784ba0570bd9b1692c60e7c600ed9",
+     "msg_id": 398
+    }
+   ],
+   "notes": [
+    "Фото платы"
+   ],
+   "post_ids": [
+    398
+   ]
+  },
+  "NMB452": {
+   "board": "NM-B452",
+   "models": [],
+   "files": [
+    {
+     "name": "NM-B452 REV 1.0 PHOTO.rar",
+     "size": 12741735,
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "0b84a9c23bb34985b59015a10e65d97d4ffd7eace3cc6dc1a2d4a8eb3f09a4ea",
+     "msg_id": 399
+    }
+   ],
+   "notes": [
+    "Фото платы"
+   ],
+   "post_ids": [
+    399
+   ]
+  },
+  "6050A2892301": {
+   "board": "6050A2892301",
+   "models": [],
+   "files": [
+    {
+     "name": "6050A2892301-MB-A01 PHOTO.rar",
+     "size": 41712298,
+     "kind": "other",
+     "rev": "REV A01",
+     "sha": "d9b9d4e241be726a9d31ad45968e6b103f533bea7159d4d1eebe22a92071bac8",
+     "msg_id": 400
+    }
+   ],
+   "notes": [
+    "Фото платы"
+   ],
+   "post_ids": [
+    400
+   ]
+  },
+  "DAH98NMB8C0": {
+   "board": "DAH98NMB8C0",
+   "models": [],
+   "files": [
+    {
+     "name": "QUANTA H98N DAH98NMB8C0 REV C HF PHOTO.rar",
+     "size": 12663936,
+     "kind": "other",
+     "rev": "REV C",
+     "sha": "3bd983d42add75f53df27d87c9fa0fc9df6372d6e140e7269d81069bf7d0af6a",
+     "msg_id": 401
+    }
+   ],
+   "notes": [
+    "Фото платы"
+   ],
+   "post_ids": [
+    401
+   ]
+  },
+  "NB8609": {
+   "board": "NB8609",
+   "models": [],
+   "files": [
+    {
+     "name": "NB8609_PCB_MB_V4 PHOTO.zip",
+     "size": 17574424,
+     "kind": "other",
+     "rev": "REV V4",
+     "sha": "3dddf73fdfc512395f7ab3ce75247ea4d7aefbd98bb9e9dc736bda4f3f8f852a",
+     "msg_id": 402
+    }
+   ],
+   "notes": [
+    "Фото платы"
+   ],
+   "post_ids": [
+    402
+   ]
+  },
+  "DA0Z8GMB8D0": {
+   "board": "DA0Z8GMB8D0",
+   "models": [],
+   "files": [
+    {
+     "name": "QUANTA DA0Z8GMB8D0 REV D (Z8G-D) PHOTO HD.rar",
+     "size": 31844390,
+     "kind": "other",
+     "rev": "REV D",
+     "sha": "e9c6aa92958666caad4f08770c9a4113bdbf52a0449ae43640b4b7b9ec41892b",
+     "msg_id": 403
+    }
+   ],
+   "notes": [
+    "Фото платы в высоком разрешении"
+   ],
+   "post_ids": [
+    403
+   ]
+  },
+  "NMC433": {
+   "board": "NM-C433",
+   "models": [],
+   "files": [
+    {
+     "name": "LCFC NM-C433 PHOTO.rar",
+     "size": 12513478,
+     "kind": "other",
+     "rev": "",
+     "sha": "89fc2f8bc3cfc3090bea0549cb2bcb610fc981377dad8ee2d1f8416dacbb150d",
+     "msg_id": 404
+    }
+   ],
+   "notes": [
+    "Фото платы"
+   ],
+   "post_ids": [
+    404
+   ]
+  },
+  "DA0NJFMBAD0": {
+   "board": "DA0NJFMBAD0",
+   "models": [
+    "ASUS FA506Q"
+   ],
+   "files": [
+    {
+     "name": "ASUS FA506Q DA0NJFMBAD0 REVD PHOTO.rar",
+     "size": 2528067,
+     "kind": "other",
+     "rev": "REV D",
+     "sha": "7b70f8471eebdb6990cfaded25a64381eb4b6ce7e4fa829c0381180424d6712f",
+     "msg_id": 405
+    }
+   ],
+   "notes": [
+    "Фото платы"
+   ],
+   "post_ids": [
+    405
+   ]
+  },
+  "DAG3DDMB80C0": {
+   "board": "DAG3DDMB80C0",
+   "models": [
+    "HP OMEN 15-dc1007ua"
+   ],
+   "files": [
+    {
+     "name": "HP OMEN 15-dc1007ua DAG3DDMB80C0 REV С PHOTO.rar",
+     "size": 48000733,
+     "kind": "measurements",
+     "rev": "REV C",
+     "sha": "06ae4b74825d1ab905bbaefb0544019055d845eba71ac84f6859065c8f62c4bf",
+     "msg_id": 406
+    }
+   ],
+   "notes": [
+    "Фото платы"
+   ],
+   "post_ids": [
+    406
+   ]
+  },
+  "GARX5MSE4": {
+   "board": "GA-RX5MSE4",
+   "models": [],
+   "files": [
+    {
+     "name": "GIGABYTE GA-RX5MSE4 REV 1.0 PHOTO.rar",
+     "size": 71763469,
+     "kind": "measurements",
+     "rev": "REV 1.0",
+     "sha": "part-131367cb85ba2a6b25063fbf0d52f5ce576a63fbe0e933333b70c467b0cb5433",
+     "msg_id": 407
+    }
+   ],
+   "notes": [
+    "Фото платы"
+   ],
+   "post_ids": [
+    407
+   ]
+  },
+  "LAB181P": {
+   "board": "LA-B181P",
+   "models": [
+    "ZP40",
+    "ZPL50",
+    "ZPL70"
+   ],
+   "files": [
+    {
+     "name": "ZP40 ZPL50 ZPL70 LA-B181P HD PHOTO.rar",
+     "size": 24197119,
+     "kind": "measurements",
+     "rev": "",
+     "sha": "362733c3ec7e669ef77840c933fbf343118a4a9c94b76a3c5b81533836a6dea8",
+     "msg_id": 408
+    }
+   ],
+   "notes": [
+    "Фото платы"
+   ],
+   "post_ids": [
+    408
+   ]
+  },
+  "152892": {
+   "board": "15289-2",
+   "models": [],
+   "files": [
+    {
+     "name": "SKL KBL UMADIS 15289-2 DIS HD PHOTO.rar",
+     "size": 53598698,
+     "kind": "measurements",
+     "rev": "",
+     "sha": "bc99ba0d21ea85f6d32835cdb17176514bcbaf12cadaea15e490c575c11f1b11",
+     "msg_id": 409
+    },
+    {
+     "name": "SKL KBL UMADIS 15289-2 DIS HD Photos.rar",
+     "size": 53598701,
+     "kind": "measurements",
+     "rev": "",
+     "sha": "c1262f56fb91a1aef02f67c2c1e588aaae5134f97c428bc74fecb7305dff5739",
+     "msg_id": 410
+    },
+    {
+     "name": "SKL KBL UMADIS 15289-2 UMA HD PHOTO.rar",
+     "size": 52579947,
+     "kind": "measurements",
+     "rev": "",
+     "sha": "26ff83975a2390b742ef3a87e2a3bee65065d4ecafd6da29a5c3d613cf2e3a41",
+     "msg_id": 411
+    },
+    {
+     "name": "SKL KBL UMADIS 15289-2 UMA HD Photos.rar",
+     "size": 52579950,
+     "kind": "measurements",
+     "rev": "",
+     "sha": "97372d530ec841642b78f94b3200db5e07469451803a80729e5a2fcbc4315c72",
+     "msg_id": 412
+    }
+   ],
+   "notes": [
+    "Фото платы DIS",
+    "Фото платы UMA"
+   ],
+   "post_ids": [
+    409,
+    410,
+    411,
+    412
+   ]
+  },
+  "6050A2892401": {
+   "board": "6050A2892401",
+   "models": [
+    "HP EliteBook 840 G3"
+   ],
+   "files": [
+    {
+     "name": "HP EliteBook 840 G3 6050A2892401-MB-A01 HD PHOTO.rar",
+     "size": 13012270,
+     "kind": "measurements",
+     "rev": "REV A01",
+     "sha": "a7c2cd5375d1928323a7ddf718e5b6d0651a11feb209c5da1a118a18507dc7d2",
+     "msg_id": 415
+    }
+   ],
+   "notes": [
+    "Фото платы"
+   ],
+   "post_ids": [
+    415
+   ]
+  },
+  "DAH97AMBAD0": {
+   "board": "DAH97AMBAD0",
+   "models": [
+    "Huawei Honor MagicBook Pro"
+   ],
+   "files": [
+    {
+     "name": "HUAWEI_HONOR_MAGIC_BOOK_PRO_16_1_R7_QUANTA_H97A_DAH97AMBAD0_PHOTO.rar",
+     "size": 20267817,
+     "kind": "measurements",
+     "rev": "",
+     "sha": "cdf98851247c417b7c0a7f4f84323e5dbd42ab9f152351e3bac3227b6f44b6b7",
+     "msg_id": 416
+    }
+   ],
+   "notes": [
+    "Фото платы"
+   ],
+   "post_ids": [
+    416
+   ]
+  },
+  "6050A3216501": {
+   "board": "6050A3216501",
+   "models": [
+    "HP SNAPE02"
+   ],
+   "files": [
+    {
+     "name": "HP SNAPE02-6050A3216501-MB-A02 UMA PHOTO.rar",
+     "size": 17451736,
+     "kind": "other",
+     "rev": "REV A02",
+     "sha": "4751fd52adfa8a99a77a6b2211056c833fe82f82ac639bcc6061cdf066e0ca37",
+     "msg_id": 417
+    }
+   ],
+   "notes": [
+    "Фото платы UMA"
+   ],
+   "post_ids": [
+    417
+   ]
+  },
+  "MS15851": {
+   "board": "MS-15851",
+   "models": [
+    "MSI Katana 17"
+   ],
+   "files": [
+    {
+     "name": "MSI_Katana_17_MS_15851_rev1_0_SRMAQ_Intel_Core_i5_12450H_GN21_X2.rar",
+     "size": 14492328,
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "56d36c0a391b1206192a934a0645bf13072c45e2ba446adb31941e53bb76389a",
+     "msg_id": 420
+    }
+   ],
+   "notes": [
+    "Фото платы ноутбука"
+   ],
+   "post_ids": [
+    420
+   ]
   }
  },
  "unsorted": [
@@ -9313,6 +9806,26 @@
    "channel": "BIOSARCHIVE_PHOTOS",
    "msg_id": 420,
    "name": "photo_420.jpg"
+  },
+  {
+   "channel": "BIOSARCHIVE_PHOTOS",
+   "msg_id": 495,
+   "name": "CASPER-UMA-CR-HPB_MV-MB-V1_IMG_1060.rar"
+  },
+  {
+   "channel": "BIOSARCHIVE_PHOTOS",
+   "msg_id": 524,
+   "name": "photo_524.jpg"
+  },
+  {
+   "channel": "BIOSARCHIVE_PHOTOS",
+   "msg_id": 526,
+   "name": "photo_526.jpg"
+  },
+  {
+   "channel": "BIOSARCHIVE_PHOTOS",
+   "msg_id": 528,
+   "name": "photo_528.jpg"
   }
  ],
  "fails": {},
