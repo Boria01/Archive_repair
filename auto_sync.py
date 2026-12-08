@@ -66,12 +66,20 @@ MAX_HASH_MB = require_int_env("MAX_HASH_MB", 150)
 FLUSH_EVERY = 10
 CAPTION_LIMIT = 1024
 ALBUM_SIZE = 10
+MAX_UNSORTED = 2000
 
 SKIP_MODEL_SUBSTRINGS = (
     "embedding", "imagen", "veo", "tts", "audio", "aqa",
     "image", "computer-use", "pro", "live", "transcribe", "omni", "genie",
-    "nano-banana",
+    "nano-banana", "deep-research", "robotics", "learnlm", "exp", "preview-tts",
 )
+
+FALLBACK_GEMINI_MODELS = [
+    "gemini-2.5-flash-lite",
+    "gemini-2.5-flash",
+    "gemini-2.0-flash-lite",
+    "gemini-2.0-flash",
+]
 
 CHANNELS = [
     "https://t.me/BIOSARCHIVE_PHOTOS",
@@ -135,6 +143,9 @@ def init_gemini_models() -> list[str]:
             low = clean.lower()
             if not clean:
                 continue
+            actions = getattr(m, "supported_actions", None) or []
+            if actions and "generateContent" not in actions:
+                continue
             if not ("gemini" in low or "gemma-3" in low or "gemma-4" in low):
                 continue
             if any(bad in low for bad in SKIP_MODEL_SUBSTRINGS):
@@ -145,21 +156,30 @@ def init_gemini_models() -> list[str]:
 
     def model_rank(name: str) -> tuple[int, str]:
         low = name.lower()
-        if "3.5-flash-lite" in low:
-            return (0, name)
-        if "3.1-flash-lite" in low:
-            return (1, name)
-        if "2.5-flash-lite" in low:
-            return (2, name)
+        # Сначала быстрые и дешёвые lite-модели
         if "flash-lite" in low:
-            return (3, name)
+            if "latest" in low:
+                return (1, name)
+            if "preview" in low:
+                return (2, name)
+            return (0, name)
+        # Затем обычные flash-модели (стабильные выше preview)
         if "flash" in low:
-            return (4, name)
-        return (5, name)
+            if "latest" in low:
+                return (4, name)
+            if "preview" in low:
+                return (5, name)
+            return (3, name)
+        if "gemma-4" in low or "gemma-3" in low:
+            return (6, name)
+        return (7, name)
 
-    candidates.sort(key=model_rank)
-    log(f"Кандидаты моделей Gemini: {candidates}")
-    return candidates
+    # Убираем дубли, сортируем по приоритету
+    unique = sorted(set(candidates), key=model_rank)
+    if not unique:
+        unique = list(FALLBACK_GEMINI_MODELS)
+    log(f"Кандидаты моделей Gemini: {unique}")
+    return unique
 
 
 def load_state() -> dict:
@@ -266,6 +286,25 @@ async def tg_call(fn, *a, timeout_sec: float = 180.0, **kw):
     raise TransientError("Telegram недоступен после попыток")
 
 
+def parse_json_object(raw_text: str) -> dict | None:
+    txt = re.sub(r"^```(?:json)?\s*|\s*```$", "", (raw_text or "").strip(), flags=re.DOTALL).strip()
+    if not txt:
+        return None
+    try:
+        data = json.loads(txt)
+    except json.JSONDecodeError:
+        m = re.search(r"\{.*\}", txt, flags=re.DOTALL)
+        if not m:
+            return None
+        try:
+            data = json.loads(m.group(0))
+        except json.JSONDecodeError:
+            return None
+    if isinstance(data, list):
+        data = data[0] if data else None
+    return data if isinstance(data, dict) else None
+
+
 async def classify(caption: str, names: list[str], channel: str) -> dict:
     prompt = f"""
 Разбери пост из канала ремонта ноутбуков и видеокарт. Верни ТОЛЬКО JSON:
@@ -292,37 +331,48 @@ async def classify(caption: str, names: list[str], channel: str) -> dict:
 Текст: {caption[:1500]}
 """
     now = time.monotonic()
+    attempted = 0
+    bad_json_count = 0
+
     for m in list(GEMINI_MODELS):
         if MODEL_COOLDOWN.get(m, 0.0) > now:
             continue
+        attempted += 1
         kwargs: dict = {"model": m, "contents": prompt}
         if "gemma" not in m.lower():
-            kwargs["config"] = types.GenerateContentConfig(response_mime_type="application/json")
+            kwargs["config"] = types.GenerateContentConfig(
+                response_mime_type="application/json",
+                temperature=0.1,
+            )
         try:
             resp = await asyncio.wait_for(
-                asyncio.to_thread(ai.models.generate_content, **kwargs),
-                timeout=12.0,
+                ai.aio.models.generate_content(**kwargs),
+                timeout=15.0,
             )
-            txt = re.sub(r"^```(?:json)?\s*|\s*```$", "", (resp.text or "").strip(), flags=re.DOTALL).strip()
-            data = json.loads(txt)
-            if isinstance(data, list):
-                data = data[0] if data else {}
-            if isinstance(data, dict):
+            data = parse_json_object(resp.text or "")
+            if data is not None:
                 return data
+            bad_json_count += 1
+            log(f"Модель {m} вернула невалидный JSON: {(resp.text or '')[:80]!r}")
         except Exception as e:
             err_s = str(e)
-            if "404" in err_s or "NOT_FOUND" in err_s:
-                log(f"Модель {m} вернула 404 — убираю из списка")
+            if any(code in err_s for code in ("404", "NOT_FOUND", "400", "INVALID_ARGUMENT", "not supported")):
+                log(f"Модель {m} не подходит ({err_s[:80]}) — убираю из списка")
                 if m in GEMINI_MODELS:
                     GEMINI_MODELS.remove(m)
                 continue
-            if any(code in err_s for code in ("429", "RESOURCE_EXHAUSTED", "503", "UNAVAILABLE", "504", "DEADLINE_EXCEEDED", "Timeout")):
-                log(f"Модель {m} недоступна/таймаут ({err_s[:80]}), кулдаун 30 сек")
-                MODEL_COOLDOWN[m] = time.monotonic() + 30
+            if any(code in err_s for code in ("429", "RESOURCE_EXHAUSTED", "503", "UNAVAILABLE", "504", "DEADLINE_EXCEEDED", "Timeout", "TimeoutError")):
+                log(f"Модель {m} недоступна/таймаут ({err_s[:80]}), кулдаун 45 сек")
+                MODEL_COOLDOWN[m] = time.monotonic() + 45
                 continue
-            log(f"Ошибка Gemini на модели {m}: {str(e)[:120]}")
+            log(f"Ошибка Gemini на модели {m}: {err_s[:120]}")
 
-    raise TransientError("Нет доступных моделей Gemini в этом прогоне")
+    # Если модели отвечали, но выдали кривой JSON — не валим весь канал, отдаём пустой fallback для regex-разбора
+    if bad_json_count > 0:
+        log("   использую локальный regex-разбор из-за невалидного JSON от Gemini")
+        return {"is_junk_or_request": False, "board": "", "rev": "", "models": [], "hint": "other", "note": ""}
+
+    raise TransientError(f"Нет доступных моделей Gemini в этом прогоне (проверено: {attempted})")
 
 
 def is_candidate(m) -> bool:
@@ -384,10 +434,11 @@ def build_units(msgs: list) -> list[list]:
     return units
 
 
-async def handle_unit(state, ch_key, unit, pending, run_hashes) -> None:
+async def handle_unit(state, ch_key, unit, pending, run_hashes) -> bool:
+    """Возвращает True, если единица добавлена в pending (требует публикации до сдвига last_id)."""
     cands = [m for m in unit if is_candidate(m)]
     if not cands:
-        return
+        return False
 
     items = []
     for m in cands:
@@ -396,7 +447,7 @@ async def handle_unit(state, ch_key, unit, pending, run_hashes) -> None:
             items.append(it)
             run_hashes.add(it["sha"])
     if not items:
-        return
+        return False
 
     caption = "\n".join(m.message for m in unit if m.message).strip()
     names = [i["name"] for i in items]
@@ -407,7 +458,7 @@ async def handle_unit(state, ch_key, unit, pending, run_hashes) -> None:
         for it in items:
             if it["doc_key"]:
                 state["doc_ids"][it["doc_key"]] = "junk"
-        return
+        return False
 
     blob = " ".join([caption] + names + inner)
     board_raw = (str(meta.get("board") or "").strip().upper()) or extract_board(blob)
@@ -422,13 +473,19 @@ async def handle_unit(state, ch_key, unit, pending, run_hashes) -> None:
     if len(key) < 4 and models:
         key = norm_key(models[0])
     if len(key) < 4:
+        existing_unsorted = {(u.get("channel"), u.get("msg_id")) for u in state["unsorted"]}
         for it in items:
-            state["unsorted"].append(
-                {"channel": ch_key, "msg_id": it["src"].id, "name": it["name"]}
-            )
+            pair = (ch_key, it["src"].id)
+            if pair not in existing_unsorted:
+                state["unsorted"].append(
+                    {"channel": ch_key, "msg_id": it["src"].id, "name": it["name"]}
+                )
+                existing_unsorted.add(pair)
             if it["doc_key"]:
                 state["doc_ids"][it["doc_key"]] = "unsorted"
-        return
+        if len(state["unsorted"]) > MAX_UNSORTED:
+            state["unsorted"] = state["unsorted"][-MAX_UNSORTED:]
+        return False
 
     unit_rev = norm_rev(str(meta.get("rev") or "")) or extract_rev(caption)
     hint = str(meta.get("hint") or "other")
@@ -444,6 +501,7 @@ async def handle_unit(state, ch_key, unit, pending, run_hashes) -> None:
         it["kind"] = kind_for(it["name"], hint, it["inner"])
         it["rev"] = extract_rev(it["name"]) or unit_rev
         p["items"].append(it)
+    return True
 
 
 def build_caption(key: str, entry: dict, files: list[dict]) -> str:
@@ -525,16 +583,24 @@ async def publish_board(state: dict, key: str, pend: dict) -> None:
         got = await tg_call(tg.get_messages, TARGET, ids=old_ids)
         old_by_id = {m.id: m for m in got if m}
 
+    existing_shas = set()
     send_list = []
     for f in entry["files"]:
         om = old_by_id.get(f.get("msg_id"))
         if om and om.media:
             send_list.append({"meta": f, "src": om, "data": None})
+            if f.get("sha"):
+                existing_shas.add(f["sha"])
         else:
             log(f"  [{key}] старое сообщение {f.get('msg_id')} пропало, файл {f['name']} убран из карточки")
+
     for it in pend["items"]:
+        if it["sha"] in existing_shas:
+            continue
         meta = {"name": it["name"], "kind": it["kind"], "rev": it["rev"], "sha": it["sha"], "msg_id": None}
         send_list.append({"meta": meta, "src": it["src"], "data": it["data"]})
+        existing_shas.add(it["sha"])
+
     send_list.sort(key=lambda s: KIND_ORDER.get(s["meta"]["kind"], 99))
 
     files_meta = [s["meta"] for s in send_list]
@@ -573,8 +639,17 @@ async def publish_board(state: dict, key: str, pend: dict) -> None:
     log(f"  [{key}] опубликовано файлов: {len(files_meta)}")
 
 
+async def resolve_entity(target):
+    try:
+        return await tg_call(tg.get_entity, target, timeout_sec=30.0)
+    except ValueError:
+        async for _ in tg.iter_dialogs(limit=200):
+            pass
+        return await tg_call(tg.get_entity, target, timeout_sec=30.0)
+
+
 async def process_channel(state: dict, ch_url: str, deadline: float) -> None:
-    entity = await tg_call(tg.get_entity, ch_url, timeout_sec=30.0)
+    entity = await resolve_entity(ch_url)
     ch_key = getattr(entity, "username", None) or ch_url
     min_id = int(state["last_ids"].get(ch_key, 0))
     log(f"== {ch_key}, с id {min_id}")
@@ -588,19 +663,23 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> None:
 
     pending: dict = {}
     run_hashes: set = set()
-    last_done = min_id
+    committed_id = min_id
+    latest_seen_id = min_id
     since_flush = 0
     stop_channel = False
 
     async def flush() -> None:
-        nonlocal since_flush
+        nonlocal since_flush, committed_id
         for key in list(pending.keys()):
             p = pending[key]
             await publish_board(state, key, p)
             del pending[key]
+            # Сохраняем промежуточный стейт по опубликованной плате, чтобы не плодить дубли при сбое на следующей
+            save_state(state)
             await asyncio.sleep(2)
         since_flush = 0
-        state["last_ids"][ch_key] = last_done
+        committed_id = latest_seen_id
+        state["last_ids"][ch_key] = committed_id
         save_state(state)
 
     for idx, unit in enumerate(units, start=1):
@@ -611,13 +690,20 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> None:
             stop_channel = True
             break
         try:
-            await handle_unit(state, ch_key, unit, pending, run_hashes)
+            queued = await handle_unit(state, ch_key, unit, pending, run_hashes)
         except TransientError as e:
             log(f"   временный сбой, продолжу в следующий раз: {e}")
             stop_channel = True
             break
-        last_done = max(m.id for m in unit)
-        since_flush += 1
+
+        latest_seen_id = max(m.id for m in unit)
+        if not pending:
+            # Если очередь пустая (пост был мусором/дублем/unsorted), можно сразу двигать курсор
+            committed_id = latest_seen_id
+            state["last_ids"][ch_key] = committed_id
+        elif queued:
+            since_flush += 1
+
         if since_flush >= FLUSH_EVERY:
             try:
                 await flush()
@@ -636,7 +722,7 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> None:
         except Exception as e:
             log(f"   сбой финальной публикации: {e}")
 
-    state["last_ids"][ch_key] = last_done
+    state["last_ids"][ch_key] = committed_id
     save_state(state)
 
 
@@ -650,9 +736,7 @@ async def main() -> None:
     try:
         if not await tg.is_user_authorized():
             sys.exit("TG_SESSION невалидна: сгенерируйте её заново")
-        async for _ in tg.iter_dialogs():
-            pass
-        TARGET = await tg_call(tg.get_entity, TARGET_CHANNEL_ID, timeout_sec=30.0)
+        TARGET = await resolve_entity(TARGET_CHANNEL_ID)
 
         for ch in CHANNELS:
             if time.monotonic() > deadline:
