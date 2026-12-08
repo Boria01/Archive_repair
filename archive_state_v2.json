@@ -1297,6 +1297,14 @@
   "7afe8273611e29c856915cbf5815a11da9f8507feb390502ab93b6eea2c21b30": {
    "board": "112431",
    "name": "HP ProBook 4540S Rocky_Intel 11243-1 48.4SI01.011 UMA photo.zip"
+  },
+  "chan-272-726298": {
+   "board": "ACERASPIRE5542G",
+   "name": "acer_aspire_5542g-303g25mi.rar"
+  },
+  "chan-336-48659706": {
+   "board": "LAK453P",
+   "name": "GDL56 LA-K453P Rev 1.0(A00) PHOTO.rar"
   }
  },
  "doc_ids": {
@@ -1510,7 +1518,7 @@
   "526387523895689278": "c9eb0a0abc554da95954cbaa752c8b03c719a7e46db4dbd6419286896fc28906",
   "526387523895689279": "a042ebe07a97244d80bd4e6058bc10671d303e5b65d9a64d3d23b336a12c22b7",
   "355324306550426484": "f00a2805541f38551e23c372559e7cc85620f80b59ea0b618330b433f998342b",
-  "355324306550426488": "3be827170b9536968d36b20fce796921f866e9386bb41f2e3e440aa638bf2218",
+  "355324306550426488": "chan-272-726298",
   "355324306550426500": "4f4a21fb0ce4e4f3a1d45c30219378f18a5b6c39a11303f3a163ebce9e187f41",
   "446929250235187257": "be199e39e10c144e6d616da7577a96cbae0940f8bdc2fcad6e2eb1550c34be5c",
   "981377104895541298": "1d57f1d21f62f3d1071b1c8380c9fc018ae1089f2247eec3a0b6a994ee2645a7",
@@ -1620,7 +1628,7 @@
   "5863769835338468726": "bdbb7c1e729abb1352cd761d10e33d801e2d550c36feecd1fb1f4c3622ab1f78",
   "5882165798742528856": "dc9ee2892bd824504aec49551fec3600a683dbff9f5fd33c3094a2a852a5e8c3",
   "5886601215764074684": "unsorted",
-  "5886601215764074682": "127a51d6d32e2bbcb1803f99642558438a4877c96113cfa6f9d49137ef4845c1",
+  "5886601215764074682": "chan-336-48659706",
   "5888670900374474355": "899d009b4760dc7a4f0bfe4607a647c872d5c2dd6605789cf8e39f6c3f06b9fd",
   "5902416444989120124": "2273a5c3d7427cf6f7ac9fb178c29a6a790526a73c71c9ff4d0d8f50742b368e",
   "5931652244423315200": "75297ec049260405c857c941f48cd14126e00e34ea2c46b2e7ac38748e3e0c6e",
@@ -1646,38 +1654,42 @@
    "models": [
     "LENOVO G70-70"
    ],
+   "notes": [
+    "Фото платы Lenovo G70-70"
+   ],
    "files": [
     {
      "name": "LENOVO G70-70 AILG1 NM-A331 Rev 1.0 2014-07-18 PHOTO HD.rar",
+     "size": 28407026,
+     "sig": "lenovog7070ailg1nma331rev1020140718photohd.rar:28407026",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "69c59ac25f5eb60cb9d24401ae5971bfcc6201980b10b22a0cf242a4ca9fab67",
+     "sha": "chan-3-28407026",
      "msg_id": 3
     }
-   ],
-   "notes": [
-    "Фото платы Lenovo G70-70"
    ],
    "post_ids": [
     3
    ]
   },
   "ACERES1571": {
-   "board": "",
+   "board": "ACERES1571",
    "models": [
     "Acer Es1-571"
+   ],
+   "notes": [
+    "Фото платы ноутбука Acer Es1-571"
    ],
    "files": [
     {
      "name": "Acer Es1-571 DOMINO-BA_448.09003.0011_Rev 153001-1 photo.zip",
+     "size": 25882719,
+     "sig": "aceres1571dominoba448090030011rev1530011photo.zip:25882719",
      "kind": "other",
      "rev": "REV 1530011",
-     "sha": "446448ffba1c4e13eab34026553ff97d6a44bfd2908f056d38c2ad111977ddd8",
+     "sha": "chan-4-25882719",
      "msg_id": 4
     }
-   ],
-   "notes": [
-    "Фото платы ноутбука Acer Es1-571"
    ],
    "post_ids": [
     4
@@ -1689,25 +1701,29 @@
     "15-BS057UR",
     "HP 15-bs027nl"
    ],
+   "notes": [
+    "Фотографии платы HP 15-BS057UR",
+    "Фото материнской платы ноутбука HP"
+   ],
    "files": [
     {
      "name": "15-BS057UR LA-E791P Rev1.0 2017-03-01(UMA) photo.zip",
+     "size": 11852742,
+     "sig": "15bs057urlae791prev1020170301umaphoto.zip:11852742",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "b638f1fd8f52ef6ad8f57edfd20d52b2942693839701533dafd4bf9fd576dc31",
+     "sha": "chan-354-11852742",
      "msg_id": 354
     },
     {
      "name": "HP_15_bs027nl_CSL50_CSL52_LA_E791P_REWV_2_0_2017_07_18_Core_i3_6006U.rar",
+     "size": 3535781,
+     "sig": "hp15bs027nlcsl50csl52lae791prewv2020170718corei36006u.rar:3535781",
      "kind": "other",
-     "rev": "REV 2.0",
-     "sha": "08e987ad973047fa8d30ea074131f42310deab2451132849a532edd166fd5d0d",
+     "rev": "REV 1.0",
+     "sha": "chan-355-3535781",
      "msg_id": 355
     }
-   ],
-   "notes": [
-    "Фотографии платы HP 15-BS057UR",
-    "Фото материнской платы ноутбука HP"
    ],
    "post_ids": [
     354,
@@ -1719,17 +1735,19 @@
    "models": [
     "Acer Aspire 3 A315-33"
    ],
+   "notes": [
+    "Фотографии платы Acer Aspire 3 A315-33"
+   ],
    "files": [
     {
      "name": "Acer Aspire 3 A315-33 LA-F943P  REV 1A 2018-01-16 photo.zip",
+     "size": 52741689,
+     "sig": "aceraspire3a31533laf943prev1a20180116photo.zip:52741689",
      "kind": "other",
-     "rev": "REV 1A",
-     "sha": "f73fa96c0f7b5c00e42959b332e2f6c17c0f712d9261df5f7ebc22d0f5610845",
+     "rev": "",
+     "sha": "chan-6-52741689",
      "msg_id": 6
     }
-   ],
-   "notes": [
-    "Фотографии платы Acer Aspire 3 A315-33"
    ],
    "post_ids": [
     6
@@ -1741,17 +1759,19 @@
     "ACER Aspire A315",
     "FH5LI"
    ],
+   "notes": [
+    "Фото платы Acer Aspire A315"
+   ],
    "files": [
     {
      "name": "ACER Aspire A315 FH5LI LA-J801P REV 1.0 2020-02-24.zip",
+     "size": 26922129,
+     "sig": "aceraspirea315fh5lilaj801prev1020200224.zip:26922129",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "4a32d46426f195b9831b2cdff1cb1bbb8cdc799efceb959e87e84d28fe24a0d3",
+     "sha": "chan-7-26922129",
      "msg_id": 7
     }
-   ],
-   "notes": [
-    "Фото платы Acer Aspire A315"
    ],
    "post_ids": [
     7
@@ -1762,25 +1782,29 @@
    "models": [
     "NALG0"
    ],
+   "notes": [
+    "Фото платы LA-5681P ревизии 1A",
+    "Фото платы в высоком разрешении"
+   ],
    "files": [
     {
      "name": "NALG0 LA-5681P REV 1A 2009-11-13.rar",
+     "size": 12918697,
+     "sig": "nalg0la5681prev1a20091113.rar:12918697",
      "kind": "other",
-     "rev": "REV 1A",
-     "sha": "afd0b0fa4338733a5e5820a8adae7af73119063a8e92aa6bb202bd1141997dc5",
+     "rev": "",
+     "sha": "chan-350-12918697",
      "msg_id": 350
     },
     {
      "name": "NALG0 LA-5681P REV 1A HD PHOTO.rar",
+     "size": 12965926,
+     "sig": "nalg0la5681prev1ahdphoto.rar:12965926",
      "kind": "other",
-     "rev": "REV 1A",
-     "sha": "6838e1a42f08b06dba605926703c9cfbaefdb0ff37d0c6add212e7e3b7d92988",
+     "rev": "",
+     "sha": "chan-351-12965926",
      "msg_id": 351
     }
-   ],
-   "notes": [
-    "Фото платы LA-5681P ревизии 1A",
-    "Фото платы в высоком разрешении"
    ],
    "post_ids": [
     350,
@@ -1792,28 +1816,31 @@
    "models": [
     "Acer",
     "Acer Aspire 5252",
-    "PEW76",
-    "PEW96"
-   ],
-   "files": [
-    {
-     "name": "5252-pew76(pew96 la-6552p REV 1).bin",
-     "kind": "bios",
-     "rev": "REV 1",
-     "sha": "36194388281f8edff7e8e9ea84d36cecbfaa8a161bd5f9fb9a9c95b4577b5674",
-     "msg_id": 303
-    },
-    {
-     "name": "Acer la-6552p rev 1.0 LA-6552P REV 1.0 2010-07-07  photo HD.zip",
-     "kind": "other",
-     "rev": "REV 1.0",
-     "sha": "32a99b55b6e0c76cc7117f12767433f05265e5a10b2611ef269dd6bd2a89eb67",
-     "msg_id": 304
-    }
+    "PEW76"
    ],
    "notes": [
     "Фото платы Acer LA-6552P rev 1.0",
     "Дамп BIOS для материнской платы LA-6552P"
+   ],
+   "files": [
+    {
+     "name": "5252-pew76(pew96 la-6552p REV 1).bin",
+     "size": 2097152,
+     "sig": "5252pew76pew96la6552prev1.bin:2097152",
+     "kind": "bios",
+     "rev": "REV 1",
+     "sha": "chan-303-2097152",
+     "msg_id": 303
+    },
+    {
+     "name": "Acer la-6552p rev 1.0 LA-6552P REV 1.0 2010-07-07  photo HD.zip",
+     "size": 11891179,
+     "sig": "acerla6552prev10la6552prev1020100707photohd.zip:11891179",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "chan-304-11891179",
+     "msg_id": 304
+    }
    ],
    "post_ids": [
     303,
@@ -1827,24 +1854,28 @@
     "ACER SWIFT SF314-51",
     "SF314"
    ],
+   "notes": [
+    "Фото платы Acer Swift 3"
+   ],
    "files": [
     {
      "name": "Acer Swift 3 SF314 CA4DB-10L_Rev2.2 photo.zip",
+     "size": 18264239,
+     "sig": "acerswift3sf314ca4db10lrev22photo.zip:18264239",
      "kind": "other",
      "rev": "REV 2.2",
-     "sha": "79ef78b26eab2ba8e2bae8ce04527f9824a747ce7f040238bfc3b3f5dfe72b80",
+     "sha": "chan-113-18264239",
      "msg_id": 113
     },
     {
      "name": "ACER SWIFT SF314-51 3 SF314 CA4DB-10L_Rev2.2 photo.zip",
+     "size": 18275903,
+     "sig": "acerswiftsf314513sf314ca4db10lrev22photo.zip:18275903",
      "kind": "other",
      "rev": "REV 2.2",
-     "sha": "b45187093c77d692b389384e11e16ae91b19ff66a0e6c9b385c9452958478662",
+     "sha": "chan-114-18275903",
      "msg_id": 114
     }
-   ],
-   "notes": [
-    "Фото платы Acer Swift 3"
    ],
    "post_ids": [
     113,
@@ -1856,17 +1887,19 @@
    "models": [
     "MacBook Pro 13 2017"
    ],
+   "notes": [
+    "Фото платы MacBook Pro 820-00923"
+   ],
    "files": [
     {
      "name": "Apple_MacBook_Pro_13_inch,_2017,_Four_Thunderbolt_3_Ports_820_00923.zip",
+     "size": 47322733,
+     "sig": "applemacbookpro13inch2017fourthunderbolt3ports82000923.zip:47322733",
      "kind": "other",
-     "rev": "REV A",
-     "sha": "84d05b3dbaa00ecf4e0082b3dbdc06fbe02d33a21444c9d042d87847df6d56ae",
+     "rev": "",
+     "sha": "chan-11-47322733",
      "msg_id": 11
     }
-   ],
-   "notes": [
-    "Фото платы MacBook Pro 820-00923"
    ],
    "post_ids": [
     11
@@ -1877,17 +1910,19 @@
    "models": [
     "Asus X551CA"
    ],
+   "notes": [
+    "Фото платы Asus X551CA"
+   ],
    "files": [
     {
      "name": "Asus_X551CA_rev_2.2 photo HD.zip",
+     "size": 21669594,
+     "sig": "asusx551carev22photohd.zip:21669594",
      "kind": "other",
      "rev": "REV 2.2",
-     "sha": "55e05b8b0b7a55771e427755120f19471a86bcd72a11d1d2380c4a5ed788ff9a",
+     "sha": "chan-12-21669594",
      "msg_id": 12
     }
-   ],
-   "notes": [
-    "Фото платы Asus X551CA"
    ],
    "post_ids": [
     12
@@ -1898,17 +1933,19 @@
    "models": [
     "Lenovo G500"
    ],
+   "notes": [
+    "Фото платы Compal LA-9631p"
+   ],
    "files": [
     {
      "name": "Compal LA-9631p VIWGP_GR Rev 1.0 - Gpu 216-0841000 photo HD.zip",
+     "size": 19771001,
+     "sig": "compalla9631pviwgpgrrev10gpu2160841000photohd.zip:19771001",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "bdb1bdeab0cf9745fd8e2f646e24d4c54c790db446718a05dbd8d27d3473b473",
+     "sha": "chan-13-19771001",
      "msg_id": 13
     }
-   ],
-   "notes": [
-    "Фото платы Compal LA-9631p"
    ],
    "post_ids": [
     13
@@ -1920,17 +1957,19 @@
     "CSL50",
     "CSL52"
    ],
+   "notes": [
+    "Фото платы CSL50/CSL52 LA-E811P Rev 2.0 UMA"
+   ],
    "files": [
     {
      "name": "CSL50 CSL52 LA-E811P REV 2.0 2017-04-21 REV2.0 UMA Photo.zip",
+     "size": 14692175,
+     "sig": "csl50csl52lae811prev2020170421rev20umaphoto.zip:14692175",
      "kind": "other",
      "rev": "REV 2.0",
-     "sha": "e3f1ed449a30d0cf49ab20f23ec4f9ed099059b7ac5abaf4fb3f4bbcf2edb89d",
+     "sha": "chan-14-14692175",
      "msg_id": 14
     }
-   ],
-   "notes": [
-    "Фото платы CSL50/CSL52 LA-E811P Rev 2.0 UMA"
    ],
    "post_ids": [
     14
@@ -1941,17 +1980,19 @@
    "models": [
     "Dell E6330"
    ],
+   "notes": [
+    "Фото платы Dell E6330 LA-7741P"
+   ],
    "files": [
     {
      "name": "Dell_E6330_LA_7741P_QAL70_LA_7741P_REV_1_0A00_2012_03_21_photo_HD.zip",
+     "size": 8453557,
+     "sig": "delle6330la7741pqal70la7741prev10a0020120321photohd.zip:8453557",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "6b38670fcd3ebad11ba0e48836ba3b82a9408c174e6f803515a4916df69de995",
+     "sha": "chan-15-8453557",
      "msg_id": 15
     }
-   ],
-   "notes": [
-    "Фото платы Dell E6330 LA-7741P"
    ],
    "post_ids": [
     15
@@ -1962,17 +2003,19 @@
    "models": [
     "Dell Inspiron 15 5570"
    ],
+   "notes": [
+    "Фото платы LA-F115P ревизии 1.0"
+   ],
    "files": [
     {
      "name": "Dell_Inspiron_15_5570_LA_F115P_CAL50_DAL10_REV_1_0_CAL50_DAL10_LA.zip",
+     "size": 8970086,
+     "sig": "dellinspiron155570laf115pcal50dal10rev10cal50dal10la.zip:8970086",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "814642218fe4b1f0f12a24828f6c7a506c386c16e38afe4dae55ca9dcf23bad0",
+     "sha": "chan-16-8970086",
      "msg_id": 16
     }
-   ],
-   "notes": [
-    "Фото платы LA-F115P ревизии 1.0"
    ],
    "post_ids": [
     16
@@ -1983,17 +2026,19 @@
    "models": [
     "DELL Latitude 3480"
    ],
+   "notes": [
+    "Фото платы материнской"
+   ],
    "files": [
     {
      "name": "DELL Latitude 3480 MB Taos 16852-1 TAOS 16852-1 D5FVH  photo.zip",
+     "size": 7753657,
+     "sig": "delllatitude3480mbtaos168521taos168521d5fvhphoto.zip:7753657",
      "kind": "other",
      "rev": "",
-     "sha": "dee82f5a8acc12ec44ef2d315a74be663bf5fa71453d4079b50f41f600de1fd5",
+     "sha": "chan-17-7753657",
      "msg_id": 17
     }
-   ],
-   "notes": [
-    "Фото платы материнской"
    ],
    "post_ids": [
     17
@@ -2004,17 +2049,19 @@
    "models": [
     "Dell Latitude 3540"
    ],
+   "notes": [
+    "Фото платы Dell Latitude 3540"
+   ],
    "files": [
     {
      "name": "Dell_Latitude_3540_LA_A491P_ZAL00_Rev1_0_2013_06_24_UMA_photo.zip",
+     "size": 41116654,
+     "sig": "delllatitude3540laa491pzal00rev1020130624umaphoto.zip:41116654",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "6c908502f3305460c61e6477cfd37a48c93b82a07b1342b4b8617ff3fc67fde2",
+     "sha": "chan-18-41116654",
      "msg_id": 18
     }
-   ],
-   "notes": [
-    "Фото платы Dell Latitude 3540"
    ],
    "post_ids": [
     18
@@ -2023,38 +2070,42 @@
   "6050A2477601": {
    "board": "6050A2477601",
    "models": [],
+   "notes": [
+    "Дамп BIOS для материнской платы"
+   ],
    "files": [
     {
      "name": "6050A2477601.A02.rar",
-     "kind": "bios",
+     "size": 7440912,
+     "sig": "6050a2477601a02.rar:7440912",
+     "kind": "other",
      "rev": "REV A02",
-     "sha": "e7b33149022fdc8daefdd5aa470a2127bc409fe5776bfffdf746c9920cda71f7",
+     "sha": "chan-19-7440912",
      "msg_id": 19
     }
-   ],
-   "notes": [
-    "Дамп BIOS для материнской платы"
    ],
    "post_ids": [
     19
    ]
   },
   "ASUSX512FF": {
-   "board": "",
+   "board": "ASUSX512FF",
    "models": [
     "ASUS X512FF"
+   ],
+   "notes": [
+    "Фото платы ASUS X512FF ревизии 2.2"
    ],
    "files": [
     {
      "name": "ASUS X512FF REV. 2.2 photo.zip",
+     "size": 9379029,
+     "sig": "asusx512ffrev22photo.zip:9379029",
      "kind": "other",
      "rev": "REV 2.2",
-     "sha": "13c8b1a5684fa6c8578bceb52a5e1fca81d54dac2db6060c6d4f8b835654be36",
+     "sha": "chan-20-9379029",
      "msg_id": 20
     }
-   ],
-   "notes": [
-    "Фото платы ASUS X512FF ревизии 2.2"
    ],
    "post_ids": [
     20
@@ -2065,17 +2116,19 @@
    "models": [
     "Dell Latitude E7440"
    ],
+   "notes": [
+    "Фотографии платы Dell Latitude E7440"
+   ],
    "files": [
     {
      "name": "Dell_Latitude_E7440_VAUA0_LA_9591P_REV_1_0A00_2013_09_11_photo.zip",
+     "size": 21200065,
+     "sig": "delllatitudee7440vaua0la9591prev10a0020130911photo.zip:21200065",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "20ec7e125b139548ba569291154e328bfb48abed4c709ce7b1e54001934af728",
+     "sha": "chan-21-21200065",
      "msg_id": 21
     }
-   ],
-   "notes": [
-    "Фотографии платы Dell Latitude E7440"
    ],
    "post_ids": [
     21
@@ -2086,17 +2139,19 @@
    "models": [
     "DJ1 CP"
    ],
+   "notes": [
+    "Фото платы DJ1 CP Discrete"
+   ],
    "files": [
     {
      "name": "DJ1 CP DISCRETE (09259-2 4EK01) PHOTO.zip",
+     "size": 50591565,
+     "sig": "dj1cpdiscrete0925924ek01photo.zip:50591565",
      "kind": "other",
-     "rev": "REV 4EK01",
-     "sha": "c57635a45e2ce75a6b0860dd3d1d6f1f85a7c2f00223385144e9675db7a1873d",
+     "rev": "",
+     "sha": "chan-22-50591565",
      "msg_id": 22
     }
-   ],
-   "notes": [
-    "Фото платы DJ1 CP Discrete"
    ],
    "post_ids": [
     22
@@ -2105,17 +2160,19 @@
   "6050A0066801": {
    "board": "6050A0066801",
    "models": [],
+   "notes": [
+    "Дамп BIOS и фото платы"
+   ],
    "files": [
     {
      "name": "6050A0066801-MB-A02.ZIP",
-     "kind": "bios",
+     "size": 6193879,
+     "sig": "6050a0066801mba02.zip:6193879",
+     "kind": "other",
      "rev": "REV A02",
-     "sha": "8fd0108bfbcfd6fcd5e84f8ff45d220ef3d03ddac2c659beb48c30d6aaaa0ada",
+     "sha": "chan-23-6193879",
      "msg_id": 23
     }
-   ],
-   "notes": [
-    "Дамп BIOS и фото платы"
    ],
    "post_ids": [
     23
@@ -2126,25 +2183,29 @@
    "models": [
     "DV3-4105TX"
    ],
+   "notes": [
+    "Фото платы в высоком качестве",
+    "Дамп BIOS для HP DV3-4105TX"
+   ],
    "files": [
     {
      "name": "DV3-4105TX(6050A2371701-MB-A01).bin",
+     "size": 4194304,
+     "sig": "dv34105tx6050a2371701mba01.bin:4194304",
      "kind": "bios",
      "rev": "REV A01",
-     "sha": "f88b98529b6bf22f12fb5797a1ba38957a013148867a1f98f4f4c9ef5bec3ee2",
+     "sha": "chan-245-4194304",
      "msg_id": 245
     },
     {
      "name": "6050A2371701-MB-A01.zip",
+     "size": 21075110,
+     "sig": "6050a2371701mba01.zip:21075110",
      "kind": "other",
      "rev": "REV A01",
-     "sha": "45a96063053eba43a73d49f200079a5882d28a1d7f9f3b06286057b2e0b6202c",
+     "sha": "chan-246-21075110",
      "msg_id": 246
     }
-   ],
-   "notes": [
-    "Фото платы в высоком качестве",
-    "Дамп BIOS для HP DV3-4105TX"
    ],
    "post_ids": [
     245,
@@ -2156,17 +2217,19 @@
    "models": [
     "HP 6470b"
    ],
+   "notes": [
+    "Фото платы HP 6470b"
+   ],
    "files": [
     {
      "name": "6050A2466401-MB-A0.zip",
+     "size": 37167201,
+     "sig": "6050a2466401mba0.zip:37167201",
      "kind": "other",
      "rev": "REV A0",
-     "sha": "f0150c47cf5d831946c4568638af3dbb3f34006ee905c5af5b33eabcad9bd018",
+     "sha": "chan-25-37167201",
      "msg_id": 25
     }
-   ],
-   "notes": [
-    "Фото платы HP 6470b"
    ],
    "post_ids": [
     25
@@ -2175,17 +2238,19 @@
   "6050A2489901": {
    "board": "6050A2489901",
    "models": [],
+   "notes": [
+    "Фото платы"
+   ],
    "files": [
     {
      "name": "6050A2489901 MB-A02.ZIP",
+     "size": 2843930,
+     "sig": "6050a2489901mba02.zip:2843930",
      "kind": "other",
      "rev": "REV A02",
-     "sha": "f89eed87a54c0b6d35e21b07bc8f9257c9981ec437618b6f2646a9bbb4708c74",
+     "sha": "chan-26-2843930",
      "msg_id": 26
     }
-   ],
-   "notes": [
-    "Фото платы"
    ],
    "post_ids": [
     26
@@ -2194,17 +2259,19 @@
   "6050A2559101": {
    "board": "6050A2559101",
    "models": [],
+   "notes": [
+    "Фото платы с обеих сторон"
+   ],
    "files": [
     {
      "name": "6050A2559101-MB-A03.zip",
+     "size": 15634089,
+     "sig": "6050a2559101mba03.zip:15634089",
      "kind": "other",
      "rev": "REV A03",
-     "sha": "d999a05347c5c245a997a4caf7b0596d7248d8b1ec52a14e82087d655e254091",
+     "sha": "chan-27-15634089",
      "msg_id": 27
     }
-   ],
-   "notes": [
-    "Фото платы с обеих сторон"
    ],
    "post_ids": [
     27
@@ -2213,17 +2280,19 @@
   "112532": {
    "board": "11253-2",
    "models": [],
+   "notes": [
+    "Фото платы 11253-2"
+   ],
    "files": [
     {
      "name": "11253-2 (4ST06).ZIP",
+     "size": 4608997,
+     "sig": "1125324st06.zip:4608997",
      "kind": "other",
      "rev": "",
-     "sha": "ea1f607f6b53b88bea73ea8d0e8223e07c6815d382fe6a7bea330c53bf8411df",
+     "sha": "chan-28-4608997",
      "msg_id": 28
     }
-   ],
-   "notes": [
-    "Фото платы 11253-2"
    ],
    "post_ids": [
     28
@@ -2232,17 +2301,19 @@
   "132831": {
    "board": "13283-1",
    "models": [],
+   "notes": [
+    "Фотографии материнской платы 13283-1"
+   ],
    "files": [
     {
      "name": "13283-1 XY1KC.ZIP",
+     "size": 4236066,
+     "sig": "132831xy1kc.zip:4236066",
      "kind": "other",
-     "rev": "REV XY1KC",
-     "sha": "6ec551f28dae92996e44d2fe918e216b5172f51b631f7df561b97026aadf7857",
+     "rev": "",
+     "sha": "chan-29-4236066",
      "msg_id": 29
     }
-   ],
-   "notes": [
-    "Фотографии материнской платы 13283-1"
    ],
    "post_ids": [
     29
@@ -2251,17 +2322,19 @@
   "142051": {
    "board": "14205-1",
    "models": [],
+   "notes": [
+    "Фото платы 14205-1"
+   ],
    "files": [
     {
      "name": "14205-1 (02F04).ZIP",
+     "size": 3774937,
+     "sig": "14205102f04.zip:3774937",
      "kind": "other",
-     "rev": "REV 02F04",
-     "sha": "6fa7f8b3a86c60eb746a7453cc47dea9f6d8008e80ce74a5c308ffc2f633364d",
+     "rev": "",
+     "sha": "chan-30-3774937",
      "msg_id": 30
     }
-   ],
-   "notes": [
-    "Фото платы 14205-1"
    ],
    "post_ids": [
     30
@@ -2270,17 +2343,19 @@
   "153411": {
    "board": "15341-1",
    "models": [],
+   "notes": [
+    "Фото платы 15341-1 ревизии 91N85"
+   ],
    "files": [
     {
      "name": "15341-1(91N85).ZIP",
+     "size": 4388114,
+     "sig": "15341191n85.zip:4388114",
      "kind": "other",
-     "rev": "REV 91N85",
-     "sha": "54e8f8bf9d0c9d2085888290d0964db80438e03201d967641df9b9606137c4a7",
+     "rev": "",
+     "sha": "chan-31-4388114",
      "msg_id": 31
     }
-   ],
-   "notes": [
-    "Фото платы 15341-1 ревизии 91N85"
    ],
    "post_ids": [
     31
@@ -2289,17 +2364,19 @@
   "152501": {
    "board": "15250-1",
    "models": [],
+   "notes": [
+    "Фото платы 15250-1 RXDMV"
+   ],
    "files": [
     {
      "name": "15250-1 RXDMV.ZIP",
+     "size": 8314226,
+     "sig": "152501rxdmv.zip:8314226",
      "kind": "other",
      "rev": "",
-     "sha": "efb8e13684b8a12191e6466a5af6847167ea9833502df7d12ccf60539f3f6c55",
+     "sha": "chan-32-8314226",
      "msg_id": 32
     }
-   ],
-   "notes": [
-    "Фото платы 15250-1 RXDMV"
    ],
    "post_ids": [
     32
@@ -2308,17 +2385,19 @@
   "A15HC": {
    "board": "A15HC",
    "models": [],
+   "notes": [
+    "Фото платы A15HC ревизии 2.0"
+   ],
    "files": [
     {
      "name": "A15HC (REV 2.0).zip",
+     "size": 10951731,
+     "sig": "a15hcrev20.zip:10951731",
      "kind": "other",
      "rev": "REV 2.0",
-     "sha": "51e723d7d8228687c1a7e0fa9a089a8ca61615d41e7381aa939b9c3154bf7649",
+     "sha": "chan-33-10951731",
      "msg_id": 33
     }
-   ],
-   "notes": [
-    "Фото платы A15HC ревизии 2.0"
    ],
    "post_ids": [
     33
@@ -2329,17 +2408,19 @@
    "models": [
     "A1278"
    ],
+   "notes": [
+    "Фотографии материнской платы ноутбука MacBook Pro"
+   ],
    "files": [
     {
      "name": "A1278 (820-3115-A).zip",
+     "size": 1886941,
+     "sig": "a12788203115a.zip:1886941",
      "kind": "other",
      "rev": "",
-     "sha": "08113bd50125eee467ebd47729389798b029f1d2cbbd9f78a796c71fb1c483b4",
+     "sha": "chan-34-1886941",
      "msg_id": 34
     }
-   ],
-   "notes": [
-    "Фотографии материнской платы ноутбука MacBook Pro"
    ],
    "post_ids": [
     34
@@ -2350,17 +2431,19 @@
    "models": [
     "AAL10"
    ],
+   "notes": [
+    "Фото платы AAL10 LA-B843P"
+   ],
    "files": [
     {
      "name": "AAL10 LA-B843P (REV 1.0) (A00) 2015-07-29.zip",
+     "size": 11898553,
+     "sig": "aal10lab843prev10a0020150729.zip:11898553",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "428a65aee8866d56ec9702db11d0d77e1786c3dea60d64bc466273a545453fd7",
+     "sha": "chan-35-11898553",
      "msg_id": 35
     }
-   ],
-   "notes": [
-    "Фото платы AAL10 LA-B843P"
    ],
    "post_ids": [
     35
@@ -2371,17 +2454,19 @@
    "models": [
     "AAL11"
    ],
+   "notes": [
+    "Дамп BIOS и фото платы"
+   ],
    "files": [
     {
      "name": "AAL11 LA-B912P (REV 1.0) (A00) 2015-01-21.zip",
-     "kind": "bios",
+     "size": 9752838,
+     "sig": "aal11lab912prev10a0020150121.zip:9752838",
+     "kind": "other",
      "rev": "REV 1.0",
-     "sha": "94085f30efa89e7065ee3f1574f54585a30e0be33445457042192bb79326c969",
+     "sha": "chan-36-9752838",
      "msg_id": 36
     }
-   ],
-   "notes": [
-    "Дамп BIOS и фото платы"
    ],
    "post_ids": [
     36
@@ -2392,17 +2477,19 @@
    "models": [
     "AAZ50"
    ],
+   "notes": [
+    "Фото платы AAZ50 LA-C451P"
+   ],
    "files": [
     {
      "name": "AAZ50 LA-C451P (REV 1.0) 2019-09-25.ZIP",
+     "size": 19138518,
+     "sig": "aaz50lac451prev1020190925.zip:19138518",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "408bb12db40e43afb785b64789d0af460483996bd3a08383ca5af993d29fc5c4",
+     "sha": "chan-37-19138518",
      "msg_id": 37
     }
-   ],
-   "notes": [
-    "Фото платы AAZ50 LA-C451P"
    ],
    "post_ids": [
     37
@@ -2413,17 +2500,19 @@
    "models": [
     "ABL51"
    ],
+   "notes": [
+    "Фото платы и архив"
+   ],
    "files": [
     {
      "name": "ABL51 LA-C781P (REV 1.0) 2015-03-20 .zip",
+     "size": 5770159,
+     "sig": "abl51lac781prev1020150320.zip:5770159",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "40f0ee9595cde7d09687a0623b6e68c40544fbc6dd160750a73cd858252f2a70",
+     "sha": "chan-38-5770159",
      "msg_id": 38
     }
-   ],
-   "notes": [
-    "Фото платы и архив"
    ],
    "post_ids": [
     38
@@ -2434,17 +2523,19 @@
    "models": [
     "ABQ52"
    ],
+   "notes": [
+    "Фото платы ABQ52 LA-C811P ревизии 1.0"
+   ],
    "files": [
     {
      "name": "ABQ52 LA-C811P (REV 1.0) 2015-04-02 .zip",
+     "size": 6548299,
+     "sig": "abq52lac811prev1020150402.zip:6548299",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "b360d73d80361659f74ff5954f101c57a0f1535dfc3000ce8b96a739ba35f585",
+     "sha": "chan-39-6548299",
      "msg_id": 39
     }
-   ],
-   "notes": [
-    "Фото платы ABQ52 LA-C811P ревизии 1.0"
    ],
    "post_ids": [
     39
@@ -2456,17 +2547,19 @@
     "ACLI1",
     "ACLU2"
    ],
+   "notes": [
+    "Фото платы ACLI1-ACLU2 NM-A272 REV 1.0"
+   ],
    "files": [
     {
      "name": "ACLI1-ACLU2 NM-A272 (REV 1.0).ZIP",
+     "size": 2344637,
+     "sig": "acli1aclu2nma272rev10.zip:2344637",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "ad50521751c41323fab788d2f1c4a308888d97344cbd328de081a8bca177d22e",
+     "sha": "chan-40-2344637",
      "msg_id": 40
     }
-   ],
-   "notes": [
-    "Фото платы ACLI1-ACLU2 NM-A272 REV 1.0"
    ],
    "post_ids": [
     40
@@ -2478,33 +2571,39 @@
     "ACLU3",
     "ACLU4"
    ],
-   "files": [
-    {
-     "name": "ACLU1 ACLU NM-A271 (REV 1.0).ZIP",
-     "kind": "bios",
-     "rev": "REV 1.0",
-     "sha": "69809d527ff79cd63dcfaa345ff9ab187bcdd83425caa177cd65eafd653966e1",
-     "msg_id": 42
-    },
-    {
-     "name": "ACLU3 ACLU4 UMA NM-A362 (REV 1.0).zip",
-     "kind": "schematic",
-     "rev": "REV 1.0",
-     "sha": "f1aa6a1cd47f4e681ad206273649ef63a8a58ef5e537c4711d9f8d27269529de",
-     "msg_id": 43
-    },
-    {
-     "name": "ACLU3 ACLU4 NM-A362 (REV 1.0).zip",
-     "kind": "other",
-     "rev": "REV 1.0",
-     "sha": "a6f523bcd1b3f58eb0f7904e49145f8fd1f1b3ed878d5bf10e0c89ede35bd9e6",
-     "msg_id": 44
-    }
-   ],
    "notes": [
     "Фото платы и файлы прошивки BIOS",
     "Дамп или фото платы NM-A362",
     "Схема и фото платы NM-A362 UMA"
+   ],
+   "files": [
+    {
+     "name": "ACLU1 ACLU NM-A271 (REV 1.0).ZIP",
+     "size": 4129341,
+     "sig": "aclu1aclunma271rev10.zip:4129341",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "chan-42-4129341",
+     "msg_id": 42
+    },
+    {
+     "name": "ACLU3 ACLU4 UMA NM-A362 (REV 1.0).zip",
+     "size": 27114963,
+     "sig": "aclu3aclu4umanma362rev10.zip:27114963",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "chan-43-27114963",
+     "msg_id": 43
+    },
+    {
+     "name": "ACLU3 ACLU4 NM-A362 (REV 1.0).zip",
+     "size": 27114203,
+     "sig": "aclu3aclu4nma362rev10.zip:27114203",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "chan-44-27114203",
+     "msg_id": 44
+    }
    ],
    "post_ids": [
     42,
@@ -2519,33 +2618,39 @@
     "ACLU6",
     "Lenovo G50-45"
    ],
-   "files": [
-    {
-     "name": "ACLU5 ACLU6 NM-A281 (REV 1.0).zip",
-     "kind": "bios",
-     "rev": "REV 1.0",
-     "sha": "2de99c2c49c6c4c91bc0ec05e1ed2722a83ab09a94fdeee5301dd197bf51b0b4",
-     "msg_id": 253
-    },
-    {
-     "name": "Lenovo G50-45MB ACLU5ACLU6 NM-A281 .rar",
-     "kind": "bios",
-     "rev": "",
-     "sha": "c559f2f74120e67bb5a9c6e75f8f7fb9c58a89d22308b59041016c0461a3cf6a",
-     "msg_id": 254
-    },
-    {
-     "name": "ACLU5 ACLU6 NM-A281 REV 1.0 PHOTO.rar",
-     "kind": "other",
-     "rev": "REV 1.0",
-     "sha": "f4325343e4ddaffb1788cd3509dc84d978e043d48c23258f161fff3f3c677523",
-     "msg_id": 255
-    }
-   ],
    "notes": [
     "Дамп BIOS и фото платы",
     "Фото платы NM-A281 ревизии 1.0",
     "Дамп BIOS для Lenovo G50-45"
+   ],
+   "files": [
+    {
+     "name": "ACLU5 ACLU6 NM-A281 (REV 1.0).zip",
+     "size": 7617507,
+     "sig": "aclu5aclu6nma281rev10.zip:7617507",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "chan-253-7617507",
+     "msg_id": 253
+    },
+    {
+     "name": "Lenovo G50-45MB ACLU5ACLU6 NM-A281 .rar",
+     "size": 2418412,
+     "sig": "lenovog5045mbaclu5aclu6nma281.rar:2418412",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "chan-254-2418412",
+     "msg_id": 254
+    },
+    {
+     "name": "ACLU5 ACLU6 NM-A281 REV 1.0 PHOTO.rar",
+     "size": 5958819,
+     "sig": "aclu5aclu6nma281rev10photo.rar:5958819",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "chan-255-5958819",
+     "msg_id": 255
+    }
    ],
    "post_ids": [
     253,
@@ -2559,17 +2664,19 @@
     "ACLU8",
     "ACLU9"
    ],
+   "notes": [
+    "Дамп BIOS платы NM-A291 ревизии 1.0"
+   ],
    "files": [
     {
      "name": "ACLU8 ACLU9 NM-A291 (REV 1.0).zip",
-     "kind": "bios",
+     "size": 4785337,
+     "sig": "aclu8aclu9nma291rev10.zip:4785337",
+     "kind": "other",
      "rev": "REV 1.0",
-     "sha": "01bca4097722220c921db73147e793996c76cd3af59dedcb310e9ebdbf266889",
+     "sha": "chan-46-4785337",
      "msg_id": 46
     }
-   ],
-   "notes": [
-    "Дамп BIOS платы NM-A291 ревизии 1.0"
    ],
    "post_ids": [
     46
@@ -2581,17 +2688,19 @@
     "ACLU9",
     "ACLU0"
    ],
+   "notes": [
+    "Дамп BIOS и фото платы"
+   ],
    "files": [
     {
      "name": "ACLU9 ACLU0 NM-A311 (REV 1.0).zip",
-     "kind": "bios",
+     "size": 4831534,
+     "sig": "aclu9aclu0nma311rev10.zip:4831534",
+     "kind": "other",
      "rev": "REV 1.0",
-     "sha": "b0da1e586662df304354f42b7dfcab6b7fb78b04d73301a6ba25763171d58842",
+     "sha": "chan-47-4831534",
      "msg_id": 47
     }
-   ],
-   "notes": [
-    "Дамп BIOS и фото платы"
    ],
    "post_ids": [
     47
@@ -2602,17 +2711,19 @@
    "models": [
     "Z50CR"
    ],
+   "notes": [
+    "Дамп BIOS для платы MBX-266"
+   ],
    "files": [
     {
      "name": "Z50CR  (S1202-2 4RM01) (MBX-266).zip",
-     "kind": "bios",
+     "size": 5502622,
+     "sig": "z50crs120224rm01mbx266.zip:5502622",
+     "kind": "other",
      "rev": "",
-     "sha": "03d57990380a3a93d80db6fd02a39bfb0e22ea9c7c98afcc7f2764d8e6022843",
+     "sha": "chan-48-5502622",
      "msg_id": 48
     }
-   ],
-   "notes": [
-    "Дамп BIOS для платы MBX-266"
    ],
    "post_ids": [
     48
@@ -2623,20 +2734,21 @@
    "models": [
     "FY515",
     "FY516",
-    "FY517",
-    "FY518"
+    "FY517"
+   ],
+   "notes": [
+    "Дамп BIOS для платформ NM-C221"
    ],
    "files": [
     {
      "name": "FY515_516_517_518_FY523_524_525_526_NM_C221_REV_1_0.zip",
-     "kind": "bios",
+     "size": 48476866,
+     "sig": "fy515516517518fy523524525526nmc221rev10.zip:48476866",
+     "kind": "other",
      "rev": "REV 1.0",
-     "sha": "1545d4a1b3cad08d13477335ca129b41e7d299af6274b4e692b8c3731ba1c9c4",
+     "sha": "chan-49-48476866",
      "msg_id": 49
     }
-   ],
-   "notes": [
-    "Дамп BIOS для платформ NM-C221"
    ],
    "post_ids": [
     49
@@ -2647,17 +2759,19 @@
    "models": [
     "EDI54"
    ],
+   "notes": [
+    "Фото платы с замерами"
+   ],
    "files": [
     {
      "name": "EDI54 LA-G712P (REV 1.0) (A00) PHOTO.zip",
-     "kind": "measurements",
+     "size": 32464291,
+     "sig": "edi54lag712prev10a00photo.zip:32464291",
+     "kind": "other",
      "rev": "REV 1.0",
-     "sha": "4e69b0c25fc978b81339ecda62103c18e3c4736a992de229658ee393b8e4919a",
+     "sha": "chan-50-32464291",
      "msg_id": 50
     }
-   ],
-   "notes": [
-    "Фото платы с замерами"
    ],
    "post_ids": [
     50
@@ -2668,17 +2782,19 @@
    "models": [
     "GLMS1"
    ],
+   "notes": [
+    "Фото платы GLMS1 LA-K321P REV 1B"
+   ],
    "files": [
     {
      "name": "GLMS1 LA-K321P (REV 1B) 2020-08-17.zip",
+     "size": 14894292,
+     "sig": "glms1lak321prev1b20200817.zip:14894292",
      "kind": "other",
-     "rev": "REV 1B",
-     "sha": "d219982175c8e4355ce96123f5ef7151ba47cfee70139a9f74e3ed0f8b23c771",
+     "rev": "",
+     "sha": "chan-51-14894292",
      "msg_id": 51
     }
-   ],
-   "notes": [
-    "Фото платы GLMS1 LA-K321P REV 1B"
    ],
    "post_ids": [
     51
@@ -2687,25 +2803,29 @@
   "NMA273": {
    "board": "NM-A273",
    "models": [],
+   "notes": [
+    "Фото платы ACXUA-ACLUB NM-A273",
+    "Дамп BIOS платы NM-A273"
+   ],
    "files": [
     {
      "name": "nm-a273.bin",
+     "size": 8388608,
+     "sig": "nma273.bin:8388608",
      "kind": "bios",
-     "rev": "",
-     "sha": "731f8670fc1dfb5181d4e8acd623666e410b0db391330f4b2a95aa61eff69876",
+     "rev": "REV 1.0",
+     "sha": "chan-311-8388608",
      "msg_id": 311
     },
     {
      "name": "ACLUA-ACLUB NM-A273 (REV 1.0) 2013-12-27 PHOTO .zip",
+     "size": 12788406,
+     "sig": "acluaaclubnma273rev1020131227photo.zip:12788406",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "9d16c3516d94454a3b84bd93bad12852205ed1aa182af9f5affd92748a666a91",
+     "sha": "chan-312-12788406",
      "msg_id": 312
     }
-   ],
-   "notes": [
-    "Фото платы ACXUA-ACLUB NM-A273",
-    "Дамп BIOS платы NM-A273"
    ],
    "post_ids": [
     311,
@@ -2717,17 +2837,19 @@
    "models": [
     "ADP80"
    ],
+   "notes": [
+    "Фото платы ADP80 LA-C841P"
+   ],
    "files": [
     {
      "name": "ADP80 LA-C841P (REV 3.0) (A02) 2015-11-19 .zip",
+     "size": 36148317,
+     "sig": "adp80lac841prev30a0220151119.zip:36148317",
      "kind": "other",
      "rev": "REV 3.0",
-     "sha": "88c0ecb17b80e38cbeeeb8fdbc8877e0ca197bd5a538ed572e385857b11c7779",
+     "sha": "chan-53-36148317",
      "msg_id": 53
     }
-   ],
-   "notes": [
-    "Фото платы ADP80 LA-C841P"
    ],
    "post_ids": [
     53
@@ -2739,17 +2861,19 @@
     "AHL50",
     "ABL520"
    ],
+   "notes": [
+    "Фото платы LA-C701P REV 1.0"
+   ],
    "files": [
     {
      "name": "AHL50-ABL520 LA-C701P (REV 1.0) 2015-09-15.ZIP",
+     "size": 5915846,
+     "sig": "ahl50abl520lac701prev1020150915.zip:5915846",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "69c18c63ec3364a90ab7a6c3ea3c24fb5c875cec16d445681374cc41bb9b2fad",
+     "sha": "chan-54-5915846",
      "msg_id": 54
     }
-   ],
-   "notes": [
-    "Фото платы LA-C701P REV 1.0"
    ],
    "post_ids": [
     54
@@ -2760,17 +2884,19 @@
    "models": [
     "AILE2"
    ],
+   "notes": [
+    "Фото платы AILE2 NM-A161"
+   ],
    "files": [
     {
      "name": "AILE2 NM-A161 (REV 1.0) 2013-12-12 .zip",
+     "size": 7026901,
+     "sig": "aile2nma161rev1020131212.zip:7026901",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "ff6facb3f6a48dceb0e036c132306136650514392cf738443c0cc417113f87e0",
+     "sha": "chan-55-7026901",
      "msg_id": 55
     }
-   ],
-   "notes": [
-    "Фото платы AILE2 NM-A161"
    ],
    "post_ids": [
     55
@@ -2779,17 +2905,19 @@
   "NMA151": {
    "board": "NM-A151",
    "models": [],
+   "notes": [
+    "Фото платы AILEI NM-A151"
+   ],
    "files": [
     {
      "name": "AILEI NM-A151 (REV 1.0) 2013-12-12 .ZIP",
+     "size": 4846669,
+     "sig": "aileinma151rev1020131212.zip:4846669",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "e33ee7555e7329e6bf4e7b1a9a58346f5e81f285aed5f778f5ca46c1d9e3ec07",
+     "sha": "chan-56-4846669",
      "msg_id": 56
     }
-   ],
-   "notes": [
-    "Фото платы AILEI NM-A151"
    ],
    "post_ids": [
     56
@@ -2800,17 +2928,19 @@
    "models": [
     "X421FL"
    ],
+   "notes": [
+    "Фото платы дискретной версии"
+   ],
    "files": [
     {
      "name": "X421FL Rev2.0_DISCRETE photo.zip",
+     "size": 22593937,
+     "sig": "x421flrev20discretephoto.zip:22593937",
      "kind": "other",
      "rev": "REV 2",
-     "sha": "d039bc9a61b9571c7534dab7fad704af954fcc46046a4755da3c1b74ca820dcf",
+     "sha": "chan-57-22593937",
      "msg_id": 57
     }
-   ],
-   "notes": [
-    "Фото платы дискретной версии"
    ],
    "post_ids": [
     57
@@ -2821,17 +2951,19 @@
    "models": [
     "AITE1"
    ],
+   "notes": [
+    "Фото платы AITE1 NM-A221"
+   ],
    "files": [
     {
      "name": "AITE1 NM-A221 (REV 1.0) 2014-08-07.zip",
+     "size": 12790873,
+     "sig": "aite1nma221rev1020140807.zip:12790873",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "18a44c7e58b2cf9621560d093d453f0fa33a3e01358c297e948c7e3eec3dd14c",
+     "sha": "chan-58-12790873",
      "msg_id": 58
     }
-   ],
-   "notes": [
-    "Фото платы AITE1 NM-A221"
    ],
    "post_ids": [
     58
@@ -2843,17 +2975,19 @@
     "AIVP1",
     "AIVP2"
    ],
+   "notes": [
+    "Фото платы LA-C771P ревизии 1.0"
+   ],
    "files": [
     {
      "name": "AIVP1-AIVP2 LA-C771P (REV 1.0) 2015-03-13.zip",
+     "size": 4111098,
+     "sig": "aivp1aivp2lac771prev1020150313.zip:4111098",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "79fd71c146aa15d1c49ba35f62c07f1ee04d543eb73a0af2cf6e31429d52cbbc",
+     "sha": "chan-59-4111098",
      "msg_id": 59
     }
-   ],
-   "notes": [
-    "Фото платы LA-C771P ревизии 1.0"
    ],
    "post_ids": [
     59
@@ -2864,17 +2998,19 @@
    "models": [
     "AIWB0 B1"
    ],
+   "notes": [
+    "Фото платы LA-C291P REV 1.0"
+   ],
    "files": [
     {
      "name": "AIWB0 B1 LA-C291P (REV 1.0) 2015-07-08.ZIP",
+     "size": 7620201,
+     "sig": "aiwb0b1lac291prev1020150708.zip:7620201",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "59c37f53f6a3b11f222189143254c5cf3cd1f3b21bebc3c0a7d734a6ad29622d",
+     "sha": "chan-60-7620201",
      "msg_id": 60
     }
-   ],
-   "notes": [
-    "Фото платы LA-C291P REV 1.0"
    ],
    "post_ids": [
     60
@@ -2885,24 +3021,28 @@
    "models": [
     "AIWB0-B1"
    ],
+   "notes": [
+    "Фото платы AIWB0-B1 LA-C292P"
+   ],
    "files": [
     {
      "name": "AIWB0-B1 LA-C292P (REV 1.0) 2015-07-08.ZIP",
+     "size": 5319262,
+     "sig": "aiwb0b1lac292prev1020150708.zip:5319262",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "96ea42c0d58f7cfb7c75ec3da7f2659990e73cebc424b36dd578ae4abc825d60",
+     "sha": "chan-104-5319262",
      "msg_id": 104
     },
     {
      "name": "AIWB0-B1 LA-C292P (REV 1.0) PHOTO .ZIP",
+     "size": 5319285,
+     "sig": "aiwb0b1lac292prev10photo.zip:5319285",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "1a82d34b2b7cc09d761cda1ab6fc7fa7ebc6d5a467c4ed42ff4ee2c64ae10e51",
+     "sha": "chan-105-5319285",
      "msg_id": 105
     }
-   ],
-   "notes": [
-    "Фото платы AIWB0-B1 LA-C292P"
    ],
    "post_ids": [
     104,
@@ -2915,25 +3055,29 @@
     "AS056",
     "ASO56"
    ],
+   "notes": [
+    "Фото платы AS056 LA-B972P",
+    "Фото платы ASO56 LA-B972P"
+   ],
    "files": [
     {
      "name": "AS056 LA-B972P (REV 1.0) 2014-10-17.zip",
+     "size": 26182263,
+     "sig": "as056lab972prev1020141017.zip:26182263",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "4cb08a38f591248934892c0fb37df756e22af0d6d8721a1f77eea8daf6901d3c",
+     "sha": "chan-62-26182263",
      "msg_id": 62
     },
     {
      "name": "ASO56 LA-B972P (REV 1.0) 2014-10-17 .zip",
+     "size": 26182263,
+     "sig": "aso56lab972prev1020141017.zip:26182263",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "8a6fe48ac599a82f07ca93587c4665012a74bdf001b821ca5a9b2eb7b07402c4",
+     "sha": "chan-63-26182263",
      "msg_id": 63
     }
-   ],
-   "notes": [
-    "Фото платы AS056 LA-B972P",
-    "Фото платы ASO56 LA-B972P"
    ],
    "post_ids": [
     62,
@@ -2941,7 +3085,7 @@
    ]
   },
   "DA0X8M": {
-   "board": "DA0X8MMB6D0",
+   "board": "DA0X8M",
    "models": [
     "X8M-D",
     "HP 450 G7"
@@ -2976,17 +3120,19 @@
    "models": [
     "Z5WAL"
    ],
+   "notes": [
+    "Фото платы Z5WAL LA-B211P"
+   ],
    "files": [
     {
      "name": "Z5WAL LA-B211P (REV 1.0) 2014-03-26 PHOTO.rar",
+     "size": 9041971,
+     "sig": "z5wallab211prev1020140326photo.rar:9041971",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "55e263ab76f6decc406467de66f35206cbfac710bd512600cd15f2d8c43e5de4",
+     "sha": "chan-65-9041971",
      "msg_id": 65
     }
-   ],
-   "notes": [
-    "Фото платы Z5WAL LA-B211P"
    ],
    "post_ids": [
     65
@@ -2997,24 +3143,26 @@
    "models": [
     "Acer Aspire A515-41G"
    ],
+   "notes": [
+    "Фото платы Acer Aspire A515-41G"
+   ],
    "files": [
     {
      "name": "Acer Aspire A515-41G C5V08 LA-E903P REV 1A 2017-05-09 PHOTO .zip",
+     "size": 12447931,
+     "sig": "aceraspirea51541gc5v08lae903prev1a20170509photo.zip:12447931",
      "kind": "other",
-     "rev": "REV 1A",
-     "sha": "fc364ff91106149321f9323ac80ee1c190474b2b02e5eb666193656b83b787bd",
+     "rev": "",
+     "sha": "chan-66-12447931",
      "msg_id": 66
     }
-   ],
-   "notes": [
-    "Фото платы Acer Aspire A515-41G"
    ],
    "post_ids": [
     66
    ]
   },
   "DA0LI5": {
-   "board": "DA0LI5MB6H0",
+   "board": "DA0LI5",
    "models": [
     "LENOVO 11E",
     "LI5"
@@ -3048,68 +3196,76 @@
    "models": [
     "HP Envy X360"
    ],
+   "notes": [
+    "Фото платы HP Envy X360 CINNA-13"
+   ],
    "files": [
     {
      "name": "HP_Envy_X360_CINNA_13_AMD_RR_448_0EC05_0021_Rev_17885_2_photo.zip",
+     "size": 24194869,
+     "sig": "hpenvyx360cinna13amdrr4480ec050021rev178852photo.zip:24194869",
      "kind": "other",
      "rev": "REV 178852",
-     "sha": "3b1c39919bdebec71dea84efdd43eba878f9f366a10271c0109bc9e4b3a1c0a4",
+     "sha": "chan-68-24194869",
      "msg_id": 68
     }
-   ],
-   "notes": [
-    "Фото платы HP Envy X360 CINNA-13"
    ],
    "post_ids": [
     68
    ]
   },
   "ASUS1215N": {
-   "board": "",
+   "board": "ASUS1215N",
    "models": [
     "ASUS 1215N",
     "ASUS VX6"
    ],
+   "notes": [
+    "Фото платы ASUS 1215N VX6 ревизии 1.5"
+   ],
    "files": [
     {
      "name": "ASUS 1215N VX6 (REV 1.5).ZIP",
+     "size": 12313412,
+     "sig": "asus1215nvx6rev15.zip:12313412",
      "kind": "other",
      "rev": "REV X6",
-     "sha": "8e503db1ff97ff9eceb485d19d1563d1cc355f2bb8012573326d4543ff5d4d34",
+     "sha": "chan-69-12313412",
      "msg_id": 69
     }
-   ],
-   "notes": [
-    "Фото платы ASUS 1215N VX6 ревизии 1.5"
    ],
    "post_ids": [
     69
    ]
   },
   "ASUSFX505DY": {
-   "board": "",
+   "board": "ASUSFX505DY",
    "models": [
     "ASUS FX505DY"
-   ],
-   "files": [
-    {
-     "name": "ASUS FX505DY (REV 2.1).zip",
-     "kind": "other",
-     "rev": "REV 2.1",
-     "sha": "51bfe7efb226b54e3161a464d77eb059bbabc827e22a7c055541b82dd6a5f384",
-     "msg_id": 121
-    },
-    {
-     "name": "ASUS FX505DY PHOTO.rar",
-     "kind": "other",
-     "rev": "",
-     "sha": "b3f6f07ef8aad0be3769425c7c7f49eb1ca3117df0d217b5c9e7caffc3277a52",
-     "msg_id": 122
-    }
    ],
    "notes": [
     "Фото платы ASUS FX505DY ревизии 2.1",
     "Фото платы ноутбука ASUS FX505DY"
+   ],
+   "files": [
+    {
+     "name": "ASUS FX505DY (REV 2.1).zip",
+     "size": 24773663,
+     "sig": "asusfx505dyrev21.zip:24773663",
+     "kind": "other",
+     "rev": "REV 2.1",
+     "sha": "chan-121-24773663",
+     "msg_id": 121
+    },
+    {
+     "name": "ASUS FX505DY PHOTO.rar",
+     "size": 24349675,
+     "sig": "asusfx505dyphoto.rar:24349675",
+     "kind": "other",
+     "rev": "REV 2.1",
+     "sha": "chan-122-24349675",
+     "msg_id": 122
+    }
    ],
    "post_ids": [
     121,
@@ -3121,60 +3277,66 @@
    "models": [
     "DELL G15 5510"
    ],
+   "notes": [
+    "Фото платы DELL G15 5510 LA-K661P"
+   ],
    "files": [
     {
      "name": "DELL G15 5510 GDL55 LA-K661P REV 1.0(A00) 2021-02-04 photo.zip",
+     "size": 56300183,
+     "sig": "dellg155510gdl55lak661prev10a0020210204photo.zip:56300183",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "e85eede1f8e08305a4f7c15d0a864ba0363f09d093949fef66f4db50db5b2e3a",
+     "sha": "chan-71-56300183",
      "msg_id": 71
     }
-   ],
-   "notes": [
-    "Фото платы DELL G15 5510 LA-K661P"
    ],
    "post_ids": [
     71
    ]
   },
   "ASUSX513EA": {
-   "board": "",
+   "board": "ASUSX513EA",
    "models": [
     "ASUS X513EA"
+   ],
+   "notes": [
+    "Дамп BIOS ASUS X513EA rev R5.3"
    ],
    "files": [
     {
      "name": "ASUS X513EA R5.3.rar",
-     "kind": "bios",
-     "rev": "REV R5.3",
-     "sha": "40045d4703b5b1a195c4f9162484e28922cd19b4c308f46f5c16fc10e70d9e59",
+     "size": 1628882,
+     "sig": "asusx513ear53.rar:1628882",
+     "kind": "other",
+     "rev": "REV R5",
+     "sha": "chan-72-1628882",
      "msg_id": 72
     }
-   ],
-   "notes": [
-    "Дамп BIOS ASUS X513EA rev R5.3"
    ],
    "post_ids": [
     72
    ]
   },
   "HONOR7APRO": {
-   "board": "",
+   "board": "HONOR7APRO",
    "models": [
     "Honor 7A Pro",
     "AUM-L29"
    ],
+   "notes": [
+    "Фото платы Honor 7A Pro"
+   ],
    "files": [
     {
      "name": "Honor 7A Pro (AUM-L29) PHOTO.rar",
+     "size": 12585062,
+     "sig": "honor7aproauml29photo.rar:12585062",
      "kind": "other",
      "rev": "",
-     "sha": "81d9de7eb2fc8c93a2a2b61d3331ab54f0b0ca59b5ac93f60a72b53729a7c89b",
+     "sha": "chan-73-12585062",
      "msg_id": 73
     }
-   ],
-   "notes": [
-    "Фото платы Honor 7A Pro"
    ],
    "post_ids": [
     73
@@ -3244,63 +3406,69 @@
    ]
   },
   "ASUSGL553VD": {
-   "board": "",
+   "board": "ASUSGL553VD",
    "models": [
     "ASUS GL553VD"
+   ],
+   "notes": [
+    "Фото платы ноутбука ASUS GL553VD"
    ],
    "files": [
     {
      "name": "ASUS GL553VD (REV 2.0).zip",
+     "size": 34814711,
+     "sig": "asusgl553vdrev20.zip:34814711",
      "kind": "other",
      "rev": "REV 2.0",
-     "sha": "ffc3d73ff24150d401b8468cd4210978fffa4be4b298623f487cb40383368783",
+     "sha": "chan-79-34814711",
      "msg_id": 79
     }
-   ],
-   "notes": [
-    "Фото платы ноутбука ASUS GL553VD"
    ],
    "post_ids": [
     79
    ]
   },
   "ASUSGU502DU": {
-   "board": "",
+   "board": "ASUSGU502DU",
    "models": [
     "ASUS GU502DU"
+   ],
+   "notes": [
+    "Фото платы ASUS GU502DU ревизии 2.0"
    ],
    "files": [
     {
      "name": "ASUS GU502DU (REV 2.0).zip",
+     "size": 34522260,
+     "sig": "asusgu502durev20.zip:34522260",
      "kind": "other",
      "rev": "REV 2.0",
-     "sha": "23a60398584b10fc861863e0d4bb2b9d344ac99fcc02860a24defce31d880aee",
+     "sha": "chan-80-34522260",
      "msg_id": 80
     }
-   ],
-   "notes": [
-    "Фото платы ASUS GU502DU ревизии 2.0"
    ],
    "post_ids": [
     80
    ]
   },
   "ASUSK42F": {
-   "board": "",
+   "board": "ASUSK42F",
    "models": [
     "ASUS K42F"
+   ],
+   "notes": [
+    "Фото платы ASUS K42F"
    ],
    "files": [
     {
      "name": "ASUS K42F (REV 3.2).ZIP",
+     "size": 5440511,
+     "sig": "asusk42frev32.zip:5440511",
      "kind": "other",
      "rev": "REV 3.2",
-     "sha": "e1235015f432142992605f3bad1cea33b8d6f7a26e5d643ec9bacf9a2a87539b",
+     "sha": "chan-81-5440511",
      "msg_id": 81
     }
-   ],
-   "notes": [
-    "Фото платы ASUS K42F"
    ],
    "post_ids": [
     81
@@ -3313,33 +3481,39 @@
     "X42J",
     "K42JR"
    ],
-   "files": [
-    {
-     "name": "k42jr.okok.bin",
-     "kind": "bios",
-     "rev": "",
-     "sha": "dabb7f0796db5e829c33d126bce6825e3d46a6dc8e80ff979f64d66c77595fd8",
-     "msg_id": 291
-    },
-    {
-     "name": "X42J min K42JR -AMD 216-0809000-HM55-OK-2-.bin",
-     "kind": "bios",
-     "rev": "",
-     "sha": "5d0c851d6cd5708d73fcc839f1625d539db57d88aa14f6d4b7c8d20d64d97488",
-     "msg_id": 292
-    },
-    {
-     "name": "ASUS K42JR (REV 3.0).zip",
-     "kind": "other",
-     "rev": "REV 3.0",
-     "sha": "cf0c46440775ed8d434f7cf0f6be60a51f472275e739cdcc71dd77a60361eccd",
-     "msg_id": 293
-    }
-   ],
    "notes": [
     "Фото платы ASUS K42JR ревизии 3.0",
     "Дамп BIOS для ноутбука Asus K42JR",
     "Дамп BIOS X42J K42JR, AMD 216-0809000, HM55"
+   ],
+   "files": [
+    {
+     "name": "k42jr.okok.bin",
+     "size": 4194304,
+     "sig": "k42jrokok.bin:4194304",
+     "kind": "bios",
+     "rev": "REV 3.0",
+     "sha": "chan-291-4194304",
+     "msg_id": 291
+    },
+    {
+     "name": "X42J min K42JR -AMD 216-0809000-HM55-OK-2-.bin",
+     "size": 4194304,
+     "sig": "x42jmink42jramd2160809000hm55ok2.bin:4194304",
+     "kind": "bios",
+     "rev": "REV 3.0",
+     "sha": "chan-292-4194304",
+     "msg_id": 292
+    },
+    {
+     "name": "ASUS K42JR (REV 3.0).zip",
+     "size": 8994512,
+     "sig": "asusk42jrrev30.zip:8994512",
+     "kind": "other",
+     "rev": "REV 3.0",
+     "sha": "chan-293-8994512",
+     "msg_id": 293
+    }
    ],
    "post_ids": [
     291,
@@ -3352,20 +3526,21 @@
    "models": [
     "HY560",
     "HY562",
-    "HY664",
-    "HY547"
+    "HY664"
+   ],
+   "notes": [
+    "Фото платы NM-D601 rev 1.0"
    ],
    "files": [
     {
      "name": "HY560_HY562_HY664_HY547_HY56B_HY57H_HY665_NM_D601_REV_1_0_2021_03.rar",
+     "size": 14109173,
+     "sig": "hy560hy562hy664hy547hy56bhy57hhy665nmd601rev10202103.rar:14109173",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "d5b9e418081001cad165e6043a3b75ee4b927beb3e11740da130c2d0a0a19bdf",
+     "sha": "chan-83-14109173",
      "msg_id": 83
     }
-   ],
-   "notes": [
-    "Фото платы NM-D601 rev 1.0"
    ],
    "post_ids": [
     83
@@ -3377,17 +3552,19 @@
     "ASUS X542B",
     "ASUS X542BP"
    ],
+   "notes": [
+    "Фото платы ASUS X542BP rev 2.0"
+   ],
    "files": [
     {
      "name": "ASUS  X542B X542BP_REV.2.0 photo.rar",
+     "size": 14012452,
+     "sig": "asusx542bx542bprev20photo.rar:14012452",
      "kind": "other",
      "rev": "REV 2.0",
-     "sha": "7a997fe655b9aac6e921f64fcb5b1f48fea345b51596348359c6e6ebdefea509",
+     "sha": "chan-84-14012452",
      "msg_id": 84
     }
-   ],
-   "notes": [
-    "Фото платы ASUS X542BP rev 2.0"
    ],
    "post_ids": [
     84
@@ -3399,17 +3576,19 @@
     "HP 835 G7",
     "HP Aero G7"
    ],
+   "notes": [
+    "Фото платы HP 835 G7"
+   ],
    "files": [
     {
      "name": "HP 835 G7 Aero G7 LINDEN-6050A3147201-MB-A01 PHOTO.rar",
+     "size": 21640226,
+     "sig": "hp835g7aerog7linden6050a3147201mba01photo.rar:21640226",
      "kind": "other",
      "rev": "REV A01",
-     "sha": "66490500f79723b175f2f78a97e2d38834a89f4fe5c700e5e9ade7042a64428c",
+     "sha": "chan-85-21640226",
      "msg_id": 85
     }
-   ],
-   "notes": [
-    "Фото платы HP 835 G7"
    ],
    "post_ids": [
     85
@@ -3421,108 +3600,118 @@
     "Dell Inspiron 15-3558",
     "Dell Inspiron 14-3458"
    ],
+   "notes": [
+    "Фото платы IRIS HSW_BDW"
+   ],
    "files": [
     {
      "name": "Dell Inspiron 15-3558 (14-3458)  IRIS HSW_BDW 14216-1 PHOTO.rar",
+     "size": 4913957,
+     "sig": "dellinspiron153558143458irishswbdw142161photo.rar:4913957",
      "kind": "other",
      "rev": "",
-     "sha": "a19bd860754736a482c956b82c09abb51fe3fc7661e665cede7586cb5f3d40fb",
+     "sha": "chan-86-4913957",
      "msg_id": 86
     }
-   ],
-   "notes": [
-    "Фото платы IRIS HSW_BDW"
    ],
    "post_ids": [
     86
    ]
   },
   "ASUSK43L": {
-   "board": "",
+   "board": "ASUSK43L",
    "models": [
     "ASUS K43L"
+   ],
+   "notes": [
+    "Фото платы ASUS K43L ревизии 3.1"
    ],
    "files": [
     {
      "name": "ASUS K43L (REV 3.1).rar",
+     "size": 31872963,
+     "sig": "asusk43lrev31.rar:31872963",
      "kind": "other",
      "rev": "REV 3.1",
-     "sha": "cec9b15a189cd4fd28b18fe129608a156f8ef1767e1c0034719349e572a18c44",
+     "sha": "chan-87-31872963",
      "msg_id": 87
     }
-   ],
-   "notes": [
-    "Фото платы ASUS K43L ревизии 3.1"
    ],
    "post_ids": [
     87
    ]
   },
   "ASUSK50IJ": {
-   "board": "",
+   "board": "ASUSK50IJ",
    "models": [
     "ASUS K50IJ"
+   ],
+   "notes": [
+    "Фото платы ASUS K50IJ REV 2.3"
    ],
    "files": [
     {
      "name": "ASUS K50IJ (REV 2.3).rar",
+     "size": 21596504,
+     "sig": "asusk50ijrev23.rar:21596504",
      "kind": "other",
      "rev": "REV 2.3",
-     "sha": "5bfc8e8ec03169c0da4bd85e07d64a3a53685779311715e701eb3b3536f25aa7",
+     "sha": "chan-88-21596504",
      "msg_id": 88
     }
-   ],
-   "notes": [
-    "Фото платы ASUS K50IJ REV 2.3"
    ],
    "post_ids": [
     88
    ]
   },
   "ASUSK501UX": {
-   "board": "",
+   "board": "ASUSK501UX",
    "models": [
     "ASUS K501UX"
+   ],
+   "notes": [
+    "Фото платы ASUS K501UX REV 2.0"
    ],
    "files": [
     {
      "name": "ASUS K501UX (REV 2.0).rar",
+     "size": 3030869,
+     "sig": "asusk501uxrev20.rar:3030869",
      "kind": "other",
      "rev": "REV 2.0",
-     "sha": "6b8f318159166528a136fc0c51d8cb2b0b9fa19efa7af611515f1b5f63fcbf9b",
+     "sha": "chan-89-3030869",
      "msg_id": 89
     }
-   ],
-   "notes": [
-    "Фото платы ASUS K501UX REV 2.0"
    ],
    "post_ids": [
     89
    ]
   },
   "ASUSK54LY": {
-   "board": "",
+   "board": "ASUSK54LY",
    "models": [
     "ASUS K54LY"
+   ],
+   "notes": [
+    "Фото платы ASUS K54LY"
    ],
    "files": [
     {
      "name": "ASUS K54LY (REV 2.1).rar",
+     "size": 2134353,
+     "sig": "asusk54lyrev21.rar:2134353",
      "kind": "other",
      "rev": "REV 2.1",
-     "sha": "cdca650ab6f82015f431471f9914f335dc154160099e67767e6c313c610fe336",
+     "sha": "chan-90-2134353",
      "msg_id": 90
     }
-   ],
-   "notes": [
-    "Фото платы ASUS K54LY"
    ],
    "post_ids": [
     90
    ]
   },
   "DA0X8C": {
-   "board": "DA0X8CMB6E",
+   "board": "DA0X8C",
    "models": [
     "HP X8C",
     "X8C"
@@ -3557,24 +3746,26 @@
    "models": [
     "HP 15-BS"
    ],
+   "notes": [
+    "Фото платы HP 15-BS LA-E801P"
+   ],
    "files": [
     {
      "name": "HP 15-BS LA-E801P_CKL50_Rev1.0_2017.03.10_UMA photo.zip",
+     "size": 33007203,
+     "sig": "hp15bslae801pckl50rev1020170310umaphoto.zip:33007203",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "00463e4bb0cdb19b56c4827b377f4ceadc980cb0f45d433b3f669cebc69dca45",
+     "sha": "chan-92-33007203",
      "msg_id": 92
     }
-   ],
-   "notes": [
-    "Фото платы HP 15-BS LA-E801P"
    ],
    "post_ids": [
     92
    ]
   },
   "DA0P5D": {
-   "board": "DA0P5DMB8C0",
+   "board": "DA0P5D",
    "models": [
     "HP 15-DY"
    ],
@@ -3608,17 +3799,19 @@
    "models": [
     "ASUS X54L"
    ],
+   "notes": [
+    "Фото платы ASUS X54L"
+   ],
    "files": [
     {
      "name": "ASUS X54L REV 2.0  PHOTO.rar",
+     "size": 9238429,
+     "sig": "asusx54lrev20photo.rar:9238429",
      "kind": "other",
      "rev": "REV 2.0",
-     "sha": "e13b52acafbd4b6c5f90ba0e5cc3b7b3f7d4912781cf358ab7a95a4fdaa75833",
+     "sha": "chan-94-9238429",
      "msg_id": 94
     }
-   ],
-   "notes": [
-    "Фото платы ASUS X54L"
    ],
    "post_ids": [
     94
@@ -3630,17 +3823,19 @@
     "FG541",
     "FG741"
    ],
+   "notes": [
+    "Фото платы FG541 FG741 NM-C361"
+   ],
    "files": [
     {
      "name": "FG541 FG741 NM-C361 (REV 1.0) PHOTO.zip",
+     "size": 14219377,
+     "sig": "fg541fg741nmc361rev10photo.zip:14219377",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "04cf54edc45fe97ebe8814514b3e5f8a574558ff1232c6888defa64dfe41de3f",
+     "sha": "chan-97-14219377",
      "msg_id": 97
     }
-   ],
-   "notes": [
-    "Фото платы FG541 FG741 NM-C361"
    ],
    "post_ids": [
     97
@@ -3651,17 +3846,19 @@
    "models": [
     "Lenovo Legion Y540-17IRH"
    ],
+   "notes": [
+    "Фотографии платы Lenovo Legion Y540-17IRH"
+   ],
    "files": [
     {
      "name": "Lenovo Legion Y540-17IRH NM-C531 FY710 FY714 Rev2.0 photo.zip",
+     "size": 42321815,
+     "sig": "lenovolegiony54017irhnmc531fy710fy714rev20photo.zip:42321815",
      "kind": "other",
      "rev": "REV 2.0",
-     "sha": "75cb0ce48b5273b53890d11608ad2fe03d8105c0b7d19d5373d60c67b6e48ba3",
+     "sha": "chan-98-42321815",
      "msg_id": 98
     }
-   ],
-   "notes": [
-    "Фотографии платы Lenovo Legion Y540-17IRH"
    ],
    "post_ids": [
     98
@@ -3673,25 +3870,29 @@
     "EL480",
     "EL580"
    ],
+   "notes": [
+    "Фото платы NM-B461 UMA",
+    "Фото платы переделки в UMA"
+   ],
    "files": [
     {
      "name": "NM-B461_EL480_EL580_Rev1.0_UMA photo.zip",
+     "size": 36594123,
+     "sig": "nmb461el480el580rev10umaphoto.zip:36594123",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "4f2e572139ec2774e536ae51b42f9d6bc61e9d0e06576c0ea0d0793ddce77da3",
+     "sha": "chan-125-36594123",
      "msg_id": 125
     },
     {
      "name": "NM-B461_EL480_EL580_Rev1.0_2017.11.17_UMA photo.zip",
+     "size": 36641598,
+     "sig": "nmb461el480el580rev1020171117umaphoto.zip:36641598",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "7b6acf5392b0812a57c5ce9c296df1a974f53f828ebdf794d48e061d20d35f23",
+     "sha": "chan-126-36641598",
      "msg_id": 126
     }
-   ],
-   "notes": [
-    "Фото платы NM-B461 UMA",
-    "Фото платы переделки в UMA"
    ],
    "post_ids": [
     125,
@@ -3703,59 +3904,65 @@
    "models": [
     "ASW50"
    ],
+   "notes": [
+    "Фото платы LA-C503P ASW50"
+   ],
    "files": [
     {
      "name": "LA-C503P ASW50 photo.rar",
+     "size": 9402221,
+     "sig": "lac503pasw50photo.rar:9402221",
      "kind": "other",
      "rev": "",
-     "sha": "3d926ad829953ba174ab11f7356fb0580c6bcf463a521cb96a57b65fd79c7613",
+     "sha": "chan-100-9402221",
      "msg_id": 100
     }
-   ],
-   "notes": [
-    "Фото платы LA-C503P ASW50"
    ],
    "post_ids": [
     100
    ]
   },
   "ASUSUX302": {
-   "board": "",
+   "board": "ASUSUX302",
    "models": [
     "ASUS UX302"
+   ],
+   "notes": [
+    "Фото платы ASUS UX302 ревизии 2.0"
    ],
    "files": [
     {
      "name": "ASUS UX302 (REV 2.0).zip",
+     "size": 5270139,
+     "sig": "asusux302rev20.zip:5270139",
      "kind": "other",
      "rev": "REV 2.0",
-     "sha": "ff7cd9c52a90996fba8a08bc701e002394774f38bcb38868e79fde5da4cfbb12",
+     "sha": "chan-101-5270139",
      "msg_id": 101
     }
-   ],
-   "notes": [
-    "Фото платы ASUS UX302 ревизии 2.0"
    ],
    "post_ids": [
     101
    ]
   },
   "ASUSUX32VD": {
-   "board": "",
+   "board": "ASUSUX32VD",
    "models": [
     "ASUS UX32VD"
+   ],
+   "notes": [
+    "Фото платы ASUS UX32VD ревизии 2.4"
    ],
    "files": [
     {
      "name": "ASUS UX32VD (REV 2.4).zip",
+     "size": 23214016,
+     "sig": "asusux32vdrev24.zip:23214016",
      "kind": "other",
      "rev": "REV 2.4",
-     "sha": "7ff55b7abdbba3f1c8bf65e5c9def4e62524f4b362cde3fbc1e21d771bee9601",
+     "sha": "chan-102-23214016",
      "msg_id": 102
     }
-   ],
-   "notes": [
-    "Фото платы ASUS UX32VD ревизии 2.4"
    ],
    "post_ids": [
     102
@@ -3768,24 +3975,28 @@
     "GY531",
     "GY532"
    ],
+   "notes": [
+    "Фото платы NM-C871"
+   ],
    "files": [
     {
      "name": "GY530 GY531 GY532 NM-C871 photo.zip",
+     "size": 35056266,
+     "sig": "gy530gy531gy532nmc871photo.zip:35056266",
      "kind": "other",
      "rev": "",
-     "sha": "a7458abf96222b17abba7f638f56aff2be619e6805ae748427bff9f41a824026",
+     "sha": "chan-164-35056266",
      "msg_id": 164
     },
     {
      "name": "GY530 GY531 GY532 NM-C871 PHOTO.rar",
+     "size": 35045989,
+     "sig": "gy530gy531gy532nmc871photo.rar:35045989",
      "kind": "other",
      "rev": "",
-     "sha": "70a9982ef255629cdae589d557e91451b0e199c38f74716ac45590fbc25555af",
+     "sha": "chan-165-35045989",
      "msg_id": 165
     }
-   ],
-   "notes": [
-    "Фото платы NM-C871"
    ],
    "post_ids": [
     164,
@@ -3797,17 +4008,19 @@
    "models": [
     "ASUS UX561UAR"
    ],
+   "notes": [
+    "Фото платы ASUS UX561UAR ревизии 2.0"
+   ],
    "files": [
     {
      "name": "ASUS UX561UAR (REV 2.0).ZIP",
+     "size": 4192664,
+     "sig": "asusux561uarrev20.zip:4192664",
      "kind": "other",
      "rev": "REV 2.0",
-     "sha": "3d2c6f3ab6254aa83cc88d9be8448d3b54488a269f15cfb253c107c2000dff68",
+     "sha": "chan-106-4192664",
      "msg_id": 106
     }
-   ],
-   "notes": [
-    "Фото платы ASUS UX561UAR ревизии 2.0"
    ],
    "post_ids": [
     106
@@ -3818,38 +4031,42 @@
    "models": [
     "ASUS X55VD"
    ],
+   "notes": [
+    "Фотографии материнской платы ASUS X55VD"
+   ],
    "files": [
     {
      "name": "ASUS X55VD (REV 2.1).zip",
+     "size": 8004490,
+     "sig": "asusx55vdrev21.zip:8004490",
      "kind": "other",
      "rev": "REV 2.1",
-     "sha": "602021d6705a18dd04f409cc3309b6af9d5f323367c1ff34dde6f2ad32cf62db",
+     "sha": "chan-107-8004490",
      "msg_id": 107
     }
-   ],
-   "notes": [
-    "Фотографии материнской платы ASUS X55VD"
    ],
    "post_ids": [
     107
    ]
   },
   "ASUSX55U": {
-   "board": "",
+   "board": "ASUSX55U",
    "models": [
     "ASUS X55U"
+   ],
+   "notes": [
+    "Фото платы ASUS X55U"
    ],
    "files": [
     {
      "name": "ASUS X55U (REV 1.2).zip",
+     "size": 34432494,
+     "sig": "asusx55urev12.zip:34432494",
      "kind": "other",
      "rev": "REV 1.2",
-     "sha": "6c369215296ede23e301b4720c272a4fcff82b38fccf96a5885ed47cdac6a9e2",
+     "sha": "chan-108-34432494",
      "msg_id": 108
     }
-   ],
-   "notes": [
-    "Фото платы ASUS X55U"
    ],
    "post_ids": [
     108
@@ -3860,59 +4077,65 @@
    "models": [
     "HP 14-cm0005la"
    ],
+   "notes": [
+    "Фото платы HP 14-cm0005la"
+   ],
    "files": [
     {
      "name": "HP 14-cm0005la 6050A2983401_HAGRID_RevA02_UMA photo.rar",
+     "size": 3652773,
+     "sig": "hp14cm0005la6050a2983401hagridreva02umaphoto.rar:3652773",
      "kind": "other",
      "rev": "REV A02",
-     "sha": "85ccd92ab0e04bc0fb44e76e3f1d8df7a76ef6c4c101d66fa751898bfd1433b6",
+     "sha": "chan-109-3652773",
      "msg_id": 109
     }
-   ],
-   "notes": [
-    "Фото платы HP 14-cm0005la"
    ],
    "post_ids": [
     109
    ]
   },
   "ASUSX205TA": {
-   "board": "",
+   "board": "ASUSX205TA",
    "models": [
     "ASUS X205TA"
+   ],
+   "notes": [
+    "Фото платы ASUS X205TA"
    ],
    "files": [
     {
      "name": "ASUS X205TA (REV 2.0).ZIP",
+     "size": 1614921,
+     "sig": "asusx205tarev20.zip:1614921",
      "kind": "other",
      "rev": "REV 2.0",
-     "sha": "611dff61673cc19e46562a1c78c46cd5687fb7be192e4759f9df53b4e2aa41ae",
+     "sha": "chan-110-1614921",
      "msg_id": 110
     }
-   ],
-   "notes": [
-    "Фото платы ASUS X205TA"
    ],
    "post_ids": [
     110
    ]
   },
   "ASUSX401A": {
-   "board": "",
+   "board": "ASUSX401A",
    "models": [
     "ASUS X401A"
+   ],
+   "notes": [
+    "Фото платы ASUS X401A ревизии 2.0"
    ],
    "files": [
     {
      "name": "ASUS X401A (REV 2.0).zip",
+     "size": 19675883,
+     "sig": "asusx401arev20.zip:19675883",
      "kind": "other",
      "rev": "REV 2.0",
-     "sha": "1966a67a691ad149be12b7368024d6eb7881e71313b332bf1591f4ea9cdb6b02",
+     "sha": "chan-111-19675883",
      "msg_id": 111
     }
-   ],
-   "notes": [
-    "Фото платы ASUS X401A ревизии 2.0"
    ],
    "post_ids": [
     111
@@ -3924,17 +4147,19 @@
     "CTL51",
     "CTL53"
    ],
+   "notes": [
+    "Фото платы LA-E841P ревизии 2.0"
+   ],
    "files": [
     {
      "name": "CTL51 53 LA-E841P (REV 2.0) PHOTO.zip",
+     "size": 14568529,
+     "sig": "ctl5153lae841prev20photo.zip:14568529",
      "kind": "other",
      "rev": "REV 2.0",
-     "sha": "cb4de04c465a74cf56791b9659a0162400686c39994ce240b864c3f23f95479a",
+     "sha": "chan-112-14568529",
      "msg_id": 112
     }
-   ],
-   "notes": [
-    "Фото платы LA-E841P ревизии 2.0"
    ],
    "post_ids": [
     112
@@ -3946,38 +4171,42 @@
     "CG410",
     "CG510"
    ],
+   "notes": [
+    "Фото платы и дампы BIOS"
+   ],
    "files": [
     {
      "name": "CG410 CG510 NM-A681 (REV 1.0).zip",
-     "kind": "bios",
+     "size": 13147893,
+     "sig": "cg410cg510nma681rev10.zip:13147893",
+     "kind": "other",
      "rev": "REV 1.0",
-     "sha": "b71a63c606228a00f9cab6e3bb53c14891a0626ec56f9a2adc2cfb44d76287fb",
+     "sha": "chan-117-13147893",
      "msg_id": 117
     }
-   ],
-   "notes": [
-    "Фото платы и дампы BIOS"
    ],
    "post_ids": [
     117
    ]
   },
   "LV315KB4480DC04003M": {
-   "board": "LV315KB_448.0DC04.003M",
+   "board": "LV315KB448.0DC04.003M",
    "models": [
     "Lenovo V130-15IKB"
+   ],
+   "notes": [
+    "Фото платы дискретной модификации"
    ],
    "files": [
     {
      "name": "LENOVO_V130_15IKB_LV315KB_448_0DC04_003M_Rev_17807_3M_DISCRETE_photo.zip",
+     "size": 60735085,
+     "sig": "lenovov13015ikblv315kb4480dc04003mrev178073mdiscretephoto.zip:60735085",
      "kind": "other",
-     "rev": "REV 178073M",
-     "sha": "0636b2da7cdedcc708480495b7210053de8d2a76232d5e60661c89746fcc6067",
+     "rev": "REV 130",
+     "sha": "chan-118-60735085",
      "msg_id": 118
     }
-   ],
-   "notes": [
-    "Фото платы дискретной модификации"
    ],
    "post_ids": [
     118
@@ -3986,17 +4215,19 @@
   "NMA181": {
    "board": "NM-A181",
    "models": [],
+   "notes": [
+    "Дамп BIOS платы NM-A181"
+   ],
    "files": [
     {
      "name": "NM-A181 REV 1.0.rar",
-     "kind": "bios",
+     "size": 12145068,
+     "sig": "nma181rev10.rar:12145068",
+     "kind": "other",
      "rev": "REV 1.0",
-     "sha": "ed6d572ff6bd1edb34970b7cd677f8be6dcaca40b8830264da3b8d70d5f79ae1",
+     "sha": "chan-119-12145068",
      "msg_id": 119
     }
-   ],
-   "notes": [
-    "Дамп BIOS платы NM-A181"
    ],
    "post_ids": [
     119
@@ -4007,17 +4238,19 @@
    "models": [
     "FLV34"
    ],
+   "notes": [
+    "Дамп BIOS для материнской платы LA-K051P."
+   ],
    "files": [
     {
      "name": "FLV34 LA-K051P REV 1B.rar",
-     "kind": "bios",
-     "rev": "REV 1B",
-     "sha": "53054a6818bb35021d08e6b85910a93042e66545b910716e7d1fabffec6cc57c",
+     "size": 8428970,
+     "sig": "flv34lak051prev1b.rar:8428970",
+     "kind": "other",
+     "rev": "",
+     "sha": "chan-120-8428970",
      "msg_id": 120
     }
-   ],
-   "notes": [
-    "Дамп BIOS для материнской платы LA-K051P."
    ],
    "post_ids": [
     120
@@ -4028,38 +4261,42 @@
    "models": [
     "HSTNN-I20C"
    ],
+   "notes": [
+    "Фото платы"
+   ],
    "files": [
     {
      "name": "HSTNN-I20C 6050A363130 PHOTO.rar",
+     "size": 28777600,
+     "sig": "hstnni20c6050a363130photo.rar:28777600",
      "kind": "other",
      "rev": "",
-     "sha": "9b7778ade941ab9c3f6a464f939033847dc4e8c419ef9ed70a5e20b13aba5e0a",
+     "sha": "chan-123-28777600",
      "msg_id": 123
     }
-   ],
-   "notes": [
-    "Фото платы"
    ],
    "post_ids": [
     123
    ]
   },
   "NB2593": {
-   "board": "NB2593_MB_V1",
+   "board": "NB2593",
    "models": [
     "ACER Aspire A514-53-51AZ"
+   ],
+   "notes": [
+    "Дамп BIOS для ACER Aspire A514"
    ],
    "files": [
     {
      "name": "photo_190.jpg",
-     "kind": "bios",
+     "size": 171556,
+     "sig": "photo190.jpg:171556",
+     "kind": "other",
      "rev": "",
-     "sha": "0de332d628864e009187c45215dc5da99c08f150d27fe7cda178b97443071f0d",
+     "sha": "chan-124-171556",
      "msg_id": 124
     }
-   ],
-   "notes": [
-    "Дамп BIOS для ACER Aspire A514"
    ],
    "post_ids": [
     124
@@ -4070,24 +4307,26 @@
    "models": [
     "Lenovo V130-15IKB"
    ],
+   "notes": [
+    "Фото платы дискретной версии"
+   ],
    "files": [
     {
      "name": "LENOVO_V130_15IKB_LV315KB_448_0DC04_003M_Rev_17807_3M_DISCRETE_photo.zip",
+     "size": 60781926,
+     "sig": "lenovov13015ikblv315kb4480dc04003mrev178073mdiscretephoto.zip:60781926",
      "kind": "other",
-     "rev": "REV 17807",
-     "sha": "175256fae18aaf94a34af65867a380be6040c36b9e7e7dc5a109b30772917ced",
+     "rev": "REV 130",
+     "sha": "chan-127-60781926",
      "msg_id": 127
     }
-   ],
-   "notes": [
-    "Фото платы дискретной версии"
    ],
    "post_ids": [
     127
    ]
   },
   "DA0U82": {
-   "board": "DA0U82MB6D0",
+   "board": "DA0U82",
    "models": [],
    "files": [
     {
@@ -4110,20 +4349,21 @@
    "models": [
     "LENOVO IDEAPAD 320",
     "DG425",
-    "DG525",
-    "DG725"
+    "DG525"
+   ],
+   "notes": [
+    "Фото платы Lenovo IdeaPad 320"
    ],
    "files": [
     {
      "name": "LENOVO IDEAPAD 320 DG425 DG525 DG725 NM-321 REV 1.0 PHOTO.rar",
+     "size": 13700118,
+     "sig": "lenovoideapad320dg425dg525dg725nm321rev10photo.rar:13700118",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "351300d2fc49880c552aaebf046f68b58a05a40ae4f865b36d8e16d4c5ca4af6",
+     "sha": "chan-129-13700118",
      "msg_id": 129
     }
-   ],
-   "notes": [
-    "Фото платы Lenovo IdeaPad 320"
    ],
    "post_ids": [
     129
@@ -4135,17 +4375,19 @@
     "EE485",
     "EE585"
    ],
+   "notes": [
+    "Фото платы NM-B531 ревизии 1.0"
+   ],
    "files": [
     {
      "name": "EE485 EE585 NM-B531 REV 1.0 2018-02-22 PHOTO.rar",
+     "size": 5437608,
+     "sig": "ee485ee585nmb531rev1020180222photo.rar:5437608",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "d1cf7e41f7c4f27097ca56f336711346de67b21aa8596a368d7ee5fca3bdd0b1",
+     "sha": "chan-130-5437608",
      "msg_id": 130
     }
-   ],
-   "notes": [
-    "Фото платы NM-B531 ревизии 1.0"
    ],
    "post_ids": [
     130
@@ -4156,25 +4398,29 @@
    "models": [
     "ASUS K53SV"
    ],
+   "notes": [
+    "Фото платы ASUS K53SV",
+    "Дамп BIOS для материнской платы K53SV"
+   ],
    "files": [
     {
      "name": "K53SV Rev 3.0.rar",
-     "kind": "bios",
+     "size": 1635440,
+     "sig": "k53svrev30.rar:1635440",
+     "kind": "other",
      "rev": "REV 3.0",
-     "sha": "09c4ae7390f63e424b1bd9217520a21adcb58b3372425798814fcc11ce95ca63",
+     "sha": "chan-251-1635440",
      "msg_id": 251
     },
     {
      "name": "ASUS K53SV REV 3.0 PHOTO.rar",
+     "size": 7600250,
+     "sig": "asusk53svrev30photo.rar:7600250",
      "kind": "other",
      "rev": "REV 3.0",
-     "sha": "3158a30ccc022a70b15433f4f263f979e27fbc09461f48983eb75acfee68db9d",
+     "sha": "chan-252-7600250",
      "msg_id": 252
     }
-   ],
-   "notes": [
-    "Фото платы ASUS K53SV",
-    "Дамп BIOS для материнской платы K53SV"
    ],
    "post_ids": [
     251,
@@ -4182,128 +4428,140 @@
    ]
   },
   "ASUSX409DL": {
-   "board": "",
+   "board": "ASUSX409DL",
    "models": [
     "ASUS X409DL"
+   ],
+   "notes": [
+    "Фото платы ASUS X409DL REV 2.0"
    ],
    "files": [
     {
      "name": "ASUS X409DL (REV 2.0).zip",
+     "size": 20266701,
+     "sig": "asusx409dlrev20.zip:20266701",
      "kind": "other",
      "rev": "REV 2.0",
-     "sha": "18bdf4fe28ec11c1016648291b909f61eb998623743f182b7e24269a28ab711e",
+     "sha": "chan-134-20266701",
      "msg_id": 134
     }
-   ],
-   "notes": [
-    "Фото платы ASUS X409DL REV 2.0"
    ],
    "post_ids": [
     134
    ]
   },
   "ASUSX421IA": {
-   "board": "",
+   "board": "ASUSX421IA",
    "models": [
     "ASUS X421IA"
+   ],
+   "notes": [
+    "Фото платы ASUS X421IA ревизии 2.0"
    ],
    "files": [
     {
      "name": "ASUS X421IA (R2.0).zip",
+     "size": 19772256,
+     "sig": "asusx421iar20.zip:19772256",
      "kind": "other",
-     "rev": "REV R2.0",
-     "sha": "a7cf293161def49da5021ee0397cab44e6c7a845681208a6b4565ffe1ad4f2fa",
+     "rev": "REV R2",
+     "sha": "chan-135-19772256",
      "msg_id": 135
     }
-   ],
-   "notes": [
-    "Фото платы ASUS X421IA ревизии 2.0"
    ],
    "post_ids": [
     135
    ]
   },
   "UX550GD": {
-   "board": "",
+   "board": "UX550GD",
    "models": [
     "UX550GD",
     "UX550"
    ],
+   "notes": [
+    "Asus UX550GD rev 2.2 фото платы"
+   ],
    "files": [
     {
      "name": "photo_211.jpg",
+     "size": 272833,
+     "sig": "photo211.jpg:272833",
      "kind": "other",
      "rev": "REV 2.2",
-     "sha": "0ae20bbc93b1abdab7f581a68bd1d45ce20bc01db99c5f5c720026829aefdb84",
+     "sha": "chan-136-272833",
      "msg_id": 136
     }
-   ],
-   "notes": [
-    "Asus UX550GD rev 2.2 фото платы"
    ],
    "post_ids": [
     136
    ]
   },
   "ASUSX550L": {
-   "board": "",
+   "board": "ASUSX550L",
    "models": [
     "ASUS X550L",
     "ASUS X550LC"
    ],
+   "notes": [
+    "Фото платы ASUS X550L REV 2.0"
+   ],
    "files": [
     {
      "name": "ASUS X550L X550LC (REV 2.0).zip",
+     "size": 3211300,
+     "sig": "asusx550lx550lcrev20.zip:3211300",
      "kind": "other",
      "rev": "REV 2.0",
-     "sha": "7472b99d855fcd253b022753654c2e44034fb71dcbd9e0b791bce562adde98f6",
+     "sha": "chan-137-3211300",
      "msg_id": 137
     }
-   ],
-   "notes": [
-    "Фото платы ASUS X550L REV 2.0"
    ],
    "post_ids": [
     137
    ]
   },
   "ASUSX542BP": {
-   "board": "",
+   "board": "ASUSX542BP",
    "models": [
     "ASUS X542BP"
+   ],
+   "notes": [
+    "Фото платы ASUS X542BP"
    ],
    "files": [
     {
      "name": "ASUS X542BP (REV 2.0).zip",
+     "size": 14032545,
+     "sig": "asusx542bprev20.zip:14032545",
      "kind": "other",
      "rev": "REV 2.0",
-     "sha": "a6e1f16e93f4d63b9397b3df9ade7260f09ebc3166d496096ee46761edcd55fb",
+     "sha": "chan-138-14032545",
      "msg_id": 138
     }
-   ],
-   "notes": [
-    "Фото платы ASUS X542BP"
    ],
    "post_ids": [
     138
    ]
   },
   "ASUSX451CA": {
-   "board": "",
+   "board": "ASUSX451CA",
    "models": [
     "ASUS X451CA"
+   ],
+   "notes": [
+    "Фото платы ASUS X451CA rev 2.2"
    ],
    "files": [
     {
      "name": "ASUS X451CA (REV 2.2).zip",
+     "size": 5465955,
+     "sig": "asusx451carev22.zip:5465955",
      "kind": "other",
      "rev": "REV 2.2",
-     "sha": "b25e22652bbd8b2eb020f2d90193c87139bb3fe6b9fcdf49bb6f114f0d3e7ce8",
+     "sha": "chan-139-5465955",
      "msg_id": 139
     }
-   ],
-   "notes": [
-    "Фото платы ASUS X451CA rev 2.2"
    ],
    "post_ids": [
     139
@@ -4314,17 +4572,19 @@
    "models": [
     "ASUS X507MA"
    ],
+   "notes": [
+    "Фотографии платы ASUS X507MA"
+   ],
    "files": [
     {
      "name": "ASUS X507MA (REV 2.1).zip",
+     "size": 31533409,
+     "sig": "asusx507marev21.zip:31533409",
      "kind": "other",
      "rev": "REV 2.1",
-     "sha": "2886260adc97d06e6d229afbe17f6e8346bd423690f195b23231c24b9df2b327",
+     "sha": "chan-140-31533409",
      "msg_id": 140
     }
-   ],
-   "notes": [
-    "Фотографии платы ASUS X507MA"
    ],
    "post_ids": [
     140
@@ -4335,17 +4595,19 @@
    "models": [
     "Lenovo ThinkPad X1"
    ],
+   "notes": [
+    "Фото платы Wistron LGF-1"
+   ],
    "files": [
     {
      "name": "LENOVO_THINKPAD_X1_WISTRON_LGF-1 15218-2 photo.zip",
+     "size": 13235502,
+     "sig": "lenovothinkpadx1wistronlgf1152182photo.zip:13235502",
      "kind": "other",
      "rev": "",
-     "sha": "167be1429613a960d1de96a00d4a291298e26c1d2d0f3acf796e07d17fa63835",
+     "sha": "chan-141-13235502",
      "msg_id": 141
     }
-   ],
-   "notes": [
-    "Фото платы Wistron LGF-1"
    ],
    "post_ids": [
     141
@@ -4356,17 +4618,19 @@
    "models": [
     "ASW70"
    ],
+   "notes": [
+    "Фото платы ASW70 LA-C752P"
+   ],
    "files": [
     {
      "name": "ASW70 LA-C752P (REV 1.0).zip",
+     "size": 43573754,
+     "sig": "asw70lac752prev10.zip:43573754",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "ea60462519cce9523485afe6e36323679cb963bf5da8af240d810c55806930be",
+     "sha": "chan-142-43573754",
      "msg_id": 142
     }
-   ],
-   "notes": [
-    "Фото платы ASW70 LA-C752P"
    ],
    "post_ids": [
     142
@@ -4377,38 +4641,42 @@
    "models": [
     "VIWZ1 Z2"
    ],
+   "notes": [
+    "Фото платы VIWZ1 Z2 LA-9061P"
+   ],
    "files": [
     {
      "name": "VIWZ1 Z2 LA-9061P REV 2A PHOTO.rar",
+     "size": 20560856,
+     "sig": "viwz1z2la9061prev2aphoto.rar:20560856",
      "kind": "other",
-     "rev": "REV 2A",
-     "sha": "fdca290784315cd17ffc59d42f1a25b266772d3e079c9d75da246b2ab0eb2847",
+     "rev": "",
+     "sha": "chan-143-20560856",
      "msg_id": 143
     }
-   ],
-   "notes": [
-    "Фото платы VIWZ1 Z2 LA-9061P"
    ],
    "post_ids": [
     143
    ]
   },
   "DAH98": {
-   "board": "DAH98MB38B0",
+   "board": "DAH98",
    "models": [
     "Quanta H98"
+   ],
+   "notes": [
+    "Фото платы Quanta H98"
    ],
    "files": [
     {
      "name": "DAH98MB38B0 REV.B HF Quanta H98_ PHOTO.7z",
+     "size": 25561149,
+     "sig": "dah98mb38b0revbhfquantah98photo.7z:25561149",
      "kind": "other",
-     "rev": "REV .B",
-     "sha": "d2c6c30143eb58f6db520f7a5bc53e125b3aa59b2bf9ec38d710d30f08a13f0b",
+     "rev": "",
+     "sha": "chan-144-25561149",
      "msg_id": 144
     }
-   ],
-   "notes": [
-    "Фото платы Quanta H98"
    ],
    "post_ids": [
     144
@@ -4419,24 +4687,26 @@
    "models": [
     "HP 15-DK0064UR"
    ],
+   "notes": [
+    "Фото платы ноутбука HP 15-DK0064UR"
+   ],
    "files": [
     {
      "name": "HP15-DK0064UR LA-H461P Photo.zip",
+     "size": 15576478,
+     "sig": "hp15dk0064urlah461pphoto.zip:15576478",
      "kind": "other",
      "rev": "",
-     "sha": "38955e61267272e1e19ce03c67575d74397414b63e451af43d73458a4f985213",
+     "sha": "chan-145-15576478",
      "msg_id": 145
     }
-   ],
-   "notes": [
-    "Фото платы ноутбука HP 15-DK0064UR"
    ],
    "post_ids": [
     145
    ]
   },
   "DA00PA": {
-   "board": "DA00PAMB6D0",
+   "board": "DA00PA",
    "models": [
     "HP 14s-dq1033ur"
    ],
@@ -4463,17 +4733,19 @@
     "ZIWB3",
     "ZIWE1"
    ],
+   "notes": [
+    "Фото платы LA-B092P ревизии 1.0"
+   ],
    "files": [
     {
      "name": "ZIWB2 ZIWB3 ZIWE1 LA-B092P (REV 1.0) PHOTO .zip",
+     "size": 4435490,
+     "sig": "ziwb2ziwb3ziwe1lab092prev10photo.zip:4435490",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "f581cabe1a3d4fc5da15d5bcc98ea7bb8c833a2a819ec2fb7976f3c850d7ef5d",
+     "sha": "chan-147-4435490",
      "msg_id": 147
     }
-   ],
-   "notes": [
-    "Фото платы LA-B092P ревизии 1.0"
    ],
    "post_ids": [
     147
@@ -4484,17 +4756,19 @@
    "models": [
     "HP EliteBook 840 G2"
    ],
+   "notes": [
+    "Дамп BIOS для HP EliteBook 840 G2"
+   ],
    "files": [
     {
      "name": "HP_EliteBook_840_G2_CHICLET_6050A2637901_MB_A02_UMA.rar",
-     "kind": "bios",
+     "size": 2306950,
+     "sig": "hpelitebook840g2chiclet6050a2637901mba02uma.rar:2306950",
+     "kind": "other",
      "rev": "REV A02",
-     "sha": "2b24926849dc870c1cf51da11e1dccacaa56acc21f83253326e429e8ac941cdf",
+     "sha": "chan-148-2306950",
      "msg_id": 148
     }
-   ],
-   "notes": [
-    "Дамп BIOS для HP EliteBook 840 G2"
    ],
    "post_ids": [
     148
@@ -4505,67 +4779,75 @@
    "models": [
     "ASUS X512DK"
    ],
+   "notes": [
+    "Фото платы ASUS X512DK ревизии 2.1"
+   ],
    "files": [
     {
      "name": "ASUS X512DK REV 2.1 PHOTO.rar",
+     "size": 15628125,
+     "sig": "asusx512dkrev21photo.rar:15628125",
      "kind": "other",
      "rev": "REV 2.1",
-     "sha": "7bad69452d8735c318ecd75807c9ff1de2c4380c87527e45833477acc18eae5a",
+     "sha": "chan-149-15628125",
      "msg_id": 149
     }
-   ],
-   "notes": [
-    "Фото платы ASUS X512DK ревизии 2.1"
    ],
    "post_ids": [
     149
    ]
   },
   "ASUSX550LC": {
-   "board": "",
+   "board": "ASUSX550LC",
    "models": [
     "ASUS X550LC"
+   ],
+   "notes": [
+    "Фото платы ноутбука ASUS X550LC."
    ],
    "files": [
     {
      "name": "ASUS X550LC (REV 2.0).zip",
+     "size": 3258141,
+     "sig": "asusx550lcrev20.zip:3258141",
      "kind": "other",
      "rev": "REV 2.0",
-     "sha": "1e1177e8a8017eb52816e00da8b3b3db815672894ec1bf1790edb796dd964f56",
+     "sha": "chan-150-3258141",
      "msg_id": 150
     }
-   ],
-   "notes": [
-    "Фото платы ноутбука ASUS X550LC."
    ],
    "post_ids": [
     150
    ]
   },
   "ASUSX550LD": {
-   "board": "",
+   "board": "ASUSX550LD",
    "models": [
     "ASUS X550LD"
-   ],
-   "files": [
-    {
-     "name": "ASUS X550LD REV 2 TEST OK.bin",
-     "kind": "bios",
-     "rev": "REV 2",
-     "sha": "b1e02187f9e5f88e2bbe96f0884c347f00d1db849a93dc05f380baabbde9c540",
-     "msg_id": 182
-    },
-    {
-     "name": "ASUS X550LD (REV 2.0).zip",
-     "kind": "other",
-     "rev": "REV 2.0",
-     "sha": "bdadccd67bc62b8796494771624a9a48a32dbedc7b978942be3051fd1b3739ae",
-     "msg_id": 183
-    }
    ],
    "notes": [
     "Фото платы ASUS X550LD ревизии 2.0",
     "Дамп BIOS, проверен."
+   ],
+   "files": [
+    {
+     "name": "ASUS X550LD REV 2 TEST OK.bin",
+     "size": 8388608,
+     "sig": "asusx550ldrev2testok.bin:8388608",
+     "kind": "bios",
+     "rev": "REV 2",
+     "sha": "chan-182-8388608",
+     "msg_id": 182
+    },
+    {
+     "name": "ASUS X550LD (REV 2.0).zip",
+     "size": 8706418,
+     "sig": "asusx550ldrev20.zip:8706418",
+     "kind": "other",
+     "rev": "REV 2.0",
+     "sha": "chan-183-8706418",
+     "msg_id": 183
+    }
    ],
    "post_ids": [
     182,
@@ -4577,17 +4859,19 @@
    "models": [
     "M5488"
    ],
+   "notes": [
+    "Фото платы M5488 IT-158TC"
+   ],
    "files": [
     {
      "name": "M5488 (IT-158TC).ZIP",
+     "size": 3334711,
+     "sig": "m5488it158tc.zip:3334711",
      "kind": "other",
      "rev": "",
-     "sha": "8c0cca3286f69feaf3e94f5e396c968dd1564c9548d0e7ea1b93ee56ad7297f8",
+     "sha": "chan-152-3334711",
      "msg_id": 152
     }
-   ],
-   "notes": [
-    "Фото платы M5488 IT-158TC"
    ],
    "post_ids": [
     152
@@ -4598,17 +4882,19 @@
    "models": [
     "DV15 HR"
    ],
+   "notes": [
+    "Дамп BIOS и фото платы DV15 HR"
+   ],
    "files": [
     {
      "name": "DV15 HR (10316-1 4IP16).zip",
-     "kind": "bios",
-     "rev": "REV 4IP16",
-     "sha": "08c743d2b427a302f50b1e6c456362825c9bf590b0e28da5d073e2cf33d6adb2",
+     "size": 3770497,
+     "sig": "dv15hr1031614ip16.zip:3770497",
+     "kind": "other",
+     "rev": "",
+     "sha": "chan-153-3770497",
      "msg_id": 153
     }
-   ],
-   "notes": [
-    "Дамп BIOS и фото платы DV15 HR"
    ],
    "post_ids": [
     153
@@ -4620,25 +4906,29 @@
     "HP 15-ba016ur",
     "HP 15-ba055ur"
    ],
+   "notes": [
+    "Фото платы HP 15-ba016ur UMA",
+    "Фотографии платы дискретной модификации"
+   ],
    "files": [
     {
      "name": "HP 15-ba016ur la-d711p rev 1.0 2016-03-01 UMA photo.zip",
+     "size": 4998084,
+     "sig": "hp15ba016urlad711prev1020160301umaphoto.zip:4998084",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "9b16e264da7ea2783c724faad71a5ff2b0ef39a88c7fc9ebb0627bf411bec6bd",
+     "sha": "chan-155-4998084",
      "msg_id": 155
     },
     {
      "name": "HP_15_ba055ur_BDL51_LA_D711P_REV_1_0_2016_03_01_Discrete_photo.zip",
+     "size": 11934713,
+     "sig": "hp15ba055urbdl51lad711prev1020160301discretephoto.zip:11934713",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "d418f1638beaa19c0c77d7753e2301254cfd3038a37b5614422fd448db1c6a53",
+     "sha": "chan-156-11934713",
      "msg_id": 156
     }
-   ],
-   "notes": [
-    "Фото платы HP 15-ba016ur UMA",
-    "Фотографии платы дискретной модификации"
    ],
    "post_ids": [
     155,
@@ -4650,17 +4940,19 @@
    "models": [
     "ThinkPad T460"
    ],
+   "notes": [
+    "Фото платы ThinkPad T460"
+   ],
    "files": [
     {
      "name": "ThinkPad T460 NM-A581_BT460_Rev3.0_2015.12.24_UMA photo.rar",
+     "size": 33532050,
+     "sig": "thinkpadt460nma581bt460rev3020151224umaphoto.rar:33532050",
      "kind": "other",
      "rev": "REV 3.0",
-     "sha": "53116c19d40d9a468f3d02629773d640402577814ec02878a8b4e5be56b868e7",
+     "sha": "chan-157-33532050",
      "msg_id": 157
     }
-   ],
-   "notes": [
-    "Фото платы ThinkPad T460"
    ],
    "post_ids": [
     157
@@ -4671,17 +4963,19 @@
    "models": [
     "HP EliteBook x360 1040 G7"
    ],
+   "notes": [
+    "Фото платы HP EliteBook x360 1040 G7"
+   ],
    "files": [
     {
      "name": "HP ELITEBOOK_X360_1040_G7_COMPAL_LA-J442P photo.zip",
+     "size": 15176422,
+     "sig": "hpelitebookx3601040g7compallaj442pphoto.zip:15176422",
      "kind": "other",
      "rev": "",
-     "sha": "8addb085e98e4b1cae22c172d02624ada2b2755f4528416aebc4a34e896742bc",
+     "sha": "chan-158-15176422",
      "msg_id": 158
     }
-   ],
-   "notes": [
-    "Фото платы HP EliteBook x360 1040 G7"
    ],
    "post_ids": [
     158
@@ -4692,38 +4986,42 @@
    "models": [
     "ACER Swift SF314-41"
    ],
+   "notes": [
+    "Фото платы Acer Swift SF314-41"
+   ],
    "files": [
     {
      "name": "ACER Swift SF314-41 STRONGBOW_PK MB 18848-1 photo.zip",
+     "size": 33234006,
+     "sig": "acerswiftsf31441strongbowpkmb188481photo.zip:33234006",
      "kind": "other",
      "rev": "REV 18848",
-     "sha": "99273169f6950365b129f82e1159e1d50c7446c18533036803ba16da3bdb7f58",
+     "sha": "chan-159-33234006",
      "msg_id": 159
     }
-   ],
-   "notes": [
-    "Фото платы Acer Swift SF314-41"
    ],
    "post_ids": [
     159
    ]
   },
   "DAX8J": {
-   "board": "DAX8JMB16E0",
+   "board": "DAX8J",
    "models": [
     "X8J-6L"
+   ],
+   "notes": [
+    "Фото платы DAX8JMB16E0 ревизии E"
    ],
    "files": [
     {
      "name": "DAX8JMB16E0 REV E X8J-6L PHOTO.rar",
+     "size": 28771186,
+     "sig": "dax8jmb16e0revex8j6lphoto.rar:28771186",
      "kind": "other",
-     "rev": "REV E",
-     "sha": "e0bde0003ad892b706373973f4bcf47b0568945d89430bd4bf605fbe21895870",
+     "rev": "",
+     "sha": "chan-160-28771186",
      "msg_id": 160
     }
-   ],
-   "notes": [
-    "Фото платы DAX8JMB16E0 ревизии E"
    ],
    "post_ids": [
     160
@@ -4732,24 +5030,26 @@
   "MS16P71": {
    "board": "MS-16P71",
    "models": [],
+   "notes": [
+    "Фото платы MS-16P71 Rev 1.0"
+   ],
    "files": [
     {
      "name": "MS-16P71_Rev1.0  PHOTO.rar",
+     "size": 67352985,
+     "sig": "ms16p71rev10photo.rar:67352985",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "5f7bbc931aa91274ab7a979e82d947146487308c79a738c6bbbbff9341f2cf0b",
+     "sha": "chan-161-67352985",
      "msg_id": 161
     }
-   ],
-   "notes": [
-    "Фото платы MS-16P71 Rev 1.0"
    ],
    "post_ids": [
     161
    ]
   },
   "DA0PAD": {
-   "board": "DA0PADMB8G0",
+   "board": "DA0PAD",
    "models": [
     "HP 14s-dq1033ur"
    ],
@@ -4770,7 +5070,7 @@
    ]
   },
   "DA0XKT": {
-   "board": "DA0XKTMB8C0",
+   "board": "DA0XKT",
    "models": [
     "ASUS F751G"
    ],
@@ -4793,17 +5093,19 @@
   "BA4101609A": {
    "board": "BA41-01609A",
    "models": [],
+   "notes": [
+    "Фото платы BA41-01609A"
+   ],
    "files": [
     {
      "name": "BA41-01609A.ZIP",
+     "size": 14404692,
+     "sig": "ba4101609a.zip:14404692",
      "kind": "other",
      "rev": "",
-     "sha": "4952300a0cd961527662cbf4883d6ffe5788983774df29443756182794e1ee52",
+     "sha": "chan-166-14404692",
      "msg_id": 166
     }
-   ],
-   "notes": [
-    "Фото платы BA41-01609A"
    ],
    "post_ids": [
     166
@@ -4812,17 +5114,19 @@
   "BA4101944A": {
    "board": "BA41-01944A",
    "models": [],
+   "notes": [
+    "Фото платы BA41-01944A"
+   ],
    "files": [
     {
      "name": "BA41-01944A.ZIP",
+     "size": 5327459,
+     "sig": "ba4101944a.zip:5327459",
      "kind": "other",
      "rev": "",
-     "sha": "766d71ad3b2574c0765e41e541d1856d696a029f35b0ddaa60e1607e128c9d27",
+     "sha": "chan-169-5327459",
      "msg_id": 169
     }
-   ],
-   "notes": [
-    "Фото платы BA41-01944A"
    ],
    "post_ids": [
     169
@@ -4831,17 +5135,19 @@
   "BA4102030A": {
    "board": "BA41-02030A",
    "models": [],
+   "notes": [
+    "Фото платы BA41-02030A с двух сторон"
+   ],
    "files": [
     {
      "name": "BA41-02030A.ZIP",
+     "size": 1441723,
+     "sig": "ba4102030a.zip:1441723",
      "kind": "other",
      "rev": "",
-     "sha": "c810900675d3d0a43b8c8a308dd9c432da7432d4e9e55d4a9371296fff26de07",
+     "sha": "chan-170-1441723",
      "msg_id": 170
     }
-   ],
-   "notes": [
-    "Фото платы BA41-02030A с двух сторон"
    ],
    "post_ids": [
     170
@@ -4850,17 +5156,19 @@
   "G3MQ": {
    "board": "G3MQ",
    "models": [],
+   "notes": [
+    "Фото платы Quanta G3MQ"
+   ],
    "files": [
     {
      "name": "Quanta G3MQ PHOTO.rar",
+     "size": 77282304,
+     "sig": "quantag3mqphoto.rar:77282304",
      "kind": "other",
      "rev": "",
-     "sha": "678e63f4970805a328098cccb01221f8b600a917207d877c7088a44091845975",
+     "sha": "chan-171-77282304",
      "msg_id": 171
     }
-   ],
-   "notes": [
-    "Фото платы Quanta G3MQ"
    ],
    "post_ids": [
     171
@@ -4871,17 +5179,19 @@
    "models": [
     "Samsung"
    ],
+   "notes": [
+    "Фото платы Samsung BA41-01231A"
+   ],
    "files": [
     {
      "name": "SAMSUNG _BA41-01231A.zip",
+     "size": 6171784,
+     "sig": "samsungba4101231a.zip:6171784",
      "kind": "other",
      "rev": "",
-     "sha": "2b09bdf8a01b82edd1bb33311f43142290c2e46ea8d34aa1ee975e2db5ae2983",
+     "sha": "chan-172-6171784",
      "msg_id": 172
     }
-   ],
-   "notes": [
-    "Фото платы Samsung BA41-01231A"
    ],
    "post_ids": [
     172
@@ -4892,38 +5202,42 @@
    "models": [
     "BA92-05219B-A"
    ],
+   "notes": [
+    "Фото платы BA41-00959A GCE"
+   ],
    "files": [
     {
      "name": "BA41-00959A GCE BA92-05219B-A.zip",
+     "size": 12081283,
+     "sig": "ba4100959agceba9205219ba.zip:12081283",
      "kind": "other",
      "rev": "",
-     "sha": "161afc9af0a894f5c4b3738838f72632ad2acafd293a73b0fc1ef5827331949e",
+     "sha": "chan-173-12081283",
      "msg_id": 173
     }
-   ],
-   "notes": [
-    "Фото платы BA41-00959A GCE"
    ],
    "post_ids": [
     173
    ]
   },
   "ASUSX555LD": {
-   "board": "",
+   "board": "ASUSX555LD",
    "models": [
     "ASUS X555LD"
+   ],
+   "notes": [
+    "Фото платы ASUS X555LD ревизии 3.1"
    ],
    "files": [
     {
      "name": "ASUS X555LD (REV 3.1).ZIP",
+     "size": 10153517,
+     "sig": "asusx555ldrev31.zip:10153517",
      "kind": "other",
      "rev": "REV 3.1",
-     "sha": "e09571b34f32b253f3fb2a6061989f0255f70678eafb52474854996c90aa654b",
+     "sha": "chan-174-10153517",
      "msg_id": 174
     }
-   ],
-   "notes": [
-    "Фото платы ASUS X555LD ревизии 3.1"
    ],
    "post_ids": [
     174
@@ -4934,122 +5248,134 @@
    "models": [
     "HP Folio 1040"
    ],
+   "notes": [
+    "Фото платы Wistron Bullet"
+   ],
    "files": [
     {
      "name": "HP FOLIO 1040 WISTRON BULLET 12295-1 PHOTO.rar",
+     "size": 35024441,
+     "sig": "hpfolio1040wistronbullet122951photo.rar:35024441",
      "kind": "other",
      "rev": "",
-     "sha": "08ec29dbb215de7bc91c96a17f2861a3f479400981e12d6c28c376941f4b0a95",
+     "sha": "chan-175-35024441",
      "msg_id": 175
     }
-   ],
-   "notes": [
-    "Фото платы Wistron Bullet"
    ],
    "post_ids": [
     175
    ]
   },
   "TOSHIBASATELLITEPROA200": {
-   "board": "",
+   "board": "TOSHIBASATELLITEPROA200",
    "models": [
     "Toshiba Satellite Pro A200"
+   ],
+   "notes": [
+    "Дамп BIOS для Toshiba Satellite Pro A200"
    ],
    "files": [
     {
      "name": "toshiba satellite pro a200.rar",
-     "kind": "bios",
+     "size": 3546020,
+     "sig": "toshibasatelliteproa200.rar:3546020",
+     "kind": "other",
      "rev": "",
-     "sha": "efd2bc5e9876d5902f449cd4c559360a08d9754e5baf2c02718dc2711ef7dca7",
+     "sha": "chan-176-3546020",
      "msg_id": 176
     }
-   ],
-   "notes": [
-    "Дамп BIOS для Toshiba Satellite Pro A200"
    ],
    "post_ids": [
     176
    ]
   },
   "TOSHIBATECRAA2": {
-   "board": "",
+   "board": "TOSHIBATECRAA2",
    "models": [
     "Toshiba Tecra A2"
+   ],
+   "notes": [
+    "BIOS для ноутбука Toshiba Tecra A2"
    ],
    "files": [
     {
      "name": "toshiba TECRA A2.rar",
-     "kind": "bios",
+     "size": 799648,
+     "sig": "toshibatecraa2.rar:799648",
+     "kind": "other",
      "rev": "",
-     "sha": "b3bd4db24d2908f7c5fff8341c76322aaa92c6acc472e567250a910ebc085805",
+     "sha": "chan-177-799648",
      "msg_id": 177
     }
-   ],
-   "notes": [
-    "BIOS для ноутбука Toshiba Tecra A2"
    ],
    "post_ids": [
     177
    ]
   },
   "TOSHIBATECRAA3": {
-   "board": "",
+   "board": "TOSHIBATECRAA3",
    "models": [
     "Toshiba Tecra A3"
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука Toshiba Tecra A3"
    ],
    "files": [
     {
      "name": "toshiba tecra a3.rar",
-     "kind": "bios",
+     "size": 6847336,
+     "sig": "toshibatecraa3.rar:6847336",
+     "kind": "other",
      "rev": "",
-     "sha": "a8b53e4ece55fd16e63d8d688e136869ae16d101dca2f77881cca247b2524b30",
+     "sha": "chan-178-6847336",
      "msg_id": 178
     }
-   ],
-   "notes": [
-    "Дамп BIOS для ноутбука Toshiba Tecra A3"
    ],
    "post_ids": [
     178
    ]
   },
   "LENOVOS415": {
-   "board": "",
+   "board": "LENOVOS415",
    "models": [
     "Lenovo S415"
+   ],
+   "notes": [
+    "Дамп BIOS для Lenovo S415"
    ],
    "files": [
     {
      "name": "LenovoS415.rar",
-     "kind": "bios",
+     "size": 1907286,
+     "sig": "lenovos415.rar:1907286",
+     "kind": "other",
      "rev": "",
-     "sha": "12c40d8d8c5b0b778d9a94ee4f2e98581639f6d6b03148a93c66ffa048164a10",
+     "sha": "chan-179-1907286",
      "msg_id": 179
     }
-   ],
-   "notes": [
-    "Дамп BIOS для Lenovo S415"
    ],
    "post_ids": [
     179
    ]
   },
   "EE25FX": {
-   "board": "",
+   "board": "EE25FX",
    "models": [
     "EE25FX"
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука Sony"
    ],
    "files": [
     {
      "name": "sony EE25FX.rar",
-     "kind": "bios",
+     "size": 1107460,
+     "sig": "sonyee25fx.rar:1107460",
+     "kind": "other",
      "rev": "",
-     "sha": "8721367c9c1323c637bec7a647e9af35dfe193c91cf8eef7710070b2a9a6d4da",
+     "sha": "chan-180-1107460",
      "msg_id": 180
     }
-   ],
-   "notes": [
-    "Дамп BIOS для ноутбука Sony"
    ],
    "post_ids": [
     180
@@ -5060,102 +5386,116 @@
    "models": [
     "Sony VPC-CA"
    ],
+   "notes": [
+    "Дамп BIOS для Sony VPC-CA MBX-239"
+   ],
    "files": [
     {
      "name": "sony vpc ca ( mbx 239 ).rar",
-     "kind": "bios",
+     "size": 1600643,
+     "sig": "sonyvpccambx239.rar:1600643",
+     "kind": "other",
      "rev": "",
-     "sha": "a08923b52158a6e80ace83d420fd124eab51f7ae0a9e7cb7770aeccda891545c",
+     "sha": "chan-181-1600643",
      "msg_id": 181
     }
-   ],
-   "notes": [
-    "Дамп BIOS для Sony VPC-CA MBX-239"
    ],
    "post_ids": [
     181
    ]
   },
   "VPCEE23FX": {
-   "board": "",
+   "board": "VPCEE23FX",
    "models": [
     "VPCEE23FX"
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука Sony"
    ],
    "files": [
     {
      "name": "VPCEE23FX.rom",
+     "size": 2097152,
+     "sig": "vpcee23fx.rom:2097152",
      "kind": "bios",
      "rev": "",
-     "sha": "5994faa57203823c934565ca152227708bdd811b4dda58d6794810004f4ce489",
+     "sha": "chan-184-2097152",
      "msg_id": 184
     }
-   ],
-   "notes": [
-    "Дамп BIOS для ноутбука Sony"
    ],
    "post_ids": [
     184
    ]
   },
   "LENOVOZ570": {
-   "board": "",
+   "board": "LENOVOZ570",
    "models": [
     "Lenovo Z570"
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука Lenovo Z570"
    ],
    "files": [
     {
      "name": "lenovo z570-OOOOOOOKKKKKKKK.bin",
+     "size": 4194304,
+     "sig": "lenovoz570oooooookkkkkkkk.bin:4194304",
      "kind": "bios",
      "rev": "",
-     "sha": "9f75ed8d97c31f2773c4b7b84428c3ee55594a03dd84a92e5a612dcea0f72a83",
+     "sha": "chan-185-4194304",
      "msg_id": 185
     }
-   ],
-   "notes": [
-    "Дамп BIOS для ноутбука Lenovo Z570"
    ],
    "post_ids": [
     185
    ]
   },
   "LENOVOZ500": {
-   "board": "",
+   "board": "LENOVOZ500",
    "models": [
     "Lenovo Z500"
-   ],
-   "files": [
-    {
-     "name": "lenovo-Z500 4M OK.bin",
-     "kind": "bios",
-     "rev": "",
-     "sha": "58c4810bac7cecd7a0a3653cbd28a5070da8664bbc84d0cedafc2084abc5ae3b",
-     "msg_id": 235
-    },
-    {
-     "name": "lenovo-Z500 2M OK.bin",
-     "kind": "bios",
-     "rev": "",
-     "sha": "1abcb29e3a7044d3621fa75722011e7c744cb4374cd4a95f9453991b555666f8",
-     "msg_id": 236
-    },
-    {
-     "name": "LENOVO Z500.BIN",
-     "kind": "bios",
-     "rev": "",
-     "sha": "7933b5199888aafa5f0e9546ea6a9760190f881bee43873a21afc9af31b500c0",
-     "msg_id": 237
-    },
-    {
-     "name": "Lenovo_201501071818_Z500 MAINREAD.rar",
-     "kind": "bios",
-     "rev": "",
-     "sha": "9c46414504360fd262cc6eb4296e06850e0173b3ce7400a5d7df06608103f60d",
-     "msg_id": 238
-    }
    ],
    "notes": [
     "Дамп BIOS Lenovo Z500",
     "Дамп BIOS для Lenovo Z500"
+   ],
+   "files": [
+    {
+     "name": "lenovo-Z500 4M OK.bin",
+     "size": 4194304,
+     "sig": "lenovoz5004mok.bin:4194304",
+     "kind": "bios",
+     "rev": "",
+     "sha": "chan-235-4194304",
+     "msg_id": 235
+    },
+    {
+     "name": "lenovo-Z500 2M OK.bin",
+     "size": 2097152,
+     "sig": "lenovoz5002mok.bin:2097152",
+     "kind": "bios",
+     "rev": "",
+     "sha": "chan-236-2097152",
+     "msg_id": 236
+    },
+    {
+     "name": "LENOVO Z500.BIN",
+     "size": 4718592,
+     "sig": "lenovoz500.bin:4718592",
+     "kind": "bios",
+     "rev": "",
+     "sha": "chan-237-4718592",
+     "msg_id": 237
+    },
+    {
+     "name": "Lenovo_201501071818_Z500 MAINREAD.rar",
+     "size": 3224202,
+     "sig": "lenovo201501071818z500mainread.rar:3224202",
+     "kind": "other",
+     "rev": "",
+     "sha": "chan-238-3224202",
+     "msg_id": 238
+    }
    ],
    "post_ids": [
     235,
@@ -5165,50 +5505,56 @@
    ]
   },
   "LENOVOIDEAPADZ480": {
-   "board": "",
+   "board": "LENOVOIDEAPADZ480",
    "models": [
     "Lenovo IdeaPad Z480"
+   ],
+   "notes": [
+    "Дамп BIOS Lenovo IdeaPad Z480"
    ],
    "files": [
     {
      "name": "Lenovo IdeaPad Z480.rar",
-     "kind": "bios",
+     "size": 2917837,
+     "sig": "lenovoideapadz480.rar:2917837",
+     "kind": "other",
      "rev": "",
-     "sha": "517befea11bc3ea4abf17e5079d775d7771e3837f126724119235ff5ecfc671b",
+     "sha": "chan-189-2917837",
      "msg_id": 189
     }
-   ],
-   "notes": [
-    "Дамп BIOS Lenovo IdeaPad Z480"
    ],
    "post_ids": [
     189
    ]
   },
   "LENOVOZ410": {
-   "board": "",
+   "board": "LENOVOZ410",
    "models": [
     "Lenovo Z410"
-   ],
-   "files": [
-    {
-     "name": "lenovo z410 SMAL OOOOKKKKK.bin",
-     "kind": "bios",
-     "rev": "",
-     "sha": "9cfc6c5e240b4aabc1df9d7630877e5f20fea1d59617b5cefd45911f529f880e",
-     "msg_id": 190
-    },
-    {
-     "name": "lenovo z410 ok.bin",
-     "kind": "bios",
-     "rev": "",
-     "sha": "65b4f42b4148b2db250e858669e12119d1c1bbe2d5bae51a548b765c4212fbd9",
-     "msg_id": 191
-    }
    ],
    "notes": [
     "Дамп BIOS для Lenovo Z410",
     "Дамп BIOS Lenovo Z410"
+   ],
+   "files": [
+    {
+     "name": "lenovo z410 SMAL OOOOKKKKK.bin",
+     "size": 2097152,
+     "sig": "lenovoz410smalooookkkkk.bin:2097152",
+     "kind": "bios",
+     "rev": "",
+     "sha": "chan-190-2097152",
+     "msg_id": 190
+    },
+    {
+     "name": "lenovo z410 ok.bin",
+     "size": 4194304,
+     "sig": "lenovoz410ok.bin:4194304",
+     "kind": "bios",
+     "rev": "",
+     "sha": "chan-191-4194304",
+     "msg_id": 191
+    }
    ],
    "post_ids": [
     190,
@@ -5216,21 +5562,23 @@
    ]
   },
   "HPZ400": {
-   "board": "",
+   "board": "HPZ400",
    "models": [
     "HP Z400"
+   ],
+   "notes": [
+    "Дамп BIOS HP Z400"
    ],
    "files": [
     {
      "name": "z400.rar",
-     "kind": "bios",
+     "size": 3327562,
+     "sig": "z400.rar:3327562",
+     "kind": "other",
      "rev": "",
-     "sha": "daf59cd79feb5834c1d407de0130e7ab9ded27664b17c82f97e27a03efdf02e5",
+     "sha": "chan-192-3327562",
      "msg_id": 192
     }
-   ],
-   "notes": [
-    "Дамп BIOS HP Z400"
    ],
    "post_ids": [
     192
@@ -5241,38 +5589,42 @@
    "models": [
     "Dell Inspiron 1545"
    ],
+   "notes": [
+    "BIOS dump Dell Inspiron 1545 DR1 UMA MB"
+   ],
    "files": [
     {
      "name": "Dell Inspiron 1545=2=DR1 UMA MB 08212-3.zip",
-     "kind": "bios",
+     "size": 913595,
+     "sig": "dellinspiron15452dr1umamb082123.zip:913595",
+     "kind": "other",
      "rev": "REV 08212",
-     "sha": "03eea0be0ef14f83e255443589e1cd44104fb44f754fcbe5943d0a764ed20ba2",
+     "sha": "chan-193-913595",
      "msg_id": 193
     }
-   ],
-   "notes": [
-    "BIOS dump Dell Inspiron 1545 DR1 UMA MB"
    ],
    "post_ids": [
     193
    ]
   },
   "ASUSX450CC": {
-   "board": "",
+   "board": "ASUSX450CC",
    "models": [
     "Asus X450CC"
+   ],
+   "notes": [
+    "Boardview для ноутбука Asus X450CC"
    ],
    "files": [
     {
      "name": "Asus X450CC BoardView.rar",
-     "kind": "boardview",
+     "size": 161297,
+     "sig": "asusx450ccboardview.rar:161297",
+     "kind": "other",
      "rev": "",
-     "sha": "36ff96d76b1a5b2ee41d93f2c3fcdae3bba24df5d978c3f11e8d4228f3943646",
+     "sha": "chan-194-161297",
      "msg_id": 194
     }
-   ],
-   "notes": [
-    "Boardview для ноутбука Asus X450CC"
    ],
    "post_ids": [
     194
@@ -5283,17 +5635,19 @@
    "models": [
     "VPCF1"
    ],
+   "notes": [
+    "Дамп BIOS для материнской платы MBX-215"
+   ],
    "files": [
     {
      "name": "VPCF1-I7_MX25L320_MBX215 M930.bin",
+     "size": 4194304,
+     "sig": "vpcf1i7mx25l320mbx215m930.bin:4194304",
      "kind": "bios",
      "rev": "",
-     "sha": "ac3a72923ccbf198146a74abed4809dbfa98bcf171b10df25d18ea67933bfb38",
+     "sha": "chan-195-4194304",
      "msg_id": 195
     }
-   ],
-   "notes": [
-    "Дамп BIOS для материнской платы MBX-215"
    ],
    "post_ids": [
     195
@@ -5304,74 +5658,84 @@
    "models": [
     "Lenovo B570e"
    ],
+   "notes": [
+    "BIOS Wistron LZ57 для Lenovo B570e"
+   ],
    "files": [
     {
      "name": "Lenovo_B570e=4=20173_Wistron_LZ57.zip",
-     "kind": "bios",
+     "size": 2405352,
+     "sig": "lenovob570e420173wistronlz57.zip:2405352",
+     "kind": "other",
      "rev": "",
-     "sha": "9105bdfda40c3c41dc14e7d2bf0a0583f71020bf31774455381b2d4d6a6b457f",
+     "sha": "chan-196-2405352",
      "msg_id": 196
     }
-   ],
-   "notes": [
-    "BIOS Wistron LZ57 для Lenovo B570e"
    ],
    "post_ids": [
     196
    ]
   },
   "HPPAVILIONG61152SX": {
-   "board": "",
+   "board": "HPPAVILIONG61152SX",
    "models": [
     "HP Pavilion g6-1152sx"
+   ],
+   "notes": [
+    "Дамп BIOS HP Pavilion g6-1152sx"
    ],
    "files": [
     {
      "name": "hp pavilion g6-1152sx.rar",
-     "kind": "bios",
+     "size": 1935126,
+     "sig": "hppaviliong61152sx.rar:1935126",
+     "kind": "other",
      "rev": "",
-     "sha": "d0b9b819c70658af8814196d334c61fcbc11ff16cc87930a6001c39e2e77dc8a",
+     "sha": "chan-197-1935126",
      "msg_id": 197
     }
-   ],
-   "notes": [
-    "Дамп BIOS HP Pavilion g6-1152sx"
    ],
    "post_ids": [
     197
    ]
   },
   "HP630": {
-   "board": "",
+   "board": "HP630",
    "models": [
     "HP 630"
-   ],
-   "files": [
-    {
-     "name": "HP 630=4=CHICAGO_CP_HPC_MV_MB_V2 (Corei3_UMA).zip",
-     "kind": "bios",
-     "rev": "REV V2",
-     "sha": "2f824804a19c0e369d888a6842d3744d34d1e791c095e4dcb74549881d7419a8",
-     "msg_id": 279
-    },
-    {
-     "name": "HP 630 HM55 BIG.bin",
-     "kind": "bios",
-     "rev": "",
-     "sha": "32f86b4b0a74a380eda0ce8f337e3d6a9c2475728a1485e05c34f13624c8e787",
-     "msg_id": 280
-    },
-    {
-     "name": "HP 630 HM55 SMALL.bin",
-     "kind": "bios",
-     "rev": "",
-     "sha": "af9270c7c1a6d35bce61daa7c38148a17288ad70bcbcc1067528262c682a0814",
-     "msg_id": 281
-    }
    ],
    "notes": [
     "Дамп BIOS HP 630 UMA Core i3",
     "Дамп BIOS для ноутбука HP 630"
+   ],
+   "files": [
+    {
+     "name": "HP 630=4=CHICAGO_CP_HPC_MV_MB_V2 (Corei3_UMA).zip",
+     "size": 2056893,
+     "sig": "hp6304chicagocphpcmvmbv2corei3uma.zip:2056893",
+     "kind": "other",
+     "rev": "REV V2",
+     "sha": "chan-279-2056893",
+     "msg_id": 279
+    },
+    {
+     "name": "HP 630 HM55 BIG.bin",
+     "size": 4194304,
+     "sig": "hp630hm55big.bin:4194304",
+     "kind": "bios",
+     "rev": "REV V2",
+     "sha": "chan-280-4194304",
+     "msg_id": 280
+    },
+    {
+     "name": "HP 630 HM55 SMALL.bin",
+     "size": 524288,
+     "sig": "hp630hm55small.bin:524288",
+     "kind": "bios",
+     "rev": "REV V2",
+     "sha": "chan-281-524288",
+     "msg_id": 281
+    }
    ],
    "post_ids": [
     279,
@@ -5380,21 +5744,23 @@
    ]
   },
   "XEROXXL775K": {
-   "board": "",
+   "board": "XEROXXL775K",
    "models": [
     "XEROX XL775K"
+   ],
+   "notes": [
+    "Дамп BIOS монитора Xerox XL775K"
    ],
    "files": [
     {
      "name": "LCD XEROX  (MODEL NO   XL775K)100%OK.bin",
+     "size": 131072,
+     "sig": "lcdxeroxmodelnoxl775k100ok.bin:131072",
      "kind": "bios",
      "rev": "",
-     "sha": "9c62fcbf8b0b39860eec6c93a1356c7c2fc7fd922d2e41457c6d9eee95dbfded",
+     "sha": "chan-199-131072",
      "msg_id": 199
     }
-   ],
-   "notes": [
-    "Дамп BIOS монитора Xerox XL775K"
    ],
    "post_ids": [
     199
@@ -5405,75 +5771,85 @@
    "models": [
     "XL775K"
    ],
+   "notes": [
+    "Дамп BIOS для монитора Xerox XL775K"
+   ],
    "files": [
     {
      "name": "LCD XEROX  (MODEL NO   XL775K)EPROM100%OK.bin",
+     "size": 2048,
+     "sig": "lcdxeroxmodelnoxl775keprom100ok.bin:2048",
      "kind": "bios",
      "rev": "",
-     "sha": "4fcd540710cd02ac4576d7cdf7d5f9034323b54c472513498384ecd40fad578a",
+     "sha": "chan-200-2048",
      "msg_id": 200
     }
-   ],
-   "notes": [
-    "Дамп BIOS для монитора Xerox XL775K"
    ],
    "post_ids": [
     200
    ]
   },
   "N56JN": {
-   "board": "",
+   "board": "N56JN",
    "models": [
     "N56JN"
+   ],
+   "notes": [
+    "Дамп BIOS для Asus N56JN"
    ],
    "files": [
     {
      "name": "n56jn.bin",
+     "size": 8388608,
+     "sig": "n56jn.bin:8388608",
      "kind": "bios",
      "rev": "",
-     "sha": "81f45a8e44daf211498b52b6f4aed4464b6e6e957ed226f533ab67fcf8640234",
+     "sha": "chan-201-8388608",
      "msg_id": 201
     }
-   ],
-   "notes": [
-    "Дамп BIOS для Asus N56JN"
    ],
    "post_ids": [
     201
    ]
   },
   "TDW8951ND": {
-   "board": "",
+   "board": "TDW8951ND",
    "models": [
     "TD-W8951ND"
-   ],
-   "files": [
-    {
-     "name": "TD-W8951ND_V5_141114.zip",
-     "kind": "bios",
-     "rev": "REV V5",
-     "sha": "02362807d59b5b43eea4039b06dee42e1a45184d32f4108b0a65b30f58ef15e7",
-     "msg_id": 202
-    },
-    {
-     "name": "td-w8951nd ver5.1(en25qh16).bin",
-     "kind": "bios",
-     "rev": "REV 5.1",
-     "sha": "820d2609543a2849c34dba9cd0eff35da438bbc1177c9de73fb0dbf921ba3d37",
-     "msg_id": 203
-    },
-    {
-     "name": "tplink TD-W8951ND.BIN",
-     "kind": "bios",
-     "rev": "",
-     "sha": "8c6ff9d48cf6aa43902c15134ac60e771d3c93f65372f3845f216ed7f5dc43c6",
-     "msg_id": 204
-    }
    ],
    "notes": [
     "Прошивка TP-LINK TD-W8951ND V5",
     "Дамп BIOS роутера TP-Link TD-W8951ND ver 5.1",
     "Дамп BIOS роутера TP-Link TD-W8951ND"
+   ],
+   "files": [
+    {
+     "name": "TD-W8951ND_V5_141114.zip",
+     "size": 1473636,
+     "sig": "tdw8951ndv5141114.zip:1473636",
+     "kind": "other",
+     "rev": "REV 5",
+     "sha": "chan-202-1473636",
+     "msg_id": 202
+    },
+    {
+     "name": "td-w8951nd ver5.1(en25qh16).bin",
+     "size": 2097152,
+     "sig": "tdw8951ndver51en25qh16.bin:2097152",
+     "kind": "bios",
+     "rev": "REV 5.1",
+     "sha": "chan-203-2097152",
+     "msg_id": 203
+    },
+    {
+     "name": "tplink TD-W8951ND.BIN",
+     "size": 2097152,
+     "sig": "tplinktdw8951nd.bin:2097152",
+     "kind": "bios",
+     "rev": "REV 5",
+     "sha": "chan-204-2097152",
+     "msg_id": 204
+    }
    ],
    "post_ids": [
     202,
@@ -5482,28 +5858,30 @@
    ]
   },
   "TPLINKTDW8901N": {
-   "board": "",
+   "board": "TPLINKTDW8901N",
    "models": [
     "TP-Link TD-W8901N"
+   ],
+   "notes": [
+    "Дамп памяти роутера TP-Link TD-W8901N"
    ],
    "files": [
     {
      "name": "TP-lik TD-W8901N Ver =1.0  read 1.BIN",
+     "size": 2097152,
+     "sig": "tpliktdw8901nver10read1.bin:2097152",
      "kind": "bios",
      "rev": "REV 1.0",
-     "sha": "3698fc82a63d10f076f3a477d482e07d01b862fa78f2cc54b351cb2615b326a7",
+     "sha": "chan-205-2097152",
      "msg_id": 205
     }
-   ],
-   "notes": [
-    "Дамп памяти роутера TP-Link TD-W8901N"
    ],
    "post_ids": [
     205
    ]
   },
   "5P945CGLI": {
-   "board": "5P945C GLI",
+   "board": "5P945C-GLI",
    "models": [
     "conroe-5P945C GLI"
    ],
@@ -5524,29 +5902,33 @@
    ]
   },
   "Z530N": {
-   "board": "",
+   "board": "Z530N",
    "models": [
     "z530n"
-   ],
-   "files": [
-    {
-     "name": "z530n .bin",
-     "kind": "bios",
-     "rev": "",
-     "sha": "d150a42ef3a41a5f5ad94392eb3dd89de30a870d1b0b7ed7839f9109ee45c20c",
-     "msg_id": 207
-    },
-    {
-     "name": "z530n.bin",
-     "kind": "bios",
-     "rev": "",
-     "sha": "400d88849e04c51a8fbbfdc4be2175622a9a41b9f49d3fe568a66df7f251b03d",
-     "msg_id": 208
-    }
    ],
    "notes": [
     "Дамп BIOS для ноутбука Z530N",
     "Дамп BIOS для Z530N"
+   ],
+   "files": [
+    {
+     "name": "z530n .bin",
+     "size": 4194304,
+     "sig": "z530n.bin:4194304",
+     "kind": "bios",
+     "rev": "",
+     "sha": "chan-207-4194304",
+     "msg_id": 207
+    },
+    {
+     "name": "z530n.bin",
+     "size": 262144,
+     "sig": "z530n.bin:262144",
+     "kind": "bios",
+     "rev": "",
+     "sha": "chan-208-262144",
+     "msg_id": 208
+    }
    ],
    "post_ids": [
     207,
@@ -5554,84 +5936,92 @@
    ]
   },
   "5040SMALL": {
-   "board": "",
+   "board": "5040SMALL",
    "models": [
     "5040 SMALL"
+   ],
+   "notes": [
+    "Дамп BIOS для 5040 SMALL"
    ],
    "files": [
     {
      "name": "5040 SMALL 100% OKOK.bin",
+     "size": 262144,
+     "sig": "5040small100okok.bin:262144",
      "kind": "bios",
      "rev": "",
-     "sha": "af6aa43dabc0e8fffe3f5bf27c5428da7f6b31bee2ffe9a7872bca2c039a316d",
+     "sha": "chan-209-262144",
      "msg_id": 209
     }
-   ],
-   "notes": [
-    "Дамп BIOS для 5040 SMALL"
    ],
    "post_ids": [
     209
    ]
   },
   "5040BIG": {
-   "board": "",
+   "board": "5040BIG",
    "models": [
     "5040 BIG"
+   ],
+   "notes": [
+    "Рабочий дамп BIOS"
    ],
    "files": [
     {
      "name": "5040 BIG 100% OK OK.bin",
+     "size": 4194304,
+     "sig": "5040big100okok.bin:4194304",
      "kind": "bios",
      "rev": "",
-     "sha": "f156184680b9f951b8dbbca0e6b700d6611f82724be450b11dde02cd395b3de6",
+     "sha": "chan-210-4194304",
      "msg_id": 210
     }
-   ],
-   "notes": [
-    "Рабочий дамп BIOS"
    ],
    "post_ids": [
     210
    ]
   },
   "K52F": {
-   "board": "",
+   "board": "K52F",
    "models": [
     "K52F"
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука Asus K52F"
    ],
    "files": [
     {
      "name": "K52F OK.bin",
+     "size": 4194304,
+     "sig": "k52fok.bin:4194304",
      "kind": "bios",
      "rev": "",
-     "sha": "bc006182d83c35a6154d4fec7a6888c2f0e3aab010bd35f9b536039147ecb0b3",
+     "sha": "chan-211-4194304",
      "msg_id": 211
     }
-   ],
-   "notes": [
-    "Дамп BIOS для ноутбука Asus K52F"
    ],
    "post_ids": [
     211
    ]
   },
   "5110": {
-   "board": "",
+   "board": "5110",
    "models": [
     "5110"
+   ],
+   "notes": [
+    "Рабочий дамп BIOS ATI"
    ],
    "files": [
     {
      "name": "5110 ATI 100% OK.bin",
+     "size": 4194304,
+     "sig": "5110ati100ok.bin:4194304",
      "kind": "bios",
      "rev": "",
-     "sha": "c93e8e3a4823d2467602732043e25b08906e49bbe28709e8506fd5e64f86a67f",
+     "sha": "chan-212-4194304",
      "msg_id": 212
     }
-   ],
-   "notes": [
-    "Рабочий дамп BIOS ATI"
    ],
    "post_ids": [
     212
@@ -5663,66 +6053,72 @@
    "models": [
     "Acer E1-572G"
    ],
+   "notes": [
+    "Дамп BIOS Acer E1-572G LA-9531P"
+   ],
    "files": [
     {
      "name": "AcerE1-572GCOMPALV5WE2-LA-9531P.rar",
-     "kind": "bios",
+     "size": 1731385,
+     "sig": "acere1572gcompalv5we2la9531p.rar:1731385",
+     "kind": "other",
      "rev": "",
-     "sha": "73840df64650bf221ef85ee60d5449174f5290bb3ba71c0ef8e5d3ed2eda8e65",
+     "sha": "chan-214-1731385",
      "msg_id": 214
     }
-   ],
-   "notes": [
-    "Дамп BIOS Acer E1-572G LA-9531P"
    ],
    "post_ids": [
     214
    ]
   },
   "X553MA": {
-   "board": "",
+   "board": "X553MA",
    "models": [
     "X553MA"
+   ],
+   "notes": [
+    "Дамп BIOS для ASUS X553MA"
    ],
    "files": [
     {
      "name": "AUSU _ X553MA _rev__ 2.0 W25Q64F.BIN",
+     "size": 8388608,
+     "sig": "ausux553marev20w25q64f.bin:8388608",
      "kind": "bios",
      "rev": "REV 2.0",
-     "sha": "c9eb0a0abc554da95954cbaa752c8b03c719a7e46db4dbd6419286896fc28906",
+     "sha": "chan-215-8388608",
      "msg_id": 215
     }
-   ],
-   "notes": [
-    "Дамп BIOS для ASUS X553MA"
    ],
    "post_ids": [
     215
    ]
   },
   "ASUSX553MA": {
-   "board": "",
+   "board": "ASUSX553MA",
    "models": [
     "Asus X553MA"
+   ],
+   "notes": [
+    "Дамп BIOS Asus X553MA"
    ],
    "files": [
     {
      "name": "Asus X553MA 2.0.bin",
+     "size": 131072,
+     "sig": "asusx553ma20.bin:131072",
      "kind": "bios",
      "rev": "REV 2.0",
-     "sha": "a042ebe07a97244d80bd4e6058bc10671d303e5b65d9a64d3d23b336a12c22b7",
+     "sha": "chan-216-131072",
      "msg_id": 216
     }
-   ],
-   "notes": [
-    "Дамп BIOS Asus X553MA"
    ],
    "post_ids": [
     216
    ]
   },
   "DA0HK1": {
-   "board": "DA0HK1MB6E0",
+   "board": "DA0HK1",
    "models": [
     "Sony Vaio VPC-EH3F1R",
     "MBX-247"
@@ -5743,38 +6139,8 @@
     217
    ]
   },
-  "ACERASPIRE5542G": {
-   "board": "",
-   "models": [
-    "Acer Aspire 5542G"
-   ],
-   "files": [
-    {
-     "name": "acer_aspire_5542g-303g25mi.rar",
-     "kind": "bios",
-     "rev": "",
-     "sha": "3be827170b9536968d36b20fce796921f866e9386bb41f2e3e440aa638bf2218",
-     "msg_id": 272
-    },
-    {
-     "name": "acer_aspire_5542g-303g25mi.rar",
-     "kind": "bios",
-     "rev": "",
-     "sha": "20b703ca64f3792904c99428a0251714044a0eb0a0cb526dd0b8645c87743961",
-     "msg_id": 273
-    }
-   ],
-   "notes": [
-    "Дамп BIOS Acer Aspire 5542G",
-    "дамп прошивки bios acer aspire 5542g"
-   ],
-   "post_ids": [
-    272,
-    273
-   ]
-  },
   "DA0LX8": {
-   "board": "DA0LX8MB6D0",
+   "board": "DA0LX8",
    "models": [
     "DV6-3056ER",
     "HP Pavilion dv6"
@@ -5809,17 +6175,19 @@
    "models": [
     "Asus X450CP"
    ],
+   "notes": [
+    "Дамп BIOS для ноутбука Asus X450CP"
+   ],
    "files": [
     {
      "name": "x450cp backup.bin",
+     "size": 8388608,
+     "sig": "x450cpbackup.bin:8388608",
      "kind": "bios",
      "rev": "",
-     "sha": "be199e39e10c144e6d616da7577a96cbae0940f8bdc2fcad6e2eb1550c34be5c",
+     "sha": "chan-220-8388608",
      "msg_id": 220
     }
-   ],
-   "notes": [
-    "Дамп BIOS для ноутбука Asus X450CP"
    ],
    "post_ids": [
     220
@@ -5828,17 +6196,19 @@
   "1530": {
    "board": "1530",
    "models": [],
+   "notes": [
+    "Дамп BIOS для устройства 1530"
+   ],
    "files": [
     {
      "name": "1530.rar",
-     "kind": "bios",
+     "size": 768903,
+     "sig": "1530.rar:768903",
+     "kind": "other",
      "rev": "",
-     "sha": "1d57f1d21f62f3d1071b1c8380c9fc018ae1089f2247eec3a0b6a994ee2645a7",
+     "sha": "chan-221-768903",
      "msg_id": 221
     }
-   ],
-   "notes": [
-    "Дамп BIOS для устройства 1530"
    ],
    "post_ids": [
     221
@@ -5849,24 +6219,26 @@
    "models": [
     "N4030"
    ],
+   "notes": [
+    "Дамп BIOS ноутбука N4030"
+   ],
    "files": [
     {
      "name": "N4030  48.4EK01.021.rar",
-     "kind": "bios",
+     "size": 1960803,
+     "sig": "n4030484ek01021.rar:1960803",
+     "kind": "other",
      "rev": "",
-     "sha": "61a2c7b3adc7380be0413fed303d6ee97ae003482bb43a757fae4b34ee1875a5",
+     "sha": "chan-222-1960803",
      "msg_id": 222
     }
-   ],
-   "notes": [
-    "Дамп BIOS ноутбука N4030"
    ],
    "post_ids": [
     222
    ]
   },
   "DA0HK8": {
-   "board": "DA0HK8MB6E0",
+   "board": "DA0HK8",
    "models": [
     "Sony 142A25T",
     "Sony SVF14"
@@ -5899,17 +6271,19 @@
   "LA6582P": {
    "board": "LA-6582P",
    "models": [],
+   "notes": [
+    "Дамп BIOS для платы LA-6582P"
+   ],
    "files": [
     {
      "name": "la-6582p.rar",
-     "kind": "bios",
+     "size": 1736982,
+     "sig": "la6582p.rar:1736982",
+     "kind": "other",
      "rev": "",
-     "sha": "99bc7923ba5e67ff1dafc84d84bfd9eb5289ec701f740d64acb6ceb0b00d97df",
+     "sha": "chan-224-1736982",
      "msg_id": 224
     }
-   ],
-   "notes": [
-    "Дамп BIOS для платы LA-6582P"
    ],
    "post_ids": [
     224
@@ -5920,25 +6294,29 @@
    "models": [
     "K54C"
    ],
+   "notes": [
+    "Дамп BIOS для платы K54C",
+    "Дамп BIOS ASUS K54C"
+   ],
    "files": [
     {
      "name": "K54C_MB_K54C_REV_2.1.rar",
-     "kind": "bios",
+     "size": 1658083,
+     "sig": "k54cmbk54crev21.rar:1658083",
+     "kind": "other",
      "rev": "REV 2.1",
-     "sha": "4d88bf6474f35aa6a6cb1fb244e7092bc0d7b741b7edf766a015ba66c461a221",
+     "sha": "chan-225-1658083",
      "msg_id": 225
     },
     {
      "name": "k54c rev=2.1.BIN",
+     "size": 65536,
+     "sig": "k54crev21.bin:65536",
      "kind": "bios",
      "rev": "REV 2.1",
-     "sha": "d98a1ceb306fd5a384eb297f13f08da678bb8d170d62029901a9798d322fbbe9",
+     "sha": "chan-226-65536",
      "msg_id": 226
     }
-   ],
-   "notes": [
-    "Дамп BIOS для платы K54C",
-    "Дамп BIOS ASUS K54C"
    ],
    "post_ids": [
     225,
@@ -5946,7 +6324,7 @@
    ]
   },
   "DA0FJ8": {
-   "board": "DA0FJ8MB6F0",
+   "board": "DA0FJ8",
    "models": [
     "Fujitsu Lifebook LH532"
    ],
@@ -5967,44 +6345,52 @@
    ]
   },
   "X555LD": {
-   "board": "",
+   "board": "X555LD",
    "models": [
     "X555LD"
-   ],
-   "files": [
-    {
-     "name": "X555LD.bin",
-     "kind": "bios",
-     "rev": "",
-     "sha": "1b40fc32ce13b5e90c356a7f46ab840abb706502ccda5f30b5f198bc31ad1804",
-     "msg_id": 257
-    },
-    {
-     "name": "x555ld. n15v-gm-s-a2.ok.ok.bin",
-     "kind": "bios",
-     "rev": "",
-     "sha": "8bcc13385977db0109b6f951c06b775dec3c311e4ff2a5a532613f442b1aaabc",
-     "msg_id": 258
-    },
-    {
-     "name": "x555ld _ok 3.3_ n15v-gm-s-a2_8M.BIN",
-     "kind": "bios",
-     "rev": "",
-     "sha": "98bb160c683ebd9fcdff7bf2841db8c3e8676158276a0281d7a28db4ea740420",
-     "msg_id": 259
-    },
-    {
-     "name": "x555ld rev 2.0 ok.bin",
-     "kind": "bios",
-     "rev": "REV 2.0",
-     "sha": "b689e03543dc4dc6036cfb80c175d5b0b08f3ea76d2e6970ddd1052a3c1b7d2a",
-     "msg_id": 260
-    }
    ],
    "notes": [
     "Дамп BIOS для ноутбука ASUS X555LD",
     "Дамп BIOS ASUS X555LD.",
     "Дамп BIOS ASUS X555LD rev 2.0"
+   ],
+   "files": [
+    {
+     "name": "X555LD.bin",
+     "size": 8388608,
+     "sig": "x555ld.bin:8388608",
+     "kind": "bios",
+     "rev": "REV 2.0",
+     "sha": "chan-257-8388608",
+     "msg_id": 257
+    },
+    {
+     "name": "x555ld. n15v-gm-s-a2.ok.ok.bin",
+     "size": 8388608,
+     "sig": "x555ldn15vgmsa2okok.bin:8388608",
+     "kind": "bios",
+     "rev": "REV 2.0",
+     "sha": "chan-258-8388608",
+     "msg_id": 258
+    },
+    {
+     "name": "x555ld _ok 3.3_ n15v-gm-s-a2_8M.BIN",
+     "size": 8388608,
+     "sig": "x555ldok33n15vgmsa28m.bin:8388608",
+     "kind": "bios",
+     "rev": "REV 2.0",
+     "sha": "chan-259-8388608",
+     "msg_id": 259
+    },
+    {
+     "name": "x555ld rev 2.0 ok.bin",
+     "size": 8388608,
+     "sig": "x555ldrev20ok.bin:8388608",
+     "kind": "bios",
+     "rev": "REV 2.0",
+     "sha": "chan-260-8388608",
+     "msg_id": 260
+    }
    ],
    "post_ids": [
     257,
@@ -6014,28 +6400,32 @@
    ]
   },
   "G60JX": {
-   "board": "",
+   "board": "G60JX",
    "models": [
     "G60JX"
+   ],
+   "notes": [
+    "Дамп BIOS для Asus G60JX"
    ],
    "files": [
     {
      "name": "G60JX.ROM",
+     "size": 4194304,
+     "sig": "g60jx.rom:4194304",
      "kind": "bios",
-     "rev": "",
-     "sha": "bb845c7aafb25746024d5da855dd1f661f24e3b6aa45ea5bac7a8f905e3a389a",
+     "rev": "REV 2.0",
+     "sha": "chan-229-4194304",
      "msg_id": 229
     },
     {
      "name": "G60JX REV 2.0.rar",
-     "kind": "bios",
+     "size": 2083611,
+     "sig": "g60jxrev20.rar:2083611",
+     "kind": "other",
      "rev": "REV 2.0",
-     "sha": "6d3a72c70b8f08f7ed91d33cb2b94573448077f506eaa766d32960b399375394",
+     "sha": "chan-230-2083611",
      "msg_id": 230
     }
-   ],
-   "notes": [
-    "Дамп BIOS для Asus G60JX"
    ],
    "post_ids": [
     229,
@@ -6043,65 +6433,71 @@
    ]
   },
   "G480": {
-   "board": "",
+   "board": "G480",
    "models": [
     "G480",
     "G580"
    ],
+   "notes": [
+    "Дамп BIOS для ноутбуков Lenovo"
+   ],
    "files": [
     {
      "name": "G480,G580 my edit.rar",
-     "kind": "bios",
+     "size": 3134836,
+     "sig": "g480g580myedit.rar:3134836",
+     "kind": "other",
      "rev": "",
-     "sha": "6faf6cb996bd38b7df1ac37abe2abc4ade383d2b9e893480fea8a9c705ab4658",
+     "sha": "chan-231-3134836",
      "msg_id": 231
     }
-   ],
-   "notes": [
-    "Дамп BIOS для ноутбуков Lenovo"
    ],
    "post_ids": [
     231
    ]
   },
   "G405": {
-   "board": "",
+   "board": "G405",
    "models": [
     "G405",
     "G505"
    ],
+   "notes": [
+    "Дамп BIOS и мультиконтроллера"
+   ],
    "files": [
     {
      "name": "G505-G405.zip",
-     "kind": "bios",
+     "size": 1897387,
+     "sig": "g505g405.zip:1897387",
+     "kind": "other",
      "rev": "",
-     "sha": "da01473f78be4989411e540b29a4391ab457c881f4373e67a8924b4bbc61f3ee",
+     "sha": "chan-232-1897387",
      "msg_id": 232
     }
-   ],
-   "notes": [
-    "Дамп BIOS и мультиконтроллера"
    ],
    "post_ids": [
     232
    ]
   },
   "LENOVOG500": {
-   "board": "",
+   "board": "LENOVOG500",
    "models": [
     "LENOVO G500"
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука Lenovo G500"
    ],
    "files": [
     {
      "name": "LENOVO G500 .rom",
+     "size": 4718592,
+     "sig": "lenovog500.rom:4718592",
      "kind": "bios",
      "rev": "",
-     "sha": "6a118720dd710a764be6917b9db87da8e99e2275aa0f62c71ff5a84328378bd2",
+     "sha": "chan-233-4718592",
      "msg_id": 233
     }
-   ],
-   "notes": [
-    "Дамп BIOS для ноутбука Lenovo G500"
    ],
    "post_ids": [
     233
@@ -6112,101 +6508,111 @@
    "models": [
     "Dell 15R"
    ],
+   "notes": [
+    "Дамп BIOS, непроверенный"
+   ],
    "files": [
     {
      "name": "dell - 15r - LA-9982P.zip",
-     "kind": "bios",
+     "size": 7134588,
+     "sig": "dell15rla9982p.zip:7134588",
+     "kind": "other",
      "rev": "",
-     "sha": "71cf856be4341e5b1841409e51e68f44a75e976b48e643ed74bfc591da9ae810",
+     "sha": "chan-234-7134588",
      "msg_id": 234
     }
-   ],
-   "notes": [
-    "Дамп BIOS, непроверенный"
    ],
    "post_ids": [
     234
    ]
   },
   "HPELITEBOOK8440P": {
-   "board": "",
+   "board": "HPELITEBOOK8440P",
    "models": [
     "HP Elitebook 8440p"
+   ],
+   "notes": [
+    "Дамп BIOS для HP Elitebook 8440p"
    ],
    "files": [
     {
      "name": "HP Elitebook 84540p.zip",
-     "kind": "bios",
+     "size": 4271496,
+     "sig": "hpelitebook84540p.zip:4271496",
+     "kind": "other",
      "rev": "",
-     "sha": "d998c0d213ea1fdc4e055edb530066de62beff453b7ff2368a52a82cf46b77cf",
+     "sha": "chan-239-4271496",
      "msg_id": 239
     }
-   ],
-   "notes": [
-    "Дамп BIOS для HP Elitebook 8440p"
    ],
    "post_ids": [
     239
    ]
   },
   "ACERASPIREE1571": {
-   "board": "",
+   "board": "ACERASPIREE1571",
    "models": [
     "Acer Aspire E1-571"
+   ],
+   "notes": [
+    "Дамп BIOS для материнской платы Intel Ivy"
    ],
    "files": [
     {
      "name": "E1-571-INTEL-IVY-SL8JC-BIG-OK.bin",
+     "size": 4194304,
+     "sig": "e1571intelivysl8jcbigok.bin:4194304",
      "kind": "bios",
      "rev": "",
-     "sha": "bf43d68e1f72d35e7fec1e0de93f124c83e073761830d166976b355f5bffd47c",
+     "sha": "chan-240-4194304",
      "msg_id": 240
     }
-   ],
-   "notes": [
-    "Дамп BIOS для материнской платы Intel Ivy"
    ],
    "post_ids": [
     240
    ]
   },
   "E1571": {
-   "board": "",
+   "board": "E1571",
    "models": [
     "E1-571"
+   ],
+   "notes": [
+    "Дамп BIOS для Acer Aspire E1-571"
    ],
    "files": [
     {
      "name": "E1-571-INTEL-IVY-SL8JC-SMALL-OK.bin",
+     "size": 1048576,
+     "sig": "e1571intelivysl8jcsmallok.bin:1048576",
      "kind": "bios",
      "rev": "",
-     "sha": "105b7737a57aa11ab6685f5fdf1db4efb8f0011f05f77916d80f8929bd6a00d6",
+     "sha": "chan-241-1048576",
      "msg_id": 241
     }
-   ],
-   "notes": [
-    "Дамп BIOS для Acer Aspire E1-571"
    ],
    "post_ids": [
     241
    ]
   },
   "ASUSK43SV": {
-   "board": "",
+   "board": "ASUSK43SV",
    "models": [
     "ASUS K43SV"
+   ],
+   "notes": [
+    "Дамп BIOS ASUS K43SV"
    ],
    "files": [
     {
      "name": "ASUS K43SV i5 GT520M Rev 3.0_25Q32BV_OK.bin",
+     "size": 4194304,
+     "sig": "asusk43svi5gt520mrev3025q32bvok.bin:4194304",
      "kind": "bios",
      "rev": "REV 3",
-     "sha": "357d2a49c51a2228a882b8c0483548d5991dd9892d284de0384ebc39140bf80e",
+     "sha": "chan-242-4194304",
      "msg_id": 242
     }
-   ],
-   "notes": [
-    "Дамп BIOS ASUS K43SV"
    ],
    "post_ids": [
     242
@@ -6217,24 +6623,26 @@
    "models": [
     "ASUS K53T"
    ],
+   "notes": [
+    "Дамп BIOS ASUS K53T LA-7552P"
+   ],
    "files": [
     {
      "name": "asus k53t QBL60 LA-7552P- REV1 MX25L1605A.bin",
+     "size": 2097152,
+     "sig": "asusk53tqbl60la7552prev1mx25l1605a.bin:2097152",
      "kind": "bios",
      "rev": "REV 1",
-     "sha": "b0f424a5ade0ec2c54dad9d36baaf8b42588d8bb896d4033f86679f9154d9a69",
+     "sha": "chan-243-2097152",
      "msg_id": 243
     }
-   ],
-   "notes": [
-    "Дамп BIOS ASUS K53T LA-7552P"
    ],
    "post_ids": [
     243
    ]
   },
   "YA4A1": {
-   "board": "YA-4A 1",
+   "board": "YA-4A-1",
    "models": [
     "ASUS X551MA"
    ],
@@ -6285,7 +6693,7 @@
    ]
   },
   "DA0XY1": {
-   "board": "DA0XY1MB6E0",
+   "board": "DA0XY1",
    "models": [
     "K45D"
    ],
@@ -6310,17 +6718,19 @@
    "models": [
     "Asus K43SV"
    ],
+   "notes": [
+    "BIOS dump for Asus K43SV"
+   ],
    "files": [
     {
      "name": "k43sv-min k43sv-n12p-gs-a1-slj4p-volipoor.bin",
+     "size": 4194304,
+     "sig": "k43svmink43svn12pgsa1slj4pvolipoor.bin:4194304",
      "kind": "bios",
      "rev": "",
-     "sha": "1de80f5d79a801417914864bed83d92e51384b915c66a0dbc7b85fd4f9868cb4",
+     "sha": "chan-249-4194304",
      "msg_id": 249
     }
-   ],
-   "notes": [
-    "BIOS dump for Asus K43SV"
    ],
    "post_ids": [
     249
@@ -6329,38 +6739,42 @@
   "K43LY": {
    "board": "K43LY",
    "models": [],
+   "notes": [
+    "Дамп BIOS для материнской платы K43LY"
+   ],
    "files": [
     {
      "name": "K43LY rev. 2.0 okokok.bin",
+     "size": 4194304,
+     "sig": "k43lyrev20okokok.bin:4194304",
      "kind": "bios",
      "rev": "REV 2.0",
-     "sha": "670f7d49d514eb63d593e25bcf2f45b78211b27e7c925d47d2c7c05799cc0dcc",
+     "sha": "chan-250-4194304",
      "msg_id": 250
     }
-   ],
-   "notes": [
-    "Дамп BIOS для материнской платы K43LY"
    ],
    "post_ids": [
     250
    ]
   },
   "THINKPADT60": {
-   "board": "",
+   "board": "THINKPADT60",
    "models": [
     "ThinkPad T60"
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука ThinkPad T60"
    ],
    "files": [
     {
      "name": "ThinkPad t60.zip",
-     "kind": "bios",
+     "size": 2050068,
+     "sig": "thinkpadt60.zip:2050068",
+     "kind": "other",
      "rev": "",
-     "sha": "85d9fcd0ca908a6156cebfa8199108e249f03fe5c337c4b16a825f37e1f3fd75",
+     "sha": "chan-256-2050068",
      "msg_id": 256
     }
-   ],
-   "notes": [
-    "Дамп BIOS для ноутбука ThinkPad T60"
    ],
    "post_ids": [
     256
@@ -6372,25 +6786,29 @@
     "ASUS X550LC",
     "Asus X550L"
    ],
+   "notes": [
+    "Дамп прошивки EC контроллера",
+    "Дамп BIOS для ноутбука Asus X550LC"
+   ],
    "files": [
     {
      "name": "ec x550lc rev2.0 ok.bin",
+     "size": 131072,
+     "sig": "ecx550lcrev20ok.bin:131072",
      "kind": "bios",
      "rev": "REV 2.0",
-     "sha": "fd5404d6857c3464534a7e40654aa28c05f4e232003ca44030bd71641985a059",
+     "sha": "chan-314-131072",
      "msg_id": 314
     },
     {
      "name": "asus_x550l_x550lc_xx032h_mainboard.bin",
+     "size": 8388608,
+     "sig": "asusx550lx550lcxx032hmainboard.bin:8388608",
      "kind": "bios",
-     "rev": "",
-     "sha": "1a60e2b77336f56656e9be1d331c9f3dd240ecdcbc47b24b1f9e925cdef966eb",
+     "rev": "REV 2.0",
+     "sha": "chan-315-8388608",
      "msg_id": 315
     }
-   ],
-   "notes": [
-    "Дамп прошивки EC контроллера",
-    "Дамп BIOS для ноутбука Asus X550LC"
    ],
    "post_ids": [
     314,
@@ -6398,21 +6816,23 @@
    ]
   },
   "K55L": {
-   "board": "",
+   "board": "K55L",
    "models": [
     "K55L"
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука Asus K55L"
    ],
    "files": [
     {
      "name": "K55l.bin",
+     "size": 8388608,
+     "sig": "k55l.bin:8388608",
      "kind": "bios",
      "rev": "",
-     "sha": "784c2d531e1db57cac3d00f1ca0ac54d077f96e20aba1295979bd3aefd6c7653",
+     "sha": "chan-262-8388608",
      "msg_id": 262
     }
-   ],
-   "notes": [
-    "Дамп BIOS для ноутбука Asus K55L"
    ],
    "post_ids": [
     262
@@ -6423,25 +6843,29 @@
    "models": [
     "Asus X450LC"
    ],
+   "notes": [
+    "Прошивка EC контроллера",
+    "Дамп BIOS с очищенным регионом ME"
+   ],
    "files": [
     {
      "name": "ec x450lc rev 2.2 ok.bin",
+     "size": 131072,
+     "sig": "ecx450lcrev22ok.bin:131072",
      "kind": "bios",
      "rev": "REV 2.2",
-     "sha": "4811becbc596a60017fbd7efa0a0fb943982f3e2a46db6f82b6f5d0e9c23aa11",
+     "sha": "chan-263-131072",
      "msg_id": 263
     },
     {
      "name": "X450LC ok REV 2.2_cl_me.bin",
+     "size": 8388608,
+     "sig": "x450lcokrev22clme.bin:8388608",
      "kind": "bios",
      "rev": "REV 2",
-     "sha": "fd16017818164373c925d3c3504870a33bc2edbdfd8d2860bcf5455576c10354",
+     "sha": "chan-264-8388608",
      "msg_id": 264
     }
-   ],
-   "notes": [
-    "Прошивка EC контроллера",
-    "Дамп BIOS с очищенным регионом ME"
    ],
    "post_ids": [
     263,
@@ -6453,38 +6877,42 @@
    "models": [
     "Toshiba Satellite C850"
    ],
+   "notes": [
+    "Дамп BIOS для Toshiba Satellite C850"
+   ],
    "files": [
     {
      "name": "c850 sabz. 10028.okok.bin",
+     "size": 4194304,
+     "sig": "c850sabz10028okok.bin:4194304",
      "kind": "bios",
      "rev": "",
-     "sha": "3f0d1170cd84a5bc87cd555bfa102c98c7fa9ea986e58dff78f5a8396e739dff",
+     "sha": "chan-265-4194304",
      "msg_id": 265
     }
-   ],
-   "notes": [
-    "Дамп BIOS для Toshiba Satellite C850"
    ],
    "post_ids": [
     265
    ]
   },
   "TOSHIBASATELLITEC850": {
-   "board": "",
+   "board": "TOSHIBASATELLITEC850",
    "models": [
     "Toshiba Satellite C850"
+   ],
+   "notes": [
+    "Рабочий дамп BIOS для C850 (i7)"
    ],
    "files": [
     {
      "name": "c850.10028 i7 ok.bin",
+     "size": 4194304,
+     "sig": "c85010028i7ok.bin:4194304",
      "kind": "bios",
      "rev": "",
-     "sha": "37706c29327d965fc47ba4cdd511f99706a533b66dcaba1e9bc98722c44b88a6",
+     "sha": "chan-266-4194304",
      "msg_id": 266
     }
-   ],
-   "notes": [
-    "Рабочий дамп BIOS для C850 (i7)"
    ],
    "post_ids": [
     266
@@ -6495,38 +6923,42 @@
    "models": [
     "VGN-NW20EF"
    ],
+   "notes": [
+    "BIOS dump Sony Vaio VGN-NW20EF"
+   ],
    "files": [
     {
      "name": "sony_vaio_vgn-nw20ef_mbx-218_m851_bios.bin",
+     "size": 2097152,
+     "sig": "sonyvaiovgnnw20efmbx218m851bios.bin:2097152",
      "kind": "bios",
      "rev": "",
-     "sha": "bfc2342ac30983284c561ff9fa9128ad19506c3094018c9faebfb180cc222011",
+     "sha": "chan-267-2097152",
      "msg_id": 267
     }
-   ],
-   "notes": [
-    "BIOS dump Sony Vaio VGN-NW20EF"
    ],
    "post_ids": [
     267
    ]
   },
   "N550JV": {
-   "board": "",
+   "board": "N550JV",
    "models": [
     "N550JV"
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука Asus N550JV"
    ],
    "files": [
     {
      "name": "N550JV N14P-GT-A2.bin",
+     "size": 8388608,
+     "sig": "n550jvn14pgta2.bin:8388608",
      "kind": "bios",
      "rev": "",
-     "sha": "4d0a5554d400b2b1bbf6fc63931f25a298467f70787842b05cfcbeedf399d59b",
+     "sha": "chan-268-8388608",
      "msg_id": 268
     }
-   ],
-   "notes": [
-    "Дамп BIOS для ноутбука Asus N550JV"
    ],
    "post_ids": [
     268
@@ -6537,17 +6969,19 @@
    "models": [
     "Lenovo ThinkPad E531"
    ],
+   "notes": [
+    "Дамп BIOS для Lenovo ThinkPad E531"
+   ],
    "files": [
     {
      "name": "E531-VILE2 NM-A044-1.0-U6.BIN",
+     "size": 4194304,
+     "sig": "e531vile2nma04410u6.bin:4194304",
      "kind": "bios",
      "rev": "REV 1.0",
-     "sha": "378883311ad2282374b3fb170a20e7ffc1f1f67cb9a49cbbeab08b1f3847c1f7",
+     "sha": "chan-269-4194304",
      "msg_id": 269
     }
-   ],
-   "notes": [
-    "Дамп BIOS для Lenovo ThinkPad E531"
    ],
    "post_ids": [
     269
@@ -6558,25 +6992,29 @@
    "models": [
     "Lenovo G500"
    ],
+   "notes": [
+    "Дамп BIOS для Lenovo G500",
+    "Дамп BIOS для ноутбука Lenovo G500"
+   ],
    "files": [
     {
      "name": "la-9632p_G500_ok.bin",
+     "size": 131072,
+     "sig": "la9632pg500ok.bin:131072",
      "kind": "bios",
      "rev": "",
-     "sha": "cc076c5eaa8517b92b2e68472e7a3ce280d37f31a200a89429fa0e6377fe18e2",
+     "sha": "chan-270-131072",
      "msg_id": 270
     },
     {
      "name": "Lenovo_G500_La-9632P_BIOS.rar",
-     "kind": "bios",
+     "size": 3187390,
+     "sig": "lenovog500la9632pbios.rar:3187390",
+     "kind": "other",
      "rev": "",
-     "sha": "e5570f47b49bada67851eb8379877b542e6b65ca6f766a2829d216e683ccdd9e",
+     "sha": "chan-271-3187390",
      "msg_id": 271
     }
-   ],
-   "notes": [
-    "Дамп BIOS для Lenovo G500",
-    "Дамп BIOS для ноутбука Lenovo G500"
    ],
    "post_ids": [
     270,
@@ -6584,21 +7022,23 @@
    ]
   },
   "LENOVOV310": {
-   "board": "",
+   "board": "LENOVOV310",
    "models": [
     "lenovo v310"
+   ],
+   "notes": [
+    "дамп прошивки bios для lenovo v310"
    ],
    "files": [
     {
      "name": "lenovo v310.zip",
-     "kind": "bios",
+     "size": 4577874,
+     "sig": "lenovov310.zip:4577874",
+     "kind": "other",
      "rev": "REV 310",
-     "sha": "a53d67f57dc84fc2f40a2c95e0ebbba523b74566ed0516a84cafbffb1984af6c",
+     "sha": "chan-274-4577874",
      "msg_id": 274
     }
-   ],
-   "notes": [
-    "дамп прошивки bios для lenovo v310"
    ],
    "post_ids": [
     274
@@ -6607,17 +7047,19 @@
   "NPN102S": {
    "board": "NP-N102S",
    "models": [],
+   "notes": [
+    "Дамп BIOS для ноутбука NP-N102S"
+   ],
    "files": [
     {
      "name": "np-n102s. chip nm10.bin",
+     "size": 2097152,
+     "sig": "npn102schipnm10.bin:2097152",
      "kind": "bios",
      "rev": "",
-     "sha": "888fcf66e43f8feca250f93fd65ff5f3b4656d9ff3eedc237f8f12718200570f",
+     "sha": "chan-275-2097152",
      "msg_id": 275
     }
-   ],
-   "notes": [
-    "Дамп BIOS для ноутбука NP-N102S"
    ],
    "post_ids": [
     275
@@ -6626,25 +7068,29 @@
   "MBX235": {
    "board": "MBX-235",
    "models": [],
+   "notes": [
+    "Дамп BIOS для MBX-235 N11P-GS-A1-I7",
+    "Дамп BIOS для MBX-235"
+   ],
    "files": [
     {
      "name": "f13 -mbx-235-n11p-gs-a1-i7.bin",
+     "size": 4194304,
+     "sig": "f13mbx235n11pgsa1i7.bin:4194304",
      "kind": "bios",
      "rev": "",
-     "sha": "d5885d5eefe04122b910b90dd48034a52a11aae0d9fc1b0d739e144d85991c85",
+     "sha": "chan-276-4194304",
      "msg_id": 276
     },
     {
      "name": "f13 -mbx-235-n11p-gs-a1-i7small.bin",
+     "size": 131072,
+     "sig": "f13mbx235n11pgsa1i7small.bin:131072",
      "kind": "bios",
      "rev": "",
-     "sha": "fd058fe2b47123488bf78f2a0af4bcde0cb40c03d96979882391902852414f19",
+     "sha": "chan-277-131072",
      "msg_id": 277
     }
-   ],
-   "notes": [
-    "Дамп BIOS для MBX-235 N11P-GS-A1-I7",
-    "Дамп BIOS для MBX-235"
    ],
    "post_ids": [
     276,
@@ -6673,263 +7119,289 @@
    ]
   },
   "Y5070": {
-   "board": "",
+   "board": "Y5070",
    "models": [
     "Y50-70"
+   ],
+   "notes": [
+    "Дамп BIOS Lenovo Y50-70"
    ],
    "files": [
     {
      "name": "y50-70.ok.bin",
+     "size": 8388608,
+     "sig": "y5070ok.bin:8388608",
      "kind": "bios",
      "rev": "",
-     "sha": "096c40d5831bd54ce1d92c896d0222eaec96241368eb6cb2562a5076b77a7077",
+     "sha": "chan-282-8388608",
      "msg_id": 282
     }
-   ],
-   "notes": [
-    "Дамп BIOS Lenovo Y50-70"
    ],
    "post_ids": [
     282
    ]
   },
   "S300": {
-   "board": "",
+   "board": "S300",
    "models": [
     "S300"
+   ],
+   "notes": [
+    "Дамп BIOS для S300 GM"
    ],
    "files": [
     {
      "name": "S300 GM.bin",
+     "size": 8388608,
+     "sig": "s300gm.bin:8388608",
      "kind": "bios",
      "rev": "",
-     "sha": "0ae2c4f304458af56b3fd9151a6d35adc1f78f70017f121fa4204df596f90dc6",
+     "sha": "chan-283-8388608",
      "msg_id": 283
     }
-   ],
-   "notes": [
-    "Дамп BIOS для S300 GM"
    ],
    "post_ids": [
     283
    ]
   },
   "X451": {
-   "board": "",
+   "board": "X451",
    "models": [
     "X451"
+   ],
+   "notes": [
+    "Дамп BIOS для Asus X451"
    ],
    "files": [
     {
      "name": "X451 GM CELERON SJNV.bin",
+     "size": 8388608,
+     "sig": "x451gmceleronsjnv.bin:8388608",
      "kind": "bios",
      "rev": "",
-     "sha": "959e124ef31ff0ad62471e9fd871e01baed568da4121f10e9e015612c98e6d99",
+     "sha": "chan-284-8388608",
      "msg_id": 284
     }
-   ],
-   "notes": [
-    "Дамп BIOS для Asus X451"
    ],
    "post_ids": [
     284
    ]
   },
   "NB200": {
-   "board": "",
+   "board": "NB200",
    "models": [
     "NB200",
     "NB205"
    ],
+   "notes": [
+    "Дамп BIOS Toshiba NB200 NB205"
+   ],
    "files": [
     {
      "name": "NB200-205.rar",
-     "kind": "bios",
+     "size": 613829,
+     "sig": "nb200205.rar:613829",
+     "kind": "other",
      "rev": "",
-     "sha": "5405927571a4a01c15cec79253428733318f680ce7bd51dc116cf60f449d2abe",
+     "sha": "chan-285-613829",
      "msg_id": 285
     }
-   ],
-   "notes": [
-    "Дамп BIOS Toshiba NB200 NB205"
    ],
    "post_ids": [
     285
    ]
   },
   "TOSHIBATECRAA9S9015X": {
-   "board": "",
+   "board": "TOSHIBATECRAA9S9015X",
    "models": [
     "Toshiba Tecra A9-S9015X"
+   ],
+   "notes": [
+    "Дамп BIOS для Toshiba Tecra A9"
    ],
    "files": [
     {
      "name": "ta93v190_amt.iso",
-     "kind": "bios",
+     "size": 1851392,
+     "sig": "ta93v190amt.iso:1851392",
+     "kind": "other",
      "rev": "",
-     "sha": "4ab1e764d35bee5b7cdde89a50a3461d217ba0bed6cd323a5edbb3bf864df6de",
+     "sha": "chan-286-1851392",
      "msg_id": 286
     }
-   ],
-   "notes": [
-    "Дамп BIOS для Toshiba Tecra A9"
    ],
    "post_ids": [
     286
    ]
   },
   "SATELLITEC50": {
-   "board": "",
+   "board": "SATELLITEC50",
    "models": [
     "Satellite C50"
+   ],
+   "notes": [
+    "Дамп BIOS Toshiba Satellite C50"
    ],
    "files": [
     {
      "name": "satellite c50.rar",
-     "kind": "bios",
+     "size": 3082177,
+     "sig": "satellitec50.rar:3082177",
+     "kind": "other",
      "rev": "",
-     "sha": "db574f7b5d673135876db96df46368d9243d34ce4d55cf2ec80e45118f3f0a60",
+     "sha": "chan-287-3082177",
      "msg_id": 287
     }
-   ],
-   "notes": [
-    "Дамп BIOS Toshiba Satellite C50"
    ],
    "post_ids": [
     287
    ]
   },
   "TOSHIBASATELLITEA135": {
-   "board": "",
+   "board": "TOSHIBASATELLITEA135",
    "models": [
     "Toshiba Satellite A135"
+   ],
+   "notes": [
+    "Дамп BIOS для Toshiba Satellite A135"
    ],
    "files": [
     {
      "name": "Toshiba Satellite A135.rar",
-     "kind": "bios",
+     "size": 5031590,
+     "sig": "toshibasatellitea135.rar:5031590",
+     "kind": "other",
      "rev": "",
-     "sha": "4f4b5e97d78f9020f232825672c81515e4fa0e2ef71b1d497adc03325efce8bc",
+     "sha": "chan-288-5031590",
      "msg_id": 288
     }
-   ],
-   "notes": [
-    "Дамп BIOS для Toshiba Satellite A135"
    ],
    "post_ids": [
     288
    ]
   },
   "ACERV3571G": {
-   "board": "",
+   "board": "ACERV3571G",
    "models": [
     "Acer V3-571G"
+   ],
+   "notes": [
+    "BIOS V1.07 для Acer V3-571G"
    ],
    "files": [
     {
      "name": "Acer-v3-571g-V1.07.rom",
+     "size": 3670016,
+     "sig": "acerv3571gv107.rom:3670016",
      "kind": "bios",
      "rev": "REV 3",
-     "sha": "2b20be2240f57e8bb2d2207e16fd3bb2c2510e18d45e5141ab43b3866773f181",
+     "sha": "chan-289-3670016",
      "msg_id": 289
     }
-   ],
-   "notes": [
-    "BIOS V1.07 для Acer V3-571G"
    ],
    "post_ids": [
     289
    ]
   },
   "ACERASPIRE5750G": {
-   "board": "",
+   "board": "ACERASPIRE5750G",
    "models": [
     "Acer Aspire 5750G"
+   ],
+   "notes": [
+    "Дамп BIOS Acer Aspire 5750G"
    ],
    "files": [
     {
      "name": "Acer Aspire 5750G-2434G50=4=.zip",
-     "kind": "bios",
+     "size": 3572073,
+     "sig": "aceraspire5750g2434g504.zip:3572073",
+     "kind": "other",
      "rev": "",
-     "sha": "56cd72630d1967f9b294fa10609fa299ef7e12c2178c26bf1b070d50bba42f6a",
+     "sha": "chan-290-3572073",
      "msg_id": 290
     }
-   ],
-   "notes": [
-    "Дамп BIOS Acer Aspire 5750G"
    ],
    "post_ids": [
     290
    ]
   },
   "X42J": {
-   "board": "",
+   "board": "X42J",
    "models": [
     "X42J",
     "K42JR"
    ],
+   "notes": [
+    "Дамп BIOS для ноутбука ASUS K42JR"
+   ],
    "files": [
     {
      "name": "X42J min K42JR-AMD-216-089000-HM55-OK-2.bin",
+     "size": 4194304,
+     "sig": "x42jmink42jramd216089000hm55ok2.bin:4194304",
      "kind": "bios",
      "rev": "",
-     "sha": "ecbd3dab8b9f126f0971c06674284377c5ec9fce28dc322ccbbce1cb85ce9a6a",
+     "sha": "chan-294-4194304",
      "msg_id": 294
     }
-   ],
-   "notes": [
-    "Дамп BIOS для ноутбука ASUS K42JR"
    ],
    "post_ids": [
     294
    ]
   },
   "A53S": {
-   "board": "",
+   "board": "A53S",
    "models": [
     "A53S",
     "K53SV"
    ],
+   "notes": [
+    "Дамп BIOS для плат ревизии 3.0"
+   ],
    "files": [
     {
      "name": "A53S  K53SV  REV 3.0    7.bin",
+     "size": 4194304,
+     "sig": "a53sk53svrev307.bin:4194304",
      "kind": "bios",
      "rev": "REV 3.0",
-     "sha": "1eb6666af4b626842134519b1a0d0437aea5a787152c90b0ffa18461ee10ad2f",
+     "sha": "chan-295-4194304",
      "msg_id": 295
     }
-   ],
-   "notes": [
-    "Дамп BIOS для плат ревизии 3.0"
    ],
    "post_ids": [
     295
    ]
   },
   "DELLSTUDIO1558": {
-   "board": "",
+   "board": "DELLSTUDIO1558",
    "models": [
     "Dell Studio 1558",
     "PP39L"
    ],
+   "notes": [
+    "Дамп BIOS для Dell Studio 1558"
+   ],
    "files": [
     {
      "name": "dell studio 1558(model  no  PP39L)EPROM   100%OK.bin",
+     "size": 1048576,
+     "sig": "dellstudio1558modelnopp39leprom100ok.bin:1048576",
      "kind": "bios",
      "rev": "",
-     "sha": "0f89978ff652e39c73fa165cd0c944d369d2ad67f3bc6e35f305d7caddcc6fdb",
+     "sha": "chan-296-1048576",
      "msg_id": 296
     },
     {
      "name": "dell studio 1558(model  no  PP39L)100%OK.bin",
+     "size": 4194304,
+     "sig": "dellstudio1558modelnopp39l100ok.bin:4194304",
      "kind": "bios",
      "rev": "",
-     "sha": "773549f5054016e7f1b8c1e420719d4f7e722e23d09f7dbc17db64ba61591034",
+     "sha": "chan-297-4194304",
      "msg_id": 297
     }
-   ],
-   "notes": [
-    "Дамп BIOS для Dell Studio 1558"
    ],
    "post_ids": [
     296,
@@ -6939,17 +7411,19 @@
   "1510": {
    "board": "1510",
    "models": [],
+   "notes": [
+    "Дамп BIOS для материнской платы 1510"
+   ],
    "files": [
     {
      "name": "1510-A05.rar",
-     "kind": "bios",
+     "size": 651702,
+     "sig": "1510a05.rar:651702",
+     "kind": "other",
      "rev": "REV A05",
-     "sha": "6711898804563f0652722e6df0f5efb94d75e4d965b18939b0adf76ce9cfb449",
+     "sha": "chan-298-651702",
      "msg_id": 298
     }
-   ],
-   "notes": [
-    "Дамп BIOS для материнской платы 1510"
    ],
    "post_ids": [
     298
@@ -6960,29 +7434,31 @@
    "models": [
     "Acer E1-531",
     "Acer E1-571",
-    "Acer E1",
-    "Q5WPH",
-    "Q5WVH"
-   ],
-   "files": [
-    {
-     "name": "aecer e1-[q5wph]q5wvh LA-7912P REV 1.bin",
-     "kind": "bios",
-     "rev": "REV 1",
-     "sha": "a1f9b287d90aa8c357a6ded2315629324405867527496602308a8710308d351b",
-     "msg_id": 300
-    },
-    {
-     "name": "aecer e1-[q5wph]q5wvh LA-7912P REV 1 epram.bin",
-     "kind": "bios",
-     "rev": "REV 1",
-     "sha": "c6cf5906a6baa196520457ed0eb29ee9089791bb2457a0367bdd87734ad9a2a6",
-     "msg_id": 301
-    }
+    "Acer E1"
    ],
    "notes": [
     "Дамп BIOS для материнской платы LA-7912P",
     "Дамп EEPROM (epram.bin) для платы LA-7912P"
+   ],
+   "files": [
+    {
+     "name": "aecer e1-[q5wph]q5wvh LA-7912P REV 1.bin",
+     "size": 4194304,
+     "sig": "aecere1q5wphq5wvhla7912prev1.bin:4194304",
+     "kind": "bios",
+     "rev": "REV 1",
+     "sha": "chan-300-4194304",
+     "msg_id": 300
+    },
+    {
+     "name": "aecer e1-[q5wph]q5wvh LA-7912P REV 1 epram.bin",
+     "size": 1048576,
+     "sig": "aecere1q5wphq5wvhla7912prev1epram.bin:1048576",
+     "kind": "bios",
+     "rev": "REV 1",
+     "sha": "chan-301-1048576",
+     "msg_id": 301
+    }
    ],
    "post_ids": [
     300,
@@ -6994,17 +7470,19 @@
    "models": [
     "HP DV3"
    ],
+   "notes": [
+    "Дамп BIOS для ноутбука HP DV3"
+   ],
    "files": [
     {
      "name": "HP DV3 LA-4735P.BIN",
+     "size": 1048576,
+     "sig": "hpdv3la4735p.bin:1048576",
      "kind": "bios",
      "rev": "",
-     "sha": "d82f2d4fcd9cb987c54946dc2b5f3079f3d4025c67f95243a38775aa2e426b25",
+     "sha": "chan-302-1048576",
      "msg_id": 302
     }
-   ],
-   "notes": [
-    "Дамп BIOS для ноутбука HP DV3"
    ],
    "post_ids": [
     302
@@ -7015,46 +7493,52 @@
    "models": [
     "Asus K53SM"
    ],
+   "notes": [
+    "Дамп BIOS для ноутбука Asus K53SM"
+   ],
    "files": [
     {
      "name": "BIOS-K53SM-214.BIN",
+     "size": 4194304,
+     "sig": "biosk53sm214.bin:4194304",
      "kind": "bios",
      "rev": "",
-     "sha": "049e8aa29d317eec55d5eb990000250d52f2e1806c747da6ecb5d6eea575c7ee",
+     "sha": "chan-305-4194304",
      "msg_id": 305
     }
-   ],
-   "notes": [
-    "Дамп BIOS для ноутбука Asus K53SM"
    ],
    "post_ids": [
     305
    ]
   },
   "HPCOMPAQ6735S": {
-   "board": "",
+   "board": "HPCOMPAQ6735S",
    "models": [
     "HP Compaq 6735s"
-   ],
-   "files": [
-    {
-     "name": "HP Compacq 6735S Bos.bin",
-     "kind": "bios",
-     "rev": "",
-     "sha": "54aef958c8f88db23e1cf7f698dfd296e0218fa75fcc20fab9adb626e97954fa",
-     "msg_id": 306
-    },
-    {
-     "name": "HP Compacq 6735S Epiram.bin",
-     "kind": "bios",
-     "rev": "",
-     "sha": "298b829e4505d07e72e51277e22cfb227bc9833eeef49db610284466211edb06",
-     "msg_id": 307
-    }
    ],
    "notes": [
     "Дамп BIOS для HP Compaq 6735s",
     "Дамп BIOS для ноутбука HP Compaq 6735s"
+   ],
+   "files": [
+    {
+     "name": "HP Compacq 6735S Bos.bin",
+     "size": 2097152,
+     "sig": "hpcompacq6735sbos.bin:2097152",
+     "kind": "bios",
+     "rev": "",
+     "sha": "chan-306-2097152",
+     "msg_id": 306
+    },
+    {
+     "name": "HP Compacq 6735S Epiram.bin",
+     "size": 1024,
+     "sig": "hpcompacq6735sepiram.bin:1024",
+     "kind": "bios",
+     "rev": "",
+     "sha": "chan-307-1024",
+     "msg_id": 307
+    }
    ],
    "post_ids": [
     306,
@@ -7066,165 +7550,181 @@
    "models": [
     "ASUS G53SX"
    ],
+   "notes": [
+    "Дамп BIOS для ноутбука ASUS G53SX"
+   ],
    "files": [
     {
      "name": "G53SX ASUS REV.2.0  OKOKOK.bin",
+     "size": 4194304,
+     "sig": "g53sxasusrev20okokok.bin:4194304",
      "kind": "bios",
      "rev": "REV 2.0",
-     "sha": "07793d41b376068f9a61a16f49794435fd821f8f8089e52fe8f609cee97f4a87",
+     "sha": "chan-308-4194304",
      "msg_id": 308
     }
-   ],
-   "notes": [
-    "Дамп BIOS для ноутбука ASUS G53SX"
    ],
    "post_ids": [
     308
    ]
   },
   "TOSHIBASATELLITEA100": {
-   "board": "",
+   "board": "TOSHIBASATELLITEA100",
    "models": [
     "Toshiba Satellite A100",
     "Toshiba Satellite A105"
    ],
+   "notes": [
+    "Дамп BIOS для Toshiba Satellite A100-A105"
+   ],
    "files": [
     {
      "name": "bios a100-105.zip",
-     "kind": "bios",
+     "size": 896500,
+     "sig": "biosa100105.zip:896500",
+     "kind": "other",
      "rev": "",
-     "sha": "bf197d815368aeff9de50b64f1786b73674c699651f841ca2d98ff97d369f00e",
+     "sha": "chan-309-896500",
      "msg_id": 309
     }
-   ],
-   "notes": [
-    "Дамп BIOS для Toshiba Satellite A100-A105"
    ],
    "post_ids": [
     309
    ]
   },
   "ACERASPIRE571G": {
-   "board": "",
+   "board": "ACERASPIRE571G",
    "models": [
     "Acer Aspire 571G"
+   ],
+   "notes": [
+    "Дамп BIOS и прошивка EC Acer 571G"
    ],
    "files": [
     {
      "name": "571g.zip",
-     "kind": "bios",
+     "size": 3047615,
+     "sig": "571g.zip:3047615",
+     "kind": "other",
      "rev": "",
-     "sha": "348479e708de11c3bd6f291350bfa9f63d260f42ee5c60d33545a8fbb3f044b4",
+     "sha": "chan-310-3047615",
      "msg_id": 310
     }
-   ],
-   "notes": [
-    "Дамп BIOS и прошивка EC Acer 571G"
    ],
    "post_ids": [
     310
    ]
   },
   "DELL1510": {
-   "board": "",
+   "board": "DELL1510",
    "models": [
     "DELL 1510"
+   ],
+   "notes": [
+    "Дамп BIOS для Dell 1510."
    ],
    "files": [
     {
      "name": "DELL 1510 BIG KEY ENTER.bin",
+     "size": 1048576,
+     "sig": "dell1510bigkeyenter.bin:1048576",
      "kind": "bios",
      "rev": "",
-     "sha": "16aad2b398b8319e10fb359803010f3546e36cb90d5f64e81e80b186db515bd7",
+     "sha": "chan-313-1048576",
      "msg_id": 313
     }
-   ],
-   "notes": [
-    "Дамп BIOS для Dell 1510."
    ],
    "post_ids": [
     313
    ]
   },
   "ACER4230": {
-   "board": "",
+   "board": "ACER4230",
    "models": [
     "acer 4230"
+   ],
+   "notes": [
+    "Дамп BIOS для ноутбука Acer 4230"
    ],
    "files": [
     {
      "name": "acer 4230.bin",
+     "size": 2097152,
+     "sig": "acer4230.bin:2097152",
      "kind": "bios",
      "rev": "",
-     "sha": "c01f186dc2499268a40b60bee520c1464aa6727e68c89728852e84472c08b816",
+     "sha": "chan-316-2097152",
      "msg_id": 316
     }
-   ],
-   "notes": [
-    "Дамп BIOS для ноутбука Acer 4230"
    ],
    "post_ids": [
     316
    ]
   },
   "M5030": {
-   "board": "",
+   "board": "M5030",
    "models": [
     "M5030"
+   ],
+   "notes": [
+    "BIOS для M5030"
    ],
    "files": [
     {
      "name": "M5030.rar",
-     "kind": "bios",
+     "size": 1941393,
+     "sig": "m5030.rar:1941393",
+     "kind": "other",
      "rev": "",
-     "sha": "612a6f46a32be778433ce5ead2c63f372c6d0b91a38a006bb873f08068f1c55c",
+     "sha": "chan-317-1941393",
      "msg_id": 317
     }
-   ],
-   "notes": [
-    "BIOS для M5030"
    ],
    "post_ids": [
     317
    ]
   },
   "HPDV6": {
-   "board": "",
+   "board": "HPDV6",
    "models": [
     "HP DV6"
+   ],
+   "notes": [
+    "Дамп BIOS для HP DV6 (GM45)"
    ],
    "files": [
     {
      "name": "HP-DV6(GM45).bin",
+     "size": 2097152,
+     "sig": "hpdv6gm45.bin:2097152",
      "kind": "bios",
      "rev": "",
-     "sha": "efc555be49d93c2b5468bb60f792acdbfc705c10fa3c6a5b28e26f8d165a310b",
+     "sha": "chan-318-2097152",
      "msg_id": 318
     }
-   ],
-   "notes": [
-    "Дамп BIOS для HP DV6 (GM45)"
    ],
    "post_ids": [
     318
    ]
   },
   "SEAGATEF3SERIES": {
-   "board": "",
+   "board": "SEAGATEF3SERIES",
    "models": [
     "Seagate F3 Series"
+   ],
+   "notes": [
+    "Типовые короткие замыкания HDD Seagate F3"
    ],
    "files": [
     {
      "name": "Seagate-F3-Series-Common-Short-Circuit.pdf",
+     "size": 2178386,
+     "sig": "seagatef3seriescommonshortcircuit.pdf:2178386",
      "kind": "schematic",
      "rev": "",
-     "sha": "322e75022b91dc466d7fdaedfe2377811cd991a2eec83a160e1b963dc90edd7f",
+     "sha": "chan-319-2178386",
      "msg_id": 319
     }
-   ],
-   "notes": [
-    "Типовые короткие замыкания HDD Seagate F3"
    ],
    "post_ids": [
     319
@@ -7235,17 +7735,19 @@
    "models": [
     "SONY VGN-CR"
    ],
+   "notes": [
+    "Схема материнской платы Quanta GD1B"
+   ],
    "files": [
     {
      "name": "SONY VGN-CR MBX-177A - QUANTA GD1B - REV 2A.pdf",
+     "size": 1495983,
+     "sig": "sonyvgncrmbx177aquantagd1brev2a.pdf:1495983",
      "kind": "schematic",
-     "rev": "REV 2A",
-     "sha": "89e9f070010eeed4b534ab82d3e992d3251ba02dbd2eb2e121b09ea23eddee05",
+     "rev": "",
+     "sha": "chan-322-1495983",
      "msg_id": 322
     }
-   ],
-   "notes": [
-    "Схема материнской платы Quanta GD1B"
    ],
    "post_ids": [
     322
@@ -7256,45 +7758,26 @@
    "models": [
     "Sony M760"
    ],
+   "notes": [
+    "Схема материнской платы Sony M760"
+   ],
    "files": [
     {
      "name": "Sony_MBX-189_-_M760_-_REV_1.0.pdf",
+     "size": 2953352,
+     "sig": "sonymbx189m760rev10.pdf:2953352",
      "kind": "schematic",
      "rev": "REV 1.0",
-     "sha": "a2e4bbd98bdb603d8d2605689d081887e2921a5432ac84d31d66a959e1441313",
+     "sha": "chan-323-2953352",
      "msg_id": 323
     }
-   ],
-   "notes": [
-    "Схема материнской платы Sony M760"
    ],
    "post_ids": [
     323
    ]
   },
-  "MS91MBX165": {
-   "board": "MS91 MBX-165",
-   "models": [
-    "Sony VAIO VGN-FZ25"
-   ],
-   "files": [
-    {
-     "name": "sony_vaio_vgn-fz25_foxconn_ms91_mbx165_rev_1.0_sch.pdf",
-     "kind": "schematic",
-     "rev": "REV 1.0",
-     "sha": "de0459af934b891419d989d3b1c6d59d574a30794a549f6a7244af9749ac821f",
-     "msg_id": 324
-    }
-   ],
-   "notes": [
-    "Принципиальная схема материнской платы Foxconn"
-   ],
-   "post_ids": [
-    324
-   ]
-  },
   "VOSTRO3300": {
-   "board": "VOSTRO 3300",
+   "board": "VOSTRO-3300",
    "models": [
     "Dell Vostro 3300"
    ],
@@ -7319,17 +7802,19 @@
    "models": [
     "HP Pavilion DV4-4000"
    ],
+   "notes": [
+    "Схема ноутбука HP Pavilion DV4-4000"
+   ],
    "files": [
     {
      "name": "681ab_hp_pavilion_dv4-4000_inventec_kitty14i_uma_rev_a02_sch.pdf",
+     "size": 719874,
+     "sig": "681abhppaviliondv44000inventeckitty14iumareva02sch.pdf:719874",
      "kind": "schematic",
      "rev": "REV A02",
-     "sha": "5163205538bc45b8c026f2653573c6e961a1d6dc01253db9a1f154abb599c76a",
+     "sha": "chan-328-719874",
      "msg_id": 328
     }
-   ],
-   "notes": [
-    "Схема ноутбука HP Pavilion DV4-4000"
    ],
    "post_ids": [
     328
@@ -7338,24 +7823,26 @@
   "FM9B": {
    "board": "FM9B",
    "models": [],
+   "notes": [
+    "Схема ноутбука Quanta FM9B"
+   ],
    "files": [
     {
      "name": "a4f3b_Quanta_fm9b-d3a_uma_091012.pdf",
+     "size": 1340208,
+     "sig": "a4f3bquantafm9bd3auma091012.pdf:1340208",
      "kind": "schematic",
-     "rev": "REV D3A",
-     "sha": "3ce542b7cebd4100d3697bd287c93c6d64fdc843e0b19b5513c4e58409882985",
+     "rev": "",
+     "sha": "chan-329-1340208",
      "msg_id": 329
     }
-   ],
-   "notes": [
-    "Схема ноутбука Quanta FM9B"
    ],
    "post_ids": [
     329
    ]
   },
   "WISTRONJE50CP": {
-   "board": "WISTRON JE50_CP",
+   "board": "WISTRON-JE50CP",
    "models": [
     "Acer Aspire 5742",
     "Acer Aspire 5742Z",
@@ -7383,17 +7870,19 @@
    "models": [
     "ZBOOK G3"
    ],
+   "notes": [
+    "Фото платы HP ZBook G3"
+   ],
    "files": [
     {
      "name": "APW50 LA-C381P - REV 1B - ZBOOK G3 PCB PHOTO.rar",
+     "size": 12295244,
+     "sig": "apw50lac381prev1bzbookg3pcbphoto.rar:12295244",
      "kind": "other",
-     "rev": "REV 1B",
-     "sha": "1cf3cd2e756f3dc200831dfe0846f6812864e18f54d1872d646fb3907d89ae06",
+     "rev": "",
+     "sha": "chan-331-12295244",
      "msg_id": 331
     }
-   ],
-   "notes": [
-    "Фото платы HP ZBook G3"
    ],
    "post_ids": [
     331
@@ -7402,17 +7891,19 @@
   "NMC821": {
    "board": "NM-C821",
    "models": [],
+   "notes": [
+    "Фото платы NM-C821 ревизии 1.0"
+   ],
    "files": [
     {
      "name": "NM-C821 REV 1.0 PHOTO.rar",
+     "size": 3603098,
+     "sig": "nmc821rev10photo.rar:3603098",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "85456b2046eee5ad201069bb784d01eb49ca00f7d20815591de26e77e8f7324a",
+     "sha": "chan-332-3603098",
      "msg_id": 332
     }
-   ],
-   "notes": [
-    "Фото платы NM-C821 ревизии 1.0"
    ],
    "post_ids": [
     332
@@ -7421,17 +7912,19 @@
   "GARX5LKD": {
    "board": "GA-RX5LKD",
    "models": [],
+   "notes": [
+    "Фото платы Gigabyte GA-RX5LKD GA-RX5LXD"
+   ],
    "files": [
     {
      "name": "Gigabyte GA-RX5LKD GA-RX5LXD PHOTO.rar",
+     "size": 11408923,
+     "sig": "gigabytegarx5lkdgarx5lxdphoto.rar:11408923",
      "kind": "other",
      "rev": "",
-     "sha": "095079380f9d6c3c2ec231b5ade8b2a9fad7dc25d4aa727edf59611d80e1cd1e",
+     "sha": "chan-333-11408923",
      "msg_id": 333
     }
-   ],
-   "notes": [
-    "Фото платы Gigabyte GA-RX5LKD GA-RX5LXD"
    ],
    "post_ids": [
     333
@@ -7442,17 +7935,19 @@
    "models": [
     "BAWPA"
    ],
+   "notes": [
+    "Фотографии платы и архивы"
+   ],
    "files": [
     {
      "name": "BAWPA LA-D731P (REV 1.0).zip",
+     "size": 35060173,
+     "sig": "bawpalad731prev10.zip:35060173",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "bdbb7c1e729abb1352cd761d10e33d801e2d550c36feecd1fb1f4c3622ab1f78",
+     "sha": "chan-334-35060173",
      "msg_id": 334
     }
-   ],
-   "notes": [
-    "Фотографии платы и архивы"
    ],
    "post_ids": [
     334
@@ -7463,17 +7958,19 @@
    "models": [
     "GLA41"
    ],
+   "notes": [
+    "Фото платы и замеров"
+   ],
    "files": [
     {
      "name": "GLA41 LA-K483P Rev1A 2020-12-11 PHOTO.rar",
-     "kind": "measurements",
-     "rev": "REV 1A",
-     "sha": "dc9ee2892bd824504aec49551fec3600a683dbff9f5fd33c3094a2a852a5e8c3",
+     "size": 24763437,
+     "sig": "gla41lak483prev1a20201211photo.rar:24763437",
+     "kind": "other",
+     "rev": "",
+     "sha": "chan-335-24763437",
      "msg_id": 335
     }
-   ],
-   "notes": [
-    "Фото платы и замеров"
    ],
    "post_ids": [
     335
@@ -7482,41 +7979,22 @@
   "NMB901": {
    "board": "NM-B901",
    "models": [],
-   "files": [
-    {
-     "name": "photo_332.jpg",
-     "kind": "bios",
-     "rev": "",
-     "sha": "12a63cfaed224dd393f3f078d0413f26b06858c899a2783f12b7205ecc843b44",
-     "msg_id": 337
-    }
-   ],
    "notes": [
     "Дамп BIOS для платы NM-B901"
    ],
-   "post_ids": [
-    337
-   ]
-  },
-  "LAK453P": {
-   "board": "LA-K453P",
-   "models": [
-    "GDL56"
-   ],
    "files": [
     {
-     "name": "GDL56 LA-K453P Rev 1.0(A00) PHOTO.rar",
-     "kind": "measurements",
-     "rev": "REV 1.0",
-     "sha": "127a51d6d32e2bbcb1803f99642558438a4877c96113cfa6f9d49137ef4845c1",
-     "msg_id": 338
+     "name": "photo_332.jpg",
+     "size": 186897,
+     "sig": "photo332.jpg:186897",
+     "kind": "other",
+     "rev": "",
+     "sha": "chan-337-186897",
+     "msg_id": 337
     }
    ],
-   "notes": [
-    "Фото платы и замеров"
-   ],
    "post_ids": [
-    338
+    337
    ]
   },
   "NMD231": {
@@ -7524,39 +8002,43 @@
    "models": [
     "HS450"
    ],
+   "notes": [
+    "Фото платы HS450 NM-D231 REV 1.0"
+   ],
    "files": [
     {
      "name": "HS450_NM_D231_SVT REV1.0 PHOTO.rar",
+     "size": 25910219,
+     "sig": "hs450nmd231svtrev10photo.rar:25910219",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "899d009b4760dc7a4f0bfe4607a647c872d5c2dd6605789cf8e39f6c3f06b9fd",
+     "sha": "chan-339-25910219",
      "msg_id": 339
     }
-   ],
-   "notes": [
-    "Фото платы HS450 NM-D231 REV 1.0"
    ],
    "post_ids": [
     339
    ]
   },
   "P453UA": {
-   "board": "",
+   "board": "P453UA",
    "models": [
     "P453UA",
     "P453U"
    ],
+   "notes": [
+    "Фото платы P453UA P453U"
+   ],
    "files": [
     {
      "name": "P453UA P453U PHOTO.rar",
+     "size": 307967,
+     "sig": "p453uap453uphoto.rar:307967",
      "kind": "other",
      "rev": "",
-     "sha": "2273a5c3d7427cf6f7ac9fb178c29a6a790526a73c71c9ff4d0d8f50742b368e",
+     "sha": "chan-340-307967",
      "msg_id": 340
     }
-   ],
-   "notes": [
-    "Фото платы P453UA P453U"
    ],
    "post_ids": [
     340
@@ -7567,17 +8049,19 @@
    "models": [
     "HP 15-BS161UR"
    ],
+   "notes": [
+    "Фото платы HP 15-BS161UR"
+   ],
    "files": [
     {
      "name": "HP 15-BS161UR LA-F761P r1.0 PHOTO.rar",
-     "kind": "measurements",
+     "size": 14525516,
+     "sig": "hp15bs161urlaf761pr10photo.rar:14525516",
+     "kind": "other",
      "rev": "REV 1.0",
-     "sha": "75297ec049260405c857c941f48cd14126e00e34ea2c46b2e7ac38748e3e0c6e",
+     "sha": "chan-341-14525516",
      "msg_id": 341
     }
-   ],
-   "notes": [
-    "Фото платы HP 15-BS161UR"
    ],
    "post_ids": [
     341
@@ -7588,17 +8072,19 @@
    "models": [
     "IdeaPad 1 15IJL7"
    ],
+   "notes": [
+    "Фото платы Lenovo IdeaPad 1 15IJL7"
+   ],
    "files": [
     {
      "name": "LENOVO IDEAPAD1 15IJL7 LCFC_NM-E051 REV 1.0 PHOTO.rar",
+     "size": 19058004,
+     "sig": "lenovoideapad115ijl7lcfcnme051rev10photo.rar:19058004",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "c83c173325e3f293eed00599536e60fb5b19512f5aedf6a03fcf5ed639c0626d",
+     "sha": "chan-342-19058004",
      "msg_id": 342
     }
-   ],
-   "notes": [
-    "Фото платы Lenovo IdeaPad 1 15IJL7"
    ],
    "post_ids": [
     342
@@ -7609,17 +8095,19 @@
    "models": [
     "ASL50"
    ],
+   "notes": [
+    "Фото платы ASL50 LA-C921P"
+   ],
    "files": [
     {
      "name": "ASL50 LA-C921P REV 1.0 2015-08-20 PHOTO.rar",
+     "size": 11316896,
+     "sig": "asl50lac921prev1020150820photo.rar:11316896",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "fda1eda95118a748a0f3222b533f09c21926b460a9ac46f897d45c61049ed246",
+     "sha": "chan-343-11316896",
      "msg_id": 343
     }
-   ],
-   "notes": [
-    "Фото платы ASL50 LA-C921P"
    ],
    "post_ids": [
     343
@@ -7647,28 +8135,30 @@
    ]
   },
   "ASUSUX435EG": {
-   "board": "",
+   "board": "ASUSUX435EG",
    "models": [
     "ASUS UX435EG"
+   ],
+   "notes": [
+    "Фото платы ASUS UX435EG"
    ],
    "files": [
     {
      "name": "photo_351.jpg",
+     "size": 121916,
+     "sig": "photo351.jpg:121916",
      "kind": "other",
      "rev": "",
-     "sha": "dd47ccd0ae8ce908e5b8a7c6377346dbea8ac9862838d141f87c77f06da71ee7",
+     "sha": "chan-345-121916",
      "msg_id": 345
     }
-   ],
-   "notes": [
-    "Фото платы ASUS UX435EG"
    ],
    "post_ids": [
     345
    ]
   },
   "DA0P5F": {
-   "board": "DA0P5FMB6A0",
+   "board": "DA0P5F",
    "models": [],
    "files": [
     {
@@ -7687,7 +8177,7 @@
    ]
   },
   "DA0P5H": {
-   "board": "DA0P5HMB8I0",
+   "board": "DA0P5H",
    "models": [],
    "files": [
     {
@@ -7710,17 +8200,19 @@
    "models": [
     "HP TPN-W144"
    ],
+   "notes": [
+    "Дамп BIOS для HP TPN-W144"
+   ],
    "files": [
     {
      "name": "HP TPN-W144 18744-1.rar",
-     "kind": "bios",
+     "size": 2596570,
+     "sig": "hptpnw144187441.rar:2596570",
+     "kind": "other",
      "rev": "",
-     "sha": "1276698ad3c4bd0153c5f0abf8a0a51cd6fcb38096e8d4d748c9ad803e558cef",
+     "sha": "chan-348-2596570",
      "msg_id": 348
     }
-   ],
-   "notes": [
-    "Дамп BIOS для HP TPN-W144"
    ],
    "post_ids": [
     348
@@ -7731,17 +8223,19 @@
    "models": [
     "MSI GF63 Thin 10SC"
    ],
+   "notes": [
+    "Фото платы MSI GF63 Thin"
+   ],
    "files": [
     {
      "name": "MSI GF63 THIN 10SC MS-16R5 photo.zip",
+     "size": 52149992,
+     "sig": "msigf63thin10scms16r5photo.zip:52149992",
      "kind": "other",
      "rev": "",
-     "sha": "29708c609182a96018e9602b890654c21ff0f7acf22e994fddd1355693dde50c",
+     "sha": "chan-349-52149992",
      "msg_id": 349
     }
-   ],
-   "notes": [
-    "Фото платы MSI GF63 Thin"
    ],
    "post_ids": [
     349
@@ -7753,17 +8247,19 @@
     "GE4B0",
     "GE5B0"
    ],
+   "notes": [
+    "Дамп BIOS для платформы NM-D011"
+   ],
    "files": [
     {
      "name": "GE4B0 GE5B0 NM-D011 REV 1.0.rar",
-     "kind": "bios",
+     "size": 10841231,
+     "sig": "ge4b0ge5b0nmd011rev10.rar:10841231",
+     "kind": "other",
      "rev": "REV 1.0",
-     "sha": "1832461c31721fb1c278dc8c4e823952fc8101e1719bf759b4f1d752c581028a",
+     "sha": "chan-352-10841231",
      "msg_id": 352
     }
-   ],
-   "notes": [
-    "Дамп BIOS для платформы NM-D011"
    ],
    "post_ids": [
     352
@@ -7772,16 +8268,18 @@
   "NMA074": {
    "board": "NM-A074",
    "models": [],
+   "notes": [],
    "files": [
     {
      "name": "Lenovo_Yoga_2_Pro_Model_20266_NM_A074_VIUU3_Rev_1_0_2013_08_02_KONA.zip",
+     "size": 14343521,
+     "sig": "lenovoyoga2promodel20266nma074viuu3rev1020130802kona.zip:14343521",
      "kind": "other",
      "rev": "",
-     "sha": "468b5d985ccf73a7e1ebbb1d17908b1d239d6b427ee9ec34d48e098967328b8c",
+     "sha": "chan-353-14343521",
      "msg_id": 353
     }
    ],
-   "notes": [],
    "post_ids": [
     353
    ]
@@ -7789,16 +8287,18 @@
   "MS16P11": {
    "board": "MS-16P11",
    "models": [],
+   "notes": [],
    "files": [
     {
      "name": "MSI GE73VR 7RE MSI MS-16P11 ver1.0 PHOTO.rar",
+     "size": 32722056,
+     "sig": "msige73vr7remsims16p11ver10photo.rar:32722056",
      "kind": "other",
      "rev": "REV 1.0",
-     "sha": "86e3a75aa251ab6dd462179d40e82d95fc43e8565f18c842b9de4dec3c851039",
+     "sha": "chan-356-32722056",
      "msg_id": 356
     }
    ],
-   "notes": [],
    "post_ids": [
     356
    ]
@@ -7808,20 +8308,195 @@
    "models": [
     "Lenovo IdeaPad Gaming 3-15ACH6"
    ],
-   "files": [
-    {
-     "name": "GOG20_LA_L171P_Rev_1A_Lenovo_IdeaPad_Gaming_3_15ACH6_REV_1A_2021.zip",
-     "kind": "other",
-     "rev": "REV 1.0",
-     "sha": "f7bdf08ddb2e078420e2056793e0e096a5b1c356070a3680538fc8e8ef0b9ef7",
-     "msg_id": 357
-    }
-   ],
    "notes": [
     "Фото платы LA-L171P"
    ],
+   "files": [
+    {
+     "name": "GOG20_LA_L171P_Rev_1A_Lenovo_IdeaPad_Gaming_3_15ACH6_REV_1A_2021.zip",
+     "size": 58197336,
+     "sig": "gog20lal171prev1alenovoideapadgaming315ach6rev1a2021.zip:58197336",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "chan-357-58197336",
+     "msg_id": 357
+    }
+   ],
    "post_ids": [
     357
+   ]
+  },
+  "484J103031": {
+   "board": "48.4J103.031",
+   "models": [
+    "HP Compaq Presario CQ60-205EL"
+   ],
+   "notes": [
+    "Фото платы Wistron Astrosphre MCP"
+   ],
+   "files": [
+    {
+     "name": "photo 07241-3 48.4J103.031 -  Wistron Astrosphre MCP.zip",
+     "size": 23677651,
+     "sig": "photo072413484j103031wistronastrosphremcp.zip:23677651",
+     "kind": "other",
+     "rev": "",
+     "sha": "chan-77-23677651",
+     "msg_id": 77
+    }
+   ],
+   "post_ids": [
+    77
+   ]
+  },
+  "5P945C": {
+   "board": "5P945C",
+   "models": [
+    "conroe-5P945C GLI"
+   ],
+   "notes": [
+    "Дамп BIOS для платы 5P945C GLI"
+   ],
+   "files": [
+    {
+     "name": "conroe-5P945C GLI.BIN",
+     "size": 524288,
+     "sig": "conroe5p945cgli.bin:524288",
+     "kind": "bios",
+     "rev": "",
+     "sha": "chan-206-524288",
+     "msg_id": 206
+    }
+   ],
+   "post_ids": [
+    206
+   ]
+  },
+  "YA4A": {
+   "board": "YA-4A",
+   "models": [
+    "ASUS X551MA"
+   ],
+   "notes": [
+    "Дамп BIOS для ASUS X551MA"
+   ],
+   "files": [
+    {
+     "name": "asus x551ma rev2.0 ya-4a 1 94v-0.bin",
+     "size": 8388608,
+     "sig": "asusx551marev20ya4a194v0.bin:8388608",
+     "kind": "bios",
+     "rev": "REV 2.0",
+     "sha": "chan-244-8388608",
+     "msg_id": 244
+    }
+   ],
+   "post_ids": [
+    244
+   ]
+  },
+  "ACERASPIRE5542G": {
+   "board": "ACERASPIRE5542G",
+   "models": [
+    "Acer Aspire 5542G"
+   ],
+   "files": [
+    {
+     "name": "acer_aspire_5542g-303g25mi.rar",
+     "size": 726298,
+     "sig": "aceraspire5542g303g25mi.rar:726298",
+     "kind": "other",
+     "rev": "",
+     "sha": "chan-272-726298",
+     "msg_id": 360
+    }
+   ],
+   "notes": [
+    "Дамп BIOS Acer Aspire 5542G",
+    "дамп прошивки bios acer aspire 5542g"
+   ],
+   "post_ids": [
+    360
+   ]
+  },
+  "MS91": {
+   "board": "MS91",
+   "models": [
+    "Sony VAIO VGN-FZ25"
+   ],
+   "notes": [
+    "Принципиальная схема материнской платы Foxconn"
+   ],
+   "files": [
+    {
+     "name": "sony_vaio_vgn-fz25_foxconn_ms91_mbx165_rev_1.0_sch.pdf",
+     "size": 1495538,
+     "sig": "sonyvaiovgnfz25foxconnms91mbx165rev10sch.pdf:1495538",
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "chan-324-1495538",
+     "msg_id": 324
+    }
+   ],
+   "post_ids": [
+    324
+   ]
+  },
+  "LAK453P": {
+   "board": "LA-K453P",
+   "models": [
+    "GDL56"
+   ],
+   "files": [
+    {
+     "name": "GDL56 LA-K453P Rev 1.0(A00) PHOTO.rar",
+     "size": 48659706,
+     "sig": "gdl56lak453prev10a00photo.rar:48659706",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "chan-336-48659706",
+     "msg_id": 361
+    }
+   ],
+   "notes": [
+    "Фото платы и замеров"
+   ],
+   "post_ids": [
+    361
+   ]
+  },
+  "484SI01011": {
+   "board": "48.4SI01.011",
+   "models": [
+    "HP Probook 4540s"
+   ],
+   "notes": [
+    "BIOS dump for HP Probook 4540s",
+    "Фото платы HP ProBook 4540S Rocky_Intel UMA"
+   ],
+   "files": [
+    {
+     "name": "Laptop HP Probook 4540s  Rocky INTEL_MB 11243-1 48.4SI01.011.rar",
+     "size": 7292738,
+     "sig": "laptophpprobook4540srockyintelmb112431484si01011.rar:7292738",
+     "kind": "other",
+     "rev": "",
+     "sha": "chan-358-7292738",
+     "msg_id": 358
+    },
+    {
+     "name": "HP ProBook 4540S Rocky_Intel 11243-1 48.4SI01.011 UMA photo.zip",
+     "size": 9036425,
+     "sig": "hpprobook4540srockyintel112431484si01011umaphoto.zip:9036425",
+     "kind": "other",
+     "rev": "",
+     "sha": "chan-359-9036425",
+     "msg_id": 359
+    }
+   ],
+   "post_ids": [
+    358,
+    359
    ]
   }
  },
@@ -7916,5 +8591,9 @@
    "msg_id": 372,
    "name": "photo_372.jpg"
   }
- ]
+ ],
+ "file_sigs": {
+  "aceraspire5542g303g25mi.rar:726298": "chan-272-726298",
+  "gdl56lak453prev10a00photo.rar:48659706": "chan-336-48659706"
+ }
 }
