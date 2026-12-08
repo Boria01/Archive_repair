@@ -1,6 +1,6 @@
 {
  "last_ids": {
-  "BIOSARCHIVE_PHOTOS": 378,
+  "BIOSARCHIVE_PHOTOS": 379,
   "videocard_notebook_resistance": 51,
   "biosarchive": 744,
   "schematicslaptop": 31
@@ -8590,6 +8590,11 @@
    "channel": "BIOSARCHIVE_PHOTOS",
    "msg_id": 372,
    "name": "photo_372.jpg"
+  },
+  {
+   "channel": "BIOSARCHIVE_PHOTOS",
+   "msg_id": 420,
+   "name": "photo_420.jpg"
   }
  ],
  "file_sigs": {
