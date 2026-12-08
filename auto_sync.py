@@ -289,16 +289,14 @@ def parse_json_object(raw_text: str) -> dict | None:
     return data if isinstance(data, dict) else None
 
 
-def call_gemini_sync(system_prompt: str, user_text: str, max_tokens: int = 600) -> str | None:
+def call_gemini_sync(system_prompt: str, user_text: str, max_tokens: int = 450) -> str | None:
     headers = {"Content-Type": "application/json", "x-goog-api-key": GEMINI_API_KEY}
     payload = {
         "systemInstruction": {"parts": [{"text": system_prompt}]},
         "contents": [{"role": "user", "parts": [{"text": user_text}]}],
         "generationConfig": {
-            "temperature": 0.1,
+            "temperature": 0.2,
             "maxOutputTokens": max_tokens,
-            "responseMimeType": "application/json",
-            "thinkingConfig": {"thinkingBudget": 0},
         },
     }
     now = time.monotonic()
@@ -307,7 +305,7 @@ def call_gemini_sync(system_prompt: str, user_text: str, max_tokens: int = 600) 
             continue
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         try:
-            r = requests.post(url, headers=headers, json=payload, timeout=8)
+            r = requests.post(url, headers=headers, json=payload, timeout=15)
             if r.status_code == 200:
                 parts = r.json().get("candidates", [{}])[0].get("content", {}).get("parts", [])
                 return "".join(p.get("text", "") for p in parts).strip()
@@ -316,22 +314,17 @@ def call_gemini_sync(system_prompt: str, user_text: str, max_tokens: int = 600) 
                 if model in GEMINI_MODELS:
                     GEMINI_MODELS.remove(model)
                 continue
-            if r.status_code == 400 and "thinkingBudget" in r.text:
-                payload["generationConfig"].pop("thinkingConfig", None)
-                r = requests.post(url, headers=headers, json=payload, timeout=8)
-                if r.status_code == 200:
-                    parts = r.json().get("candidates", [{}])[0].get("content", {}).get("parts", [])
-                    return "".join(p.get("text", "") for p in parts).strip()
             if r.status_code in (429, 500, 502, 503, 504):
-                log(f"Модель {model}: HTTP {r.status_code}, пауза 90с")
-                MODEL_COOLDOWN[model] = time.monotonic() + 90
+                log(f"Модель {model}: HTTP {r.status_code}, пауза 60с")
+                MODEL_COOLDOWN[model] = time.monotonic() + 60
                 continue
-            log(f"Ошибка Gemini ({model}) HTTP {r.status_code}: {r.text[:120]}")
+            log(f"Ошибка Gemini ({model}) HTTP {r.status_code}: {r.text[:150]}")
         except Exception as e:
-            log(f"Таймаут/ошибка Gemini ({model}): {type(e).__name__}, пауза 60с")
-            MODEL_COOLDOWN[model] = time.monotonic() + 60
+            log(f"Исключение Gemini ({model}): {type(e).__name__}, пауза 30с")
+            MODEL_COOLDOWN[model] = time.monotonic() + 30
 
     return None
+
 
 
 async def classify(caption: str, names: list[str], channel: str) -> dict:
