@@ -55,7 +55,10 @@ TG_API_ID = require_int_env("TG_API_ID")
 TG_API_HASH = require_str_env("TG_API_HASH")
 TG_SESSION = require_str_env("TG_SESSION")
 GEMINI_API_KEY = require_str_env("GEMINI_API_KEY")
-GEMINI_MODEL = require_str_env("GEMINI_MODEL", "gemini-3.5-flash-lite").removeprefix("models/")
+
+_raw_models = os.environ.get("GEMINI_MODELS") or os.environ.get("GEMINI_MODEL") or "gemini-3.5-flash-lite,gemini-2.5-flash,gemini-2.0-flash"
+GEMINI_MODELS = [m.strip().removeprefix("models/") for m in _raw_models.split(",") if m.strip()]
+
 TARGET_CHANNEL_ID = require_int_env("TARGET_CHANNEL_ID", -1005684382147)
 
 STATE_FILE = Path(require_str_env("STATE_FILE", "archive_state_v2.json"))
@@ -97,6 +100,7 @@ REV_RE = [re.compile(p, re.I) for p in (
 )]
 
 SKIP_ATTRS = ("video", "sticker", "voice", "audio", "gif", "video_note")
+MODEL_COOLDOWN: dict[str, float] = {}
 
 CLASSIFY_SYSTEM_PROMPT = (
     "Ты — технический классификатор постов из каналов по ремонту ноутбуков и видеокарт.\n"
@@ -258,7 +262,6 @@ def parse_json_object(raw_text: str) -> dict | None:
 
 
 def call_gemini_sync(system_prompt: str, user_text: str, max_tokens: int = 350) -> str | None:
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
     headers = {"Content-Type": "application/json", "x-goog-api-key": GEMINI_API_KEY}
     payload = {
         "systemInstruction": {"parts": [{"text": system_prompt}]},
@@ -269,22 +272,44 @@ def call_gemini_sync(system_prompt: str, user_text: str, max_tokens: int = 350) 
             "responseMimeType": "application/json",
         },
     }
-    for attempt in range(3):
+    now = time.monotonic()
+    for model in list(GEMINI_MODELS):
+        if MODEL_COOLDOWN.get(model, 0.0) > now:
+            continue
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         try:
             r = requests.post(url, headers=headers, json=payload, timeout=20)
             if r.status_code == 200:
                 parts = r.json().get("candidates", [{}])[0].get("content", {}).get("parts", [])
                 return "".join(p.get("text", "") for p in parts).strip()
-            if r.status_code in (429, 500, 502, 503, 504):
-                log(f"Gemini HTTP {r.status_code} (попытка {attempt + 1}/3): {r.text[:120]}")
-                time.sleep(2 * (attempt + 1))
+            if r.status_code == 404:
+                log(f"Модель {model} вернула 404 — убираю из списка")
+                if model in GEMINI_MODELS:
+                    GEMINI_MODELS.remove(model)
                 continue
-            log(f"Ошибка Gemini HTTP {r.status_code}: {r.text[:150]}")
-            return None
+            if r.status_code in (429, 500, 502, 503, 504):
+                log(f"Модель {model}: HTTP {r.status_code}, ставлю на паузу 60с и беру следующую")
+                MODEL_COOLDOWN[model] = time.monotonic() + 60
+                continue
+            log(f"Ошибка Gemini ({model}) HTTP {r.status_code}: {r.text[:150]}")
         except Exception as e:
-            log(f"Исключение Gemini (попытка {attempt + 1}/3): {e}")
-            time.sleep(2 * (attempt + 1))
-    raise TransientError(f"Модель {GEMINI_MODEL} временно недоступна после 3 попыток")
+            log(f"Исключение Gemini ({model}): {e}")
+            MODEL_COOLDOWN[model] = time.monotonic() + 30
+
+    # Если все модели на паузе — один контрольный повтор первой модели через 3 сек, иначе fallback на regex
+    if GEMINI_MODELS:
+        time.sleep(3)
+        model = GEMINI_MODELS[0]
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        try:
+            r = requests.post(url, headers=headers, json=payload, timeout=20)
+            if r.status_code == 200:
+                MODEL_COOLDOWN.pop(model, None)
+                parts = r.json().get("candidates", [{}])[0].get("content", {}).get("parts", [])
+                return "".join(p.get("text", "") for p in parts).strip()
+        except Exception:
+            pass
+    return None
 
 
 async def classify(caption: str, names: list[str], channel: str) -> dict:
@@ -300,7 +325,6 @@ async def classify(caption: str, names: list[str], channel: str) -> dict:
             return data
         log(f"Gemini вернула невалидный JSON: {raw[:80]!r}")
 
-    # Безопасный fallback на локальный regex-разбор, если ответ не распарсился
     return {"is_junk_or_request": False, "board": "", "rev": "", "models": [], "hint": "other", "note": ""}
 
 
@@ -655,7 +679,7 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> None:
 async def main() -> None:
     global TARGET
     state = load_state()
-    log(f"Модель Gemini: {GEMINI_MODEL}")
+    log(f"Модели Gemini: {GEMINI_MODELS}")
     deadline = time.monotonic() + MAX_RUNTIME_MIN * 60
 
     await tg.connect()
