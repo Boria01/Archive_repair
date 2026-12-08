@@ -1,6 +1,6 @@
 {
  "last_ids": {
-  "BIOSARCHIVE_PHOTOS": 323,
+  "BIOSARCHIVE_PHOTOS": 352,
   "videocard_notebook_resistance": 51,
   "biosarchive": 744,
   "schematicslaptop": 31
@@ -1217,6 +1217,46 @@
   "dc9ee2892bd824504aec49551fec3600a683dbff9f5fd33c3094a2a852a5e8c3": {
    "board": "LAK483P",
    "name": "GLA41 LA-K483P Rev1A 2020-12-11 PHOTO.rar"
+  },
+  "12a63cfaed224dd393f3f078d0413f26b06858c899a2783f12b7205ecc843b44": {
+   "board": "NMB901",
+   "name": "photo_332.jpg"
+  },
+  "127a51d6d32e2bbcb1803f99642558438a4877c96113cfa6f9d49137ef4845c1": {
+   "board": "LAK453P",
+   "name": "GDL56 LA-K453P Rev 1.0(A00) PHOTO.rar"
+  },
+  "899d009b4760dc7a4f0bfe4607a647c872d5c2dd6605789cf8e39f6c3f06b9fd": {
+   "board": "NMD231",
+   "name": "HS450_NM_D231_SVT REV1.0 PHOTO.rar"
+  },
+  "2273a5c3d7427cf6f7ac9fb178c29a6a790526a73c71c9ff4d0d8f50742b368e": {
+   "board": "P453UA",
+   "name": "P453UA P453U PHOTO.rar"
+  },
+  "75297ec049260405c857c941f48cd14126e00e34ea2c46b2e7ac38748e3e0c6e": {
+   "board": "LAF761P",
+   "name": "HP 15-BS161UR LA-F761P r1.0 PHOTO.rar"
+  },
+  "c83c173325e3f293eed00599536e60fb5b19512f5aedf6a03fcf5ed639c0626d": {
+   "board": "NME051",
+   "name": "LENOVO IDEAPAD1 15IJL7 LCFC_NM-E051 REV 1.0 PHOTO.rar"
+  },
+  "fda1eda95118a748a0f3222b533f09c21926b460a9ac46f897d45c61049ed246": {
+   "board": "LAC921P",
+   "name": "ASL50 LA-C921P REV 1.0 2015-08-20 PHOTO.rar"
+  },
+  "9e7fe40910546abbfacadad3f9a962b0b4668da7b913f2c19940cbcf0570921b": {
+   "board": "DABKXF",
+   "name": "ASUS FX506LU DABKXFMBAC0_REV_C_ PHOTO.rar"
+  },
+  "dd47ccd0ae8ce908e5b8a7c6377346dbea8ac9862838d141f87c77f06da71ee7": {
+   "board": "ASUSUX435EG",
+   "name": "photo_351.jpg"
+  },
+  "1255b02c0378028f1e84bb65e441c85298c00f207456cf0e065bbfe6d056b90f": {
+   "board": "DA0P5F",
+   "name": "DA0P5FMB6A0 Rev. A AMD CPU.rar"
   }
  },
  "doc_ids": {
@@ -1538,7 +1578,16 @@
   "5827915182063490315": "85456b2046eee5ad201069bb784d01eb49ca00f7d20815591de26e77e8f7324a",
   "5861518035524784578": "095079380f9d6c3c2ec231b5ade8b2a9fad7dc25d4aa727edf59611d80e1cd1e",
   "5863769835338468726": "bdbb7c1e729abb1352cd761d10e33d801e2d550c36feecd1fb1f4c3622ab1f78",
-  "5882165798742528856": "dc9ee2892bd824504aec49551fec3600a683dbff9f5fd33c3094a2a852a5e8c3"
+  "5882165798742528856": "dc9ee2892bd824504aec49551fec3600a683dbff9f5fd33c3094a2a852a5e8c3",
+  "5886601215764074684": "unsorted",
+  "5886601215764074682": "127a51d6d32e2bbcb1803f99642558438a4877c96113cfa6f9d49137ef4845c1",
+  "5888670900374474355": "899d009b4760dc7a4f0bfe4607a647c872d5c2dd6605789cf8e39f6c3f06b9fd",
+  "5902416444989120124": "2273a5c3d7427cf6f7ac9fb178c29a6a790526a73c71c9ff4d0d8f50742b368e",
+  "5931652244423315200": "75297ec049260405c857c941f48cd14126e00e34ea2c46b2e7ac38748e3e0c6e",
+  "5965322975547756271": "c83c173325e3f293eed00599536e60fb5b19512f5aedf6a03fcf5ed639c0626d",
+  "5974161176429334654": "fda1eda95118a748a0f3222b533f09c21926b460a9ac46f897d45c61049ed246",
+  "6010601134962511942": "9e7fe40910546abbfacadad3f9a962b0b4668da7b913f2c19940cbcf0570921b",
+  "6019421799492619706": "1255b02c0378028f1e84bb65e441c85298c00f207456cf0e065bbfe6d056b90f"
  },
  "boards": {
   "NMA331": {
@@ -7350,6 +7399,213 @@
    "post_ids": [
     335
    ]
+  },
+  "NMB901": {
+   "board": "NM-B901",
+   "models": [],
+   "files": [
+    {
+     "name": "photo_332.jpg",
+     "kind": "bios",
+     "rev": "",
+     "sha": "12a63cfaed224dd393f3f078d0413f26b06858c899a2783f12b7205ecc843b44",
+     "msg_id": 337
+    }
+   ],
+   "notes": [
+    "Дамп BIOS для платы NM-B901"
+   ],
+   "post_ids": [
+    337
+   ]
+  },
+  "LAK453P": {
+   "board": "LA-K453P",
+   "models": [
+    "GDL56"
+   ],
+   "files": [
+    {
+     "name": "GDL56 LA-K453P Rev 1.0(A00) PHOTO.rar",
+     "kind": "measurements",
+     "rev": "REV 1.0",
+     "sha": "127a51d6d32e2bbcb1803f99642558438a4877c96113cfa6f9d49137ef4845c1",
+     "msg_id": 338
+    }
+   ],
+   "notes": [
+    "Фото платы и замеров"
+   ],
+   "post_ids": [
+    338
+   ]
+  },
+  "NMD231": {
+   "board": "NM-D231",
+   "models": [
+    "HS450"
+   ],
+   "files": [
+    {
+     "name": "HS450_NM_D231_SVT REV1.0 PHOTO.rar",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "899d009b4760dc7a4f0bfe4607a647c872d5c2dd6605789cf8e39f6c3f06b9fd",
+     "msg_id": 339
+    }
+   ],
+   "notes": [
+    "Фото платы HS450 NM-D231 REV 1.0"
+   ],
+   "post_ids": [
+    339
+   ]
+  },
+  "P453UA": {
+   "board": "",
+   "models": [
+    "P453UA",
+    "P453U"
+   ],
+   "files": [
+    {
+     "name": "P453UA P453U PHOTO.rar",
+     "kind": "other",
+     "rev": "",
+     "sha": "2273a5c3d7427cf6f7ac9fb178c29a6a790526a73c71c9ff4d0d8f50742b368e",
+     "msg_id": 340
+    }
+   ],
+   "notes": [
+    "Фото платы P453UA P453U"
+   ],
+   "post_ids": [
+    340
+   ]
+  },
+  "LAF761P": {
+   "board": "LA-F761P",
+   "models": [
+    "HP 15-BS161UR"
+   ],
+   "files": [
+    {
+     "name": "HP 15-BS161UR LA-F761P r1.0 PHOTO.rar",
+     "kind": "measurements",
+     "rev": "REV 1.0",
+     "sha": "75297ec049260405c857c941f48cd14126e00e34ea2c46b2e7ac38748e3e0c6e",
+     "msg_id": 341
+    }
+   ],
+   "notes": [
+    "Фото платы HP 15-BS161UR"
+   ],
+   "post_ids": [
+    341
+   ]
+  },
+  "NME051": {
+   "board": "NM-E051",
+   "models": [
+    "IdeaPad 1 15IJL7"
+   ],
+   "files": [
+    {
+     "name": "LENOVO IDEAPAD1 15IJL7 LCFC_NM-E051 REV 1.0 PHOTO.rar",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "c83c173325e3f293eed00599536e60fb5b19512f5aedf6a03fcf5ed639c0626d",
+     "msg_id": 342
+    }
+   ],
+   "notes": [
+    "Фото платы Lenovo IdeaPad 1 15IJL7"
+   ],
+   "post_ids": [
+    342
+   ]
+  },
+  "LAC921P": {
+   "board": "LA-C921P",
+   "models": [
+    "ASL50"
+   ],
+   "files": [
+    {
+     "name": "ASL50 LA-C921P REV 1.0 2015-08-20 PHOTO.rar",
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "fda1eda95118a748a0f3222b533f09c21926b460a9ac46f897d45c61049ed246",
+     "msg_id": 343
+    }
+   ],
+   "notes": [
+    "Фото платы ASL50 LA-C921P"
+   ],
+   "post_ids": [
+    343
+   ]
+  },
+  "DABKXF": {
+   "board": "DABKXFMBAC0",
+   "models": [
+    "ASUS FX506LU"
+   ],
+   "files": [
+    {
+     "name": "ASUS FX506LU DABKXFMBAC0_REV_C_ PHOTO.rar",
+     "kind": "other",
+     "rev": "REV C",
+     "sha": "9e7fe40910546abbfacadad3f9a962b0b4668da7b913f2c19940cbcf0570921b",
+     "msg_id": 344
+    }
+   ],
+   "notes": [
+    "Фото платы ноутбука"
+   ],
+   "post_ids": [
+    344
+   ]
+  },
+  "ASUSUX435EG": {
+   "board": "",
+   "models": [
+    "ASUS UX435EG"
+   ],
+   "files": [
+    {
+     "name": "photo_351.jpg",
+     "kind": "other",
+     "rev": "",
+     "sha": "dd47ccd0ae8ce908e5b8a7c6377346dbea8ac9862838d141f87c77f06da71ee7",
+     "msg_id": 345
+    }
+   ],
+   "notes": [
+    "Фото платы ASUS UX435EG"
+   ],
+   "post_ids": [
+    345
+   ]
+  },
+  "DA0P5F": {
+   "board": "DA0P5FMB6A0",
+   "models": [],
+   "files": [
+    {
+     "name": "DA0P5FMB6A0 Rev. A AMD CPU.rar",
+     "kind": "other",
+     "rev": "REV A",
+     "sha": "1255b02c0378028f1e84bb65e441c85298c00f207456cf0e065bbfe6d056b90f",
+     "msg_id": 346
+    }
+   ],
+   "notes": [
+    "Фото платы AMD CPU"
+   ],
+   "post_ids": [
+    346
+   ]
   }
  },
  "unsorted": [
@@ -7412,6 +7668,21 @@
    "channel": "biosarchive",
    "msg_id": 727,
    "name": "lcd fw.rar"
+  },
+  {
+   "channel": "BIOSARCHIVE_PHOTOS",
+   "msg_id": 336,
+   "name": "photo_336.jpg"
+  },
+  {
+   "channel": "BIOSARCHIVE_PHOTOS",
+   "msg_id": 337,
+   "name": "A17 REV 2.0 DNS A17HC A17 MAIN BOARD REV 2.0 PHOTO.rar"
+  },
+  {
+   "channel": "BIOSARCHIVE_PHOTOS",
+   "msg_id": 338,
+   "name": "photo_338.jpg"
   }
  ]
 }
