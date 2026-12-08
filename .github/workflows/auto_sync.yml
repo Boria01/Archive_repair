@@ -13,7 +13,7 @@ on:
           - "dry"
           - "apply"
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "0 */6 * * *"
 
 concurrency:
   group: archive-sync-lock
@@ -21,11 +21,12 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -38,8 +39,8 @@ jobs:
           else
             pip install requests telethon cryptg
           fi
-          
       - name: Run automatic archive sync
+        id: sync_step
         env:
           TG_API_ID: ${{ secrets.TG_API_ID }}
           TG_API_HASH: ${{ secrets.TG_API_HASH }}
@@ -48,8 +49,8 @@ jobs:
           GEMINI_MODELS: "gemini-3.5-flash-lite"
           TARGET_CHANNEL_ID: ${{ secrets.TARGET_CHANNEL_ID }}
           STATE_FILE: "archive_state_v2.json"
-          MAX_RUNTIME_MIN: "24"
-          MAX_MESSAGES_PER_RUN: "300"
+          MAX_RUNTIME_MIN: "320"
+          MAX_MESSAGES_PER_RUN: "2000"
           FULL_HASH_MB: "64"
           AI_TIMEOUT: "60"
           MAX_AI_ATTEMPTS: "6"
@@ -67,3 +68,10 @@ jobs:
             git pull --rebase origin "${{ github.ref_name }}"
             git push
           fi
+      - name: Trigger next run if archive not finished
+        if: always() && steps.sync_step.outputs.has_more == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          sleep 10
+          gh workflow run "Automatic archive sync" --ref "${{ github.ref_name }}"
