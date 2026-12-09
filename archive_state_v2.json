@@ -3,7 +3,7 @@
   "BIOSARCHIVE_PHOTOS": 582,
   "videocard_notebook_resistance": 469,
   "biosarchive": 1085,
-  "schematicslaptop": 5014
+  "schematicslaptop": 5078
  },
  "files": {
   "69c59ac25f5eb60cb9d24401ae5971bfcc6201980b10b22a0cf242a4ca9fab67": {
@@ -19237,6 +19237,242 @@
   "e4921db0eb3af93f3dc0d4c431b47440c87c8c5e8323ff185a4b10cde4c67182": {
    "board": "6535S",
    "name": "HP_6535S_6735S-WISTRON_PRINCE_PEARL-REV X02 PDF.rar"
+  },
+  "aadd35527a692bca3170f075b832c54962cd48171633bacdb69c0ee241f733a2": {
+   "board": "15341",
+   "name": "Dell_Inspiron_15_3567_Wistron_Vegas_SKLKBL_15341_SD_schematic.rar"
+  },
+  "ac9c788a1b282d410dc619d2c086a7c442a8371577639c0e47f83cb0f7dbb13b": {
+   "board": "1517",
+   "name": "Dell_Inspiron_7590_Wistron_Jedi_1517_WHL_U_18718_schematic_&_boardview.rar"
+  },
+  "6039e735bec58ba517d9780984bc8b5c91051aab2e63c31d586c8d600992bbd3": {
+   "board": "GAB75MD3H",
+   "name": "GIGABYTE GA-B75M-D3H 4MB75MD3H-00-11A REV 1.1A (BOARDVIEW).zip"
+  },
+  "4f8b8b77d9299d082e338e6b7ebca024ee09b953b2c6a15ef602b773cef5ae79": {
+   "board": "GAX99SOCFORCELN2",
+   "name": "GIGABYTE GA-X99-SOC FORCE-LN2 REV. 1.0.zip"
+  },
+  "42a4dc9278fc35c53fd86ec08dc5c278db61c839ba03dbbd65607f19b4eacbad": {
+   "board": "GAX99SOCFORCELN2",
+   "name": "GIGABYTE GA-X99-SOC FORCE-LN2 REV. 1.02.zip"
+  },
+  "5e287bc5f34235a764329f364d0f39a2d5584674fa3d7af4595a3bdd3008a813": {
+   "board": "GAX99UD3",
+   "name": "GIGABYTE GA-X99-UD3 REV. 1.0.zip"
+  },
+  "de10bd02a8c2532f6659603578f95fe13b3ef504fa6b1766691f6d9278592454": {
+   "board": "ZXG31LM",
+   "name": "Abit ZX-G31LM Rev1.4.zip"
+  },
+  "2a0333a59b9c2c61e87b23c33079f80a6962fe82bf5c57004e40235ddaf133c4": {
+   "board": "A880G",
+   "name": "biostar_a88pc-m3s_a880g_rev_6.1_sch.rar"
+  },
+  "1e87e46e2ed020962ee530f39f46bc18fa68af9b4c007f838bd21a09bd960dc8": {
+   "board": "A770L3",
+   "name": "biostar_a78xb-a3s_a770l3_rev_0.6_sch.rar"
+  },
+  "b36890b39b0b7f1a835af2f7caf579b6bf2a8d3c9215416ab478f68566360cd3": {
+   "board": "A780L3B",
+   "name": "biostar_a78ld-m3s_a780l3b_rev_7.1_sch.rar"
+  },
+  "9282c0966630057f0427e07538c83ab90a08f4a7be5059b100a2a2848c77aa3e": {
+   "board": "A78LDM",
+   "name": "Biostar_A78LD-M.rar"
+  },
+  "753f627bb0828db967c7b2307a72d3e41b5622a7ecb4ee6a230323f11e411c45": {
+   "board": "A78LCM",
+   "name": "Biostar_A78LC-M.rar"
+  },
+  "69657e4fc6bffcfc8dd882016f0d32de8488e713edeaa735b17d6a0ac6de975d": {
+   "board": "A78LAA",
+   "name": "Biostar_A78LA-A.rar"
+  },
+  "02979e4e7f22eb572d57b9bf37b23100596fe3efb450bcfb00eb43b9fe64cd09": {
+   "board": "A78GAM2T",
+   "name": "biostar_a78ga-m2t_rev_6.4_sch.rar"
+  },
+  "20909ee598592ff68adfd84f94c5e0018cd31dd0d45462621c506bd004626e5f": {
+   "board": "A78DGA2T",
+   "name": "biostar_a78dg-a2t_rev_6.0_sch.rar"
+  },
+  "f5d41eba1f4a08730fc2172173d22f9b669f66cf5f0138d920ffa106ac786cf9": {
+   "board": "IB85DMHS",
+   "name": "Biostar B85MG (IB85D-MHS) Rev 0.6 .rar"
+  },
+  "7c624c367abfd9bbcfa65782102888a67fe9f858f9e1dfbdfbab6e63279f70f4": {
+   "board": "A78LDM2S",
+   "name": "Biostar A78LD-M2S Rev.6.2 .rar"
+  },
+  "667993c192c7800699a2d4a5eb97fb2b1d49979b6affed1c33492c8a06420d22": {
+   "board": "LAC361P",
+   "name": "Dell XPS Boardview LA-C361P R10-0731.brd.rar"
+  },
+  "e0760bd0ae914307be30e095e6fb244f0be0949bab71f5e326011c0eb513037b": {
+   "board": "LAC361P",
+   "name": "Dell_XPS_15_9550_LA_C361P_Rev_0_0_M00_Also_XPS_P56f_Schematics.rar"
+  },
+  "31cbc7e1b3bd66807d849972ab3246718543742e15307284d1ce35d6bb67e3fd": {
+   "board": "DA0P1BMB6D0",
+   "name": "HP 14-bs100TX Quanta 0P1B DA0P1BMB6D0 RevD KBL R17M_H4G.rar"
+  },
+  "185ee45f5958ecb590eb2c12426397206de29e7d4ca73ab7240a21c7d3cb3925": {
+   "board": "GAA55MDS2",
+   "name": "GIGABYTE GA-A55M-DS2 REV 2.0 (PDF BOARDVIEW).rar"
+  },
+  "5d4e5d807d517c351efb508cde359e1c883f63f0b2dbe449d69a3de387ac4bcf": {
+   "board": "GAAB350GAMING3",
+   "name": "GIGABYTE GA-AB350 GAMING 3 R101.rar"
+  },
+  "3a638438787b049765f10f8f675a7ec1d43df15f2c37bd92d93ee6e6ada2ebb1": {
+   "board": "GAB75MD3H",
+   "name": "GIGABYTE GA-B75M-D3H 4MB75MD3H-00-12A REV 1.2A (BOARDVIEW).zip"
+  },
+  "4d222efe1e57da6b51283283ac4462ff4c203b40d57e2d205b762dc6e509b754": {
+   "board": "GAB85D3V",
+   "name": "GIGABYTE GA-B85-D3V REV 1.1 (PDF BOARDVIEW).rar"
+  },
+  "877acc2d84a145727377ad401b5af7519535290383e392a78f0f00cef8f0e847": {
+   "board": "GAX99UD5WIFI",
+   "name": "GIGABYTE GA-X99-UD5 WIFI REV. 1.0.zip"
+  },
+  "374960f690bc2b2c5e6424ac6a73ef4eb202764fe9251e888257fb456124b10b": {
+   "board": "GAX99UD5WIFI",
+   "name": "GIGABYTE GA-X99-UD5 WIFI REV. 1.1.zip"
+  },
+  "f7db60371a4bfeb872e90272a8d1f50128100e3693b085147c4b2c68cb59a8fd": {
+   "board": "GAX99UD7WIFI",
+   "name": "GIGABYTE GA-X99-UD7 WIFI REV. 1.0 (PDF BOARDVIEW).zip"
+  },
+  "dc1bbcebab069c6e605e5af3b3f1724a986553a81b6a6a8bb3d8f56a6b8ad5f6": {
+   "board": "GAZ68XUD3B3",
+   "name": "GIGABYTE GA-Z68X-UD3-B3-R102.rar"
+  },
+  "414ac3a5aac8e3058e8bbdf3c1898b21aa11b65a5ae18855b07c9e3b91b32905": {
+   "board": "82000923A",
+   "name": "APPLE A1706 820-00923-A BRD.zip"
+  },
+  "3b72914a584f177db40ee3d26f414a65ef7a09e3987e4fe7e8a2be5bfec9d73b": {
+   "board": "LA8331P",
+   "name": "DELL E6430 LA-8331P REV 0.4.zip"
+  },
+  "0f992dd69354481d952417ceda7c01a569a3eb4b5833d691546ddf2e2540d0bd": {
+   "board": "Q551LN",
+   "name": "ASUS Q551LN REV 2.1 - BoardView.zip"
+  },
+  "715a87fd0dd8ce68600a26310bc8d6f358534aa83b3ffaba579079634f680d06": {
+   "board": "113241",
+   "name": "11324-1.GR.zip"
+  },
+  "595239c8bf88e91765ffe56427192fcd56d297c013bba15de0a2815f5e4db2d1": {
+   "board": "LG4858L",
+   "name": "Wistron G48 G58 lenovo-g480-lg4858l-11326 12206-1.rar"
+  },
+  "2ee3102921f45795b1f1cf0ce7d198e3109efe75b376b6b0a64a4dc54fe6784f": {
+   "board": "70PXG2N1A01",
+   "name": "ASROCK SBC-310M I5-4300U REV. 1.04 70-PXG2N1-A01 (BOARDVIEW).zip"
+  },
+  "45ab5cbebabebade61b559c6f3650e1b6c6155b9c5ce3c522e9d165288f671fb": {
+   "board": "70BXG2S0A03",
+   "name": "ASROCK SKL U -NUC 6100U REV. 1.02 70-BXG2S0-A03 (BOARDVIEW).zip"
+  },
+  "0c23ba867e2a61801498847207f57268488088d4001932342c798f8d5ef279ab": {
+   "board": "70PXG2P1A01",
+   "name": "ASROCK UTX-110E E3815 REV 1.02 70-PXG2P1-A01 (BOARDVIEW).zip"
+  },
+  "4553b8de6db61b741dd848ade80944e8b43f3f4985a02f0781e11daa21133d9d": {
+   "board": "70MXGLS0A01",
+   "name": "ASROCK X79 CHAMPION REV 1.04 70-MXGLS0-A01 (BOARDVIEW).rar"
+  },
+  "758e9f57596d8df8c468eb318570064f2f0cca66f829a708a670c4e5e906c213": {
+   "board": "70MXGLS0A01",
+   "name": "ASROCK X79 CHAMPION_REV 1.04 70-MXGLS0-A01 (BOARDVIEW).rar"
+  },
+  "1920ccf644454c68d544dfeae9e705e48df3c1f470870f6ae988368efff559b3": {
+   "board": "70MXGL80A01",
+   "name": "ASROCK X79 EXTREME6 REV 1.05 70-MXGL80-A01 (BOARDVIEW).rar"
+  },
+  "89dfdc7b82cfc03ba08de4bb4405660966508ba9f17f22656113bdacc3782f2e": {
+   "board": "70MXGJL0A04",
+   "name": "ASROCK X79 EXTREME9 REV 1.04 70-MXGJL0-A04 (BOARDVIEW).rar"
+  },
+  "513ba225c9a8a0fa2ea5138d79c5051fedb8c94e2a0ead9ab01a6e484a082076": {
+   "board": "70MXGVL0A01",
+   "name": "ASROCK X99 EXTREME4 70-MXGVL0-A01 REV 1.02 (BOARDVIEW).rar"
+  },
+  "bba3575f7267a6fda82d7f7a0823ca6ac71f4803014715750f46ddf5a0f4d276": {
+   "board": "70MXB380A01",
+   "name": "ASROCK X99 TAICHI REV 1.01 70-MXB380-A01 (BOARDVIEW).rar"
+  },
+  "95926ed18576fa7243e5700d5e2641ef636c4ebdcd0e6180e1683de371e9ec2f": {
+   "board": "70MXGW50A02",
+   "name": "ASROCK X99X KILLER REV 1.07 70-MXGW50-A02 (BOARDVIEW).rar"
+  },
+  "a6fdf19880b9a75e1f995552644100fc50f560c817fd08a16b863a2939493bdb": {
+   "board": "70MXB550C02",
+   "name": "ASROCK X370 GAMING K4 (70-MXB550-C02) REV. 1.03 (BOARDVIEW).rar"
+  },
+  "fae25e3a414e3c4768065758ad81167bb9d97f5a2c3751671502c6713be2fcfc": {
+   "board": "70MXB500A02",
+   "name": "ASROCK X370 TAICHI 70-MXB500-A02 REV 1.05 (BOARDVIEW).rar"
+  },
+  "7f9cbfe6f767636fb2fc347cb94ed8842939437a81048c9f78a6cc256296d4d7": {
+   "board": "ASROCKX399TAICHI",
+   "name": "ASROCK X399 REV 1.02 TAICHI (BOARDVIEW).rar"
+  },
+  "e7d3e7232096ef93a19b03ee9c14f04e479285234efde9f50dabb02928282456": {
+   "board": "70MXGJ40A11",
+   "name": "ASROCK Z68 PRO3 1.03 70-MXGJ40-A11 (BOARDVIEW).rar"
+  },
+  "6eed1ffdd49c3c14ff57d4be8ee4cc826757de62e6ff90fe87d3c16b26089226": {
+   "board": "70MXGJZ0A02",
+   "name": "ASROCK Z68 PRO3 GEN3 REV 1.01 70-MXGJZ0-A02 (BOARDVIEW).rar"
+  },
+  "22641abb96ae9232fa3e74f44a9a94e05363e7b2fb865e17ad69c238914cb319": {
+   "board": "80MXGN60A1A01",
+   "name": "ASROCK Z77 EXTREME3 REV 1.06 80-MXGN60-A1A01 (BOARDVIEW).zip"
+  },
+  "84665f8b703cb7dccd6d329d6dbdaa343f8aa4cffc9d06164e4324cdd97a24c5": {
+   "board": "70MXGKX0A01",
+   "name": "ASROCK Z77 EXTREME4 REV 1.03 70-MXGKX0-A01 (BOARDVIEW).zip"
+  },
+  "7f4dc4f15cfd7bb3c94a624415aebff557a943f78b2c1ab57e6aec32bef63691": {
+   "board": "70MXGKX0C01",
+   "name": "ASROCK Z77 EXTREME4 REV 1.05 70-MXGKX0-C01 (BOARDVIEW).zip"
+  },
+  "392b5783830bc381457556872a1378b514ab12f39282c333c8b2977a1dc9c32d": {
+   "board": "70MXB5Q0A01",
+   "name": "ASROCK_X399_PROFESSIONAL_GAMING_REV_1_02_70_MXB5Q0_A01_BOARDVIEW.zip"
+  },
+  "c06743f28da19239d83f4e38e49d792dd0da8141715daf6bf125c4f9767535f8": {
+   "board": "DAY23AMB6F0",
+   "name": "HP Pavilion 15-P Quanta Y23 DAY23AMB6F0 DAY23AMB6C0 Rev 1A.rar"
+  },
+  "ff30691cd2619b99b1906eb94430ebcb22c2f54d51061165dd94030202e4322a": {
+   "board": "P8B75V",
+   "name": "P8B75-V_1.00.rar"
+  },
+  "01f6a01d81396fdd0dad1aba75dfcce72d002fa6bb8ffeb440a097a5b7036179": {
+   "board": "P8B75V",
+   "name": "P8B75-V_2.00.rar"
+  },
+  "e870a5b1470ef436d2b68d294c026dd933aedfe55f755a752930cb61a420a4ac": {
+   "board": "P8B75V",
+   "name": "P8B75-V_2.01.rar"
+  },
+  "aba666de0d02b5769a6d450f5a847ca2e0ce06e66304452f2d615e9aa10f7237": {
+   "board": "P8B75V",
+   "name": "P8B75-V_2.04.rar"
+  },
+  "464174d92c4f20942d602876fa83cee8b45761afccb176316490861d95cf6477": {
+   "board": "6050A2326601",
+   "name": "HP ProBook 6550B DD10-MB-AX1 6050A2326601-MB-A02.rar"
+  },
+  "a8f1ef321204a080746b295cd08bdc2f57aefc29cf756a81f4766931f1d56a21": {
+   "board": "LA8868P",
+   "name": "COMPAL LA-8868P R1.0 SCHEMATICS.rar"
   }
  },
  "doc_ids": {
@@ -24863,7 +25099,67 @@
   "5816888905797996192": "b320c4742bc50abe1ee2f8f00bd5494938241788bff11a9073f3ef06b7813920",
   "5816888905797996193": "d41b204ceaed1634b5b8e22b8a0db947b039c45d3a569bce107319bf15452d8b",
   "5816888905797996198": "99640f81817a6278ab50980c73b67c5ddf1d6fd68157681a6115af8da1fbe92f",
-  "5816888905797996199": "b7dacb74d9f30f43e552936db1462faf9fd4736a91e6bee040b1b0666de2094c"
+  "5816888905797996199": "b7dacb74d9f30f43e552936db1462faf9fd4736a91e6bee040b1b0666de2094c",
+  "5816888905797996241": "unsorted",
+  "5816888905797996194": "aadd35527a692bca3170f075b832c54962cd48171633bacdb69c0ee241f733a2",
+  "5816888905797996195": "ac9c788a1b282d410dc619d2c086a7c442a8371577639c0e47f83cb0f7dbb13b",
+  "5816888905797996197": "6039e735bec58ba517d9780984bc8b5c91051aab2e63c31d586c8d600992bbd3",
+  "5816888905797996200": "4f8b8b77d9299d082e338e6b7ebca024ee09b953b2c6a15ef602b773cef5ae79",
+  "5816888905797996202": "42a4dc9278fc35c53fd86ec08dc5c278db61c839ba03dbbd65607f19b4eacbad",
+  "5816888905797996203": "5e287bc5f34235a764329f364d0f39a2d5584674fa3d7af4595a3bdd3008a813",
+  "5816888905797996233": "de10bd02a8c2532f6659603578f95fe13b3ef504fa6b1766691f6d9278592454",
+  "5821306764993236053": "2a0333a59b9c2c61e87b23c33079f80a6962fe82bf5c57004e40235ddaf133c4",
+  "5821306764993236054": "1e87e46e2ed020962ee530f39f46bc18fa68af9b4c007f838bd21a09bd960dc8",
+  "5821306764993236055": "b36890b39b0b7f1a835af2f7caf579b6bf2a8d3c9215416ab478f68566360cd3",
+  "5821306764993236056": "9282c0966630057f0427e07538c83ab90a08f4a7be5059b100a2a2848c77aa3e",
+  "5821306764993236057": "753f627bb0828db967c7b2307a72d3e41b5622a7ecb4ee6a230323f11e411c45",
+  "5821306764993236058": "69657e4fc6bffcfc8dd882016f0d32de8488e713edeaa735b17d6a0ac6de975d",
+  "5821306764993236059": "02979e4e7f22eb572d57b9bf37b23100596fe3efb450bcfb00eb43b9fe64cd09",
+  "5821306764993236060": "20909ee598592ff68adfd84f94c5e0018cd31dd0d45462621c506bd004626e5f",
+  "5821306764993236061": "f5d41eba1f4a08730fc2172173d22f9b669f66cf5f0138d920ffa106ac786cf9",
+  "5821306764993236062": "7c624c367abfd9bbcfa65782102888a67fe9f858f9e1dfbdfbab6e63279f70f4",
+  "5823462761266415986": "667993c192c7800699a2d4a5eb97fb2b1d49979b6affed1c33492c8a06420d22",
+  "5823462761266415987": "e0760bd0ae914307be30e095e6fb244f0be0949bab71f5e326011c0eb513037b",
+  "5823462761266415995": "31cbc7e1b3bd66807d849972ab3246718543742e15307284d1ce35d6bb67e3fd",
+  "5823462761266416045": "185ee45f5958ecb590eb2c12426397206de29e7d4ca73ab7240a21c7d3cb3925",
+  "5823462761266416046": "5d4e5d807d517c351efb508cde359e1c883f63f0b2dbe449d69a3de387ac4bcf",
+  "5823462761266416051": "3a638438787b049765f10f8f675a7ec1d43df15f2c37bd92d93ee6e6ada2ebb1",
+  "5823462761266416052": "4d222efe1e57da6b51283283ac4462ff4c203b40d57e2d205b762dc6e509b754",
+  "5823462761266416053": "877acc2d84a145727377ad401b5af7519535290383e392a78f0f00cef8f0e847",
+  "5823462761266416054": "374960f690bc2b2c5e6424ac6a73ef4eb202764fe9251e888257fb456124b10b",
+  "5823462761266416055": "f7db60371a4bfeb872e90272a8d1f50128100e3693b085147c4b2c68cb59a8fd",
+  "5823462761266416056": "dc1bbcebab069c6e605e5af3b3f1724a986553a81b6a6a8bb3d8f56a6b8ad5f6",
+  "5823462761266416060": "414ac3a5aac8e3058e8bbdf3c1898b21aa11b65a5ae18855b07c9e3b91b32905",
+  "5823462761266416065": "3b72914a584f177db40ee3d26f414a65ef7a09e3987e4fe7e8a2be5bfec9d73b",
+  "5823462761266416113": "0f992dd69354481d952417ceda7c01a569a3eb4b5833d691546ddf2e2540d0bd",
+  "5823462761266416117": "715a87fd0dd8ce68600a26310bc8d6f358534aa83b3ffaba579079634f680d06",
+  "5823462761266416138": "595239c8bf88e91765ffe56427192fcd56d297c013bba15de0a2815f5e4db2d1",
+  "5825714561080101310": "2ee3102921f45795b1f1cf0ce7d198e3109efe75b376b6b0a64a4dc54fe6784f",
+  "5825714561080101311": "45ab5cbebabebade61b559c6f3650e1b6c6155b9c5ce3c522e9d165288f671fb",
+  "5825714561080101312": "0c23ba867e2a61801498847207f57268488088d4001932342c798f8d5ef279ab",
+  "5825714561080101313": "4553b8de6db61b741dd848ade80944e8b43f3f4985a02f0781e11daa21133d9d",
+  "5825714561080101314": "758e9f57596d8df8c468eb318570064f2f0cca66f829a708a670c4e5e906c213",
+  "5825714561080101315": "1920ccf644454c68d544dfeae9e705e48df3c1f470870f6ae988368efff559b3",
+  "5825714561080101316": "89dfdc7b82cfc03ba08de4bb4405660966508ba9f17f22656113bdacc3782f2e",
+  "5825714561080101317": "513ba225c9a8a0fa2ea5138d79c5051fedb8c94e2a0ead9ab01a6e484a082076",
+  "5825714561080101318": "bba3575f7267a6fda82d7f7a0823ca6ac71f4803014715750f46ddf5a0f4d276",
+  "5825714561080101319": "95926ed18576fa7243e5700d5e2641ef636c4ebdcd0e6180e1683de371e9ec2f",
+  "5825714561080101320": "a6fdf19880b9a75e1f995552644100fc50f560c817fd08a16b863a2939493bdb",
+  "5825714561080101321": "fae25e3a414e3c4768065758ad81167bb9d97f5a2c3751671502c6713be2fcfc",
+  "5825714561080101322": "7f9cbfe6f767636fb2fc347cb94ed8842939437a81048c9f78a6cc256296d4d7",
+  "5825714561080101323": "e7d3e7232096ef93a19b03ee9c14f04e479285234efde9f50dabb02928282456",
+  "5825714561080101324": "6eed1ffdd49c3c14ff57d4be8ee4cc826757de62e6ff90fe87d3c16b26089226",
+  "5825714561080101325": "22641abb96ae9232fa3e74f44a9a94e05363e7b2fb865e17ad69c238914cb319",
+  "5825714561080101326": "84665f8b703cb7dccd6d329d6dbdaa343f8aa4cffc9d06164e4324cdd97a24c5",
+  "5825714561080101327": "7f4dc4f15cfd7bb3c94a624415aebff557a943f78b2c1ab57e6aec32bef63691",
+  "5825714561080101328": "392b5783830bc381457556872a1378b514ab12f39282c333c8b2977a1dc9c32d",
+  "5825714561080101329": "c06743f28da19239d83f4e38e49d792dd0da8141715daf6bf125c4f9767535f8",
+  "5825714561080101333": "ff30691cd2619b99b1906eb94430ebcb22c2f54d51061165dd94030202e4322a",
+  "5825714561080101334": "01f6a01d81396fdd0dad1aba75dfcce72d002fa6bb8ffeb440a097a5b7036179",
+  "5825714561080101335": "e870a5b1470ef436d2b68d294c026dd933aedfe55f755a752930cb61a420a4ac",
+  "5825714561080101337": "aba666de0d02b5769a6d450f5a847ca2e0ce06e66304452f2d615e9aa10f7237",
+  "5825714561080101341": "464174d92c4f20942d602876fa83cee8b45761afccb176316490861d95cf6477",
+  "5825714561080101343": "a8f1ef321204a080746b295cd08bdc2f57aefc29cf756a81f4766931f1d56a21"
  },
  "boards": {
   "NMA331": {
@@ -60807,14 +61103,24 @@
      "kind": "schematic",
      "rev": "",
      "sha": "0cda1afe520dc1c8ada13ba432de794ba6362d73d2e88575a2880482af8bbb5a",
-     "msg_id": 2098
+     "msg_id": 7034
+    },
+    {
+     "name": "COMPAL LA-8868P R1.0 SCHEMATICS.rar",
+     "size": 751539,
+     "kind": "schematic",
+     "rev": "REV R1.0",
+     "sha": "a8f1ef321204a080746b295cd08bdc2f57aefc29cf756a81f4766931f1d56a21",
+     "msg_id": 7035
     }
    ],
    "notes": [
-    "Схема материнской платы"
+    "Схема материнской платы",
+    "Схема для Compal LA-8868P"
    ],
    "post_ids": [
-    2098
+    7034,
+    7035
    ]
   },
   "DAOJW8MB6E0": {
@@ -62029,7 +62335,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "11d0abdc1aae3264a9b3717d3c7b6f9fe6b6a033f403d57c121d1e6e46f522b7",
-     "msg_id": 3521
+     "msg_id": 6996
     },
     {
      "name": "lenovo-g480-lg4858l-11326.pdf",
@@ -62037,7 +62343,15 @@
      "kind": "schematic",
      "rev": "",
      "sha": "5d4f7affebf64ec875176d39a33aad4af9667e81ccb3cfdecad4a944ad90f4b8",
-     "msg_id": 3522
+     "msg_id": 6997
+    },
+    {
+     "name": "Wistron G48 G58 lenovo-g480-lg4858l-11326 12206-1.rar",
+     "size": 2077418,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "595239c8bf88e91765ffe56427192fcd56d297c013bba15de0a2815f5e4db2d1",
+     "msg_id": 6998
     },
     {
      "name": "WISTRON LG4858L G48,G58 UMA 12206-SA - BoardView.zip",
@@ -62045,7 +62359,7 @@
      "kind": "boardview",
      "rev": "",
      "sha": "4cb778cc88be4c079f7ffa816aff7f09208dae6bfaa264ebf827c6d8b4a81467",
-     "msg_id": 3523
+     "msg_id": 6999
     },
     {
      "name": "WISTRON LG4858L G48,G58 UMA 12206-SA - BoardView.zip",
@@ -62053,7 +62367,7 @@
      "kind": "boardview",
      "rev": "",
      "sha": "4344fa590802c14a8178dc52e696dcffbe4baf37bc184fc9167675e58f2a13dd",
-     "msg_id": 3524
+     "msg_id": 7000
     },
     {
      "name": "WISTRON LG4858L G48,G58 UMA 12206-SA - BoardView.zip",
@@ -62061,21 +62375,23 @@
      "kind": "boardview",
      "rev": "",
      "sha": "b632cfee4817fe14bc132127becaa5af341de43ba13f82e983aaf11a5221d11e",
-     "msg_id": 3525
+     "msg_id": 7001
     }
    ],
    "notes": [
     "Схема материнской платы",
     "Boardview платы Wistron",
     "Бордвью платы",
-    "Boardview for Wistron UMA"
+    "Boardview for Wistron UMA",
+    "Lenovo G480 schematic"
    ],
    "post_ids": [
-    3521,
-    3522,
-    3523,
-    3524,
-    3525
+    6996,
+    6997,
+    6998,
+    6999,
+    7000,
+    7001
    ]
   },
   "DA0U82MB6D0": {
@@ -63870,7 +64186,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "3d0cf07ed4d8a0bf0f8d3c1c7efbd1d6bafa0210b26670a603d9ae83e4b930eb",
-     "msg_id": 6890
+     "msg_id": 7028
     },
     {
      "name": "HP ProBook 6550B DD10-MB-AX1 6050A2326601.rar",
@@ -63878,7 +64194,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "5ffbce26f604f30b76c966692348090defc38b720ec8687680e1a6691ab10482",
-     "msg_id": 6891
+     "msg_id": 7029
     },
     {
      "name": "HP PROBOOK 6550B Diesel 10 UMA A01 6050A2326601.pdf",
@@ -63886,7 +64202,7 @@
      "kind": "schematic",
      "rev": "REV A01",
      "sha": "21e22559fa2cd097def24c01b2f461f90852d916eb1b93109e3eef4959e26e07",
-     "msg_id": 6892
+     "msg_id": 7030
     },
     {
      "name": "6050A2326601-MB-A01 (BDV).zip",
@@ -63894,7 +64210,7 @@
      "kind": "boardview",
      "rev": "REV A01",
      "sha": "d8650fc47fc5af9f3f76ed83555b0b755a18613eed7a60f24f981f827d670b94",
-     "msg_id": 6893
+     "msg_id": 7031
     },
     {
      "name": "6050A2326601-MB-A02 (BDV).zip",
@@ -63902,21 +64218,31 @@
      "kind": "boardview",
      "rev": "REV A02",
      "sha": "52702b61f910202a7f57700db99bcbdb7e5e8ebaaeec949784617dabc5dda432",
-     "msg_id": 6894
+     "msg_id": 7032
+    },
+    {
+     "name": "HP ProBook 6550B DD10-MB-AX1 6050A2326601-MB-A02.rar",
+     "size": 134133,
+     "kind": "other",
+     "rev": "REV A02",
+     "sha": "464174d92c4f20942d602876fa83cee8b45761afccb176316490861d95cf6477",
+     "msg_id": 7033
     }
    ],
    "notes": [
     "Схема платы",
     "Схема платы HP",
     "Boardview платы",
-    "Схема платы DD10-MB-AX1"
+    "Схема платы DD10-MB-AX1",
+    "Файлы для HP ProBook 6550B"
    ],
    "post_ids": [
-    6890,
-    6891,
-    6892,
-    6893,
-    6894
+    7028,
+    7029,
+    7030,
+    7031,
+    7032,
+    7033
    ]
   },
   "COMPAQCQ320": {
@@ -68118,12 +68444,28 @@
    ],
    "files": [
     {
+     "name": "GIGABYTE GA-B75M-D3H 4MB75MD3H-00-11A REV 1.1A (BOARDVIEW).zip",
+     "size": 18454499,
+     "kind": "bios",
+     "rev": "REV 1",
+     "sha": "6039e735bec58ba517d9780984bc8b5c91051aab2e63c31d586c8d600992bbd3",
+     "msg_id": 6975
+    },
+    {
+     "name": "GIGABYTE GA-B75M-D3H 4MB75MD3H-00-12A REV 1.2A (BOARDVIEW).zip",
+     "size": 18454497,
+     "kind": "bios",
+     "rev": "REV 1",
+     "sha": "3a638438787b049765f10f8f675a7ec1d43df15f2c37bd92d93ee6e6ada2ebb1",
+     "msg_id": 6976
+    },
+    {
      "name": "GIGABYTE GA-B75M-D3H  REV 1.1.rar",
      "size": 899454,
      "kind": "bios",
      "rev": "REV 1.1",
      "sha": "826f4d2375885add781008f48067770a0dab90190d96c5e3d0d726e0fcc78df0",
-     "msg_id": 6247
+     "msg_id": 6977
     },
     {
      "name": "GIGABYTE_GA_B75M_D3H_4MB75MD3H_00_10C_REV_1_0A_BOARDVIEW_1.zip",
@@ -68131,7 +68473,7 @@
      "kind": "bios",
      "rev": "REV 1.2A",
      "sha": "9cd0e71f4cd6d4f85eefeefc7a9ab5ace29856e581f7ff9e6a7df647eee3e3ee",
-     "msg_id": 6248
+     "msg_id": 6978
     },
     {
      "name": "Gigabyte GA-B75M-D3H r1.1.pdf",
@@ -68139,7 +68481,7 @@
      "kind": "schematic",
      "rev": "REV 1.1",
      "sha": "ca523328dc1cf5433cb76ef6bf69351ca95c0ff8f93ed1cb136f75bfb74d1ea0",
-     "msg_id": 6249
+     "msg_id": 6979
     },
     {
      "name": "GIGABYTE GA-B75M-D3H 4MB75MD2V-00-10A REV 1.0A (BOARDVIEW).zip",
@@ -68147,7 +68489,7 @@
      "kind": "boardview",
      "rev": "REV 1",
      "sha": "33392d62b24de008c0e819bd8015013f42c04c9252a18bcc70dd3d657a269034",
-     "msg_id": 6250
+     "msg_id": 6980
     },
     {
      "name": "GIGABYTE GA-B75M-D3H 4MB75MD3H-00-10B REV 1.0A (BOARDVIEW).zip",
@@ -68155,21 +68497,24 @@
      "kind": "boardview",
      "rev": "REV 1",
      "sha": "583cc4cb1315edb0797dd56da19c1ef736c19dba731a157b7e9eb75416183ab1",
-     "msg_id": 6251
+     "msg_id": 6981
     }
    ],
    "notes": [
     "Схема материнской платы Gigabyte",
     "BIOS дампы материнской платы",
     "Boardview материнской платы",
-    "Boardview платы"
+    "Boardview платы",
+    "Gigabyte motherboard boardview"
    ],
    "post_ids": [
-    6247,
-    6248,
-    6249,
-    6250,
-    6251
+    6975,
+    6976,
+    6977,
+    6978,
+    6979,
+    6980,
+    6981
    ]
   },
   "X75VD": {
@@ -73242,22 +73587,34 @@
   },
   "LA8331P": {
    "board": "LA-8331P",
-   "models": [],
+   "models": [
+    "DELL E6430"
+   ],
    "files": [
+    {
+     "name": "DELL E6430 LA-8331P REV 0.4.zip",
+     "size": 926103,
+     "kind": "schematic",
+     "rev": "REV 0.4",
+     "sha": "3b72914a584f177db40ee3d26f414a65ef7a09e3987e4fe7e8a2be5bfec9d73b",
+     "msg_id": 6989
+    },
     {
      "name": "compal_la-8331p_r1.0_schematics.rar",
      "size": 1424927,
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "c8859602e5f3bd26e19ff4249670d8997a93ed9eba63c8843ce34d08e6cdf94a",
-     "msg_id": 3091
+     "msg_id": 6990
     }
    ],
    "notes": [
-    "Схема платы Compal"
+    "Схема платы Compal",
+    "Dell Latitude schematic"
    ],
    "post_ids": [
-    3091
+    6989,
+    6990
    ]
   },
   "LA3302P": {
@@ -93420,14 +93777,24 @@
      "kind": "bios",
      "rev": "REV R1.03",
      "sha": "f6a404b67430be7c8f69c2fef5a7b5b6bf7fb5376cced07c56f26f8b76bf72e5",
-     "msg_id": 4869
+     "msg_id": 7018
+    },
+    {
+     "name": "ASROCK Z77 EXTREME4 REV 1.03 70-MXGKX0-A01 (BOARDVIEW).zip",
+     "size": 481323,
+     "kind": "boardview",
+     "rev": "REV 1.03",
+     "sha": "84665f8b703cb7dccd6d329d6dbdaa343f8aa4cffc9d06164e4324cdd97a24c5",
+     "msg_id": 7019
     }
    ],
    "notes": [
-    "Дамп BIOS материнской платы"
+    "Дамп BIOS материнской платы",
+    "Boardview для Asrock Z77"
    ],
    "post_ids": [
-    4869
+    7018,
+    7019
    ]
   },
   "70MXGKX0C01": {
@@ -93442,14 +93809,24 @@
      "kind": "bios",
      "rev": "REV R1.05",
      "sha": "37def26054b87c1d9294575b3556546012c6e41591b151c0b842811d718a7b4a",
-     "msg_id": 4870
+     "msg_id": 7020
+    },
+    {
+     "name": "ASROCK Z77 EXTREME4 REV 1.05 70-MXGKX0-C01 (BOARDVIEW).zip",
+     "size": 481320,
+     "kind": "boardview",
+     "rev": "REV 1.05",
+     "sha": "7f4dc4f15cfd7bb3c94a624415aebff557a943f78b2c1ab57e6aec32bef63691",
+     "msg_id": 7021
     }
    ],
    "notes": [
-    "Дамп BIOS материнской платы"
+    "Дамп BIOS материнской платы",
+    "Boardview для Asrock Z77"
    ],
    "post_ids": [
-    4870
+    7020,
+    7021
    ]
   },
   "70MXGKX0C02": {
@@ -93792,7 +94169,7 @@
    ]
   },
   "Q551LN": {
-   "board": "Q551LN",
+   "board": "ASUS Q551LN",
    "models": [
     "Asus Q551LN"
    ],
@@ -93803,14 +94180,24 @@
      "kind": "boardview",
      "rev": "REV 2.1",
      "sha": "798a5a4a07694ba0f8a0a7a6b2a9470c0ab86c6f92b61bae62e5fed86d22d674",
-     "msg_id": 4942
+     "msg_id": 6991
+    },
+    {
+     "name": "ASUS Q551LN REV 2.1 - BoardView.zip",
+     "size": 208796,
+     "kind": "boardview",
+     "rev": "REV 2.1",
+     "sha": "0f992dd69354481d952417ceda7c01a569a3eb4b5833d691546ddf2e2540d0bd",
+     "msg_id": 6992
     }
    ],
    "notes": [
-    "Boardview and disable onboard RAM instructions"
+    "Boardview and disable onboard RAM instructions",
+    "Asus laptop boardview"
    ],
    "post_ids": [
-    4942
+    6991,
+    6992
    ]
   },
   "S301LA": {
@@ -100885,10 +101272,18 @@
     {
      "name": "11324-1.GR.zip",
      "size": 113171,
+     "kind": "bios",
+     "rev": "",
+     "sha": "715a87fd0dd8ce68600a26310bc8d6f358534aa83b3ffaba579079634f680d06",
+     "msg_id": 6993
+    },
+    {
+     "name": "11324-1.GR.zip",
+     "size": 113171,
      "kind": "boardview",
      "rev": "",
      "sha": "206ca91f960572edb93109a8ae748e4e6180ce366ce2851fc70e239ab476543a",
-     "msg_id": 6393
+     "msg_id": 6994
     },
     {
      "name": "PETRA UMA 11324-1 4VM02.zip",
@@ -100896,16 +101291,18 @@
      "kind": "boardview",
      "rev": "",
      "sha": "cea537576d69d8c57e7d6867edae58a715ebac34a82630bc7c3766cf7bab6a8e",
-     "msg_id": 6394
+     "msg_id": 6995
     }
    ],
    "notes": [
     "Boardview Petra UMA",
-    "Boardview платы 11324-1"
+    "Boardview платы 11324-1",
+    "Laptop motherboard BIOS dump"
    ],
    "post_ids": [
-    6393,
-    6394
+    6993,
+    6994,
+    6995
    ]
   },
   "671M74H0": {
@@ -103887,19 +104284,29 @@
    "models": [],
    "files": [
     {
+     "name": "GIGABYTE GA-B85-D3V REV 1.1 (PDF BOARDVIEW).rar",
+     "size": 125459,
+     "kind": "boardview",
+     "rev": "REV 1.1",
+     "sha": "4d222efe1e57da6b51283283ac4462ff4c203b40d57e2d205b762dc6e509b754",
+     "msg_id": 6982
+    },
+    {
      "name": "GA-B85-D3V_R20-ISL95820.rar",
      "size": 830290,
      "kind": "other",
      "rev": "REV R2.0",
      "sha": "63a349504a6e1897cead40a42c82a37982082e5dc4f4f4ab361b536352e69aff",
-     "msg_id": 6087
+     "msg_id": 6983
     }
    ],
    "notes": [
-    "Файлы материнской платы"
+    "Файлы материнской платы",
+    "Gigabyte motherboard boardview"
    ],
    "post_ids": [
-    6087
+    6982,
+    6983
    ]
   },
   "GAB85HD3": {
@@ -109577,7 +109984,8 @@
   "15341": {
    "board": "15341",
    "models": [
-    "Dell Inspiron 15 3567"
+    "Dell Inspiron 15 3567",
+    "Inspiron 15 3567"
    ],
    "files": [
     {
@@ -109586,14 +109994,24 @@
      "kind": "schematic",
      "rev": "",
      "sha": "06841cb1d96f57572bf0cff0508383ad64458bb67b1e14069e310877328e7dab",
-     "msg_id": 6818
+     "msg_id": 6945
+    },
+    {
+     "name": "Dell_Inspiron_15_3567_Wistron_Vegas_SKLKBL_15341_SD_schematic.rar",
+     "size": 2768825,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "aadd35527a692bca3170f075b832c54962cd48171633bacdb69c0ee241f733a2",
+     "msg_id": 6946
     }
    ],
    "notes": [
-    "Схема Wistron Vegas"
+    "Схема Wistron Vegas",
+    "Принципиальная схема ноутбука"
    ],
    "post_ids": [
-    6818
+    6945,
+    6946
    ]
   },
   "ROGG751JY": {
@@ -109621,7 +110039,8 @@
   "GAX99SOCFORCELN2": {
    "board": "Gigabyte GA-X99-SOC FORCE-LN2",
    "models": [
-    "Gigabyte GA-X99-SOC FORCE-LN2"
+    "Gigabyte GA-X99-SOC FORCE-LN2",
+    "GA-X99-SOC FORCE-LN2"
    ],
    "files": [
     {
@@ -109630,7 +110049,15 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "9550e70a6b76a36125780567aa7584f02b2abc3621ce3ee014f2d5aea1d609dc",
-     "msg_id": 6823
+     "msg_id": 6954
+    },
+    {
+     "name": "GIGABYTE GA-X99-SOC FORCE-LN2 REV. 1.0.zip",
+     "size": 1370652,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "4f8b8b77d9299d082e338e6b7ebca024ee09b953b2c6a15ef602b773cef5ae79",
+     "msg_id": 6955
     },
     {
      "name": "GIGABYTE GA-X99-SOC FORCE-LN2 REV. 1.02.zip",
@@ -109638,15 +110065,26 @@
      "kind": "schematic",
      "rev": "REV 1.02",
      "sha": "9c64706a2519e4a346d050bb94c25cb0bd66646b5ffb170a49b5fe08b8089aac",
-     "msg_id": 6824
+     "msg_id": 6956
+    },
+    {
+     "name": "GIGABYTE GA-X99-SOC FORCE-LN2 REV. 1.02.zip",
+     "size": 2171557,
+     "kind": "schematic",
+     "rev": "REV 1.02",
+     "sha": "42a4dc9278fc35c53fd86ec08dc5c278db61c839ba03dbbd65607f19b4eacbad",
+     "msg_id": 6957
     }
    ],
    "notes": [
-    "Схема платы"
+    "Схема платы",
+    "Схема материнской платы"
    ],
    "post_ids": [
-    6823,
-    6824
+    6954,
+    6955,
+    6956,
+    6957
    ]
   },
   "GAX99PHOENIXSLI": {
@@ -110739,6 +111177,911 @@
    ],
    "post_ids": [
     6944
+   ]
+  },
+  "1517": {
+   "board": "1517",
+   "models": [
+    "Inspiron 7590"
+   ],
+   "files": [
+    {
+     "name": "Dell_Inspiron_7590_Wistron_Jedi_1517_WHL_U_18718_schematic_&_boardview.rar",
+     "size": 37369568,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "ac9c788a1b282d410dc619d2c086a7c442a8371577639c0e47f83cb0f7dbb13b",
+     "msg_id": 6947
+    }
+   ],
+   "notes": [
+    "Схема и boardview ноутбука"
+   ],
+   "post_ids": [
+    6947
+   ]
+  },
+  "GAX99UD3": {
+   "board": "GA-X99-UD3",
+   "models": [
+    "GA-X99-UD3"
+   ],
+   "files": [
+    {
+     "name": "GIGABYTE GA-X99-UD3 REV. 1.0.zip",
+     "size": 1145497,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "5e287bc5f34235a764329f364d0f39a2d5584674fa3d7af4595a3bdd3008a813",
+     "msg_id": 6958
+    }
+   ],
+   "notes": [
+    "Схема материнской платы"
+   ],
+   "post_ids": [
+    6958
+   ]
+  },
+  "ZXG31LM": {
+   "board": "ZX-G31LM",
+   "models": [
+    "ZX-G31LM"
+   ],
+   "files": [
+    {
+     "name": "Abit ZX-G31LM Rev1.4.zip",
+     "size": 552983,
+     "kind": "schematic",
+     "rev": "REV 1.4",
+     "sha": "de10bd02a8c2532f6659603578f95fe13b3ef504fa6b1766691f6d9278592454",
+     "msg_id": 6959
+    }
+   ],
+   "notes": [
+    "Схема материнской платы"
+   ],
+   "post_ids": [
+    6959
+   ]
+  },
+  "A880G": {
+   "board": "A880G",
+   "models": [
+    "A88PC-M3S"
+   ],
+   "files": [
+    {
+     "name": "biostar_a88pc-m3s_a880g_rev_6.1_sch.rar",
+     "size": 827484,
+     "kind": "schematic",
+     "rev": "REV 6.1",
+     "sha": "2a0333a59b9c2c61e87b23c33079f80a6962fe82bf5c57004e40235ddaf133c4",
+     "msg_id": 6960
+    }
+   ],
+   "notes": [
+    "Схема материнской платы"
+   ],
+   "post_ids": [
+    6960
+   ]
+  },
+  "A770L3": {
+   "board": "A770L3",
+   "models": [
+    "A78XB-A3S"
+   ],
+   "files": [
+    {
+     "name": "biostar_a78xb-a3s_a770l3_rev_0.6_sch.rar",
+     "size": 939093,
+     "kind": "schematic",
+     "rev": "REV 0.6",
+     "sha": "1e87e46e2ed020962ee530f39f46bc18fa68af9b4c007f838bd21a09bd960dc8",
+     "msg_id": 6961
+    }
+   ],
+   "notes": [
+    "Схема материнской платы"
+   ],
+   "post_ids": [
+    6961
+   ]
+  },
+  "A780L3B": {
+   "board": "A780L3B",
+   "models": [
+    "A78LD-M3S"
+   ],
+   "files": [
+    {
+     "name": "biostar_a78ld-m3s_a780l3b_rev_7.1_sch.rar",
+     "size": 1351065,
+     "kind": "schematic",
+     "rev": "REV 7.1",
+     "sha": "b36890b39b0b7f1a835af2f7caf579b6bf2a8d3c9215416ab478f68566360cd3",
+     "msg_id": 6962
+    }
+   ],
+   "notes": [
+    "Схема материнской платы"
+   ],
+   "post_ids": [
+    6962
+   ]
+  },
+  "A78LDM": {
+   "board": "A78LD-M",
+   "models": [
+    "A78LD-M"
+   ],
+   "files": [
+    {
+     "name": "Biostar_A78LD-M.rar",
+     "size": 1370429,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "9282c0966630057f0427e07538c83ab90a08f4a7be5059b100a2a2848c77aa3e",
+     "msg_id": 6963
+    }
+   ],
+   "notes": [
+    "Схема материнской платы"
+   ],
+   "post_ids": [
+    6963
+   ]
+  },
+  "A78LCM": {
+   "board": "A78LC-M",
+   "models": [
+    "A78LC-M"
+   ],
+   "files": [
+    {
+     "name": "Biostar_A78LC-M.rar",
+     "size": 648697,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "753f627bb0828db967c7b2307a72d3e41b5622a7ecb4ee6a230323f11e411c45",
+     "msg_id": 6964
+    }
+   ],
+   "notes": [
+    "Схема материнской платы"
+   ],
+   "post_ids": [
+    6964
+   ]
+  },
+  "A78LAA": {
+   "board": "A78LA-A",
+   "models": [
+    "A78LA-A"
+   ],
+   "files": [
+    {
+     "name": "Biostar_A78LA-A.rar",
+     "size": 1227616,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "69657e4fc6bffcfc8dd882016f0d32de8488e713edeaa735b17d6a0ac6de975d",
+     "msg_id": 6965
+    }
+   ],
+   "notes": [
+    "Схема материнской платы"
+   ],
+   "post_ids": [
+    6965
+   ]
+  },
+  "A78GAM2T": {
+   "board": "A78GA-M2T",
+   "models": [
+    "A78GA-M2T"
+   ],
+   "files": [
+    {
+     "name": "biostar_a78ga-m2t_rev_6.4_sch.rar",
+     "size": 679818,
+     "kind": "schematic",
+     "rev": "REV 6.4",
+     "sha": "02979e4e7f22eb572d57b9bf37b23100596fe3efb450bcfb00eb43b9fe64cd09",
+     "msg_id": 6966
+    }
+   ],
+   "notes": [
+    "Схема материнской платы"
+   ],
+   "post_ids": [
+    6966
+   ]
+  },
+  "A78DGA2T": {
+   "board": "A78DG-A2T",
+   "models": [
+    "A78DG-A2T"
+   ],
+   "files": [
+    {
+     "name": "biostar_a78dg-a2t_rev_6.0_sch.rar",
+     "size": 623219,
+     "kind": "schematic",
+     "rev": "REV 6.0",
+     "sha": "20909ee598592ff68adfd84f94c5e0018cd31dd0d45462621c506bd004626e5f",
+     "msg_id": 6967
+    }
+   ],
+   "notes": [
+    "Схема материнской платы"
+   ],
+   "post_ids": [
+    6967
+   ]
+  },
+  "IB85DMHS": {
+   "board": "IB85D-MHS",
+   "models": [
+    "B85MG"
+   ],
+   "files": [
+    {
+     "name": "Biostar B85MG (IB85D-MHS) Rev 0.6 .rar",
+     "size": 975592,
+     "kind": "schematic",
+     "rev": "REV 0.6",
+     "sha": "f5d41eba1f4a08730fc2172173d22f9b669f66cf5f0138d920ffa106ac786cf9",
+     "msg_id": 6968
+    }
+   ],
+   "notes": [
+    "Схема материнской платы"
+   ],
+   "post_ids": [
+    6968
+   ]
+  },
+  "A78LDM2S": {
+   "board": "A78LD-M2S",
+   "models": [
+    "A78LD-M2S"
+   ],
+   "files": [
+    {
+     "name": "Biostar A78LD-M2S Rev.6.2 .rar",
+     "size": 905818,
+     "kind": "schematic",
+     "rev": "REV 6.2",
+     "sha": "7c624c367abfd9bbcfa65782102888a67fe9f858f9e1dfbdfbab6e63279f70f4",
+     "msg_id": 6969
+    }
+   ],
+   "notes": [
+    "Схема материнской платы"
+   ],
+   "post_ids": [
+    6969
+   ]
+  },
+  "LAC361P": {
+   "board": "LA-C361P",
+   "models": [
+    "XPS",
+    "XPS 15 9550",
+    "P56f"
+   ],
+   "files": [
+    {
+     "name": "Dell_XPS_15_9550_LA_C361P_Rev_0_0_M00_Also_XPS_P56f_Schematics.rar",
+     "size": 1688601,
+     "kind": "schematic",
+     "rev": "REV 0.0",
+     "sha": "e0760bd0ae914307be30e095e6fb244f0be0949bab71f5e326011c0eb513037b",
+     "msg_id": 6970
+    },
+    {
+     "name": "Dell XPS Boardview LA-C361P R10-0731.brd.rar",
+     "size": 16527298,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "667993c192c7800699a2d4a5eb97fb2b1d49979b6affed1c33492c8a06420d22",
+     "msg_id": 6971
+    }
+   ],
+   "notes": [
+    "Boardview платы ноутбука",
+    "Схема и boardview ноутбука"
+   ],
+   "post_ids": [
+    6970,
+    6971
+   ]
+  },
+  "DA0P1BMB6D0": {
+   "board": "DA0P1BMB6D0",
+   "models": [
+    "HP 14-bs100TX"
+   ],
+   "files": [
+    {
+     "name": "HP 14-bs100TX Quanta 0P1B DA0P1BMB6D0 RevD KBL R17M_H4G.rar",
+     "size": 2663241,
+     "kind": "bios",
+     "rev": "REV D",
+     "sha": "31cbc7e1b3bd66807d849972ab3246718543742e15307284d1ce35d6bb67e3fd",
+     "msg_id": 6972
+    }
+   ],
+   "notes": [
+    "HP 14-bs100TX BIOS dump"
+   ],
+   "post_ids": [
+    6972
+   ]
+  },
+  "GAA55MDS2": {
+   "board": "GA-A55M-DS2",
+   "models": [],
+   "files": [
+    {
+     "name": "GIGABYTE GA-A55M-DS2 REV 2.0 (PDF BOARDVIEW).rar",
+     "size": 133140,
+     "kind": "boardview",
+     "rev": "REV 2.0",
+     "sha": "185ee45f5958ecb590eb2c12426397206de29e7d4ca73ab7240a21c7d3cb3925",
+     "msg_id": 6973
+    }
+   ],
+   "notes": [
+    "Gigabyte motherboard boardview"
+   ],
+   "post_ids": [
+    6973
+   ]
+  },
+  "GAAB350GAMING3": {
+   "board": "GA-AB350-GAMING-3",
+   "models": [],
+   "files": [
+    {
+     "name": "GIGABYTE GA-AB350 GAMING 3 R101.rar",
+     "size": 1313370,
+     "kind": "bios",
+     "rev": "REV R101",
+     "sha": "5d4e5d807d517c351efb508cde359e1c883f63f0b2dbe449d69a3de387ac4bcf",
+     "msg_id": 6974
+    }
+   ],
+   "notes": [
+    "Gigabyte motherboard BIOS dump"
+   ],
+   "post_ids": [
+    6974
+   ]
+  },
+  "GAX99UD5WIFI": {
+   "board": "GA-X99-UD5-WIFI",
+   "models": [],
+   "files": [
+    {
+     "name": "GIGABYTE GA-X99-UD5 WIFI REV. 1.0.zip",
+     "size": 1387777,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "877acc2d84a145727377ad401b5af7519535290383e392a78f0f00cef8f0e847",
+     "msg_id": 6984
+    },
+    {
+     "name": "GIGABYTE GA-X99-UD5 WIFI REV. 1.1.zip",
+     "size": 2101120,
+     "kind": "schematic",
+     "rev": "REV 1.1",
+     "sha": "374960f690bc2b2c5e6424ac6a73ef4eb202764fe9251e888257fb456124b10b",
+     "msg_id": 6985
+    }
+   ],
+   "notes": [
+    "Gigabyte motherboard schematic"
+   ],
+   "post_ids": [
+    6984,
+    6985
+   ]
+  },
+  "GAX99UD7WIFI": {
+   "board": "GA-X99-UD7-WIFI",
+   "models": [],
+   "files": [
+    {
+     "name": "GIGABYTE GA-X99-UD7 WIFI REV. 1.0 (PDF BOARDVIEW).zip",
+     "size": 721802,
+     "kind": "boardview",
+     "rev": "REV 1.0",
+     "sha": "f7db60371a4bfeb872e90272a8d1f50128100e3693b085147c4b2c68cb59a8fd",
+     "msg_id": 6986
+    }
+   ],
+   "notes": [
+    "Gigabyte motherboard boardview"
+   ],
+   "post_ids": [
+    6986
+   ]
+  },
+  "GAZ68XUD3B3": {
+   "board": "GA-Z68X-UD3-B3",
+   "models": [],
+   "files": [
+    {
+     "name": "GIGABYTE GA-Z68X-UD3-B3-R102.rar",
+     "size": 1120085,
+     "kind": "bios",
+     "rev": "REV R102",
+     "sha": "dc1bbcebab069c6e605e5af3b3f1724a986553a81b6a6a8bb3d8f56a6b8ad5f6",
+     "msg_id": 6987
+    }
+   ],
+   "notes": [
+    "Gigabyte motherboard BIOS dump"
+   ],
+   "post_ids": [
+    6987
+   ]
+  },
+  "82000923A": {
+   "board": "820-00923-A",
+   "models": [
+    "A1706"
+   ],
+   "files": [
+    {
+     "name": "APPLE A1706 820-00923-A BRD.zip",
+     "size": 216617,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "414ac3a5aac8e3058e8bbdf3c1898b21aa11b65a5ae18855b07c9e3b91b32905",
+     "msg_id": 6988
+    }
+   ],
+   "notes": [
+    "Apple MacBook boardview"
+   ],
+   "post_ids": [
+    6988
+   ]
+  },
+  "70PXG2N1A01": {
+   "board": "70-PXG2N1-A01",
+   "models": [
+    "SBC-310M"
+   ],
+   "files": [
+    {
+     "name": "ASROCK SBC-310M I5-4300U REV. 1.04 70-PXG2N1-A01 (BOARDVIEW).zip",
+     "size": 308996,
+     "kind": "boardview",
+     "rev": "REV 1.04",
+     "sha": "2ee3102921f45795b1f1cf0ce7d198e3109efe75b376b6b0a64a4dc54fe6784f",
+     "msg_id": 7002
+    }
+   ],
+   "notes": [
+    "ASRock industrial boardview"
+   ],
+   "post_ids": [
+    7002
+   ]
+  },
+  "70BXG2S0A03": {
+   "board": "70-BXG2S0-A03",
+   "models": [
+    "NUC 6100U"
+   ],
+   "files": [
+    {
+     "name": "ASROCK SKL U -NUC 6100U REV. 1.02 70-BXG2S0-A03 (BOARDVIEW).zip",
+     "size": 321497,
+     "kind": "boardview",
+     "rev": "REV 1.02",
+     "sha": "45ab5cbebabebade61b559c6f3650e1b6c6155b9c5ce3c522e9d165288f671fb",
+     "msg_id": 7003
+    }
+   ],
+   "notes": [
+    "ASRock NUC boardview"
+   ],
+   "post_ids": [
+    7003
+   ]
+  },
+  "70PXG2P1A01": {
+   "board": "70-PXG2P1-A01",
+   "models": [
+    "UTX-110E"
+   ],
+   "files": [
+    {
+     "name": "ASROCK UTX-110E E3815 REV 1.02 70-PXG2P1-A01 (BOARDVIEW).zip",
+     "size": 302683,
+     "kind": "boardview",
+     "rev": "REV 1.02",
+     "sha": "0c23ba867e2a61801498847207f57268488088d4001932342c798f8d5ef279ab",
+     "msg_id": 7004
+    }
+   ],
+   "notes": [
+    "ASRock industrial boardview"
+   ],
+   "post_ids": [
+    7004
+   ]
+  },
+  "70MXGLS0A01": {
+   "board": "70-MXGLS0-A01",
+   "models": [
+    "X79 CHAMPION"
+   ],
+   "files": [
+    {
+     "name": "ASROCK X79 CHAMPION REV 1.04 70-MXGLS0-A01 (BOARDVIEW).rar",
+     "size": 785550,
+     "kind": "boardview",
+     "rev": "REV 1.04",
+     "sha": "4553b8de6db61b741dd848ade80944e8b43f3f4985a02f0781e11daa21133d9d",
+     "msg_id": 7005
+    },
+    {
+     "name": "ASROCK X79 CHAMPION_REV 1.04 70-MXGLS0-A01 (BOARDVIEW).rar",
+     "size": 785550,
+     "kind": "boardview",
+     "rev": "REV 1.04",
+     "sha": "758e9f57596d8df8c468eb318570064f2f0cca66f829a708a670c4e5e906c213",
+     "msg_id": 7006
+    }
+   ],
+   "notes": [
+    "ASRock motherboard boardview"
+   ],
+   "post_ids": [
+    7005,
+    7006
+   ]
+  },
+  "70MXGL80A01": {
+   "board": "70-MXGL80-A01",
+   "models": [
+    "X79 EXTREME6"
+   ],
+   "files": [
+    {
+     "name": "ASROCK X79 EXTREME6 REV 1.05 70-MXGL80-A01 (BOARDVIEW).rar",
+     "size": 771738,
+     "kind": "boardview",
+     "rev": "REV 1.05",
+     "sha": "1920ccf644454c68d544dfeae9e705e48df3c1f470870f6ae988368efff559b3",
+     "msg_id": 7007
+    }
+   ],
+   "notes": [
+    "ASRock motherboard boardview"
+   ],
+   "post_ids": [
+    7007
+   ]
+  },
+  "70MXGJL0A04": {
+   "board": "70-MXGJL0-A04",
+   "models": [
+    "ASROCK X79 EXTREME9"
+   ],
+   "files": [
+    {
+     "name": "ASROCK X79 EXTREME9 REV 1.04 70-MXGJL0-A04 (BOARDVIEW).rar",
+     "size": 1428405,
+     "kind": "boardview",
+     "rev": "REV 1.04",
+     "sha": "89dfdc7b82cfc03ba08de4bb4405660966508ba9f17f22656113bdacc3782f2e",
+     "msg_id": 7008
+    }
+   ],
+   "notes": [
+    "Boardview для Asrock X79"
+   ],
+   "post_ids": [
+    7008
+   ]
+  },
+  "70MXGVL0A01": {
+   "board": "70-MXGVL0-A01",
+   "models": [
+    "ASROCK X99 EXTREME4"
+   ],
+   "files": [
+    {
+     "name": "ASROCK X99 EXTREME4 70-MXGVL0-A01 REV 1.02 (BOARDVIEW).rar",
+     "size": 553839,
+     "kind": "boardview",
+     "rev": "REV 1.02",
+     "sha": "513ba225c9a8a0fa2ea5138d79c5051fedb8c94e2a0ead9ab01a6e484a082076",
+     "msg_id": 7009
+    }
+   ],
+   "notes": [
+    "Boardview для Asrock X99"
+   ],
+   "post_ids": [
+    7009
+   ]
+  },
+  "70MXB380A01": {
+   "board": "70-MXB380-A01",
+   "models": [
+    "ASROCK X99 TAICHI"
+   ],
+   "files": [
+    {
+     "name": "ASROCK X99 TAICHI REV 1.01 70-MXB380-A01 (BOARDVIEW).rar",
+     "size": 532431,
+     "kind": "boardview",
+     "rev": "REV 1.01",
+     "sha": "bba3575f7267a6fda82d7f7a0823ca6ac71f4803014715750f46ddf5a0f4d276",
+     "msg_id": 7010
+    }
+   ],
+   "notes": [
+    "Boardview для Asrock X99"
+   ],
+   "post_ids": [
+    7010
+   ]
+  },
+  "70MXGW50A02": {
+   "board": "70-MXGW50-A02",
+   "models": [
+    "ASROCK X99X KILLER"
+   ],
+   "files": [
+    {
+     "name": "ASROCK X99X KILLER REV 1.07 70-MXGW50-A02 (BOARDVIEW).rar",
+     "size": 1156019,
+     "kind": "boardview",
+     "rev": "REV 1.07",
+     "sha": "95926ed18576fa7243e5700d5e2641ef636c4ebdcd0e6180e1683de371e9ec2f",
+     "msg_id": 7011
+    }
+   ],
+   "notes": [
+    "Boardview для Asrock X99"
+   ],
+   "post_ids": [
+    7011
+   ]
+  },
+  "70MXB550C02": {
+   "board": "70-MXB550-C02",
+   "models": [
+    "ASROCK X370 GAMING K4"
+   ],
+   "files": [
+    {
+     "name": "ASROCK X370 GAMING K4 (70-MXB550-C02) REV. 1.03 (BOARDVIEW).rar",
+     "size": 541093,
+     "kind": "boardview",
+     "rev": "REV 1.03",
+     "sha": "a6fdf19880b9a75e1f995552644100fc50f560c817fd08a16b863a2939493bdb",
+     "msg_id": 7012
+    }
+   ],
+   "notes": [
+    "Boardview для Asrock X370"
+   ],
+   "post_ids": [
+    7012
+   ]
+  },
+  "70MXB500A02": {
+   "board": "70-MXB500-A02",
+   "models": [
+    "ASROCK X370 TAICHI"
+   ],
+   "files": [
+    {
+     "name": "ASROCK X370 TAICHI 70-MXB500-A02 REV 1.05 (BOARDVIEW).rar",
+     "size": 570802,
+     "kind": "boardview",
+     "rev": "REV 1.05",
+     "sha": "fae25e3a414e3c4768065758ad81167bb9d97f5a2c3751671502c6713be2fcfc",
+     "msg_id": 7013
+    }
+   ],
+   "notes": [
+    "Boardview для Asrock X370"
+   ],
+   "post_ids": [
+    7013
+   ]
+  },
+  "ASROCKX399TAICHI": {
+   "board": "ASROCK X399 TAICHI",
+   "models": [
+    "ASROCK X399 TAICHI"
+   ],
+   "files": [
+    {
+     "name": "ASROCK X399 REV 1.02 TAICHI (BOARDVIEW).rar",
+     "size": 691873,
+     "kind": "boardview",
+     "rev": "REV 1.02",
+     "sha": "7f9cbfe6f767636fb2fc347cb94ed8842939437a81048c9f78a6cc256296d4d7",
+     "msg_id": 7014
+    }
+   ],
+   "notes": [
+    "Boardview для Asrock X399"
+   ],
+   "post_ids": [
+    7014
+   ]
+  },
+  "70MXGJ40A11": {
+   "board": "70-MXGJ40-A11",
+   "models": [
+    "ASROCK Z68 PRO3"
+   ],
+   "files": [
+    {
+     "name": "ASROCK Z68 PRO3 1.03 70-MXGJ40-A11 (BOARDVIEW).rar",
+     "size": 512852,
+     "kind": "boardview",
+     "rev": "REV 1.03",
+     "sha": "e7d3e7232096ef93a19b03ee9c14f04e479285234efde9f50dabb02928282456",
+     "msg_id": 7015
+    }
+   ],
+   "notes": [
+    "Boardview для Asrock Z68"
+   ],
+   "post_ids": [
+    7015
+   ]
+  },
+  "70MXGJZ0A02": {
+   "board": "70-MXGJZ0-A02",
+   "models": [
+    "ASROCK Z68 PRO3 GEN3"
+   ],
+   "files": [
+    {
+     "name": "ASROCK Z68 PRO3 GEN3 REV 1.01 70-MXGJZ0-A02 (BOARDVIEW).rar",
+     "size": 452177,
+     "kind": "boardview",
+     "rev": "REV 1.01",
+     "sha": "6eed1ffdd49c3c14ff57d4be8ee4cc826757de62e6ff90fe87d3c16b26089226",
+     "msg_id": 7016
+    }
+   ],
+   "notes": [
+    "Boardview для Asrock Z68"
+   ],
+   "post_ids": [
+    7016
+   ]
+  },
+  "80MXGN60A1A01": {
+   "board": "80-MXGN60-A1A01",
+   "models": [
+    "ASROCK Z77 EXTREME3"
+   ],
+   "files": [
+    {
+     "name": "ASROCK Z77 EXTREME3 REV 1.06 80-MXGN60-A1A01 (BOARDVIEW).zip",
+     "size": 430029,
+     "kind": "boardview",
+     "rev": "REV 1.06",
+     "sha": "22641abb96ae9232fa3e74f44a9a94e05363e7b2fb865e17ad69c238914cb319",
+     "msg_id": 7017
+    }
+   ],
+   "notes": [
+    "Boardview для Asrock Z77"
+   ],
+   "post_ids": [
+    7017
+   ]
+  },
+  "70MXB5Q0A01": {
+   "board": "70-MXB5Q0-A01",
+   "models": [
+    "ASROCK X399 PROFESSIONAL GAMING"
+   ],
+   "files": [
+    {
+     "name": "ASROCK_X399_PROFESSIONAL_GAMING_REV_1_02_70_MXB5Q0_A01_BOARDVIEW.zip",
+     "size": 675643,
+     "kind": "boardview",
+     "rev": "REV 1.02",
+     "sha": "392b5783830bc381457556872a1378b514ab12f39282c333c8b2977a1dc9c32d",
+     "msg_id": 7022
+    }
+   ],
+   "notes": [
+    "Boardview для Asrock X399"
+   ],
+   "post_ids": [
+    7022
+   ]
+  },
+  "DAY23AMB6F0": {
+   "board": "DAY23AMB6F0",
+   "models": [
+    "HP Pavilion 15-P"
+   ],
+   "files": [
+    {
+     "name": "HP Pavilion 15-P Quanta Y23 DAY23AMB6F0 DAY23AMB6C0 Rev 1A.rar",
+     "size": 1176682,
+     "kind": "other",
+     "rev": "REV 1A",
+     "sha": "c06743f28da19239d83f4e38e49d792dd0da8141715daf6bf125c4f9767535f8",
+     "msg_id": 7023
+    }
+   ],
+   "notes": [
+    "Файлы для HP Pavilion 15-P"
+   ],
+   "post_ids": [
+    7023
+   ]
+  },
+  "P8B75V": {
+   "board": "P8B75-V",
+   "models": [
+    "ASUS P8B75-V"
+   ],
+   "files": [
+    {
+     "name": "P8B75-V_1.00.rar",
+     "size": 150603,
+     "kind": "other",
+     "rev": "REV 1.00",
+     "sha": "ff30691cd2619b99b1906eb94430ebcb22c2f54d51061165dd94030202e4322a",
+     "msg_id": 7024
+    },
+    {
+     "name": "P8B75-V_2.00.rar",
+     "size": 174065,
+     "kind": "other",
+     "rev": "REV 2.00",
+     "sha": "01f6a01d81396fdd0dad1aba75dfcce72d002fa6bb8ffeb440a097a5b7036179",
+     "msg_id": 7025
+    },
+    {
+     "name": "P8B75-V_2.01.rar",
+     "size": 160053,
+     "kind": "other",
+     "rev": "REV 2.01",
+     "sha": "e870a5b1470ef436d2b68d294c026dd933aedfe55f755a752930cb61a420a4ac",
+     "msg_id": 7026
+    },
+    {
+     "name": "P8B75-V_2.04.rar",
+     "size": 159563,
+     "kind": "other",
+     "rev": "REV 2.04",
+     "sha": "aba666de0d02b5769a6d450f5a847ca2e0ce06e66304452f2d615e9aa10f7237",
+     "msg_id": 7027
+    }
+   ],
+   "notes": [
+    "Дамп или архив для ASUS P8B75-V"
+   ],
+   "post_ids": [
+    7024,
+    7025,
+    7026,
+    7027
    ]
   }
  },
@@ -112597,6 +113940,11 @@
    "channel": "schematicslaptop",
    "msg_id": 5007,
    "name": "Pegatron IPISB-AG, r1.06.brd.zip"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 5024,
+   "name": "IPPSB-SFA.rar"
   }
  ],
  "fails": {},
