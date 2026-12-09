@@ -3,7 +3,7 @@
   "BIOSARCHIVE_PHOTOS": 582,
   "videocard_notebook_resistance": 469,
   "biosarchive": 1085,
-  "schematicslaptop": 5160
+  "schematicslaptop": 5180
  },
  "files": {
   "69c59ac25f5eb60cb9d24401ae5971bfcc6201980b10b22a0cf242a4ca9fab67": {
@@ -19781,6 +19781,86 @@
   "e80a974782cb70409eb2eff70e0c4fbfed0d3cacc2654f8f0f0b383842ec3cea": {
    "board": "60MIB1M0",
    "name": "ASUS M2A-VM HDM (BOARDVIEW).zip"
+  },
+  "7486ea7f37a50dcb02077f6bad875b7f9b77fb3a0899fba28fe252b51a64ed3c": {
+   "board": "M2N68AMPLUS",
+   "name": "ASUS M2N68-AM PLUS REV 2.00G (BOARDVIEW).rar"
+  },
+  "2cb819834ffc5a8a72d3ce8282685090ed16c6f63da446e5c8c4c3c1b5bb8ea3": {
+   "board": "M2N68AMPLUS",
+   "name": "ASUS M2N68-AM PLUS REV 2.01G (BOARDVIEW).rar"
+  },
+  "cb394ad6fc2c899a1e91e9a2162b7c4451bfb068a2f0452908c7fa0e58252adb": {
+   "board": "M2N68AMPLUS",
+   "name": "ASUS M2N68-AM PLUS REV 3.01G (BOARDVIEW).rar"
+  },
+  "bf2add6bed1b38a456365f81d4d263b0d003b7aca0e867b9f09b8d6188340ace": {
+   "board": "M2N68AM",
+   "name": "ASUS M2N68-AM REV 2.00G (BOARDVIEW).zip"
+  },
+  "cd126fb07c63d57c372f7a5888f291ea3cc71793b5768b30a418d9a1bf59232e": {
+   "board": "60MIB1LUF01",
+   "name": "ASUS M2N68-LA 60-MIB1LU-F01 REV 3.02A (BOARDVIEW).zip"
+  },
+  "bbbb061c39fbed0a14723e3f67f93802e8416afa4793d33a62736a920909155f": {
+   "board": "SABERTOOTHZ77",
+   "name": "ASUS SABERTOOTH Z77 REV 1.02 (BOARDVIEW).zip"
+  },
+  "257997aeb3e3f7bd7d3b224522cc52afda9f2114fcd39f44919b5d4cc047a273": {
+   "board": "SABERTOOTHZ77",
+   "name": "ASUS SABERTOOTH Z77 REV 1.02A (BOARDVIEW).zip"
+  },
+  "96694e1667a0fbfe5203f23d982f9731fa6227121cec917e6058b2823aa8d190": {
+   "board": "SABERTOOTHZ77",
+   "name": "ASUS SABERTOOTH Z77 REV 1.02C (BOARDVIEW).zip"
+  },
+  "1e6df6159e56a533a8e6ecf5e469ca5df83fa2d41c9444190dc2bab600d3f1cd": {
+   "board": "SABERTOOTHZ87",
+   "name": "ASUS SABERTOOTH Z87 REV 1.05 (BOARDVIEW).zip"
+  },
+  "1adde2dc0192da049dbb8383a202f1a8e994d46766a1f9f8caf3e087ba6c8dc8": {
+   "board": "SABERTOOTHZ87",
+   "name": "ASUS SABERTOOTH Z87 REV 1.05A (BOARDVIEW).zip"
+  },
+  "ebfafaa6cafd58eb3f77dcaf54771473203d16a6706a866146b4a8755e30193b": {
+   "board": "SABERTOOTHZ97",
+   "name": "ASUS SABERTOOTH Z97 MARK 1 REV 1.03 (BOARDVIEW).zip"
+  },
+  "3729f74be31ba7e449af2a4946511e14a92e985b64e3cb7674c09e6df7caf380": {
+   "board": "SABERTOOTHZ97",
+   "name": "ASUS SABERTOOTH Z97 MARK S REV 1.00 (BOARDVIEW).zip"
+  },
+  "531a5b50fc40486bf6f8f26c83c650a0f91f376777df7c78c36e97aeef25c295": {
+   "board": "SABERTOOTHZ97",
+   "name": "ASUS SABERTOOTH Z97 MARK-S RG.rar"
+  },
+  "644112f52730a4c40afab15e88aeb1ababd0aff8d1ef87f9964deefd9c5c0842": {
+   "board": "SABERTOOTHZ97",
+   "name": "ASUS SABERTOOTH_Z97 MARK 2 REV 1.01A (BOARDVIEW).zip"
+  },
+  "75b243fecac116821e962467a3145436c579eb5d8e9ba256ae7c572647aeae10": {
+   "board": "SP4BGLMX",
+   "name": "ASUS SP4BGL-MX REV 1.00 .rar"
+  },
+  "f534537b320c3add18844a3a2c07eb0b58e0fd0460992bc896be469e24778a4c": {
+   "board": "M2N68AMSE2",
+   "name": "ASUS M2N68-AM SE2 REV 2.00G (BOARDVIEW).rar"
+  },
+  "c343c59df2c75bac803ff83d71ca9bec8c561922fc06d2e9242cec85085c3b48": {
+   "board": "UX310UV",
+   "name": "Asus UX310UV UX310UA UX310UQ Rev 2.0 BoardView(.fz).rar"
+  },
+  "acb4abc6f52e75644431496b4424a5f93769e6545655d621ed5ecdf8144ac59f": {
+   "board": "LA9981P",
+   "name": "LA-9981P R10.rar"
+  },
+  "0fca139d42d509b3a7e39d1c4deb33c3d15109d3bf7acff11c43a8a735b78284": {
+   "board": "DOE40HSW",
+   "name": "DOE40-HSW 12307-2 VKJ89.rar"
+  },
+  "bc02308df6b7746444167e8ddf375db825fa1a25ce9d31d70291227e991a8c88": {
+   "board": "MS1691",
+   "name": "MSI X600 MS-1691 MS-16911 r10 MSI 16911 boardview.rar"
   }
  },
  "doc_ids": {
@@ -25547,7 +25627,27 @@
   "5841704294826379872": "3959b50347cb9b9d0c9c0806bcea3d2f861a8e1c32c53887277a70dc30e3d7d8",
   "5841704294826379873": "11529904e6a9e9642bc023b2cca7d2d1db9a8ecbc1d608843e17b60b217d527e",
   "5841704294826379875": "5b44dc505d66bc87cc81a0797375298a0a3dff886757d109c764af086ea3e8cb",
-  "5841704294826379876": "e80a974782cb70409eb2eff70e0c4fbfed0d3cacc2654f8f0f0b383842ec3cea"
+  "5841704294826379876": "e80a974782cb70409eb2eff70e0c4fbfed0d3cacc2654f8f0f0b383842ec3cea",
+  "5841704294826379877": "7486ea7f37a50dcb02077f6bad875b7f9b77fb3a0899fba28fe252b51a64ed3c",
+  "5841704294826379878": "2cb819834ffc5a8a72d3ce8282685090ed16c6f63da446e5c8c4c3c1b5bb8ea3",
+  "5841704294826379879": "cb394ad6fc2c899a1e91e9a2162b7c4451bfb068a2f0452908c7fa0e58252adb",
+  "5841704294826379880": "bf2add6bed1b38a456365f81d4d263b0d003b7aca0e867b9f09b8d6188340ace",
+  "5841704294826379881": "cd126fb07c63d57c372f7a5888f291ea3cc71793b5768b30a418d9a1bf59232e",
+  "5841704294826379882": "bbbb061c39fbed0a14723e3f67f93802e8416afa4793d33a62736a920909155f",
+  "5841704294826379883": "257997aeb3e3f7bd7d3b224522cc52afda9f2114fcd39f44919b5d4cc047a273",
+  "5841704294826379884": "96694e1667a0fbfe5203f23d982f9731fa6227121cec917e6058b2823aa8d190",
+  "5841704294826379885": "1e6df6159e56a533a8e6ecf5e469ca5df83fa2d41c9444190dc2bab600d3f1cd",
+  "5841704294826379886": "1adde2dc0192da049dbb8383a202f1a8e994d46766a1f9f8caf3e087ba6c8dc8",
+  "5841704294826379887": "ebfafaa6cafd58eb3f77dcaf54771473203d16a6706a866146b4a8755e30193b",
+  "5841704294826379888": "3729f74be31ba7e449af2a4946511e14a92e985b64e3cb7674c09e6df7caf380",
+  "5841704294826379890": "531a5b50fc40486bf6f8f26c83c650a0f91f376777df7c78c36e97aeef25c295",
+  "5841704294826379891": "644112f52730a4c40afab15e88aeb1ababd0aff8d1ef87f9964deefd9c5c0842",
+  "5841704294826379892": "75b243fecac116821e962467a3145436c579eb5d8e9ba256ae7c572647aeae10",
+  "5841704294826379893": "f534537b320c3add18844a3a2c07eb0b58e0fd0460992bc896be469e24778a4c",
+  "5841326406423807967": "c343c59df2c75bac803ff83d71ca9bec8c561922fc06d2e9242cec85085c3b48",
+  "5841326406423808007": "acb4abc6f52e75644431496b4424a5f93769e6545655d621ed5ecdf8144ac59f",
+  "5843578206237493726": "0fca139d42d509b3a7e39d1c4deb33c3d15109d3bf7acff11c43a8a735b78284",
+  "5843578206237493734": "bc02308df6b7746444167e8ddf375db825fa1a25ce9d31d70291227e991a8c88"
  },
  "boards": {
   "NMA331": {
@@ -77884,7 +77984,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "fb85bd44c7215a992ea675fe8e5817ce5dcf3dad367d1d9433f5d7a70a40cfbf",
-     "msg_id": 5179
+     "msg_id": 7173
     },
     {
      "name": "Compal LA-9981P_LA-9982P_REV 0.2.rar",
@@ -77892,16 +77992,26 @@
      "kind": "schematic",
      "rev": "REV 0.2",
      "sha": "18752bf8528dbb1fc4c8d2cac0b6b566d738d653d25a4c9a5a17403b936d9b55",
-     "msg_id": 5180
+     "msg_id": 7174
+    },
+    {
+     "name": "LA-9981P R10.rar",
+     "size": 256171,
+     "kind": "other",
+     "rev": "REV 1.0",
+     "sha": "acb4abc6f52e75644431496b4424a5f93769e6545655d621ed5ecdf8144ac59f",
+     "msg_id": 7175
     }
    ],
    "notes": [
     "Схема платы",
-    "Схема платы Compal LA-9981P"
+    "Схема платы Compal LA-9981P",
+    "Файл платы LA-9981P"
    ],
    "post_ids": [
-    5179,
-    5180
+    7173,
+    7174,
+    7175
    ]
   },
   "LA5573P": {
@@ -107801,22 +107911,34 @@
   },
   "M2N68AM": {
    "board": "M2N68-AM",
-   "models": [],
+   "models": [
+    "M2N68-AM"
+   ],
    "files": [
+    {
+     "name": "ASUS M2N68-AM REV 2.00G (BOARDVIEW).zip",
+     "size": 131757,
+     "kind": "boardview",
+     "rev": "REV 2",
+     "sha": "bf2add6bed1b38a456365f81d4d263b0d003b7aca0e867b9f09b8d6188340ace",
+     "msg_id": 7158
+    },
     {
      "name": "M2N68-AM_SE2_2.00G.fz.zip",
      "size": 126898,
      "kind": "boardview",
      "rev": "REV 2.00G",
      "sha": "bc747e6aab14132874925d1c5a66b5e0e1ae5f231fdd74583eb4daa33326d15f",
-     "msg_id": 6406
+     "msg_id": 7159
     }
    ],
    "notes": [
-    "Схема материнской платы"
+    "Схема материнской платы",
+    "Boardview платы M2N68-AM"
    ],
    "post_ids": [
-    6406
+    7158,
+    7159
    ]
   },
   "MSV328": {
@@ -113783,6 +113905,304 @@
    ],
    "post_ids": [
     7154
+   ]
+  },
+  "M2N68AMPLUS": {
+   "board": "M2N68-AM-PLUS",
+   "models": [
+    "M2N68-AM PLUS"
+   ],
+   "files": [
+    {
+     "name": "ASUS M2N68-AM PLUS REV 2.00G (BOARDVIEW).rar",
+     "size": 130824,
+     "kind": "boardview",
+     "rev": "REV 2",
+     "sha": "7486ea7f37a50dcb02077f6bad875b7f9b77fb3a0899fba28fe252b51a64ed3c",
+     "msg_id": 7155
+    },
+    {
+     "name": "ASUS M2N68-AM PLUS REV 2.01G (BOARDVIEW).rar",
+     "size": 130766,
+     "kind": "boardview",
+     "rev": "REV 2",
+     "sha": "2cb819834ffc5a8a72d3ce8282685090ed16c6f63da446e5c8c4c3c1b5bb8ea3",
+     "msg_id": 7156
+    },
+    {
+     "name": "ASUS M2N68-AM PLUS REV 3.01G (BOARDVIEW).rar",
+     "size": 137018,
+     "kind": "boardview",
+     "rev": "REV 3",
+     "sha": "cb394ad6fc2c899a1e91e9a2162b7c4451bfb068a2f0452908c7fa0e58252adb",
+     "msg_id": 7157
+    }
+   ],
+   "notes": [
+    "Boardview платы M2N68-AM PLUS"
+   ],
+   "post_ids": [
+    7155,
+    7156,
+    7157
+   ]
+  },
+  "60MIB1LUF01": {
+   "board": "60-MIB1LU-F01",
+   "models": [
+    "M2N68-LA"
+   ],
+   "files": [
+    {
+     "name": "ASUS M2N68-LA 60-MIB1LU-F01 REV 3.02A (BOARDVIEW).zip",
+     "size": 239715,
+     "kind": "boardview",
+     "rev": "REV 3",
+     "sha": "cd126fb07c63d57c372f7a5888f291ea3cc71793b5768b30a418d9a1bf59232e",
+     "msg_id": 7160
+    }
+   ],
+   "notes": [
+    "Boardview платы M2N68-LA"
+   ],
+   "post_ids": [
+    7160
+   ]
+  },
+  "SABERTOOTHZ77": {
+   "board": "SABERTOOTH-Z77",
+   "models": [
+    "SABERTOOTH Z77"
+   ],
+   "files": [
+    {
+     "name": "ASUS SABERTOOTH Z77 REV 1.02A (BOARDVIEW).zip",
+     "size": 190943,
+     "kind": "boardview",
+     "rev": "REV 1",
+     "sha": "257997aeb3e3f7bd7d3b224522cc52afda9f2114fcd39f44919b5d4cc047a273",
+     "msg_id": 7161
+    },
+    {
+     "name": "ASUS SABERTOOTH Z77 REV 1.02C (BOARDVIEW).zip",
+     "size": 208453,
+     "kind": "boardview",
+     "rev": "REV 1",
+     "sha": "96694e1667a0fbfe5203f23d982f9731fa6227121cec917e6058b2823aa8d190",
+     "msg_id": 7162
+    },
+    {
+     "name": "ASUS SABERTOOTH Z77 REV 1.02 (BOARDVIEW).zip",
+     "size": 177240,
+     "kind": "boardview",
+     "rev": "REV 1.02",
+     "sha": "bbbb061c39fbed0a14723e3f67f93802e8416afa4793d33a62736a920909155f",
+     "msg_id": 7163
+    }
+   ],
+   "notes": [
+    "Boardview платы SABERTOOTH Z77"
+   ],
+   "post_ids": [
+    7161,
+    7162,
+    7163
+   ]
+  },
+  "SABERTOOTHZ87": {
+   "board": "SABERTOOTH-Z87",
+   "models": [
+    "SABERTOOTH Z87"
+   ],
+   "files": [
+    {
+     "name": "ASUS SABERTOOTH Z87 REV 1.05A (BOARDVIEW).zip",
+     "size": 205394,
+     "kind": "boardview",
+     "rev": "REV 1",
+     "sha": "1adde2dc0192da049dbb8383a202f1a8e994d46766a1f9f8caf3e087ba6c8dc8",
+     "msg_id": 7164
+    },
+    {
+     "name": "ASUS SABERTOOTH Z87 REV 1.05 (BOARDVIEW).zip",
+     "size": 205354,
+     "kind": "boardview",
+     "rev": "REV 1.05",
+     "sha": "1e6df6159e56a533a8e6ecf5e469ca5df83fa2d41c9444190dc2bab600d3f1cd",
+     "msg_id": 7165
+    }
+   ],
+   "notes": [
+    "Boardview платы SABERTOOTH Z87"
+   ],
+   "post_ids": [
+    7164,
+    7165
+   ]
+  },
+  "SABERTOOTHZ97": {
+   "board": "SABERTOOTH-Z97",
+   "models": [
+    "SABERTOOTH Z97 MARK 1",
+    "SABERTOOTH Z97 MARK S",
+    "SABERTOOTH Z97 MARK-S",
+    "SABERTOOTH Z97 MARK 2"
+   ],
+   "files": [
+    {
+     "name": "ASUS SABERTOOTH_Z97 MARK 2 REV 1.01A (BOARDVIEW).zip",
+     "size": 210533,
+     "kind": "boardview",
+     "rev": "REV 1",
+     "sha": "644112f52730a4c40afab15e88aeb1ababd0aff8d1ef87f9964deefd9c5c0842",
+     "msg_id": 7166
+    },
+    {
+     "name": "ASUS SABERTOOTH Z97 MARK S REV 1.00 (BOARDVIEW).zip",
+     "size": 219391,
+     "kind": "boardview",
+     "rev": "REV 1.00",
+     "sha": "3729f74be31ba7e449af2a4946511e14a92e985b64e3cb7674c09e6df7caf380",
+     "msg_id": 7167
+    },
+    {
+     "name": "ASUS SABERTOOTH Z97 MARK 1 REV 1.03 (BOARDVIEW).zip",
+     "size": 219582,
+     "kind": "boardview",
+     "rev": "REV 1.03",
+     "sha": "ebfafaa6cafd58eb3f77dcaf54771473203d16a6706a866146b4a8755e30193b",
+     "msg_id": 7168
+    },
+    {
+     "name": "ASUS SABERTOOTH Z97 MARK-S RG.rar",
+     "size": 975568,
+     "kind": "other",
+     "rev": "",
+     "sha": "531a5b50fc40486bf6f8f26c83c650a0f91f376777df7c78c36e97aeef25c295",
+     "msg_id": 7169
+    }
+   ],
+   "notes": [
+    "Boardview платы SABERTOOTH Z97 MARK 1",
+    "Boardview платы SABERTOOTH Z97 MARK S",
+    "Файл платы SABERTOOTH Z97 MARK-S",
+    "Boardview платы SABERTOOTH Z97 MARK 2"
+   ],
+   "post_ids": [
+    7166,
+    7167,
+    7168,
+    7169
+   ]
+  },
+  "SP4BGLMX": {
+   "board": "SP4BGL-MX",
+   "models": [],
+   "files": [
+    {
+     "name": "ASUS SP4BGL-MX REV 1.00 .rar",
+     "size": 431036,
+     "kind": "other",
+     "rev": "REV 1.00",
+     "sha": "75b243fecac116821e962467a3145436c579eb5d8e9ba256ae7c572647aeae10",
+     "msg_id": 7170
+    }
+   ],
+   "notes": [
+    "Файл платы SP4BGL-MX"
+   ],
+   "post_ids": [
+    7170
+   ]
+  },
+  "M2N68AMSE2": {
+   "board": "M2N68-AM-SE2",
+   "models": [
+    "M2N68-AM SE2"
+   ],
+   "files": [
+    {
+     "name": "ASUS M2N68-AM SE2 REV 2.00G (BOARDVIEW).rar",
+     "size": 125860,
+     "kind": "boardview",
+     "rev": "REV 2",
+     "sha": "f534537b320c3add18844a3a2c07eb0b58e0fd0460992bc896be469e24778a4c",
+     "msg_id": 7171
+    }
+   ],
+   "notes": [
+    "Boardview платы M2N68-AM SE2"
+   ],
+   "post_ids": [
+    7171
+   ]
+  },
+  "UX310UV": {
+   "board": "UX310UV",
+   "models": [
+    "UX310UV",
+    "UX310UA",
+    "UX310UQ"
+   ],
+   "files": [
+    {
+     "name": "Asus UX310UV UX310UA UX310UQ Rev 2.0 BoardView(.fz).rar",
+     "size": 185844,
+     "kind": "boardview",
+     "rev": "REV 2.0",
+     "sha": "c343c59df2c75bac803ff83d71ca9bec8c561922fc06d2e9242cec85085c3b48",
+     "msg_id": 7172
+    }
+   ],
+   "notes": [
+    "Boardview плат UX310系列"
+   ],
+   "post_ids": [
+    7172
+   ]
+  },
+  "DOE40HSW": {
+   "board": "DOE40-HSW",
+   "models": [],
+   "files": [
+    {
+     "name": "DOE40-HSW 12307-2 VKJ89.rar",
+     "size": 3956766,
+     "kind": "other",
+     "rev": "",
+     "sha": "0fca139d42d509b3a7e39d1c4deb33c3d15109d3bf7acff11c43a8a735b78284",
+     "msg_id": 7176
+    }
+   ],
+   "notes": [
+    "Файл платы DOE40-HSW"
+   ],
+   "post_ids": [
+    7176
+   ]
+  },
+  "MS1691": {
+   "board": "MS-1691",
+   "models": [
+    "X600",
+    "MS-1691",
+    "MS-16911"
+   ],
+   "files": [
+    {
+     "name": "MSI X600 MS-1691 MS-16911 r10 MSI 16911 boardview.rar",
+     "size": 125868,
+     "kind": "boardview",
+     "rev": "REV 1.0",
+     "sha": "bc02308df6b7746444167e8ddf375db825fa1a25ce9d31d70291227e991a8c88",
+     "msg_id": 7177
+    }
+   ],
+   "notes": [
+    "Boardview платы MS-1691"
+   ],
+   "post_ids": [
+    7177
    ]
   }
  },
