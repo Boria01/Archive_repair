@@ -51,7 +51,7 @@ jobs:
           STATE_FILE: "archive_state_v2.json"
           MAX_RUNTIME_MIN: "300"        # запас ~55 мин до timeout-minutes на финальный flush и коммит
           MAX_MESSAGES_PER_RUN: "2000"
-          AI_BATCH_SIZE: "20"
+          AI_BATCH_SIZE: "50"
           AI_MIN_INTERVAL: "3.5"
           FULL_HASH_MB: "64"
           AI_TIMEOUT: "60"
