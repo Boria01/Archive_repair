@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       cleanup_mode:
-        description: "Режим проверки дублей (off / dry / apply)"
+        description: "Проверка дублей в целевом канале (off / dry / apply)"
         required: false
         default: "off"
         type: choice
@@ -15,13 +15,14 @@ on:
   schedule:
     - cron: "0 */6 * * *"
 
+# Один запуск за раз; следующий ждёт в очереди, а не отменяет текущий.
 concurrency:
   group: archive-sync-lock
   cancel-in-progress: false
 
 permissions:
-  contents: write
-  actions: write
+  contents: write   # коммит archive_state_v2.json
+  actions: write    # перезапуск самого себя через gh workflow run
 
 jobs:
   sync:
@@ -29,19 +30,19 @@ jobs:
     timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+          cache: pip
+
       - name: Install dependencies
-        run: |
-          if [ -f requirements.txt ]; then
-            pip install -r requirements.txt cryptg
-          else
-            pip install requests telethon cryptg
-          fi
+        run: pip install requests telethon cryptg
+
       - name: Run automatic archive sync
         id: sync_step
         env:
+          PYTHONUNBUFFERED: "1"
           TG_API_ID: ${{ secrets.TG_API_ID }}
           TG_API_HASH: ${{ secrets.TG_API_HASH }}
           TG_SESSION: ${{ secrets.TG_SESSION }}
@@ -49,14 +50,16 @@ jobs:
           GEMINI_MODELS: "gemini-3.5-flash-lite"
           TARGET_CHANNEL_ID: ${{ secrets.TARGET_CHANNEL_ID }}
           STATE_FILE: "archive_state_v2.json"
-          MAX_RUNTIME_MIN: "320"
+          MAX_RUNTIME_MIN: "300"        # запас ~55 мин до timeout-minutes на финальный flush и коммит
           MAX_MESSAGES_PER_RUN: "2000"
+          AI_BATCH_SIZE: "5"
           FULL_HASH_MB: "64"
           AI_TIMEOUT: "60"
           MAX_AI_ATTEMPTS: "6"
           CLEANUP_MODE: ${{ inputs.cleanup_mode || 'off' }}
           ORPHAN_SCAN: "2000"
         run: python auto_sync.py
+
       - name: Commit state
         if: always()
         run: |
@@ -68,10 +71,13 @@ jobs:
             git pull --rebase origin "${{ github.ref_name }}"
             git push
           fi
+
+      # Скрипт пишет has_more=true в $GITHUB_OUTPUT, если остались необработанные сообщения
+      # и в этом запуске был прогресс (защита от бесконечной цепочки при постоянной ошибке).
       - name: Trigger next run if archive not finished
         if: always() && steps.sync_step.outputs.has_more == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           sleep 10
-          gh workflow run "Automatic archive sync" --ref "${{ github.ref_name }}"
+          gh workflow run "${{ github.workflow }}" --ref "${{ github.ref_name }}"
