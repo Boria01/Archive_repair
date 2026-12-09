@@ -3,7 +3,7 @@
   "BIOSARCHIVE_PHOTOS": 582,
   "videocard_notebook_resistance": 469,
   "biosarchive": 1085,
-  "schematicslaptop": 5140
+  "schematicslaptop": 5160
  },
  "files": {
   "69c59ac25f5eb60cb9d24401ae5971bfcc6201980b10b22a0cf242a4ca9fab67": {
@@ -19705,6 +19705,82 @@
   "60bad47f469be1403591f3ee504de2b261af68146583813090029a43d65673d1": {
    "board": "LA5271P",
    "name": "ACER_ASPIRE_4336Z_4736Z_4937Z_COMPAL_LA_5271P_KALG1_REV_0_2SEC_2.rar"
+  },
+  "69062b459dd3574a49e411491b753aff0a0dad342d1b073ecd75cd3459f8ddc0": {
+   "board": "X555DG",
+   "name": "asus_x555dg_rev_2.0_boardview.rar"
+  },
+  "b272b994b1272a1b9427db306735448e739104e42f90467b574c3c4e888ed4c3": {
+   "board": "60NB06Y0",
+   "name": "X550ZE_2.0 Rev 2.0 (60NB06Y0-MB1401).rar"
+  },
+  "1db5b19db874c82a4e9fa99a733f1568907a531f3714e2250d8ff439d9a6d455": {
+   "board": "X455LJ",
+   "name": "ASUS X455LJ (BOARDVIEW).rar"
+  },
+  "dfb96228bb2fd3797b93c22414819f3c1a10bff2994b7e642019d6c1a335e63e": {
+   "board": "X550L",
+   "name": "ASUS X550L X550LC REV 2.0.rar"
+  },
+  "18d468827a7f2c59c7a6930d87066ddb42d1b2c8a6a314d7f2436b676512cd5e": {
+   "board": "60NB02F0",
+   "name": "ASUS X550LA 60-NB02-F0 R2.0 BOARDVIEW.zip"
+  },
+  "ff5eeb8c929a4b487ced8a92c8cc741dec561ecaaf1909656b298db72b299bf3": {
+   "board": "X550LD",
+   "name": "ASUS X550LD REV 1.01 1.2  2.0  3.0.rar"
+  },
+  "2b56c5624327d693096bbef3bd4109b8580de9f388d2b0b526645e80665d4549": {
+   "board": "X552MJ",
+   "name": "ASUS X552MJ (X550MD REV 1.3).rar"
+  },
+  "ada99d963876fe3a31403a9aba1ef41e21e982e608d217bcfb2c3eb4a538ce24": {
+   "board": "X555LD",
+   "name": "ASUS X555LD (REPAIR GUIDE).rar"
+  },
+  "9b1a91221a44789d23802f4386ffb9ea8c3f1c1409041685a39371d712387350": {
+   "board": "X556UJ",
+   "name": "ASUS X556UJ (REPAIR GUIDE).rar"
+  },
+  "1a4e05dc8824308e6ca05dd3f6e73205b5a17bb7ce490238473485dfcb8e258f": {
+   "board": "X750LB",
+   "name": "ASUS X750LA X750LB (PEGATRON X750LB LA  REV 1.1).rar"
+  },
+  "d757bf1c09224dc465e3bb3ee250c3cc04fbc563ddfcb718f8357e6e0c568f8b": {
+   "board": "X751LD",
+   "name": "ASUS X751LD REV 2.0 (BOARDVIEW).zip"
+  },
+  "371d6bc2ee3e2ada2631bfad65c7540c642cd5e7cd44642de1ab150a8dc6bcfe": {
+   "board": "60SB01A0SB0A0N",
+   "name": "ASUS Z9PE-D8 WS 60SB01A0-SB0A0N REV 1.04 (BOARDVIEW).rar"
+  },
+  "a91a0b337f7b666df2e5ced7c4ed2704b7b29a4f4448943e7a0c7007fc9344ab": {
+   "board": "Z62HA",
+   "name": "ASUS Z62HA.rar"
+  },
+  "2ee67a8a06f1fe2d2d43f8302eb7282275c5cdf8a875a52706d0f03977b0b81a": {
+   "board": "Z77A",
+   "name": "ASUS Z77-A REV 1.01 (BOARDVIEW).rar"
+  },
+  "e95a11d359482ca1587ac14eb4c8b82b11b6e7908fd44a87c7041799df473db6": {
+   "board": "Z87A",
+   "name": "ASUS Z87-A (BOARDVIEW).rar"
+  },
+  "3959b50347cb9b9d0c9c0806bcea3d2f861a8e1c32c53887277a70dc30e3d7d8": {
+   "board": "Z87A",
+   "name": "ASUS Z87-A (REPAIR GUIDE).rar"
+  },
+  "11529904e6a9e9642bc023b2cca7d2d1db9a8ecbc1d608843e17b60b217d527e": {
+   "board": "Z87C",
+   "name": "ASUS Z87-C (BOARDVIEW).rar"
+  },
+  "5b44dc505d66bc87cc81a0797375298a0a3dff886757d109c764af086ea3e8cb": {
+   "board": "M2A74AMSE",
+   "name": "ASUS M2A74-AM SE REV 1.00 A01 (BOARDVIEW).rar"
+  },
+  "e80a974782cb70409eb2eff70e0c4fbfed0d3cacc2654f8f0f0b383842ec3cea": {
+   "board": "60MIB1M0",
+   "name": "ASUS M2A-VM HDM (BOARDVIEW).zip"
   }
  },
  "doc_ids": {
@@ -25451,7 +25527,27 @@
   "5839452495012694422": "5065d6fb7a20bc3a5bbd45a6b8f162baef7ff9ec7e502c862b300235187a8717",
   "5839452495012694423": "da105f37b250605745c9e8c33f7d55683087ae948845ee9d0e5f1c9303009957",
   "5839452495012694424": "da7f2c044f3ac33b5d44132aede7b7b229a0ce6eb15a7c92256f8a2e6841a16d",
-  "5841704294826379811": "60bad47f469be1403591f3ee504de2b261af68146583813090029a43d65673d1"
+  "5841704294826379811": "60bad47f469be1403591f3ee504de2b261af68146583813090029a43d65673d1",
+  "5841704294826379874": "unsorted",
+  "5841704294826379815": "69062b459dd3574a49e411491b753aff0a0dad342d1b073ecd75cd3459f8ddc0",
+  "5841704294826379856": "b272b994b1272a1b9427db306735448e739104e42f90467b574c3c4e888ed4c3",
+  "5841704294826379857": "1db5b19db874c82a4e9fa99a733f1568907a531f3714e2250d8ff439d9a6d455",
+  "5841704294826379858": "dfb96228bb2fd3797b93c22414819f3c1a10bff2994b7e642019d6c1a335e63e",
+  "5841704294826379859": "18d468827a7f2c59c7a6930d87066ddb42d1b2c8a6a314d7f2436b676512cd5e",
+  "5841704294826379860": "ff5eeb8c929a4b487ced8a92c8cc741dec561ecaaf1909656b298db72b299bf3",
+  "5841704294826379861": "2b56c5624327d693096bbef3bd4109b8580de9f388d2b0b526645e80665d4549",
+  "5841704294826379863": "ada99d963876fe3a31403a9aba1ef41e21e982e608d217bcfb2c3eb4a538ce24",
+  "5841704294826379864": "9b1a91221a44789d23802f4386ffb9ea8c3f1c1409041685a39371d712387350",
+  "5841704294826379865": "1a4e05dc8824308e6ca05dd3f6e73205b5a17bb7ce490238473485dfcb8e258f",
+  "5841704294826379866": "d757bf1c09224dc465e3bb3ee250c3cc04fbc563ddfcb718f8357e6e0c568f8b",
+  "5841704294826379868": "371d6bc2ee3e2ada2631bfad65c7540c642cd5e7cd44642de1ab150a8dc6bcfe",
+  "5841704294826379869": "a91a0b337f7b666df2e5ced7c4ed2704b7b29a4f4448943e7a0c7007fc9344ab",
+  "5841704294826379870": "2ee67a8a06f1fe2d2d43f8302eb7282275c5cdf8a875a52706d0f03977b0b81a",
+  "5841704294826379871": "e95a11d359482ca1587ac14eb4c8b82b11b6e7908fd44a87c7041799df473db6",
+  "5841704294826379872": "3959b50347cb9b9d0c9c0806bcea3d2f861a8e1c32c53887277a70dc30e3d7d8",
+  "5841704294826379873": "11529904e6a9e9642bc023b2cca7d2d1db9a8ecbc1d608843e17b60b217d527e",
+  "5841704294826379875": "5b44dc505d66bc87cc81a0797375298a0a3dff886757d109c764af086ea3e8cb",
+  "5841704294826379876": "e80a974782cb70409eb2eff70e0c4fbfed0d3cacc2654f8f0f0b383842ec3cea"
  },
  "boards": {
   "NMA331": {
@@ -31703,7 +31799,8 @@
     "Boardview платы",
     "Boardview ноутбука X555LD",
     "Boardview and disable onboard RAM instructions",
-    "Disable onboard RAM guide"
+    "Disable onboard RAM guide",
+    "Руководство по ремонту X555LD"
    ],
    "files": [
     {
@@ -31712,7 +31809,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "6bc6e0b5bce121c759a62f25c379782e05f34f52f2d4fd77228ff0dd7b915b8b",
-     "msg_id": 5023
+     "msg_id": 7120
     },
     {
      "name": "x555ld _ok 3.3_ n15v-gm-s-a2_8M.BIN",
@@ -31721,7 +31818,7 @@
      "kind": "bios",
      "rev": "REV 2.0",
      "sha": "chan-259-8388608",
-     "msg_id": 5024
+     "msg_id": 7121
     },
     {
      "name": "x555ld rev 2.0 ok.bin",
@@ -31730,7 +31827,7 @@
      "kind": "bios",
      "rev": "REV 2.0",
      "sha": "chan-260-8388608",
-     "msg_id": 5025
+     "msg_id": 7122
     },
     {
      "name": "x555ld. n15v-gm-s-a2.ok.ok.bin",
@@ -31739,7 +31836,7 @@
      "kind": "bios",
      "rev": "REV 2.0",
      "sha": "chan-258-8388608",
-     "msg_id": 5026
+     "msg_id": 7123
     },
     {
      "name": "X555LD.bin",
@@ -31748,7 +31845,7 @@
      "kind": "bios",
      "rev": "REV 2.0",
      "sha": "chan-257-8388608",
-     "msg_id": 5027
+     "msg_id": 7124
     },
     {
      "name": "Asus A555L=8=X555LD Rev 3.3 Nvidia N15V-GM-S-A2.zip",
@@ -31756,7 +31853,7 @@
      "kind": "bios",
      "rev": "REV 3.3",
      "sha": "237d1b7424ec4ae68f7c0bfb389f8fd55eeb0cac3e9ba6e2bca1265f91677065",
-     "msg_id": 5028
+     "msg_id": 7125
     },
     {
      "name": "Asus=128=X555LD Rev 3.3 IT8585 (EC).zip",
@@ -31764,7 +31861,7 @@
      "kind": "bios",
      "rev": "REV 3.3",
      "sha": "2bcf6c4fa23206816f838340592950e1a929d24706eabd5cd149cc4e6a139152",
-     "msg_id": 5029
+     "msg_id": 7126
     },
     {
      "name": "Asus X555LD repair guide.pdf",
@@ -31772,7 +31869,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "b72c18e8adb97e52793b80c50cd80d1c142a0c908c75979e62c30289ddca76fe",
-     "msg_id": 5030
+     "msg_id": 7127
     },
     {
      "name": "Asus X555LD=1=repair guide.pdf",
@@ -31780,7 +31877,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "11a568aacb265b0e777d43d638f6e8c7f307c114c4d156dfa7b596a261a72930",
-     "msg_id": 5031
+     "msg_id": 7128
     },
     {
      "name": "Asus x555ld_x555lp=1=Rev 3.6_Repair Guide.pdf",
@@ -31788,7 +31885,7 @@
      "kind": "schematic",
      "rev": "REV 3",
      "sha": "9d5a191eb7cc8f46d350c6ecde2586785afcb497aeadebd96474467a3eefa643",
-     "msg_id": 5032
+     "msg_id": 7129
     },
     {
      "name": "asus _X555LD_1.2.rar",
@@ -31796,7 +31893,7 @@
      "kind": "boardview",
      "rev": "REV 1.2",
      "sha": "d4663fdb1ffcef3ececb4f4a3d287b9130c76da1f1330cdde29544f44b4d487d",
-     "msg_id": 5033
+     "msg_id": 7130
     },
     {
      "name": "asus _X555LD_2.0.rar",
@@ -31804,7 +31901,7 @@
      "kind": "boardview",
      "rev": "REV 2.0",
      "sha": "11ec7362ebba1e854e13acf4676986913eabb8c76b65ab7f882ed2536ded52b8",
-     "msg_id": 5034
+     "msg_id": 7131
     },
     {
      "name": "ASUS W519L X555LD REV 2.0 Disable RAM.zip",
@@ -31812,7 +31909,7 @@
      "kind": "boardview",
      "rev": "REV 2.0",
      "sha": "628f3d5aae882730f22a73ea2cea6c1d56c13868083b2e20c4488b1200d3bf97",
-     "msg_id": 5035
+     "msg_id": 7132
     },
     {
      "name": "Asus X555LD Disable RAM Fz.zip",
@@ -31820,7 +31917,7 @@
      "kind": "boardview",
      "rev": "REV 2.0",
      "sha": "f0c4e03fff3d403b2aa4f911a210edcb53dd4d33a879c6daac43fba6560ec00c",
-     "msg_id": 5036
+     "msg_id": 7133
     },
     {
      "name": "asus _X555LD_3.1.zip",
@@ -31828,7 +31925,7 @@
      "kind": "boardview",
      "rev": "REV 3.1",
      "sha": "52e2e81d7e9e67b2a9a099c9f44d7b4e772262b57b1df8a6c9ce57a8ec6a8348",
-     "msg_id": 5037
+     "msg_id": 7134
     },
     {
      "name": "ASUS X555LD Rev 3.6 BoardView.rar",
@@ -31836,7 +31933,15 @@
      "kind": "boardview",
      "rev": "REV 3.6",
      "sha": "bf8415a35251249a00b8f7d2becf2496d46b1c1b7f3c8e14b953bd0515fdf5b1",
-     "msg_id": 5038
+     "msg_id": 7135
+    },
+    {
+     "name": "ASUS X555LD (REPAIR GUIDE).rar",
+     "size": 1309715,
+     "kind": "other",
+     "rev": "",
+     "sha": "ada99d963876fe3a31403a9aba1ef41e21e982e608d217bcfb2c3eb4a538ce24",
+     "msg_id": 7136
     },
     {
      "name": "X555LD_2.0.rar",
@@ -31844,27 +31949,28 @@
      "kind": "other",
      "rev": "REV 2.0",
      "sha": "50e06f20470d7fa7efd3bc89d8a2b4b1873729125cbb5baebc178895e402ca7a",
-     "msg_id": 5039
+     "msg_id": 7137
     }
    ],
    "post_ids": [
-    5023,
-    5024,
-    5025,
-    5026,
-    5027,
-    5028,
-    5029,
-    5030,
-    5031,
-    5032,
-    5033,
-    5034,
-    5035,
-    5036,
-    5037,
-    5038,
-    5039
+    7120,
+    7121,
+    7122,
+    7123,
+    7124,
+    7125,
+    7126,
+    7127,
+    7128,
+    7129,
+    7130,
+    7131,
+    7132,
+    7133,
+    7134,
+    7135,
+    7136,
+    7137
    ]
   },
   "G60JX": {
@@ -51173,7 +51279,15 @@
      "kind": "schematic",
      "rev": "",
      "sha": "1c42d8fe69dfe2e93d1c156ffb7f1029aba93b1c9881683ae3891739360e355b",
-     "msg_id": 4937
+     "msg_id": 7114
+    },
+    {
+     "name": "ASUS X550LD REV 1.01 1.2  2.0  3.0.rar",
+     "size": 629907,
+     "kind": "schematic",
+     "rev": "REV 1.01",
+     "sha": "ff5eeb8c929a4b487ced8a92c8cc741dec561ecaaf1909656b298db72b299bf3",
+     "msg_id": 7115
     },
     {
      "name": "asus X550LD_1.1.rar",
@@ -51181,7 +51295,7 @@
      "kind": "boardview",
      "rev": "REV 1.1",
      "sha": "28c23119d65923ec38cf04f7b72bb6fdb5fa8bce351d4af4d8815fabd84450de",
-     "msg_id": 4938
+     "msg_id": 7116
     },
     {
      "name": "asus _X550LD_2.0.rar",
@@ -51189,7 +51303,7 @@
      "kind": "boardview",
      "rev": "REV 2.0",
      "sha": "0a094e5972503a07341c0cc503967ee0c2ee097472a31596e4b893443bc726a7",
-     "msg_id": 4939
+     "msg_id": 7117
     },
     {
      "name": "Asus P550L X550LD K550LD Rev 2.0 Disable RAM Fz.zip",
@@ -51197,19 +51311,21 @@
      "kind": "boardview",
      "rev": "REV 2.0",
      "sha": "7f54b8cef70b955522cfc4f6b51050d8535fbccf18e44dbc1b4aa6264ed62364",
-     "msg_id": 4940
+     "msg_id": 7118
     }
    ],
    "notes": [
     "Руководство по ремонту X550LD",
     "Boardview платы",
-    "Boardview and disable onboard RAM instructions"
+    "Boardview and disable onboard RAM instructions",
+    "Схема для X550LD разных ревизий"
    ],
    "post_ids": [
-    4937,
-    4938,
-    4939,
-    4940
+    7114,
+    7115,
+    7116,
+    7117,
+    7118
    ]
   },
   "X550MJ": {
@@ -53975,19 +54091,29 @@
    ],
    "files": [
     {
+     "name": "ASUS Z62HA.rar",
+     "size": 2962696,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "a91a0b337f7b666df2e5ced7c4ed2704b7b29a4f4448943e7a0c7007fc9344ab",
+     "msg_id": 7146
+    },
+    {
      "name": "Z62HA.pdf",
      "size": 1205344,
      "kind": "schematic",
      "rev": "",
      "sha": "0be86b30f41934bd7df4bde45fadeaaa1e0ccd4f961f086e578a8e0a89f031e3",
-     "msg_id": 1540
+     "msg_id": 7147
     }
    ],
    "notes": [
-    "Схема материнской платы Asus"
+    "Схема материнской платы Asus",
+    "Схема для Z62HA"
    ],
    "post_ids": [
-    1540
+    7146,
+    7147
    ]
   },
   "Z84F": {
@@ -59581,14 +59707,24 @@
      "kind": "boardview",
      "rev": "REV 2.0",
      "sha": "8f30f56b85a7c8b43dc5de16ea1827d8a87995e8c4f5151cf8950428bc1aa216",
-     "msg_id": 1944
+     "msg_id": 7112
+    },
+    {
+     "name": "ASUS X550LA 60-NB02-F0 R2.0 BOARDVIEW.zip",
+     "size": 202746,
+     "kind": "boardview",
+     "rev": "REV R2.0",
+     "sha": "18d468827a7f2c59c7a6930d87066ddb42d1b2c8a6a314d7f2436b676512cd5e",
+     "msg_id": 7113
     }
    ],
    "notes": [
-    "boardview"
+    "boardview",
+    "Boardview для X550LA"
    ],
    "post_ids": [
-    1944
+    7112,
+    7113
    ]
   },
   "F3SC": {
@@ -62137,14 +62273,24 @@
      "kind": "schematic",
      "rev": "",
      "sha": "dd19ee151d563504cf81837a69d139b7226d7c3a6a444211982958c1d14821df",
-     "msg_id": 2168
+     "msg_id": 7138
+    },
+    {
+     "name": "ASUS X556UJ (REPAIR GUIDE).rar",
+     "size": 773827,
+     "kind": "other",
+     "rev": "",
+     "sha": "9b1a91221a44789d23802f4386ffb9ea8c3f1c1409041685a39371d712387350",
+     "msg_id": 7139
     }
    ],
    "notes": [
-    "Схема и мануал Asus"
+    "Схема и мануал Asus",
+    "Руководство по ремонту X556UJ"
    ],
    "post_ids": [
-    2168
+    7138,
+    7139
    ]
   },
   "NMA211": {
@@ -65880,23 +66026,34 @@
   "60NB06Y0": {
    "board": "60NB06Y0",
    "models": [
-    "Asus X550ZE"
+    "Asus X550ZE",
+    "X550ZE"
    ],
    "files": [
+    {
+     "name": "X550ZE_2.0 Rev 2.0 (60NB06Y0-MB1401).rar",
+     "size": 187674,
+     "kind": "schematic",
+     "rev": "REV 2.0",
+     "sha": "b272b994b1272a1b9427db306735448e739104e42f90467b574c3c4e888ed4c3",
+     "msg_id": 7107
+    },
     {
      "name": "X550ZE_2.0 Rev 2.0 (60NB06Y0-MB1401).rar",
      "size": 141313,
      "kind": "other",
      "rev": "REV 2.0",
      "sha": "db042096cb6e3543c79f2a9ef793ea7961ad9bd31b9139990aacf7674d0ba369",
-     "msg_id": 2464
+     "msg_id": 7108
     }
    ],
    "notes": [
-    "Архив платы"
+    "Архив платы",
+    "Схема и boardview X550ZE"
    ],
    "post_ids": [
-    2464
+    7107,
+    7108
    ]
   },
   "BAD40HC": {
@@ -73446,16 +73603,25 @@
   "X751LD": {
    "board": "Asus X751LD",
    "models": [
-    "Asus X751LD"
+    "Asus X751LD",
+    "X751LD"
    ],
    "files": [
+    {
+     "name": "ASUS X751LD REV 2.0 (BOARDVIEW).zip",
+     "size": 201842,
+     "kind": "boardview",
+     "rev": "REV 2.0",
+     "sha": "d757bf1c09224dc465e3bb3ee250c3cc04fbc563ddfcb718f8357e6e0c568f8b",
+     "msg_id": 7141
+    },
     {
      "name": "asus_X751LD_2.0_boardview.rar",
      "size": 155205,
      "kind": "boardview",
      "rev": "REV 2.0",
      "sha": "916964c2412e33596badb0ab62fc6f8ce2e6d5feccaacdb931812d6d9a0d4b0b",
-     "msg_id": 5042
+     "msg_id": 7142
     },
     {
      "name": "Asus_X751LD_Rev2.0.zip",
@@ -73463,7 +73629,7 @@
      "kind": "boardview",
      "rev": "REV 2.0",
      "sha": "229df39d4ad1732c67c2dd3816a8a68f26b4e1547adfa3bd5b7bdddb744acd21",
-     "msg_id": 5043
+     "msg_id": 7143
     },
     {
      "name": "Asus X751LD Rev.2.0 Disable RAM.zip",
@@ -73471,18 +73637,20 @@
      "kind": "other",
      "rev": "REV 2.0",
      "sha": "6a200dae2e4ff5049193ddbaa96875fe232125ff42c8d3bd7b0dba28de674866",
-     "msg_id": 5044
+     "msg_id": 7144
     }
    ],
    "notes": [
     "Boardview Asus X751LD",
     "Boardview платы",
-    "Отключение встроенной памяти"
+    "Отключение встроенной памяти",
+    "Boardview для X751LD"
    ],
    "post_ids": [
-    5042,
-    5043,
-    5044
+    7141,
+    7142,
+    7143,
+    7144
    ]
   },
   "THINKPADT420": {
@@ -74826,23 +74994,44 @@
   "Z87A": {
    "board": "Z87-A",
    "models": [
-    "ASUS Z87-A"
+    "ASUS Z87-A",
+    "Z87-A"
    ],
    "files": [
+    {
+     "name": "ASUS Z87-A (BOARDVIEW).rar",
+     "size": 493389,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "e95a11d359482ca1587ac14eb4c8b82b11b6e7908fd44a87c7041799df473db6",
+     "msg_id": 7149
+    },
     {
      "name": "ASUS_Z87-A_REV 1.02.zip",
      "size": 149120,
      "kind": "boardview",
      "rev": "REV 1.02",
      "sha": "75d167207f92b281fcb2db3313f638d324b47a734eacf3b53ce08ad5014f2f19",
-     "msg_id": 3152
+     "msg_id": 7150
+    },
+    {
+     "name": "ASUS Z87-A (REPAIR GUIDE).rar",
+     "size": 1042884,
+     "kind": "other",
+     "rev": "",
+     "sha": "3959b50347cb9b9d0c9c0806bcea3d2f861a8e1c32c53887277a70dc30e3d7d8",
+     "msg_id": 7151
     }
    ],
    "notes": [
-    "Бордвью платы"
+    "Бордвью платы",
+    "Boardview для Z87-A",
+    "Руководство по ремонту Z87-A"
    ],
    "post_ids": [
-    3152
+    7149,
+    7150,
+    7151
    ]
   },
   "71RC14AS4T810": {
@@ -94754,19 +94943,29 @@
    ],
    "files": [
     {
+     "name": "ASUS X455LJ (BOARDVIEW).rar",
+     "size": 209588,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "1db5b19db874c82a4e9fa99a733f1568907a531f3714e2250d8ff439d9a6d455",
+     "msg_id": 7109
+    },
+    {
      "name": "Asus X455LJ Disable RAM Disable RAM Fz.zip",
      "size": 2024761,
      "kind": "boardview",
      "rev": "",
      "sha": "a25afc92dec006627bb77c108c3ddfd7ea54208a0899709d14af060140915d38",
-     "msg_id": 5001
+     "msg_id": 7110
     }
    ],
    "notes": [
-    "Disable onboard RAM guide"
+    "Disable onboard RAM guide",
+    "Boardview для X455LJ"
    ],
    "post_ids": [
-    5001
+    7109,
+    7110
    ]
   },
   "X550MD": {
@@ -113384,6 +113583,207 @@
    "post_ids": [
     7105
    ]
+  },
+  "X555DG": {
+   "board": "X555DG",
+   "models": [
+    "X555DG"
+   ],
+   "files": [
+    {
+     "name": "asus_x555dg_rev_2.0_boardview.rar",
+     "size": 1172304,
+     "kind": "boardview",
+     "rev": "REV 2.0",
+     "sha": "69062b459dd3574a49e411491b753aff0a0dad342d1b073ecd75cd3459f8ddc0",
+     "msg_id": 7106
+    }
+   ],
+   "notes": [
+    "Boardview для платы X555DG"
+   ],
+   "post_ids": [
+    7106
+   ]
+  },
+  "X550L": {
+   "board": "X550L",
+   "models": [
+    "X550L",
+    "X550LC"
+   ],
+   "files": [
+    {
+     "name": "ASUS X550L X550LC REV 2.0.rar",
+     "size": 204666,
+     "kind": "schematic",
+     "rev": "REV 2.0",
+     "sha": "dfb96228bb2fd3797b93c22414819f3c1a10bff2994b7e642019d6c1a335e63e",
+     "msg_id": 7111
+    }
+   ],
+   "notes": [
+    "Схема для X550L X550LC"
+   ],
+   "post_ids": [
+    7111
+   ]
+  },
+  "X552MJ": {
+   "board": "X552MJ",
+   "models": [
+    "X552MJ",
+    "X550MD"
+   ],
+   "files": [
+    {
+     "name": "ASUS X552MJ (X550MD REV 1.3).rar",
+     "size": 2515056,
+     "kind": "schematic",
+     "rev": "REV 1.3",
+     "sha": "2b56c5624327d693096bbef3bd4109b8580de9f388d2b0b526645e80665d4549",
+     "msg_id": 7119
+    }
+   ],
+   "notes": [
+    "Схема для X552MJ"
+   ],
+   "post_ids": [
+    7119
+   ]
+  },
+  "X750LB": {
+   "board": "X750LB",
+   "models": [
+    "X750LA",
+    "X750LB"
+   ],
+   "files": [
+    {
+     "name": "ASUS X750LA X750LB (PEGATRON X750LB LA  REV 1.1).rar",
+     "size": 1834362,
+     "kind": "schematic",
+     "rev": "REV 1.1",
+     "sha": "1a4e05dc8824308e6ca05dd3f6e73205b5a17bb7ce490238473485dfcb8e258f",
+     "msg_id": 7140
+    }
+   ],
+   "notes": [
+    "Схема для X750LA X750LB"
+   ],
+   "post_ids": [
+    7140
+   ]
+  },
+  "60SB01A0SB0A0N": {
+   "board": "60SB01A0-SB0A0N",
+   "models": [
+    "Z9PE-D8 WS"
+   ],
+   "files": [
+    {
+     "name": "ASUS Z9PE-D8 WS 60SB01A0-SB0A0N REV 1.04 (BOARDVIEW).rar",
+     "size": 322614,
+     "kind": "boardview",
+     "rev": "REV 1.04",
+     "sha": "371d6bc2ee3e2ada2631bfad65c7540c642cd5e7cd44642de1ab150a8dc6bcfe",
+     "msg_id": 7145
+    }
+   ],
+   "notes": [
+    "Boardview для материнской платы"
+   ],
+   "post_ids": [
+    7145
+   ]
+  },
+  "Z77A": {
+   "board": "Z77-A",
+   "models": [
+    "Z77-A"
+   ],
+   "files": [
+    {
+     "name": "ASUS Z77-A REV 1.01 (BOARDVIEW).rar",
+     "size": 166795,
+     "kind": "boardview",
+     "rev": "REV 1.01",
+     "sha": "2ee67a8a06f1fe2d2d43f8302eb7282275c5cdf8a875a52706d0f03977b0b81a",
+     "msg_id": 7148
+    }
+   ],
+   "notes": [
+    "Boardview для Z77-A"
+   ],
+   "post_ids": [
+    7148
+   ]
+  },
+  "Z87C": {
+   "board": "Z87-C",
+   "models": [
+    "Z87-C"
+   ],
+   "files": [
+    {
+     "name": "ASUS Z87-C (BOARDVIEW).rar",
+     "size": 308843,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "11529904e6a9e9642bc023b2cca7d2d1db9a8ecbc1d608843e17b60b217d527e",
+     "msg_id": 7152
+    }
+   ],
+   "notes": [
+    "Boardview для Z87-C"
+   ],
+   "post_ids": [
+    7152
+   ]
+  },
+  "M2A74AMSE": {
+   "board": "M2A74-AM SE",
+   "models": [
+    "M2A74-AM SE"
+   ],
+   "files": [
+    {
+     "name": "ASUS M2A74-AM SE REV 1.00 A01 (BOARDVIEW).rar",
+     "size": 130946,
+     "kind": "boardview",
+     "rev": "REV 1.00",
+     "sha": "5b44dc505d66bc87cc81a0797375298a0a3dff886757d109c764af086ea3e8cb",
+     "msg_id": 7153
+    }
+   ],
+   "notes": [
+    "Boardview для M2A74-AM SE"
+   ],
+   "post_ids": [
+    7153
+   ]
+  },
+  "60MIB1M0": {
+   "board": "60-MIB1M0",
+   "models": [
+    "M2A-VM HDMI"
+   ],
+   "files": [
+    {
+     "name": "ASUS M2A-VM HDM (BOARDVIEW).zip",
+     "size": 614880,
+     "kind": "boardview",
+     "rev": "REV 1.01G",
+     "sha": "e80a974782cb70409eb2eff70e0c4fbfed0d3cacc2654f8f0f0b383842ec3cea",
+     "msg_id": 7154
+    }
+   ],
+   "notes": [
+    "Boardview для M2A-VM HDMI"
+   ],
+   "post_ids": [
+    7154
+   ]
   }
  },
  "unsorted": [
@@ -115256,6 +115656,11 @@
    "channel": "schematicslaptop",
    "msg_id": 5104,
    "name": "ASUS F7Z - REV 2.0.rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 5158,
+   "name": "ASUS L5G L5H REV 1.0 .rar"
   }
  ],
  "fails": {},
