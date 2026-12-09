@@ -3,7 +3,7 @@
   "BIOSARCHIVE_PHOTOS": 582,
   "videocard_notebook_resistance": 477,
   "biosarchive": 1098,
-  "schematicslaptop": 10309
+  "schematicslaptop": 10339
  },
  "files": {
   "69c59ac25f5eb60cb9d24401ae5971bfcc6201980b10b22a0cf242a4ca9fab67": {
@@ -38325,6 +38325,122 @@
   "79a6fa9438db62cf0b72782fa47088603ad3504225b464c42f66e9f9671f3677": {
    "board": "MS14531",
    "name": "MS-14531 (VER 1.0) PDF .rar"
+  },
+  "5f892b9cc7340a6a6d9b9d5dec2a5b483fbb9a1abcead3ac16b601fb719eb86d": {
+   "board": "MS16R1",
+   "name": "MS-16R1 MS-16r11 _1.0_PDF .rar"
+  },
+  "ffe3f1b2ba9a68c9b0238a52f336e53691e75c89416b2c6fc0e10b883d1f013b": {
+   "board": "NG750JH",
+   "name": "ASUS NG750JH_MXM_N14E_GTX_2.1 (BDV)(.FZ) .rar"
+  },
+  "b49d309f75f8e4a78259a520fc6f55ea30324d064104bb975f74b100cac44d94": {
+   "board": "G750JW",
+   "name": "G750JW_MB_2.0 (BDV)(.FZ) .rar"
+  },
+  "d2814fe1743584348c3a1daf3e8abb0a16c706bad6b2c1ed3d02bbdcf24464eb": {
+   "board": "BU401LA",
+   "name": "ASUS BU401LA_2.0 (BDV)(.FZ) .rar"
+  },
+  "320bca7ad72c40569db990d787d0513f7333ee5e11627f6f884ce55fbae9d13a": {
+   "board": "LA8662P",
+   "name": "HP ENVY Sleekbook 6 (LA-8662P ) R06_LOTUS_0307A UMA_K PDF.rar"
+  },
+  "7363a894468e03c02c6124e977e6aa73e82e086dabedf5c7448061dbcbcdb1ce": {
+   "board": "MSV382",
+   "name": "MS-V382_20 (00205363) PDF .rar"
+  },
+  "4f8a9692eacf761b07f0daea4d53d2acd61b90f78158bc9e34fb59cd6375343a": {
+   "board": "MSV382",
+   "name": "MS-V382-10(00205363) PDF .rar"
+  },
+  "d81343ff47059d341c7495e260ac890c2c8582ab1c0d08d9aa7f599d7444b6bb": {
+   "board": "MSV382",
+   "name": "MS-V382-11(00205363) PDF .rar"
+  },
+  "6f3363926fbcf5998943e46fbac08558c88c03ca4d2e01e2a26e3d42f049631c": {
+   "board": "MSV382",
+   "name": "MS-V382_10 (BDV)(.CAD) .rar"
+  },
+  "332b7f720e7fc97ce976909532c4def4fe5b00cc5d9c91f329b12f9045689219": {
+   "board": "MSV382",
+   "name": "MS-V382_11 (BDV)(.CAD).rar"
+  },
+  "4966f93e880f05bd55257aa93fd4200ca6f81fe75bc9769f8b62bdaa3a82016e": {
+   "board": "MSV382",
+   "name": "MS-V382_20 (BDV)(.CAD).rar"
+  },
+  "20265f7516497baa54a440ab0d0e4e1a96bd5b61522044d7d828980e9495066b": {
+   "board": "OPTIPLEX3040",
+   "name": "OPTIPLEX 3040 D7- SFF3_SFF 9 SFFa00_A PDF .rar"
+  },
+  "e6a5cf1fabd0d82559a3426aaf99e2f73d3c6be79c151808bf46f2eb5ec33759": {
+   "board": "MS7851",
+   "name": "MSI MS-7851 Rev1.1 (BDV)(CAD).zip"
+  },
+  "f6f41c46d5dded95c765a7b9cb35423f70de403e0a60db74dd33b6d572625291": {
+   "board": "MS7851",
+   "name": "MSI MS-7851 Intel -SharkBay Z87 REV 1.0 PDF .rar"
+  },
+  "9ec958408e220b5c62715663708aec71f821ea395167354fff20901b4e7303dd": {
+   "board": "60NB0DZ0",
+   "name": "ASUS_ROG_Strix_GL702VSK (60NB0DZ0_MB1260) REV 2.0(BDV)(.FZ) .rar"
+  },
+  "f2d8ecddbd353bd8330e2a662b0fc4ded312e4de579c5026a5ef49d574c1685e": {
+   "board": "X411UV",
+   "name": "ASUS X411UV (BDV)(.FZ).rar"
+  },
+  "097580633f43aa65f691859466bfa8915f3c0b0189c7c7fb17ee3aeb998c55d2": {
+   "board": "TOKYO2",
+   "name": "TOKYO-2 PLANAR WTOKYO-3 RAW CARD IBM_X31 PDF.rar"
+  },
+  "64ddfc5ed946ae3ce7d505855e5d3c6d7871e996ef9745d756f9c76650d04167": {
+   "board": "PRIMEH410MF",
+   "name": "ASUS_PRIME H410M-F R1.01(.ASC) .zip"
+  },
+  "305a8891416984e811e3e4e6d05d98dfae7dc45e2c11398ff79d4f7af6369663": {
+   "board": "PRIMEH410MF",
+   "name": "ASUS _PRIME H410M-F1.00 PDF (BDV)(PDF) .rar"
+  },
+  "6c8423258669704faffce3a3ab2cdcba9f39851a66cfe5b1a26206ea5e0d30be": {
+   "board": "PRIMEH410MF",
+   "name": "ASUS PRIME H410M-F1.00 PDF .rar"
+  },
+  "6aa4f60aa6e0991935331989e9c274452d467b04209879a34ccc915cdea38c47": {
+   "board": "QUANTAFM9",
+   "name": "QUANTA FM9 DISCRETE - REV 1A 04MAR2009 PDF .rar"
+  },
+  "21d5320ca6b4d747f356252411e71fa2dd11f32ac3c31983795d2b0b96d91c70": {
+   "board": "QUANTAFM9",
+   "name": "QUANTA FM9 DISCRETE - REV 1A 26FEV2009 PDF .rar"
+  },
+  "94eb4016b855842ec1bfd8a9fa4eae76aeaf0bf3736d7297a980dd4c56a7d4e0": {
+   "board": "QUANTAFM9",
+   "name": "QUANTA FM9 DISCRETE - REV 2B 02JUN2009 PDF .rar"
+  },
+  "8743986989df2c9333a13901686705e771ef11575418823ba271b4098a840e47": {
+   "board": "QUANTAFM9B",
+   "name": "QUANTA FM9B UMA - REV 2B 20AGO2009 PDF .rar"
+  },
+  "37d6495a586205bdb913c3d45986224da1f97d862a7e95f1a027b00d30f8d0c0": {
+   "board": "QUANTAFM9B",
+   "name": "QUANTA FM9B UMA - REV 3A 05OUT2009  PDF .rar"
+  },
+  "2f35fa5623490d93c4b02a19dd3db1ee5365afbb0091be097a277d7856c31fcb": {
+   "board": "QUANTAFM9B",
+   "name": "QUANTA FM9B UMA - BOARDVIEW REV C  (BRD)(BDV) .rar"
+  },
+  "0893bd6ad9cd1cb2c0e5a8066f3b8d589514a34379692413fb51c9ad12edb7cd": {
+   "board": "QUANTAFM9",
+   "name": "QUANTA FM9 - BOARDVIEW REV A (BRD)(BDV).rar"
+  },
+  "7fe7b21ed1b00cce0ee2cb419a883cc740b611d1c089fcff070f14b8f18204e0": {
+   "board": "QUANTAFM9",
+   "name": "QUANTA FM9 - BOARDVIEW REV D  (BRD)(BDV) .rar"
+  },
+  "60c4c85eeec07ee98cc3534551e7b8050467ee7e4e0c9c1d3c9b728ef762ec4d": {
+   "board": "DA0FF4MB6E1",
+   "name": "DA0FF4MB6E1 REV E FF4 (BDV)(.BRD).rar"
   }
  },
  "doc_ids": {
@@ -48913,7 +49029,36 @@
   "6003588389671013440": "b85f96fe19c58c5a2e95a2dac457ce8be8d11715b174386da5a1088e78a34f76",
   "6003588389671013441": "5d6f3bd28bdcef1ed0c6022b5a0274ef650afd1d3a1ac951c6165a622e7d05db",
   "6003588389671013444": "a7ceed521cea0f70dbff006a8cce98429c141a2d2df4733ccda619458a851d55",
-  "6003588389671013445": "79a6fa9438db62cf0b72782fa47088603ad3504225b464c42f66e9f9671f3677"
+  "6003588389671013445": "79a6fa9438db62cf0b72782fa47088603ad3504225b464c42f66e9f9671f3677",
+  "6003588389671013455": "5f892b9cc7340a6a6d9b9d5dec2a5b483fbb9a1abcead3ac16b601fb719eb86d",
+  "6003588389671013456": "ffe3f1b2ba9a68c9b0238a52f336e53691e75c89416b2c6fc0e10b883d1f013b",
+  "6003588389671013457": "b49d309f75f8e4a78259a520fc6f55ea30324d064104bb975f74b100cac44d94",
+  "6003588389671013512": "d2814fe1743584348c3a1daf3e8abb0a16c706bad6b2c1ed3d02bbdcf24464eb",
+  "6003588389671013515": "320bca7ad72c40569db990d787d0513f7333ee5e11627f6f884ce55fbae9d13a",
+  "6006074402641283730": "7363a894468e03c02c6124e977e6aa73e82e086dabedf5c7448061dbcbcdb1ce",
+  "6006074402641283731": "4f8a9692eacf761b07f0daea4d53d2acd61b90f78158bc9e34fb59cd6375343a",
+  "6006074402641283732": "d81343ff47059d341c7495e260ac890c2c8582ab1c0d08d9aa7f599d7444b6bb",
+  "6006074402641283733": "6f3363926fbcf5998943e46fbac08558c88c03ca4d2e01e2a26e3d42f049631c",
+  "6006074402641283734": "332b7f720e7fc97ce976909532c4def4fe5b00cc5d9c91f329b12f9045689219",
+  "6006074402641283735": "4966f93e880f05bd55257aa93fd4200ca6f81fe75bc9769f8b62bdaa3a82016e",
+  "6006074402641283738": "20265f7516497baa54a440ab0d0e4e1a96bd5b61522044d7d828980e9495066b",
+  "6006074402641283739": "e6a5cf1fabd0d82559a3426aaf99e2f73d3c6be79c151808bf46f2eb5ec33759",
+  "6006074402641283740": "f6f41c46d5dded95c765a7b9cb35423f70de403e0a60db74dd33b6d572625291",
+  "6006074402641283781": "9ec958408e220b5c62715663708aec71f821ea395167354fff20901b4e7303dd",
+  "6006074402641283783": "f2d8ecddbd353bd8330e2a662b0fc4ded312e4de579c5026a5ef49d574c1685e",
+  "6008326202454969707": "097580633f43aa65f691859466bfa8915f3c0b0189c7c7fb17ee3aeb998c55d2",
+  "6008326202454969708": "64ddfc5ed946ae3ce7d505855e5d3c6d7871e996ef9745d756f9c76650d04167",
+  "6008326202454969709": "305a8891416984e811e3e4e6d05d98dfae7dc45e2c11398ff79d4f7af6369663",
+  "6008326202454969710": "6c8423258669704faffce3a3ab2cdcba9f39851a66cfe5b1a26206ea5e0d30be",
+  "6008326202454969720": "6aa4f60aa6e0991935331989e9c274452d467b04209879a34ccc915cdea38c47",
+  "6008326202454969721": "21d5320ca6b4d747f356252411e71fa2dd11f32ac3c31983795d2b0b96d91c70",
+  "6008326202454969722": "94eb4016b855842ec1bfd8a9fa4eae76aeaf0bf3736d7297a980dd4c56a7d4e0",
+  "6008326202454969723": "8743986989df2c9333a13901686705e771ef11575418823ba271b4098a840e47",
+  "6008326202454969724": "37d6495a586205bdb913c3d45986224da1f97d862a7e95f1a027b00d30f8d0c0",
+  "6008326202454969727": "2f35fa5623490d93c4b02a19dd3db1ee5365afbb0091be097a277d7856c31fcb",
+  "6008326202454969725": "0893bd6ad9cd1cb2c0e5a8066f3b8d589514a34379692413fb51c9ad12edb7cd",
+  "6008326202454969726": "7fe7b21ed1b00cce0ee2cb419a883cc740b611d1c089fcff070f14b8f18204e0",
+  "6008326202454969734": "60c4c85eeec07ee98cc3534551e7b8050467ee7e4e0c9c1d3c9b728ef762ec4d"
  },
  "boards": {
   "NMA331": {
@@ -140465,14 +140610,24 @@
      "kind": "schematic",
      "rev": "",
      "sha": "98f24d2d9ead62661a700492fb9a9d6d3f536162ecf3e1e0c2fc7d39a2eb96e9",
-     "msg_id": 6137
+     "msg_id": 15297
+    },
+    {
+     "name": "MS-16R1 MS-16r11 _1.0_PDF .rar",
+     "size": 2701010,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "5f892b9cc7340a6a6d9b9d5dec2a5b483fbb9a1abcead3ac16b601fb719eb86d",
+     "msg_id": 15298
     }
    ],
    "notes": [
-    "Схема ноутбука"
+    "Схема ноутбука",
+    "Схема и бордвью платы"
    ],
    "post_ids": [
-    6137
+    15297,
+    15298
    ]
   },
   "DAX12AMB6D0": {
@@ -192883,15 +193038,25 @@
   },
   "MSV382": {
    "board": "MS-V382",
-   "models": [],
+   "models": [
+    "RX 5500 XT"
+   ],
    "files": [
+    {
+     "name": "MS-V382_20 (00205363) PDF .rar",
+     "size": 938959,
+     "kind": "schematic",
+     "rev": "REV 2.0",
+     "sha": "7363a894468e03c02c6124e977e6aa73e82e086dabedf5c7448061dbcbcdb1ce",
+     "msg_id": 15317
+    },
     {
      "name": "MS-V382 r1.0 PDF .rar",
      "size": 776499,
      "kind": "schematic",
      "rev": "REV 382",
      "sha": "6b05eb06bf329cf4695225b59e082a2c6c9fe83a803294b4f8b4a713f8e708b1",
-     "msg_id": 12637
+     "msg_id": 15318
     },
     {
      "name": "MS-V382 r1.1 PDF .rar",
@@ -192899,7 +193064,7 @@
      "kind": "schematic",
      "rev": "REV 382",
      "sha": "1e3eca82798cc47aadbf85002fcca853091f16f51fa3c80c347d1571b84c4e69",
-     "msg_id": 12638
+     "msg_id": 15319
     },
     {
      "name": "MS-V382 r2.0 PDF .rar",
@@ -192907,7 +193072,47 @@
      "kind": "schematic",
      "rev": "REV 382",
      "sha": "eb3e50b42175a1e36c4a6dab68e1453132ea356942eccc7ecb442dd1d83da9bc",
-     "msg_id": 12639
+     "msg_id": 15320
+    },
+    {
+     "name": "MS-V382-10(00205363) PDF .rar",
+     "size": 776543,
+     "kind": "schematic",
+     "rev": "REV 382",
+     "sha": "4f8a9692eacf761b07f0daea4d53d2acd61b90f78158bc9e34fb59cd6375343a",
+     "msg_id": 15321
+    },
+    {
+     "name": "MS-V382-11(00205363) PDF .rar",
+     "size": 796906,
+     "kind": "schematic",
+     "rev": "REV 382",
+     "sha": "d81343ff47059d341c7495e260ac890c2c8582ab1c0d08d9aa7f599d7444b6bb",
+     "msg_id": 15322
+    },
+    {
+     "name": "MS-V382_10 (BDV)(.CAD) .rar",
+     "size": 433837,
+     "kind": "boardview",
+     "rev": "REV 1.0",
+     "sha": "6f3363926fbcf5998943e46fbac08558c88c03ca4d2e01e2a26e3d42f049631c",
+     "msg_id": 15323
+    },
+    {
+     "name": "MS-V382_11 (BDV)(.CAD).rar",
+     "size": 341522,
+     "kind": "boardview",
+     "rev": "REV 11",
+     "sha": "332b7f720e7fc97ce976909532c4def4fe5b00cc5d9c91f329b12f9045689219",
+     "msg_id": 15324
+    },
+    {
+     "name": "MS-V382_20 (BDV)(.CAD).rar",
+     "size": 674664,
+     "kind": "boardview",
+     "rev": "REV 20",
+     "sha": "4966f93e880f05bd55257aa93fd4200ca6f81fe75bc9769f8b62bdaa3a82016e",
+     "msg_id": 15325
     },
     {
      "name": "MS-V382 r1.1 boardview.rar",
@@ -192915,7 +193120,7 @@
      "kind": "boardview",
      "rev": "REV 382",
      "sha": "f231c8c780ee0a3f5d9db7f47712b9ddb07e42d035414f955100bd94999825ac",
-     "msg_id": 12640
+     "msg_id": 15326
     },
     {
      "name": "MS-V382 r2.0 boardview.rar",
@@ -192923,7 +193128,7 @@
      "kind": "boardview",
      "rev": "REV 382",
      "sha": "c487090e4c05748d84c2af491f0e3adfe5d72cd933dda26fc938315a67860814",
-     "msg_id": 12641
+     "msg_id": 15327
     },
     {
      "name": "MSI MS-V382 Rev1.0 Boardview(CAD).zip",
@@ -192931,7 +193136,7 @@
      "kind": "boardview",
      "rev": "REV 382",
      "sha": "18f282f0004747645e9c6a63c60cb083d38af077433a9465291b224390b55455",
-     "msg_id": 12642
+     "msg_id": 15328
     },
     {
      "name": "MSI MS-V382 Rev1.1 Boardview(CAD).zip",
@@ -192939,7 +193144,7 @@
      "kind": "boardview",
      "rev": "REV 382",
      "sha": "99eec8e44efcf31fecebcd2eef6d3e85becc2e95a6d1826e4e593bffdfc1ea14",
-     "msg_id": 12643
+     "msg_id": 15329
     },
     {
      "name": "MSI MS-V382 Rev2.0 Boardview(CAD).zip",
@@ -192947,23 +193152,32 @@
      "kind": "boardview",
      "rev": "REV 382",
      "sha": "1299dd4ce5b476d607fcc45447aa0ac65150d5dc2166bb963c676e951b458d48",
-     "msg_id": 12644
+     "msg_id": 15330
     }
    ],
    "notes": [
     "Boardview видеокарты MSI MS-V382",
     "Схема видеокарты",
-    "Boardview видеокарты"
+    "Boardview видеокарты",
+    "Схема и boardview видеокарты",
+    "Boardview видеокарты RX 5500 XT",
+    "Boardview для RX 5500 XT"
    ],
    "post_ids": [
-    12637,
-    12638,
-    12639,
-    12640,
-    12641,
-    12642,
-    12643,
-    12644
+    15317,
+    15318,
+    15319,
+    15320,
+    15321,
+    15322,
+    15323,
+    15324,
+    15325,
+    15326,
+    15327,
+    15328,
+    15329,
+    15330
    ]
   },
   "MSV387": {
@@ -198358,7 +198572,8 @@
   "PRIMEH410MF": {
    "board": "PRIME-H410M-F",
    "models": [
-    "PRIME H410M-F"
+    "PRIME H410M-F",
+    "ASUS PRIME H410M-F"
    ],
    "files": [
     {
@@ -198367,14 +198582,44 @@
      "kind": "schematic",
      "rev": "",
      "sha": "34d01716e26c3612c4c7113c7198243f242b75ce4f5b22d896549b2a148ad29a",
-     "msg_id": 13477
+     "msg_id": 15340
+    },
+    {
+     "name": "ASUS PRIME H410M-F1.00 PDF .rar",
+     "size": 8436678,
+     "kind": "schematic",
+     "rev": "REV 1.00",
+     "sha": "6c8423258669704faffce3a3ab2cdcba9f39851a66cfe5b1a26206ea5e0d30be",
+     "msg_id": 15341
+    },
+    {
+     "name": "ASUS _PRIME H410M-F1.00 PDF (BDV)(PDF) .rar",
+     "size": 946065,
+     "kind": "boardview",
+     "rev": "REV 1.00",
+     "sha": "305a8891416984e811e3e4e6d05d98dfae7dc45e2c11398ff79d4f7af6369663",
+     "msg_id": 15342
+    },
+    {
+     "name": "ASUS_PRIME H410M-F R1.01(.ASC) .zip",
+     "size": 231647,
+     "kind": "boardview",
+     "rev": "REV R1.01",
+     "sha": "64ddfc5ed946ae3ce7d505855e5d3c6d7871e996ef9745d756f9c76650d04167",
+     "msg_id": 15343
     }
    ],
    "notes": [
-    "Схема и boardview Asus"
+    "Схема и boardview Asus",
+    "Boardview в формате ASC",
+    "Boardview в формате PDF",
+    "Схема и boardview материнской платы"
    ],
    "post_ids": [
-    13477
+    15340,
+    15341,
+    15342,
+    15343
    ]
   },
   "PRIMEH410MD": {
@@ -201374,7 +201619,15 @@
      "kind": "schematic",
      "rev": "",
      "sha": "953ea708fe2b0975e3da4905a2a9a1f49a37877d5e115476436b6fb29c381695",
-     "msg_id": 13930
+     "msg_id": 15300
+    },
+    {
+     "name": "G750JW_MB_2.0 (BDV)(.FZ) .rar",
+     "size": 204453,
+     "kind": "boardview",
+     "rev": "REV 2.0",
+     "sha": "b49d309f75f8e4a78259a520fc6f55ea30324d064104bb975f74b100cac44d94",
+     "msg_id": 15301
     },
     {
      "name": "ASUS G750JW REV 2.1 (BDV).rar",
@@ -201382,16 +201635,18 @@
      "kind": "boardview",
      "rev": "REV 2.1",
      "sha": "89ac0ab98eade00c7eccd5ea1bb2e124859a90503fd3ae04e0e5a0ab3d9281b7",
-     "msg_id": 13931
+     "msg_id": 15302
     }
    ],
    "notes": [
     "Boardview и схема платы",
-    "Схема платы"
+    "Схема платы",
+    "Бордвью материнской платы"
    ],
    "post_ids": [
-    13930,
-    13931
+    15300,
+    15301,
+    15302
    ]
   },
   "X415UA": {
@@ -208512,6 +208767,307 @@
    ],
    "post_ids": [
     15294
+   ]
+  },
+  "NG750JH": {
+   "board": "NG750JH",
+   "models": [
+    "ASUS NG750JH"
+   ],
+   "files": [
+    {
+     "name": "ASUS NG750JH_MXM_N14E_GTX_2.1 (BDV)(.FZ) .rar",
+     "size": 120828,
+     "kind": "boardview",
+     "rev": "REV 2.1",
+     "sha": "ffe3f1b2ba9a68c9b0238a52f336e53691e75c89416b2c6fc0e10b883d1f013b",
+     "msg_id": 15299
+    }
+   ],
+   "notes": [
+    "Бордвью MXM видеокарты"
+   ],
+   "post_ids": [
+    15299
+   ]
+  },
+  "BU401LA": {
+   "board": "BU401LA",
+   "models": [
+    "ASUS BU401LA"
+   ],
+   "files": [
+    {
+     "name": "ASUS BU401LA_2.0 (BDV)(.FZ) .rar",
+     "size": 182031,
+     "kind": "boardview",
+     "rev": "REV 2.0",
+     "sha": "d2814fe1743584348c3a1daf3e8abb0a16c706bad6b2c1ed3d02bbdcf24464eb",
+     "msg_id": 15303
+    }
+   ],
+   "notes": [
+    "Бордвью материнской платы"
+   ],
+   "post_ids": [
+    15303
+   ]
+  },
+  "LA8662P": {
+   "board": "LA-8662P",
+   "models": [
+    "HP Envy Sleekbook 6"
+   ],
+   "files": [
+    {
+     "name": "HP ENVY Sleekbook 6 (LA-8662P ) R06_LOTUS_0307A UMA_K PDF.rar",
+     "size": 2939285,
+     "kind": "schematic",
+     "rev": "REV R06",
+     "sha": "320bca7ad72c40569db990d787d0513f7333ee5e11627f6f884ce55fbae9d13a",
+     "msg_id": 15304
+    }
+   ],
+   "notes": [
+    "Схема и бордвью платы"
+   ],
+   "post_ids": [
+    15304
+   ]
+  },
+  "OPTIPLEX3040": {
+   "board": "OPTIPLEX-3040",
+   "models": [
+    "OptiPlex 3040"
+   ],
+   "files": [
+    {
+     "name": "OPTIPLEX 3040 D7- SFF3_SFF 9 SFFa00_A PDF .rar",
+     "size": 4367073,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "20265f7516497baa54a440ab0d0e4e1a96bd5b61522044d7d828980e9495066b",
+     "msg_id": 15331
+    }
+   ],
+   "notes": [
+    "Схема и boardview моноблока"
+   ],
+   "post_ids": [
+    15331
+   ]
+  },
+  "MS7851": {
+   "board": "MS-7851",
+   "models": [],
+   "files": [
+    {
+     "name": "MSI MS-7851 Intel -SharkBay Z87 REV 1.0 PDF .rar",
+     "size": 869401,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "f6f41c46d5dded95c765a7b9cb35423f70de403e0a60db74dd33b6d572625291",
+     "msg_id": 15332
+    },
+    {
+     "name": "MSI MS-7851 Rev1.1 (BDV)(CAD).zip",
+     "size": 625374,
+     "kind": "boardview",
+     "rev": "REV 1.1",
+     "sha": "e6a5cf1fabd0d82559a3426aaf99e2f73d3c6be79c151808bf46f2eb5ec33759",
+     "msg_id": 15333
+    }
+   ],
+   "notes": [
+    "Boardview материнской платы",
+    "Схема материнской платы Z87"
+   ],
+   "post_ids": [
+    15332,
+    15333
+   ]
+  },
+  "60NB0DZ0": {
+   "board": "60NB0DZ0",
+   "models": [
+    "ASUS ROG Strix GL702VSK"
+   ],
+   "files": [
+    {
+     "name": "ASUS_ROG_Strix_GL702VSK (60NB0DZ0_MB1260) REV 2.0(BDV)(.FZ) .rar",
+     "size": 233028,
+     "kind": "boardview",
+     "rev": "REV 2.0",
+     "sha": "9ec958408e220b5c62715663708aec71f821ea395167354fff20901b4e7303dd",
+     "msg_id": 15334
+    }
+   ],
+   "notes": [
+    "Boardview и схема платы"
+   ],
+   "post_ids": [
+    15334
+   ]
+  },
+  "X411UV": {
+   "board": "ASUS X411UV",
+   "models": [
+    "ASUS X411UV"
+   ],
+   "files": [
+    {
+     "name": "ASUS X411UV (BDV)(.FZ).rar",
+     "size": 192239,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "f2d8ecddbd353bd8330e2a662b0fc4ded312e4de579c5026a5ef49d574c1685e",
+     "msg_id": 15335
+    }
+   ],
+   "notes": [
+    "Boardview и схема платы"
+   ],
+   "post_ids": [
+    15335
+   ]
+  },
+  "TOKYO2": {
+   "board": "TOKYO-2",
+   "models": [
+    "IBM X31"
+   ],
+   "files": [
+    {
+     "name": "TOKYO-2 PLANAR WTOKYO-3 RAW CARD IBM_X31 PDF.rar",
+     "size": 1145544,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "097580633f43aa65f691859466bfa8915f3c0b0189c7c7fb17ee3aeb998c55d2",
+     "msg_id": 15336
+    }
+   ],
+   "notes": [
+    "Схема материнской платы"
+   ],
+   "post_ids": [
+    15336
+   ]
+  },
+  "QUANTAFM9": {
+   "board": "QUANTA-FM9",
+   "models": [],
+   "files": [
+    {
+     "name": "QUANTA FM9 DISCRETE - REV 1A 04MAR2009 PDF .rar",
+     "size": 1623567,
+     "kind": "schematic",
+     "rev": "REV 1A",
+     "sha": "6aa4f60aa6e0991935331989e9c274452d467b04209879a34ccc915cdea38c47",
+     "msg_id": 15351
+    },
+    {
+     "name": "QUANTA FM9 DISCRETE - REV 1A 26FEV2009 PDF .rar",
+     "size": 1618125,
+     "kind": "schematic",
+     "rev": "REV 1A",
+     "sha": "21d5320ca6b4d747f356252411e71fa2dd11f32ac3c31983795d2b0b96d91c70",
+     "msg_id": 15352
+    },
+    {
+     "name": "QUANTA FM9 DISCRETE - REV 2B 02JUN2009 PDF .rar",
+     "size": 1570251,
+     "kind": "schematic",
+     "rev": "REV 2B",
+     "sha": "94eb4016b855842ec1bfd8a9fa4eae76aeaf0bf3736d7297a980dd4c56a7d4e0",
+     "msg_id": 15353
+    },
+    {
+     "name": "QUANTA FM9 - BOARDVIEW REV A (BRD)(BDV).rar",
+     "size": 411111,
+     "kind": "boardview",
+     "rev": "REV A",
+     "sha": "0893bd6ad9cd1cb2c0e5a8066f3b8d589514a34379692413fb51c9ad12edb7cd",
+     "msg_id": 15354
+    },
+    {
+     "name": "QUANTA FM9 - BOARDVIEW REV D  (BRD)(BDV) .rar",
+     "size": 439374,
+     "kind": "boardview",
+     "rev": "REV D",
+     "sha": "7fe7b21ed1b00cce0ee2cb419a883cc740b611d1c089fcff070f14b8f18204e0",
+     "msg_id": 15355
+    }
+   ],
+   "notes": [
+    "Схема и boardview дискретной платы",
+    "Boardview платы"
+   ],
+   "post_ids": [
+    15351,
+    15352,
+    15353,
+    15354,
+    15355
+   ]
+  },
+  "QUANTAFM9B": {
+   "board": "QUANTA-FM9B",
+   "models": [],
+   "files": [
+    {
+     "name": "QUANTA FM9B UMA - REV 2B 20AGO2009 PDF .rar",
+     "size": 1333275,
+     "kind": "schematic",
+     "rev": "REV 2B",
+     "sha": "8743986989df2c9333a13901686705e771ef11575418823ba271b4098a840e47",
+     "msg_id": 15348
+    },
+    {
+     "name": "QUANTA FM9B UMA - REV 3A 05OUT2009  PDF .rar",
+     "size": 1043966,
+     "kind": "schematic",
+     "rev": "REV 3A",
+     "sha": "37d6495a586205bdb913c3d45986224da1f97d862a7e95f1a027b00d30f8d0c0",
+     "msg_id": 15349
+    },
+    {
+     "name": "QUANTA FM9B UMA - BOARDVIEW REV C  (BRD)(BDV) .rar",
+     "size": 396335,
+     "kind": "boardview",
+     "rev": "REV C",
+     "sha": "2f35fa5623490d93c4b02a19dd3db1ee5365afbb0091be097a277d7856c31fcb",
+     "msg_id": 15350
+    }
+   ],
+   "notes": [
+    "Схема и boardview UMA платы",
+    "Схема и boardview платы",
+    "Boardview платы"
+   ],
+   "post_ids": [
+    15348,
+    15349,
+    15350
+   ]
+  },
+  "DA0FF4MB6E1": {
+   "board": "DA0FF4MB6E1",
+   "models": [],
+   "files": [
+    {
+     "name": "DA0FF4MB6E1 REV E FF4 (BDV)(.BRD).rar",
+     "size": 118274,
+     "kind": "boardview",
+     "rev": "REV E",
+     "sha": "60c4c85eeec07ee98cc3534551e7b8050467ee7e4e0c9c1d3c9b728ef762ec4d",
+     "msg_id": 15356
+    }
+   ],
+   "notes": [
+    "Boardview платы"
+   ],
+   "post_ids": [
+    15356
    ]
   }
  },
