@@ -76,7 +76,7 @@ AI_TIMEOUT = require_int_env("AI_TIMEOUT", 60)           # сек на один 
 MAX_AI_ATTEMPTS = require_int_env("MAX_AI_ATTEMPTS", 6)  # попыток на один запрос
 CLEANUP_MODE = require_str_env("CLEANUP_MODE", "off").lower()  # off | dry | apply
 ORPHAN_SCAN = require_int_env("ORPHAN_SCAN", 2000)
-AI_BATCH_SIZE = 20
+AI_BATCH_SIZE = require_int_env("AI_BATCH_SIZE", 5)      # постов за один запрос к Gemini
 FLUSH_EVERY = 40
 CAPTION_LIMIT = 1024
 ALBUM_SIZE = 10
@@ -821,7 +821,7 @@ async def cleanup_target(state: dict, mode: str, deadline: float) -> None:
 # ------------------------------------------------------------------ каналы
 
 async def process_channel(state: dict, ch_url: str, deadline: float) -> bool:
-    """Возвращает True, если в канале ещё осталась невыкачанная история."""
+    """True, если в канале остались необработанные сообщения и прогресс в этом запуске был."""
     entity = await resolve_entity(ch_url)
     ch_key = getattr(entity, "username", None) or ch_url
     min_id = int(state["last_ids"].get(ch_key, 0))
@@ -829,9 +829,8 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> bool:
 
     msgs = [m async for m in tg.iter_messages(
         entity, min_id=min_id, reverse=True, limit=MAX_MESSAGES_PER_RUN)]
-    hit_limit = len(msgs) >= MAX_MESSAGES_PER_RUN
     units = build_units(msgs)
-    if hit_limit and len(units) > 1:
+    if len(msgs) >= MAX_MESSAGES_PER_RUN and len(units) > 1:
         units = units[:-1]  # последний альбом мог обрезаться лимитом
     log(f"   сообщений: {len(msgs)}, единиц: {len(units)}")
 
@@ -841,6 +840,7 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> bool:
     latest_seen_id = min_id
     ai_queue: list[dict] = []
     stop_channel = False
+    time_up = False
 
     async def flush_ai_and_publish(ai_deadline: float) -> None:
         nonlocal committed_id
@@ -870,6 +870,7 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> bool:
         if time.monotonic() > deadline:
             log("   лимит времени, останавливаюсь")
             stop_channel = True
+            time_up = True
             break
 
         cands = [m for m in unit if is_candidate(m)]
@@ -916,30 +917,24 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> bool:
                 stop_channel = True
                 break
 
+    # Всё, что собрано ДО сбоя/лимита времени, всё равно доводим до публикации (с небольшим запасом по времени).
     if ai_queue or pending:
         try:
             await flush_ai_and_publish(deadline + 180)
         except Exception as e:
             log(f"   сбой финальной публикации: {e}")
-            stop_channel = True
 
     save_state(state)
-    return stop_channel or hit_limit
-
-
-def set_gh_output(name: str, value: str) -> None:
-    out_path = os.environ.get("GITHUB_OUTPUT")
-    if out_path:
-        with open(out_path, "a", encoding="utf-8") as f:
-            f.write(f"{name}={value}\n")
+    progressed = committed_id > min_id
+    return progressed and (len(msgs) >= MAX_MESSAGES_PER_RUN or time_up)
 
 
 async def main() -> None:
     global TARGET
+    has_more = False
     state = load_state()
     log(f"Модели Gemini: {GEMINI_MODELS}; cleanup: {CLEANUP_MODE}")
     deadline = time.monotonic() + MAX_RUNTIME_MIN * 60
-    has_more = False
 
     await tg.connect()
     try:
@@ -949,21 +944,22 @@ async def main() -> None:
 
         await cleanup_target(state, CLEANUP_MODE, deadline)
 
-        for idx, ch in enumerate(CHANNELS):
+        for ch in CHANNELS:
             if time.monotonic() > deadline:
-                has_more = True
+                has_more = True  # не дошли до этого канала
                 break
             try:
-                more_in_ch = await process_channel(state, ch, deadline)
-                if more_in_ch:
-                    has_more = True
+                has_more |= bool(await process_channel(state, ch, deadline))
             except Exception:
                 log(f"Ошибка в канале {ch}:\n{traceback.format_exc()}")
     finally:
         save_state(state)
-        set_gh_output("has_more", "true" if has_more else "false")
-        log(f"== Завершено. Остались невыкачанные посты: {has_more}")
         await tg.disconnect()
+        out = os.environ.get("GITHUB_OUTPUT")
+        if out:
+            with open(out, "a", encoding="utf-8") as f:
+                f.write(f"has_more={'true' if has_more else 'false'}\n")
+        log(f"has_more={has_more}")
 
 
 if __name__ == "__main__":
