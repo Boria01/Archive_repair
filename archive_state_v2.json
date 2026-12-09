@@ -3,7 +3,7 @@
   "BIOSARCHIVE_PHOTOS": 582,
   "videocard_notebook_resistance": 469,
   "biosarchive": 1085,
-  "schematicslaptop": 5078
+  "schematicslaptop": 5098
  },
  "files": {
   "69c59ac25f5eb60cb9d24401ae5971bfcc6201980b10b22a0cf242a4ca9fab67": {
@@ -19473,6 +19473,86 @@
   "a8f1ef321204a080746b295cd08bdc2f57aefc29cf756a81f4766931f1d56a21": {
    "board": "LA8868P",
    "name": "COMPAL LA-8868P R1.0 SCHEMATICS.rar"
+  },
+  "e691387bb4c7a8c5c09e5062c613e1c53d63e561c2a4a6c4d7c5a7a08cd2a21e": {
+   "board": "H1M6A",
+   "name": "ASUS H1M6A REV 2.0 (BOARDVIEW).zip"
+  },
+  "c3eb06ec2e8298663a0d92885325f9c5cc38cbc5631d16cdbf3fc1a1a3b032df": {
+   "board": "H1M6A",
+   "name": "ASUS H1M6A REV 3.0 (BOARDVIEW).zip"
+  },
+  "c365b428aba941768e5d6c2ea1e865065cfbd64b97ed06c50ce95b5897ba19a2": {
+   "board": "H61M",
+   "name": "ASUS H61M (REPAIR GUIDE).rar"
+  },
+  "b3e60b3537a04d88826872931f31938e23096a5295f62dba3842e6ce56018fb4": {
+   "board": "H61MA",
+   "name": "ASUS H61M-A M32AA DP MB REV 1.01A (BOARDVIEW).rar"
+  },
+  "22223507fe6cde3a72b65ef0d3ac94d639d925c78bd91ac93f0042d47d8caa0a": {
+   "board": "H61MAG",
+   "name": "ASUS H61M-AG M33AAG DP_MB REV 1.01A (BOARDVIEW).rar"
+  },
+  "f0bd2b8ad2e0517eb98f88e101bb319bd0df4f1611c7e0b63ec3a5f34649363f": {
+   "board": "H61MC",
+   "name": "ASUS H61M-C REV 1.00 (BOARDVIEW).rar"
+  },
+  "f72f8a664c9f67bfb585cfdb2b54a2080fc8186b14b6b160f89b10933aee63cd": {
+   "board": "H61MC",
+   "name": "ASUS H61M-C REV 1.01 (BOARDVIEW).rar"
+  },
+  "7b6e95eac619c6ffad3e8468b072d6b37bb59bb92a052b6bb8028fd9cc29eb30": {
+   "board": "H61ME",
+   "name": "Asus H61M-E Rev 2.01  BoardView (.FZ).zip"
+  },
+  "5e87d3126bc14d2cccd2c4c565c5d7f342fd5a04c42a3f6b174dc8a490971226": {
+   "board": "H61ME",
+   "name": "Asus H61M-E Rev 2.02 BoardView (.FZ).rar"
+  },
+  "8e38f75ff3a0385b14bf7c8a482e970f8cc3f7307c1b40da1024b4541433a72f": {
+   "board": "H61ME",
+   "name": "Asus H61M-E Rev 2.03 BoardView (.FZ).zip"
+  },
+  "edcb81b342dbc135b5dc87fbef75a17aacceb0da5895a97c0e95634b467d69a0": {
+   "board": "H61ME",
+   "name": "Asus H61M-E Rev 2.05 BoardView (.FZ).rar"
+  },
+  "d28d88b2cbe2d838952e6cf4ff55e83691447787560154b7533d6d86a7825b41": {
+   "board": "H61ME",
+   "name": "ASUS H61M-E REV 2.05A.zip"
+  },
+  "e0a8e2cf13036776e1236b5cf608301c3758734292107eb60a92f724adfd525c": {
+   "board": "H61ME",
+   "name": "AsusH61M-E Rev 2.05A  BoardView (.FZ).zip"
+  },
+  "905151fc5d37899c12240fb526e16297c86ea7b807ae375b776ba72c368e1a41": {
+   "board": "H61MK",
+   "name": "ASUS H61M-K 1.02 (BOARDVIEW).rar"
+  },
+  "ed284d8fccac024286b28a05c833508625555e9a339326ece8b17e533922bbac": {
+   "board": "Z87WS",
+   "name": "ASUS Z87-WS REV 1.01A.zip"
+  },
+  "44fa32b8b5d179683c1ee4a830f850e22f884c9c3f9693785ec1dc22843ecf3e": {
+   "board": "Z87WS",
+   "name": "ASUS Z87-WS REV 1.004A.zip"
+  },
+  "e0a8f0979b90d0d2c7860771b429dd4de0603dc5492b1cd0a57a2d2b1208e447": {
+   "board": "6050A2560201",
+   "name": "HP 840 G1_6050A2560201-MB-A03.rar"
+  },
+  "71d36bea5517cd04be523461ad2556056dadfc29d5781032d2276032bd371d35": {
+   "board": "6050A2560201",
+   "name": "Comet_UMA_6050A2560201-MB-X01_SI1_20121204.rar"
+  },
+  "b34d8c2547c2615c585e3925fe68098a56c9657f6df833de713ee7062bf95586": {
+   "board": "6050A2559101",
+   "name": "HP Comet DIS 6050A2559101-MB-AX1 SI2 20130227.rar"
+  },
+  "8526acc38251368b7e0c68c674834ab427789469a9702b80ea1b4feec03f37c0": {
+   "board": "6050A2559101",
+   "name": "Comet DIS 6050A2559101-MB-AX1 SI2 20130227.rar"
   }
  },
  "doc_ids": {
@@ -25159,7 +25239,27 @@
   "5825714561080101335": "e870a5b1470ef436d2b68d294c026dd933aedfe55f755a752930cb61a420a4ac",
   "5825714561080101337": "aba666de0d02b5769a6d450f5a847ca2e0ce06e66304452f2d615e9aa10f7237",
   "5825714561080101341": "464174d92c4f20942d602876fa83cee8b45761afccb176316490861d95cf6477",
-  "5825714561080101343": "a8f1ef321204a080746b295cd08bdc2f57aefc29cf756a81f4766931f1d56a21"
+  "5825714561080101343": "a8f1ef321204a080746b295cd08bdc2f57aefc29cf756a81f4766931f1d56a21",
+  "5825714561080101351": "e691387bb4c7a8c5c09e5062c613e1c53d63e561c2a4a6c4d7c5a7a08cd2a21e",
+  "5825714561080101352": "c3eb06ec2e8298663a0d92885325f9c5cc38cbc5631d16cdbf3fc1a1a3b032df",
+  "5825714561080101353": "c365b428aba941768e5d6c2ea1e865065cfbd64b97ed06c50ce95b5897ba19a2",
+  "5825714561080101354": "b3e60b3537a04d88826872931f31938e23096a5295f62dba3842e6ce56018fb4",
+  "5825714561080101355": "22223507fe6cde3a72b65ef0d3ac94d639d925c78bd91ac93f0042d47d8caa0a",
+  "5825714561080101356": "f0bd2b8ad2e0517eb98f88e101bb319bd0df4f1611c7e0b63ec3a5f34649363f",
+  "5825714561080101357": "f72f8a664c9f67bfb585cfdb2b54a2080fc8186b14b6b160f89b10933aee63cd",
+  "5825714561080101358": "7b6e95eac619c6ffad3e8468b072d6b37bb59bb92a052b6bb8028fd9cc29eb30",
+  "5825714561080101359": "5e87d3126bc14d2cccd2c4c565c5d7f342fd5a04c42a3f6b174dc8a490971226",
+  "5825714561080101360": "8e38f75ff3a0385b14bf7c8a482e970f8cc3f7307c1b40da1024b4541433a72f",
+  "5825714561080101361": "edcb81b342dbc135b5dc87fbef75a17aacceb0da5895a97c0e95634b467d69a0",
+  "5825714561080101362": "d28d88b2cbe2d838952e6cf4ff55e83691447787560154b7533d6d86a7825b41",
+  "5825714561080101366": "e0a8e2cf13036776e1236b5cf608301c3758734292107eb60a92f724adfd525c",
+  "5825714561080101363": "905151fc5d37899c12240fb526e16297c86ea7b807ae375b776ba72c368e1a41",
+  "5825714561080101364": "ed284d8fccac024286b28a05c833508625555e9a339326ece8b17e533922bbac",
+  "5825714561080101365": "44fa32b8b5d179683c1ee4a830f850e22f884c9c3f9693785ec1dc22843ecf3e",
+  "5825714561080101381": "e0a8f0979b90d0d2c7860771b429dd4de0603dc5492b1cd0a57a2d2b1208e447",
+  "5825714561080101383": "71d36bea5517cd04be523461ad2556056dadfc29d5781032d2276032bd371d35",
+  "5825714561080101382": "b34d8c2547c2615c585e3925fe68098a56c9657f6df833de713ee7062bf95586",
+  "5825714561080101384": "8526acc38251368b7e0c68c674834ab427789469a9702b80ea1b4feec03f37c0"
  },
  "boards": {
   "NMA331": {
@@ -25991,9 +26091,26 @@
    "board": "6050A2559101",
    "models": [],
    "notes": [
-    "Фото платы с обеих сторон"
+    "Фото платы с обеих сторон",
+    "Schematic diagram"
    ],
    "files": [
+    {
+     "name": "Comet DIS 6050A2559101-MB-AX1 SI2 20130227.rar",
+     "size": 1362284,
+     "kind": "schematic",
+     "rev": "REV AX1",
+     "sha": "8526acc38251368b7e0c68c674834ab427789469a9702b80ea1b4feec03f37c0",
+     "msg_id": 7059
+    },
+    {
+     "name": "HP Comet DIS 6050A2559101-MB-AX1 SI2 20130227.rar",
+     "size": 1362287,
+     "kind": "schematic",
+     "rev": "REV AX1",
+     "sha": "b34d8c2547c2615c585e3925fe68098a56c9657f6df833de713ee7062bf95586",
+     "msg_id": 7060
+    },
     {
      "name": "6050A2559101-MB-A03.zip",
      "size": 15634089,
@@ -26001,11 +26118,13 @@
      "kind": "other",
      "rev": "REV A03",
      "sha": "chan-27-15634089",
-     "msg_id": 27
+     "msg_id": 7061
     }
    ],
    "post_ids": [
-    27
+    7059,
+    7060,
+    7061
    ]
   },
   "112532": {
@@ -76742,12 +76861,20 @@
    ],
    "files": [
     {
+     "name": "ASUS H61M-K 1.02 (BOARDVIEW).rar",
+     "size": 138411,
+     "kind": "boardview",
+     "rev": "REV 1.02",
+     "sha": "905151fc5d37899c12240fb526e16297c86ea7b807ae375b776ba72c368e1a41",
+     "msg_id": 7051
+    },
+    {
      "name": "ASUS H61M-K 1.02 BOARDVIEW.rar",
      "size": 91806,
      "kind": "boardview",
      "rev": "REV 1.02",
      "sha": "351145a7853dc1f0c41dac1c09b7103bf5d169bcc87e7a50f8d283aafce9785a",
-     "msg_id": 5056
+     "msg_id": 7052
     },
     {
      "name": "H61M-K_1.02 FZ.rar",
@@ -76755,7 +76882,7 @@
      "kind": "boardview",
      "rev": "REV 1.02",
      "sha": "ecdd0bfe5c09e4acfff633099eeb86b7eed9a1b50f0248ba6465a0ae34161bc7",
-     "msg_id": 5057
+     "msg_id": 7053
     },
     {
      "name": "ASUS H61M-K 1.03R BOARDVIEW.rar",
@@ -76763,7 +76890,7 @@
      "kind": "boardview",
      "rev": "REV 1.03R",
      "sha": "b8a5abdeecacabf46f9c99462a46f0d1f56fd2a95995dfce03a9afa53b0b817a",
-     "msg_id": 5058
+     "msg_id": 7054
     }
    ],
    "notes": [
@@ -76771,9 +76898,10 @@
     "Boardview в формате fz"
    ],
    "post_ids": [
-    5056,
-    5057,
-    5058
+    7051,
+    7052,
+    7053,
+    7054
    ]
   },
   "H61MPRO": {
@@ -92739,7 +92867,9 @@
   "H61MA": {
    "board": "H61M-A",
    "models": [
-    "Asus H61M-A"
+    "Asus H61M-A",
+    "H61M-A",
+    "M32AA"
    ],
    "files": [
     {
@@ -92748,14 +92878,24 @@
      "kind": "schematic",
      "rev": "",
      "sha": "f2b3103215421c2ac6eb0a0ea04def20645e4139d7e707eb8355b2e4d93a082f",
-     "msg_id": 4660
+     "msg_id": 7039
+    },
+    {
+     "name": "ASUS H61M-A M32AA DP MB REV 1.01A (BOARDVIEW).rar",
+     "size": 155845,
+     "kind": "boardview",
+     "rev": "REV 1",
+     "sha": "b3e60b3537a04d88826872931f31938e23096a5295f62dba3842e6ce56018fb4",
+     "msg_id": 7040
     }
    ],
    "notes": [
-    "Руководство по ремонту и схема"
+    "Руководство по ремонту и схема",
+    "Boardview file"
    ],
    "post_ids": [
-    4660
+    7039,
+    7040
    ]
   },
   "LAF551P": {
@@ -96901,23 +97041,43 @@
   "H61MC": {
    "board": "H61M-C",
    "models": [
-    "Asus H61M-C"
+    "Asus H61M-C",
+    "H61M-C"
    ],
    "files": [
+    {
+     "name": "ASUS H61M-C REV 1.00 (BOARDVIEW).rar",
+     "size": 146670,
+     "kind": "boardview",
+     "rev": "REV 1.00",
+     "sha": "f0bd2b8ad2e0517eb98f88e101bb319bd0df4f1611c7e0b63ec3a5f34649363f",
+     "msg_id": 7042
+    },
+    {
+     "name": "ASUS H61M-C REV 1.01 (BOARDVIEW).rar",
+     "size": 146364,
+     "kind": "boardview",
+     "rev": "REV 1.01",
+     "sha": "f72f8a664c9f67bfb585cfdb2b54a2080fc8186b14b6b160f89b10933aee63cd",
+     "msg_id": 7043
+    },
     {
      "name": "H61M-C.zip",
      "size": 247331,
      "kind": "boardview",
      "rev": "REV 1.01",
      "sha": "734dae7b63d99982d34cf5ec9dd746161840e269e04078625f3ae3217c0e7120",
-     "msg_id": 5379
+     "msg_id": 7044
     }
    ],
    "notes": [
-    "Boardview материнской платы"
+    "Boardview материнской платы",
+    "Boardview file"
    ],
    "post_ids": [
-    5379
+    7042,
+    7043,
+    7044
    ]
   },
   "LA7191P": {
@@ -112082,6 +112242,211 @@
     7025,
     7026,
     7027
+   ]
+  },
+  "H1M6A": {
+   "board": "H1M6A",
+   "models": [
+    "H1M6A"
+   ],
+   "files": [
+    {
+     "name": "ASUS H1M6A REV 2.0 (BOARDVIEW).zip",
+     "size": 1533348,
+     "kind": "boardview",
+     "rev": "REV 2.0",
+     "sha": "e691387bb4c7a8c5c09e5062c613e1c53d63e561c2a4a6c4d7c5a7a08cd2a21e",
+     "msg_id": 7036
+    },
+    {
+     "name": "ASUS H1M6A REV 3.0 (BOARDVIEW).zip",
+     "size": 1594252,
+     "kind": "boardview",
+     "rev": "REV 3.0",
+     "sha": "c3eb06ec2e8298663a0d92885325f9c5cc38cbc5631d16cdbf3fc1a1a3b032df",
+     "msg_id": 7037
+    }
+   ],
+   "notes": [
+    "Boardview file"
+   ],
+   "post_ids": [
+    7036,
+    7037
+   ]
+  },
+  "H61M": {
+   "board": "H61M",
+   "models": [
+    "H61M"
+   ],
+   "files": [
+    {
+     "name": "ASUS H61M (REPAIR GUIDE).rar",
+     "size": 806424,
+     "kind": "other",
+     "rev": "",
+     "sha": "c365b428aba941768e5d6c2ea1e865065cfbd64b97ed06c50ce95b5897ba19a2",
+     "msg_id": 7038
+    }
+   ],
+   "notes": [
+    "Repair guide"
+   ],
+   "post_ids": [
+    7038
+   ]
+  },
+  "H61MAG": {
+   "board": "H61M-AG",
+   "models": [
+    "H61M-AG",
+    "M33AAG"
+   ],
+   "files": [
+    {
+     "name": "ASUS H61M-AG M33AAG DP_MB REV 1.01A (BOARDVIEW).rar",
+     "size": 179154,
+     "kind": "boardview",
+     "rev": "REV 1",
+     "sha": "22223507fe6cde3a72b65ef0d3ac94d639d925c78bd91ac93f0042d47d8caa0a",
+     "msg_id": 7041
+    }
+   ],
+   "notes": [
+    "Boardview file"
+   ],
+   "post_ids": [
+    7041
+   ]
+  },
+  "H61ME": {
+   "board": "H61M-E",
+   "models": [
+    "H61M-E"
+   ],
+   "files": [
+    {
+     "name": "ASUS H61M-E REV 2.05A.zip",
+     "size": 145821,
+     "kind": "boardview",
+     "rev": "REV 2",
+     "sha": "d28d88b2cbe2d838952e6cf4ff55e83691447787560154b7533d6d86a7825b41",
+     "msg_id": 7045
+    },
+    {
+     "name": "AsusH61M-E Rev 2.05A  BoardView (.FZ).zip",
+     "size": 145847,
+     "kind": "boardview",
+     "rev": "REV 2",
+     "sha": "e0a8e2cf13036776e1236b5cf608301c3758734292107eb60a92f724adfd525c",
+     "msg_id": 7046
+    },
+    {
+     "name": "Asus H61M-E Rev 2.01  BoardView (.FZ).zip",
+     "size": 141680,
+     "kind": "boardview",
+     "rev": "REV 2.01",
+     "sha": "7b6e95eac619c6ffad3e8468b072d6b37bb59bb92a052b6bb8028fd9cc29eb30",
+     "msg_id": 7047
+    },
+    {
+     "name": "Asus H61M-E Rev 2.02 BoardView (.FZ).rar",
+     "size": 141613,
+     "kind": "boardview",
+     "rev": "REV 2.02",
+     "sha": "5e87d3126bc14d2cccd2c4c565c5d7f342fd5a04c42a3f6b174dc8a490971226",
+     "msg_id": 7048
+    },
+    {
+     "name": "Asus H61M-E Rev 2.03 BoardView (.FZ).zip",
+     "size": 141809,
+     "kind": "boardview",
+     "rev": "REV 2.03",
+     "sha": "8e38f75ff3a0385b14bf7c8a482e970f8cc3f7307c1b40da1024b4541433a72f",
+     "msg_id": 7049
+    },
+    {
+     "name": "Asus H61M-E Rev 2.05 BoardView (.FZ).rar",
+     "size": 145797,
+     "kind": "boardview",
+     "rev": "REV 2.05",
+     "sha": "edcb81b342dbc135b5dc87fbef75a17aacceb0da5895a97c0e95634b467d69a0",
+     "msg_id": 7050
+    }
+   ],
+   "notes": [
+    "Boardview file"
+   ],
+   "post_ids": [
+    7045,
+    7046,
+    7047,
+    7048,
+    7049,
+    7050
+   ]
+  },
+  "Z87WS": {
+   "board": "Z87-WS",
+   "models": [
+    "Z87-WS"
+   ],
+   "files": [
+    {
+     "name": "ASUS Z87-WS REV 1.004A.zip",
+     "size": 250995,
+     "kind": "boardview",
+     "rev": "REV 1",
+     "sha": "44fa32b8b5d179683c1ee4a830f850e22f884c9c3f9693785ec1dc22843ecf3e",
+     "msg_id": 7055
+    },
+    {
+     "name": "ASUS Z87-WS REV 1.01A.zip",
+     "size": 243780,
+     "kind": "boardview",
+     "rev": "REV 1",
+     "sha": "ed284d8fccac024286b28a05c833508625555e9a339326ece8b17e533922bbac",
+     "msg_id": 7056
+    }
+   ],
+   "notes": [
+    "Boardview file"
+   ],
+   "post_ids": [
+    7055,
+    7056
+   ]
+  },
+  "6050A2560201": {
+   "board": "6050A2560201",
+   "models": [
+    "ProBook 840 G1"
+   ],
+   "files": [
+    {
+     "name": "HP 840 G1_6050A2560201-MB-A03.rar",
+     "size": 2201414,
+     "kind": "schematic",
+     "rev": "REV A03",
+     "sha": "e0a8f0979b90d0d2c7860771b429dd4de0603dc5492b1cd0a57a2d2b1208e447",
+     "msg_id": 7057
+    },
+    {
+     "name": "Comet_UMA_6050A2560201-MB-X01_SI1_20121204.rar",
+     "size": 1070281,
+     "kind": "schematic",
+     "rev": "REV X01",
+     "sha": "71d36bea5517cd04be523461ad2556056dadfc29d5781032d2276032bd371d35",
+     "msg_id": 7058
+    }
+   ],
+   "notes": [
+    "Schematic diagram"
+   ],
+   "post_ids": [
+    7057,
+    7058
    ]
   }
  },
