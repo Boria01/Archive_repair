@@ -3,7 +3,7 @@
   "BIOSARCHIVE_PHOTOS": 582,
   "videocard_notebook_resistance": 477,
   "biosarchive": 1085,
-  "schematicslaptop": 9378
+  "schematicslaptop": 9403
  },
  "files": {
   "69c59ac25f5eb60cb9d24401ae5971bfcc6201980b10b22a0cf242a4ca9fab67": {
@@ -35013,6 +35013,82 @@
   "ea7588e4490e250b9f5250e8d27a437f28492c88338508e577b7cd42861e0a0e": {
    "board": "CG611P",
    "name": "Asus_CG611P_1_01X_ROG_STRIX_GTX1080TI_11G60YV0AM1_VG0B01_PDF_.rar"
+  },
+  "4c4e215bdc3591e982398c6e5df66dbf5b3d419fa251a5cd8ff5deb21160e00f": {
+   "board": "60YV0AN0VG0A02",
+   "name": "Asus TURBO-GTX1080TI-11G CG611P2 R1.00X(60YV0AN0-VG0A02) BDV.rar"
+  },
+  "f51e15c8653277aaec320bceb8a5351fb0dc0865dd819903bf2308da332a7639": {
+   "board": "D412BS",
+   "name": "Asus RX6900XT D412BS r1.00X PDF.rar"
+  },
+  "51e8569c2c44d3bc007468132c78b94f01a30a2487d4fc853b3d809a00d6a61d": {
+   "board": "D414S",
+   "name": "Asus RX6800 D414S r1.01X PDF.rar"
+  },
+  "53c892a13bb333bd1bf417388527062e63155192121faa3a9257388002d65926": {
+   "board": "DANL9MB18F0",
+   "name": "DANL9MB18F0 PDF.rar"
+  },
+  "a7eaf43e0dd430ab79cfcd2469f99ac222311bdf6b91d4ebf67afe2885366d38": {
+   "board": "MS7C16",
+   "name": "MSI MS-7C16_10 (BDV).rar"
+  },
+  "03751e4104705e191e6ef67f7da13235e1a39960d1ae832ee5a5a700fc52efd5": {
+   "board": "MS7C71",
+   "name": "MSI MS-7C71_13 (BDV).rar"
+  },
+  "e97682ff6afe4231b848e5dc4a838e10ae1e5b61aa770b4aac49df0ea1edc2a1": {
+   "board": "MS7C71",
+   "name": "MSI MS-7C71_20 (BDV).rar"
+  },
+  "f869e37a341c594af87470fdac5ff5004f2a43398107e5f9e4dad050c0a7878e": {
+   "board": "MS7C94",
+   "name": "MSI MS-7C94_10 (BDV).rar"
+  },
+  "024474ea6532b696516c6607f40c10fe08cd0b0a42b06f63dcace0284c8e7821": {
+   "board": "DA0LVAMB8F0",
+   "name": "DALVACMB8D0 DA0LVAMB8F0 pdf .rar"
+  },
+  "4eecad0e27c35531b2068829c8192661dd240da9f5fd1dada6933929aeb60237": {
+   "board": "LAG07DP",
+   "name": "EPK50 LA-G07DP (REV 1.0) (BDV).zip"
+  },
+  "379c32e585f41ed2759b7ed05691bae1113eb4cbbaef81f49a00607178339fd9": {
+   "board": "70MXGNC2A04",
+   "name": "ASROCK_H61TM-ITX_R1.04 (70-MXGNC2-A04) (BDV) (FZ) .rar"
+  },
+  "5ec0e87109f58bdac38f71e8f703f29ef5096e344cb503d69b10b7a82db3f64e": {
+   "board": "N240LU",
+   "name": "N240LU N241LU PDF  N240LU SM 20151015.rar"
+  },
+  "c7e92d22454d2add2a62f96a116213ad17f0627b21512f785ee546561f6ea2ff": {
+   "board": "H110MHG4",
+   "name": "Asrock H110M-HG4 Rev2.01 Boardview(FZ).zip"
+  },
+  "354e658dcf9743c7126c54ae83cbf9c33494e8818e90bc9fbda7e8cea336cb14": {
+   "board": "70MXB3B0A01",
+   "name": "ASROCK_H110M-HG4_R2.01(70-MXB3B0-A01) (BDV) .rar"
+  },
+  "ee2d4c4e6693379c55de882e0a9f0a9e1a49ae1ff45cac578a279225fae2c127": {
+   "board": "LA3801P",
+   "name": "Compal_JBL00_LA-3801P-DELL_E6400_Laptop_Schematics.rar"
+  },
+  "f0546fe9d123c3e7b1dd1bd816f52e108a80549ec085eba25de2edc7d67c9340": {
+   "board": "LA3803P",
+   "name": "DELL Latitude E6400 COMPAL LA-3803P  JBL01 PDF  .rar"
+  },
+  "5c88738f8100a99a444f2751e90f4b2f0c414cfa609a4f2567ad9cfba3886256": {
+   "board": "NMA091",
+   "name": "Lenovo ThinkPad X250 NM-A091 boardview.rar"
+  },
+  "6ba7e0daee16e86bb4afc651195bd7f63aa6c2ef3efc753383970bdda9079eb7": {
+   "board": "V3111P",
+   "name": "ZHJ Roxy-C V3-111P PDF .rar"
+  },
+  "29ac0a0924de74a1e61685977d7e8b234bf8db1e3a822f51940f7081f04716f7": {
+   "board": "NMC11",
+   "name": "LENOVO 330-14IGM NM-C11 R10 (BDV) (TVW) .zip"
   }
  },
  "doc_ids": {
@@ -44713,7 +44789,28 @@
   "6008364363239395252": "1895135974748ea7f785d2f6b85e532c8932b2268e85b434cd519a291ace900a",
   "6008364363239395253": "db879b3618b9466593970ac36fe293c77b71879f460a7b59a6b1f65e18bfa5e5",
   "6008364363239395254": "00691250b734dac1e957b00a2bd8697ae5d46d509e8be20b5054d082d995f084",
-  "6008364363239395255": "ea7588e4490e250b9f5250e8d27a437f28492c88338508e577b7cd42861e0a0e"
+  "6008364363239395255": "ea7588e4490e250b9f5250e8d27a437f28492c88338508e577b7cd42861e0a0e",
+  "6012646252359978621": "82793f1cabf11a514138747d4c36d3ac4da1d81e24ed0ead615d96739df7aca7",
+  "6021503406932233378": "unsorted",
+  "6008364363239395256": "4c4e215bdc3591e982398c6e5df66dbf5b3d419fa251a5cd8ff5deb21160e00f",
+  "6008364363239395257": "f51e15c8653277aaec320bceb8a5351fb0dc0865dd819903bf2308da332a7639",
+  "6008364363239395258": "51e8569c2c44d3bc007468132c78b94f01a30a2487d4fc853b3d809a00d6a61d",
+  "6008364363239395294": "53c892a13bb333bd1bf417388527062e63155192121faa3a9257388002d65926",
+  "6012646252359978565": "a7eaf43e0dd430ab79cfcd2469f99ac222311bdf6b91d4ebf67afe2885366d38",
+  "6012646252359978566": "03751e4104705e191e6ef67f7da13235e1a39960d1ae832ee5a5a700fc52efd5",
+  "6012646252359978567": "e97682ff6afe4231b848e5dc4a838e10ae1e5b61aa770b4aac49df0ea1edc2a1",
+  "6012646252359978568": "f869e37a341c594af87470fdac5ff5004f2a43398107e5f9e4dad050c0a7878e",
+  "6012646252359978622": "024474ea6532b696516c6607f40c10fe08cd0b0a42b06f63dcace0284c8e7821",
+  "6014898052173663261": "4eecad0e27c35531b2068829c8192661dd240da9f5fd1dada6933929aeb60237",
+  "6021503406932233374": "379c32e585f41ed2759b7ed05691bae1113eb4cbbaef81f49a00607178339fd9",
+  "6021503406932233375": "5ec0e87109f58bdac38f71e8f703f29ef5096e344cb503d69b10b7a82db3f64e",
+  "6021503406932233376": "c7e92d22454d2add2a62f96a116213ad17f0627b21512f785ee546561f6ea2ff",
+  "6021503406932233377": "354e658dcf9743c7126c54ae83cbf9c33494e8818e90bc9fbda7e8cea336cb14",
+  "6021503406932233389": "ee2d4c4e6693379c55de882e0a9f0a9e1a49ae1ff45cac578a279225fae2c127",
+  "6021503406932233390": "f0546fe9d123c3e7b1dd1bd816f52e108a80549ec085eba25de2edc7d67c9340",
+  "6021503406932233444": "5c88738f8100a99a444f2751e90f4b2f0c414cfa609a4f2567ad9cfba3886256",
+  "6023996777181481763": "6ba7e0daee16e86bb4afc651195bd7f63aa6c2ef3efc753383970bdda9079eb7",
+  "6023996777181481764": "29ac0a0924de74a1e61685977d7e8b234bf8db1e3a822f51940f7081f04716f7"
  },
  "boards": {
   "NMA331": {
@@ -94611,7 +94708,8 @@
    "board": "NM-A091",
    "models": [
     "Lenovo ThinkPad X250",
-    "X240"
+    "X240",
+    "ThinkPad X250"
    ],
    "files": [
     {
@@ -94620,7 +94718,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "3cf7e28efe694f51d2cfd01a71709e6216aa11f5e1be2a6857f4e60c0d259d1b",
-     "msg_id": 11443
+     "msg_id": 13679
     },
     {
      "name": "VIUX1 NM-A091 REV  1.0 2013-04-17.rar",
@@ -94628,7 +94726,7 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "0ff9c99a1e35f3da4f79b0782ac01255be9d744f3d5d5bf49c4e774151981efd",
-     "msg_id": 11444
+     "msg_id": 13680
     },
     {
      "name": "Lenovo ThinkPad X250 NM-A091 boardview.rar",
@@ -94636,18 +94734,28 @@
      "kind": "boardview",
      "rev": "",
      "sha": "c57d00ed9a7623019e0caff53d0d8a2676c9b980d4c4d62020488faa62e40bab",
-     "msg_id": 11445
+     "msg_id": 13681
+    },
+    {
+     "name": "Lenovo ThinkPad X250 NM-A091 boardview.rar",
+     "size": 1237022,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "5c88738f8100a99a444f2751e90f4b2f0c414cfa609a4f2567ad9cfba3886256",
+     "msg_id": 13682
     }
    ],
    "notes": [
     "Бордвью платы ноутбука",
     "Схема материнской платы",
-    "Схема ноутбука Lenovo ThinkPad"
+    "Схема ноутбука Lenovo ThinkPad",
+    "Boardview ноутбука Lenovo"
    ],
    "post_ids": [
-    11443,
-    11444,
-    11445
+    13679,
+    13680,
+    13681,
+    13682
    ]
   },
   "LAB072P": {
@@ -112276,7 +112384,8 @@
   "LA3801P": {
    "board": "LA-3801P",
    "models": [
-    "Dell E6400"
+    "Dell E6400",
+    "Latitude E6400"
    ],
    "files": [
     {
@@ -112285,14 +112394,24 @@
      "kind": "schematic",
      "rev": "",
      "sha": "b1a3a7d38fce9374885e03eb332b81de33fb5c2300c309e73ea6e240ca614ac2",
-     "msg_id": 3995
+     "msg_id": 13676
+    },
+    {
+     "name": "Compal_JBL00_LA-3801P-DELL_E6400_Laptop_Schematics.rar",
+     "size": 1481158,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "ee2d4c4e6693379c55de882e0a9f0a9e1a49ae1ff45cac578a279225fae2c127",
+     "msg_id": 13677
     }
    ],
    "notes": [
-    "Схема платы"
+    "Схема платы",
+    "Схема ноутбука Dell"
    ],
    "post_ids": [
-    3995
+    13676,
+    13677
    ]
   },
   "DAZHKDMB6E0": {
@@ -153283,7 +153402,8 @@
   "LAG07DP": {
    "board": "LA-G07DP",
    "models": [
-    "HP 15-DA"
+    "HP 15-DA",
+    "EPK50"
    ],
    "files": [
     {
@@ -153292,7 +153412,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "2e0945024db5f4c14e7fcba43f352eb98483b775e21a2569c4f0d9a39d903a73",
-     "msg_id": 11463
+     "msg_id": 13667
     },
     {
      "name": "SCHEMATIC LA-G07DP LA-G07EP.rar",
@@ -153300,7 +153420,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "9c03d7a78f7a8ad071af63e4b764c7ceeb7aa8dedd9e4b36d58b64c030fac848",
-     "msg_id": 11464
+     "msg_id": 13668
     },
     {
      "name": "SCHEMATIC LA-G07DP LA-G07EP.rar",
@@ -153308,7 +153428,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "0d8353f81ef5d3ff935f8eebca6a87976cd5d8155f1c3fd7bb0053c9db7590c7",
-     "msg_id": 11465
+     "msg_id": 13669
     },
     {
      "name": "EPK50 LA-G07DP (REV 1.0)pdf.rar",
@@ -153316,20 +153436,30 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "a09ffa966cd1c5a5448c63b559156adbc83b371433dbb3e2d24257fe37d2e077",
-     "msg_id": 11466
+     "msg_id": 13670
+    },
+    {
+     "name": "EPK50 LA-G07DP (REV 1.0) (BDV).zip",
+     "size": 239240,
+     "kind": "boardview",
+     "rev": "REV 1.0",
+     "sha": "4eecad0e27c35531b2068829c8192661dd240da9f5fd1dada6933929aeb60237",
+     "msg_id": 13671
     }
    ],
    "notes": [
     "Схема LA-G07DP LA-G07EP",
     "Схема и бордвир",
     "Схема EPK50 LA-G07DP",
-    "Схема HP 15-DA"
+    "Схема HP 15-DA",
+    "Boardview ноутбука"
    ],
    "post_ids": [
-    11463,
-    11464,
-    11465,
-    11466
+    13667,
+    13668,
+    13669,
+    13670,
+    13671
    ]
   },
   "LA480": {
@@ -192228,14 +192358,24 @@
      "kind": "boardview",
      "rev": "REV 1.0",
      "sha": "d57e75f18b4fe66a3e3395650e15356de600f84ddb0d83ffa708514118ab7c5d",
-     "msg_id": 13630
+     "msg_id": 13661
+    },
+    {
+     "name": "MSI MS-7C16_10 (BDV).rar",
+     "size": 896129,
+     "kind": "boardview",
+     "rev": "REV 1.0",
+     "sha": "a7eaf43e0dd430ab79cfcd2469f99ac222311bdf6b91d4ebf67afe2885366d38",
+     "msg_id": 13662
     }
    ],
    "notes": [
-    "Boardview платы"
+    "Boardview платы",
+    "Boardview материнской платы"
    ],
    "post_ids": [
-    13630
+    13661,
+    13662
    ]
   },
   "60NG0XMB1001": {
@@ -192334,6 +192474,316 @@
    ],
    "post_ids": [
     13640
+   ]
+  },
+  "60YV0AN0VG0A02": {
+   "board": "60YV0AN0-VG0A02",
+   "models": [
+    "TURBO-GTX1080TI-11G"
+   ],
+   "files": [
+    {
+     "name": "Asus TURBO-GTX1080TI-11G CG611P2 R1.00X(60YV0AN0-VG0A02) BDV.rar",
+     "size": 153768,
+     "kind": "boardview",
+     "rev": "REV R1.00X",
+     "sha": "4c4e215bdc3591e982398c6e5df66dbf5b3d419fa251a5cd8ff5deb21160e00f",
+     "msg_id": 13657
+    }
+   ],
+   "notes": [
+    "Boardview видеокарты"
+   ],
+   "post_ids": [
+    13657
+   ]
+  },
+  "D412BS": {
+   "board": "D412BS",
+   "models": [
+    "RX6900XT"
+   ],
+   "files": [
+    {
+     "name": "Asus RX6900XT D412BS r1.00X PDF.rar",
+     "size": 5768625,
+     "kind": "schematic",
+     "rev": "REV R1.00X",
+     "sha": "f51e15c8653277aaec320bceb8a5351fb0dc0865dd819903bf2308da332a7639",
+     "msg_id": 13658
+    }
+   ],
+   "notes": [
+    "Схема видеокарты"
+   ],
+   "post_ids": [
+    13658
+   ]
+  },
+  "D414S": {
+   "board": "D414S",
+   "models": [
+    "RX6800"
+   ],
+   "files": [
+    {
+     "name": "Asus RX6800 D414S r1.01X PDF.rar",
+     "size": 5503485,
+     "kind": "schematic",
+     "rev": "REV R1.01X",
+     "sha": "51e8569c2c44d3bc007468132c78b94f01a30a2487d4fc853b3d809a00d6a61d",
+     "msg_id": 13659
+    }
+   ],
+   "notes": [
+    "Схема видеокарты"
+   ],
+   "post_ids": [
+    13659
+   ]
+  },
+  "DANL9MB18F0": {
+   "board": "DANL9MB18F0",
+   "models": [],
+   "files": [
+    {
+     "name": "DANL9MB18F0 PDF.rar",
+     "size": 1264250,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "53c892a13bb333bd1bf417388527062e63155192121faa3a9257388002d65926",
+     "msg_id": 13660
+    }
+   ],
+   "notes": [
+    "Схема материнской платы"
+   ],
+   "post_ids": [
+    13660
+   ]
+  },
+  "MS7C71": {
+   "board": "MS-7C71",
+   "models": [],
+   "files": [
+    {
+     "name": "MSI MS-7C71_13 (BDV).rar",
+     "size": 1804382,
+     "kind": "boardview",
+     "rev": "REV 1.3",
+     "sha": "03751e4104705e191e6ef67f7da13235e1a39960d1ae832ee5a5a700fc52efd5",
+     "msg_id": 13663
+    },
+    {
+     "name": "MSI MS-7C71_20 (BDV).rar",
+     "size": 1767391,
+     "kind": "boardview",
+     "rev": "REV 2.0",
+     "sha": "e97682ff6afe4231b848e5dc4a838e10ae1e5b61aa770b4aac49df0ea1edc2a1",
+     "msg_id": 13664
+    }
+   ],
+   "notes": [
+    "Boardview материнской платы"
+   ],
+   "post_ids": [
+    13663,
+    13664
+   ]
+  },
+  "MS7C94": {
+   "board": "MS-7C94",
+   "models": [],
+   "files": [
+    {
+     "name": "MSI MS-7C94_10 (BDV).rar",
+     "size": 1091301,
+     "kind": "boardview",
+     "rev": "REV 1.0",
+     "sha": "f869e37a341c594af87470fdac5ff5004f2a43398107e5f9e4dad050c0a7878e",
+     "msg_id": 13665
+    }
+   ],
+   "notes": [
+    "Boardview материнской платы"
+   ],
+   "post_ids": [
+    13665
+   ]
+  },
+  "DA0LVAMB8F0": {
+   "board": "DA0LVAMB8F0",
+   "models": [],
+   "files": [
+    {
+     "name": "DALVACMB8D0 DA0LVAMB8F0 pdf .rar",
+     "size": 4557535,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "024474ea6532b696516c6607f40c10fe08cd0b0a42b06f63dcace0284c8e7821",
+     "msg_id": 13666
+    }
+   ],
+   "notes": [
+    "Схема материнской платы"
+   ],
+   "post_ids": [
+    13666
+   ]
+  },
+  "70MXGNC2A04": {
+   "board": "70-MXGNC2-A04",
+   "models": [
+    "H61TM-ITX"
+   ],
+   "files": [
+    {
+     "name": "ASROCK_H61TM-ITX_R1.04 (70-MXGNC2-A04) (BDV) (FZ) .rar",
+     "size": 410367,
+     "kind": "boardview",
+     "rev": "REV R1.04",
+     "sha": "379c32e585f41ed2759b7ed05691bae1113eb4cbbaef81f49a00607178339fd9",
+     "msg_id": 13672
+    }
+   ],
+   "notes": [
+    "Boardview материнской платы"
+   ],
+   "post_ids": [
+    13672
+   ]
+  },
+  "N240LU": {
+   "board": "N240LU",
+   "models": [
+    "N240LU",
+    "N241LU"
+   ],
+   "files": [
+    {
+     "name": "N240LU N241LU PDF  N240LU SM 20151015.rar",
+     "size": 5803112,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "5ec0e87109f58bdac38f71e8f703f29ef5096e344cb503d69b10b7a82db3f64e",
+     "msg_id": 13673
+    }
+   ],
+   "notes": [
+    "Схема ноутбука"
+   ],
+   "post_ids": [
+    13673
+   ]
+  },
+  "H110MHG4": {
+   "board": "H110M-HG4",
+   "models": [
+    "H110M-HG4"
+   ],
+   "files": [
+    {
+     "name": "Asrock H110M-HG4 Rev2.01 Boardview(FZ).zip",
+     "size": 354479,
+     "kind": "boardview",
+     "rev": "REV 2.01",
+     "sha": "c7e92d22454d2add2a62f96a116213ad17f0627b21512f785ee546561f6ea2ff",
+     "msg_id": 13674
+    }
+   ],
+   "notes": [
+    "Boardview материнской платы"
+   ],
+   "post_ids": [
+    13674
+   ]
+  },
+  "70MXB3B0A01": {
+   "board": "70-MXB3B0-A01",
+   "models": [
+    "H110M-HG4"
+   ],
+   "files": [
+    {
+     "name": "ASROCK_H110M-HG4_R2.01(70-MXB3B0-A01) (BDV) .rar",
+     "size": 353872,
+     "kind": "boardview",
+     "rev": "REV R2.01",
+     "sha": "354e658dcf9743c7126c54ae83cbf9c33494e8818e90bc9fbda7e8cea336cb14",
+     "msg_id": 13675
+    }
+   ],
+   "notes": [
+    "Boardview материнской платы"
+   ],
+   "post_ids": [
+    13675
+   ]
+  },
+  "LA3803P": {
+   "board": "LA-3803P",
+   "models": [
+    "Latitude E6400"
+   ],
+   "files": [
+    {
+     "name": "DELL Latitude E6400 COMPAL LA-3803P  JBL01 PDF  .rar",
+     "size": 2473290,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "f0546fe9d123c3e7b1dd1bd816f52e108a80549ec085eba25de2edc7d67c9340",
+     "msg_id": 13678
+    }
+   ],
+   "notes": [
+    "Схема ноутбука Dell"
+   ],
+   "post_ids": [
+    13678
+   ]
+  },
+  "V3111P": {
+   "board": "V3-111P",
+   "models": [
+    "Roxy-C"
+   ],
+   "files": [
+    {
+     "name": "ZHJ Roxy-C V3-111P PDF .rar",
+     "size": 1507588,
+     "kind": "schematic",
+     "rev": "REV 3",
+     "sha": "6ba7e0daee16e86bb4afc651195bd7f63aa6c2ef3efc753383970bdda9079eb7",
+     "msg_id": 13683
+    }
+   ],
+   "notes": [
+    "Схема ноутбука"
+   ],
+   "post_ids": [
+    13683
+   ]
+  },
+  "NMC11": {
+   "board": "NM-C11",
+   "models": [
+    "330-14IGM"
+   ],
+   "files": [
+    {
+     "name": "LENOVO 330-14IGM NM-C11 R10 (BDV) (TVW) .zip",
+     "size": 569944,
+     "kind": "boardview",
+     "rev": "REV R10",
+     "sha": "29ac0a0924de74a1e61685977d7e8b234bf8db1e3a822f51940f7081f04716f7",
+     "msg_id": 13684
+    }
+   ],
+   "notes": [
+    "Boardview ноутбука Lenovo"
+   ],
+   "post_ids": [
+    13684
    ]
   }
  },
@@ -194577,6 +195027,11 @@
    "channel": "schematicslaptop",
    "msg_id": 9231,
    "name": "IPCFL-CG (BDV) (BDV).rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 9398,
+   "name": "IPISB-AB PDF .zip"
   }
  ],
  "fails": {},
