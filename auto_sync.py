@@ -97,11 +97,9 @@ BIOS_EXT = {".bin", ".rom", ".cap", ".fd", ".wph", ".bio", ".efi", ".ec", ".fl1"
 BV_EXT = {".brd", ".bv", ".fz", ".asc", ".cad", ".tvw", ".bdv", ".cst"}
 IMG_EXT = {".jpg", ".jpeg", ".png", ".webp"}
 
-# Границы через lookaround, а не \b: "_" считается символом слова, и "LA-1234P_rev1.bin" не находился бы.
 _B0 = r"(?<![A-Z0-9])"
 _B1 = r"(?![A-Z0-9])"
 
-# (regex, форматтер, номер группы, в которой обязана быть цифра | None). Порядок = приоритет.
 BOARD_PATTERNS: list[tuple] = [
     (re.compile(_B0 + r"6050A\d{6,8}" + _B1), lambda m: m.group(0), None),
     (re.compile(_B0 + r"LA[-_]?([A-Z0-9]{4,6})" + _B1), lambda m: f"LA-{m.group(1)}", 1),
@@ -154,9 +152,9 @@ tg = TelegramClient(
     StringSession(TG_SESSION),
     TG_API_ID,
     TG_API_HASH,
-    timeout=45,
-    request_retries=5,
-    retry_delay=3,
+    timeout=25,
+    request_retries=1,
+    retry_delay=1,
     flood_sleep_threshold=300,
 )
 TARGET = None
@@ -164,7 +162,7 @@ DIALOGS_LOADED = False
 
 
 class TransientError(Exception):
-    """Временный сбой: last_id не двигаем, повторим в следующий запуск."""
+    """Временный сбой при работе с конкретным запросом/файлом."""
 
 
 def log(*a) -> None:
@@ -222,12 +220,10 @@ def valid_key(key: str) -> bool:
 
 
 def strip_rev_suffix(s: str) -> str:
-    # Разделитель обязателен: иначе у DA0P5HMB6E0 отрезался бы "MB6E0" и получалась другая плата.
     return re.sub(r"[-_ ]+(?:REV|VER|MB|PCB)[-_.]?[A-Z0-9.]+$", "", s.upper().strip())
 
 
 def find_board(text: str) -> tuple[str, str]:
-    """Первое ВАЛИДНОЕ вхождение маркировки (с перебором всех совпадений каждого паттерна)."""
     up = (text or "").upper()
     for pat, fmt, digit_group in BOARD_PATTERNS:
         for m in pat.finditer(up):
@@ -241,7 +237,6 @@ def find_board(text: str) -> tuple[str, str]:
 
 
 def canonical_board(raw: str) -> tuple[str, str]:
-    """Единая нормализация и для локального пути, и для ответа AI."""
     if not raw:
         return "", ""
     cleaned = strip_rev_suffix(raw)
@@ -254,7 +249,6 @@ def canonical_board(raw: str) -> tuple[str, str]:
 
 
 def model_key(model: str) -> str:
-    """Ключ по модели без бренда: 'Lenovo G50-70' и 'G50-70' дают одну карточку."""
     up = BRAND_RE.sub(" ", (model or "").upper())
     key = key_of(up)
     return key if valid_key(key) else ""
@@ -288,7 +282,7 @@ def load_state() -> dict:
     data.setdefault("unsorted", [])
     data.setdefault("fails", {})
     data.setdefault("orphans", [])
-    data.pop("file_sigs", None)  # (имя+размер) больше не используется для дедупа
+    data.pop("file_sigs", None)
     return data
 
 
@@ -346,9 +340,9 @@ def doc_id_of(m) -> str:
 
 
 # ------------------------------------------------------------------ Telegram
-async def tg_call(fn, *a, timeout_sec: float = 90.0, **kw):
-    """Для идемпотентных операций (чтение, скачивание, удаление): таймаут + повтор."""
-    for attempt in range(4):
+async def tg_call(fn, *a, timeout_sec: float = 45.0, **kw):
+    """Для идемпотентных операций (чтение, скачивание, удаление): быстрый таймаут + 1 повтор."""
+    for attempt in range(2):
         try:
             return await asyncio.wait_for(fn(*a, **kw), timeout=timeout_sec)
         except FloodWaitError as e:
@@ -357,11 +351,9 @@ async def tg_call(fn, *a, timeout_sec: float = 90.0, **kw):
             log(f"FloodWait {e.seconds}s, жду")
             await asyncio.sleep(e.seconds + 1)
         except (asyncio.TimeoutError, TimeoutError, ValueError, ConnectionError, OSError) as e:
-            if attempt == 3:
+            if attempt == 1:
                 raise TransientError(f"Telegram timeout/error: {type(e).__name__}")
-            wait = 4.0 * (attempt + 1)
-            log(f"Telegram лагает ({type(e).__name__}), жду {wait:.0f}с (попытка {attempt + 1}/4)")
-            await asyncio.sleep(wait)
+            await asyncio.sleep(2.0)
     raise TransientError("Telegram недоступен после попыток")
 
 
@@ -385,7 +377,7 @@ async def resolve_entity(target):
     except ValueError:
         if DIALOGS_LOADED:
             raise
-        async for _ in tg.iter_dialogs():  # весь список: канал по числовому id иначе не найдётся
+        async for _ in tg.iter_dialogs():
             pass
         DIALOGS_LOADED = True
         return await tg_call(tg.get_entity, target, timeout_sec=30.0)
@@ -520,7 +512,6 @@ def gemini_once(payload: list[dict], deadline: float) -> dict[int, dict] | None:
 
 
 def classify_batch(payload: list[dict], deadline: float) -> dict[int, dict]:
-    """При невалидном ответе или пропавших id делит батч, а не крутит тот же запрос до дедлайна."""
     if not payload:
         return {}
     res = gemini_once(payload, deadline)
@@ -552,7 +543,7 @@ async def _read_chunk(m, offset: int) -> bytes:
             buf += c
         return buf
 
-    return await tg_call(go, timeout_sec=60.0)
+    return await tg_call(go, timeout_sec=35.0)
 
 
 async def partial_digest(m, size: int, doc_key: str | None) -> str:
@@ -570,11 +561,11 @@ async def partial_digest(m, size: int, doc_key: str | None) -> str:
 
 
 async def prepare_item(m, state: dict, run_hashes: set):
-    """None = дубликат/пропуск. TransientError = повторить в следующий запуск."""
+    """None = дубликат/пропуск. TransientError = файл не удалось скачать (пропустим)."""
     is_photo = bool(m.photo and not m.document)
     doc_key = str(m.document.id) if m.document else None
     if doc_key and doc_key in state["doc_ids"]:
-        return None  # тот же документ, бесплатная проверка без скачивания
+        return None
 
     raw_name = m.file.name if (m.file and m.file.name) else ""
     name = safe_name(raw_name, f"photo_{m.id}.jpg" if is_photo else f"file_{m.id}")
@@ -582,12 +573,12 @@ async def prepare_item(m, state: dict, run_hashes: set):
     data, inner = None, []
 
     if is_photo:
-        data = await tg_call(tg.download_media, m, file=bytes, timeout_sec=45.0)
+        data = await tg_call(tg.download_media, m, file=bytes, timeout_sec=30.0)
         if not data:
             return None
         digest = sha256_bytes(data)
     elif 0 < size <= FULL_HASH_MB * MB:
-        blob = await tg_call(tg.download_media, m, file=bytes, timeout_sec=60.0 + size / (512 * 1024))
+        blob = await tg_call(tg.download_media, m, file=bytes, timeout_sec=40.0 + size / (1024 * 1024))
         if not blob:
             return None
         digest = sha256_bytes(blob)
@@ -721,7 +712,7 @@ async def source_file(s: dict, use_media: bool):
     elif use_media and s["src"].media:
         return s["src"].media
     else:
-        data = await tg_call(tg.download_media, s["src"], file=bytes, timeout_sec=120.0)
+        data = await tg_call(tg.download_media, s["src"], file=bytes, timeout_sec=60.0)
     bio = io.BytesIO(data)
     bio.name = s["meta"]["name"]
     return bio
@@ -880,7 +871,6 @@ async def publish_board(state: dict, key: str, pend: dict, force: bool = False) 
 
 # ------------------------------------------------------------------ cleanup (ручной)
 async def cleanup_target(state: dict, mode: str, deadline: float) -> None:
-    """Работает по state, а не по разбору канала. Удаляет только точные дубли (тот же document.id)."""
     if mode not in ("dry", "apply"):
         return
     log(f"== Cleanup ({mode})")
@@ -939,7 +929,7 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> bool:
     )]
     units = build_units(msgs)
     if len(msgs) >= MAX_MESSAGES_PER_RUN and len(units) > 1:
-        units = units[:-1]  # последний альбом мог обрезаться лимитом
+        units = units[:-1]
     log(f"  сообщений: {len(msgs)}, единиц: {len(units)}")
 
     pending: dict = {}
@@ -990,12 +980,10 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> bool:
             except TransientError as e:
                 fk = f"{ch_key}:{m.id}"
                 state["fails"][fk] = state["fails"].get(fk, 0) + 1
-                if state["fails"][fk] >= 3:
-                    log(f"  msg {m.id} падает {state['fails'][fk]} раза подряд, пропускаю: {e}")
-                    continue
-                log(f"  временный сбой Telegram (msg {m.id}): {e}")
-                stop_channel = True
-                break
+                if getattr(m, "document", None):
+                    state["doc_ids"][str(m.document.id)] = "skipped_error"
+                log(f"  пропускаю файл в msg {m.id} из-за сбоя скачивания Telegram ({e}), иду дальше")
+                continue
             if it:
                 items.append(it)
                 run_hashes.add(it["sha"])
