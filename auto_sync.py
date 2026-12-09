@@ -70,14 +70,13 @@ TARGET_CHANNEL_ID = require_int_env("TARGET_CHANNEL_ID", -1005684382147)
 STATE_FILE = Path(require_str_env("STATE_FILE", "archive_state_v2.json"))
 MAX_MESSAGES_PER_RUN = require_int_env("MAX_MESSAGES_PER_RUN", 300)
 MAX_RUNTIME_MIN = require_float_env("MAX_RUNTIME_MIN", 24.0)
-FULL_HASH_MB = require_int_env("FULL_HASH_MB", 64)  # до этого размера хэш по всему содержимому
-AI_TIMEOUT = require_int_env("AI_TIMEOUT", 60)  # сек на один HTTP-ответ Gemini
-MAX_AI_ATTEMPTS = require_int_env("MAX_AI_ATTEMPTS", 12)  # попыток на один запрос по кругу моделей
-AI_MIN_INTERVAL = require_float_env("AI_MIN_INTERVAL", 3.5)  # мин. пауза между успешными запросами (сек)
+FULL_HASH_MB = require_int_env("FULL_HASH_MB", 64)          # до этого размера хэш по всему содержимому
+AI_TIMEOUT = require_int_env("AI_TIMEOUT", 60)              # сек на один HTTP-ответ Gemini
+MAX_AI_ATTEMPTS = require_int_env("MAX_AI_ATTEMPTS", 12)    # попыток на один запрос по кругу моделей
+AI_MIN_INTERVAL = require_float_env("AI_MIN_INTERVAL", 3.5) # мин. пауза между успешными запросами (сек)
 CLEANUP_MODE = require_str_env("CLEANUP_MODE", "off").lower()  # off | dry | apply
 ORPHAN_SCAN = require_int_env("ORPHAN_SCAN", 2000)
-AI_BATCH_SIZE = require_int_env("AI_BATCH_SIZE", 50)  # постов за один запрос к Gemini
-
+AI_BATCH_SIZE = require_int_env("AI_BATCH_SIZE", 50)        # постов за один запрос к Gemini
 FLUSH_EVERY = 40
 CAPTION_LIMIT = 1024
 ALBUM_SIZE = 10
@@ -94,7 +93,6 @@ CHANNELS = [
 
 KINDS = ("bios", "schematic", "boardview", "measurements", "other")
 KIND_ORDER = {k: i for i, k in enumerate(KINDS)}
-
 BIOS_EXT = {".bin", ".rom", ".cap", ".fd", ".wph", ".bio", ".efi", ".ec", ".fl1", ".fl2"}
 BV_EXT = {".brd", ".bv", ".fz", ".asc", ".cad", ".tvw", ".bdv", ".cst"}
 IMG_EXT = {".jpg", ".jpeg", ".png", ".webp"}
@@ -102,6 +100,7 @@ IMG_EXT = {".jpg", ".jpeg", ".png", ".webp"}
 # Границы через lookaround, а не \b: "_" считается символом слова, и "LA-1234P_rev1.bin" не находился бы.
 _B0 = r"(?<![A-Z0-9])"
 _B1 = r"(?![A-Z0-9])"
+
 # (regex, форматтер, номер группы, в которой обязана быть цифра | None). Порядок = приоритет.
 BOARD_PATTERNS: list[tuple] = [
     (re.compile(_B0 + r"6050A\d{6,8}" + _B1), lambda m: m.group(0), None),
@@ -152,8 +151,13 @@ DEFAULT_META = {
 }
 
 tg = TelegramClient(
-    StringSession(TG_SESSION), TG_API_ID, TG_API_HASH,
-    flood_sleep_threshold=300
+    StringSession(TG_SESSION),
+    TG_API_ID,
+    TG_API_HASH,
+    timeout=45,
+    request_retries=5,
+    retry_delay=3,
+    flood_sleep_threshold=300,
 )
 TARGET = None
 DIALOGS_LOADED = False
@@ -195,12 +199,10 @@ def discover_gemini_models() -> list[str]:
     except Exception as e:
         log(f"Не удалось получить список моделей у Google ({type(e).__name__}), беру встроенный список")
 
-    # Объединяем найденные модели со встроенным резервом без дублей
     merged: list[str] = []
     for m in discovered + DEFAULT_GEMINI_MODELS:
         if m not in merged:
             merged.append(m)
-
     merged.sort(key=lambda x: (0 if "flash-lite" in x else 1 if ("flash" in x or "hydrogen" in x) else 2))
     return merged
 
@@ -346,7 +348,7 @@ def doc_id_of(m) -> str:
 # ------------------------------------------------------------------ Telegram
 async def tg_call(fn, *a, timeout_sec: float = 90.0, **kw):
     """Для идемпотентных операций (чтение, скачивание, удаление): таймаут + повтор."""
-    for attempt in range(3):
+    for attempt in range(4):
         try:
             return await asyncio.wait_for(fn(*a, **kw), timeout=timeout_sec)
         except FloodWaitError as e:
@@ -354,10 +356,12 @@ async def tg_call(fn, *a, timeout_sec: float = 90.0, **kw):
                 raise TransientError(f"FloodWait {e.seconds}s")
             log(f"FloodWait {e.seconds}s, жду")
             await asyncio.sleep(e.seconds + 1)
-        except (asyncio.TimeoutError, ConnectionError, OSError) as e:
-            if attempt == 2:
+        except (asyncio.TimeoutError, TimeoutError, ValueError, ConnectionError, OSError) as e:
+            if attempt == 3:
                 raise TransientError(f"Telegram timeout/error: {type(e).__name__}")
-            await asyncio.sleep(1.5 * (attempt + 1))
+            wait = 4.0 * (attempt + 1)
+            log(f"Telegram лагает ({type(e).__name__}), жду {wait:.0f}с (попытка {attempt + 1}/4)")
+            await asyncio.sleep(wait)
     raise TransientError("Telegram недоступен после попыток")
 
 
@@ -423,7 +427,6 @@ def gemini_once(payload: list[dict], deadline: float) -> dict[int, dict] | None:
     """Один логический запрос с быстрым перебором моделей при 429/503."""
     global _MODEL_CURSOR, _LAST_GEMINI_OK
 
-    # Выдерживаем мягкую паузу между успешными запросами, чтобы не упираться в RPM
     since_ok = time.monotonic() - _LAST_GEMINI_OK
     if _LAST_GEMINI_OK > 0 and since_ok < AI_MIN_INTERVAL:
         time.sleep(AI_MIN_INTERVAL - since_ok)
@@ -442,7 +445,6 @@ def gemini_once(payload: list[dict], deadline: float) -> dict[int, dict] | None:
     invalid = 0
     attempt = 0
     max_attempts = max(MAX_AI_ATTEMPTS, len(GEMINI_MODELS) * 2)
-
     while attempt < max_attempts:
         if time.monotonic() > deadline:
             raise TransientError("Вышло время раннера при ожидании Gemini")
@@ -454,7 +456,6 @@ def gemini_once(payload: list[dict], deadline: float) -> dict[int, dict] | None:
         _MODEL_CURSOR += 1
         attempt += 1
 
-        # Gemma-модели иногда не принимают systemInstruction/responseMimeType отдельно — передаём всё в user text
         req_body = body
         if model.startswith("gemma"):
             req_body = {
@@ -488,7 +489,6 @@ def gemini_once(payload: list[dict], deadline: float) -> dict[int, dict] | None:
                 except Exception:
                     pass
             if out:
-                # Запоминаем рабочую модель, чтобы следующий запрос начал с неё же
                 _MODEL_CURSOR = idx
                 _LAST_GEMINI_OK = time.monotonic()
                 log(f"  Gemini ({model}): {len(out)}/{len(payload)} постов (попытка #{attempt})")
@@ -508,7 +508,6 @@ def gemini_once(payload: list[dict], deadline: float) -> dict[int, dict] | None:
                 GEMINI_MODELS.remove(model)
             continue
 
-        # 429 / 503: сразу пробуем следующую модель БЕЗ ожидания; ждём только если прошли полный круг по всем моделям
         if len(GEMINI_MODELS) > 1 and (attempt % len(GEMINI_MODELS) != 0):
             log(f"  Gemini ({model}) #{attempt}: HTTP {sc}, сразу переключаю на следующую модель")
             continue
@@ -552,7 +551,8 @@ async def _read_chunk(m, offset: int) -> bytes:
         async for c in tg.iter_download(m.document, offset=offset, limit=1, request_size=PART_BYTES):
             buf += c
         return buf
-    return await asyncio.wait_for(go(), timeout=60)
+
+    return await tg_call(go, timeout_sec=60.0)
 
 
 async def partial_digest(m, size: int, doc_key: str | None) -> str:
@@ -640,7 +640,6 @@ def apply_unit_meta(state: dict, ch_key: str, items: list[dict], caption: str, m
         models = [models]
     models = [str(x).strip() for x in models if str(x).strip()][:4]
 
-    # ключ уровня поста: AI (через ту же нормализацию) -> регулярка по подписи -> модель
     unit_key, unit_disp = canonical_board(str(meta.get("board") or ""))
     if not unit_key:
         unit_key, unit_disp = find_board(caption)
@@ -658,7 +657,6 @@ def apply_unit_meta(state: dict, ch_key: str, items: list[dict], caption: str, m
     placed = False
     existing_unsorted = {(u.get("channel"), u.get("msg_id")) for u in state["unsorted"]}
     for it in items:
-        # маркировка в имени файла точнее подписи: так альбом с разными платами разъезжается правильно
         key, disp = find_board(" ".join([it["name"]] + it["inner"]))
         if not key:
             key, disp = unit_key, unit_disp
@@ -695,14 +693,12 @@ def build_caption(key: str, entry: dict, files: list[dict]) -> str:
     kinds: dict[str, int] = {}
     for f in files:
         kinds[f["kind"]] = kinds.get(f["kind"], 0) + 1
-
     head = []
     if entry["models"]:
         head.append("💻 " + " / ".join(entry["models"][:3]))
     head.append(f"🧩 Плата: {entry.get('board') or key}")
     head.append("📦 Файлов ({}): {}".format(
-        len(files),
-        ", ".join(f"{k}×{n}" if n > 1 else k for k, n in kinds.items())
+        len(files), ", ".join(f"{k}×{n}" if n > 1 else k for k, n in kinds.items())
     ))
     head.append(" ".join([f"#{key}"] + [f"#{k}" for k in kinds]))
     for n in entry["notes"][-3:]:
@@ -731,6 +727,28 @@ async def source_file(s: dict, use_media: bool):
     return bio
 
 
+async def refresh_chunk_refs(chunk: list[dict]) -> None:
+    """Обновляет протухший file_reference через get_messages без скачивания файлов."""
+    by_peer: dict[int, list[dict]] = {}
+    for s in chunk:
+        if s["data"] is not None or not s.get("src"):
+            continue
+        peer_id = getattr(s["src"], "chat_id", None)
+        if peer_id:
+            by_peer.setdefault(peer_id, []).append(s)
+
+    for peer_id, items in by_peer.items():
+        ids = [s["src"].id for s in items]
+        try:
+            fresh_msgs = await tg_call(tg.get_messages, peer_id, ids=ids, timeout_sec=30.0)
+            fresh_map = {m.id: m for m in fresh_msgs if m}
+            for s in items:
+                if s["src"].id in fresh_map:
+                    s["src"] = fresh_map[s["src"].id]
+        except Exception as e:
+            log(f"Не удалось обновить file_reference: {e}")
+
+
 async def send_chunk(chunk: list[dict], first_caption: str) -> list:
     async def attempt(use_media: bool) -> list:
         files = [await source_file(s, use_media) for s in chunk]
@@ -746,6 +764,16 @@ async def send_chunk(chunk: list[dict], first_caption: str) -> list:
     except TransientError:
         raise
     except Exception as e:
+        if "FILE_REFERENCE" in str(e).upper():
+            log(f"Протух file_reference ({e}), обновляю ссылки без скачивания...")
+            await refresh_chunk_refs(chunk)
+            try:
+                return await attempt(True)
+            except TransientError:
+                raise
+            except Exception as e2:
+                log(f"Повтор по свежей ссылке не удался ({e2}), пробую через байты")
+                return await attempt(False)
         log(f"Отправка по ссылке не удалась ({e}), пробую через байты")
         return await attempt(False)
 
@@ -782,7 +810,6 @@ async def publish_board(state: dict, key: str, pend: dict, force: bool = False) 
             removed += 1
             continue
         did = doc_id_of(om)
-        # дубль только если это буквально тот же документ или тот же хэш содержимого, не по имени/размеру
         if (did and did in seen_docs) or (f.get("sha") and f["sha"] in seen_shas):
             removed += 1
             continue
@@ -814,9 +841,8 @@ async def publish_board(state: dict, key: str, pend: dict, force: bool = False) 
         return
 
     send_list.sort(key=lambda s: (
-        KIND_ORDER.get(s["meta"]["kind"], 99),
-        s["meta"].get("rev") or "",
-        s["meta"]["name"].lower()))
+        KIND_ORDER.get(s["meta"]["kind"], 99), s["meta"].get("rev") or "", s["meta"]["name"].lower()
+    ))
     files_meta = [s["meta"] for s in send_list]
     caption = build_caption(key, entry, files_meta)
 
@@ -830,7 +856,7 @@ async def publish_board(state: dict, key: str, pend: dict, force: bool = False) 
                 new_ids.append(m.id)
             await asyncio.sleep(0.4)
     except Exception:
-        if new_ids:  # откат частичной публикации; старая карточка остаётся нетронутой
+        if new_ids:
             try:
                 await tg.delete_messages(TARGET, new_ids)
             except Exception:
@@ -854,9 +880,7 @@ async def publish_board(state: dict, key: str, pend: dict, force: bool = False) 
 
 # ------------------------------------------------------------------ cleanup (ручной)
 async def cleanup_target(state: dict, mode: str, deadline: float) -> None:
-    """Работает по state, а не по разбору канала. Удаляет только точные дубли (тот же document.id).
-    off — ничего, dry — только отчёт, apply — пересобирает затронутые карточки.
-    Сообщения вне state (сироты) никогда не удаляются автоматически, только перечисляются."""
+    """Работает по state, а не по разбору канала. Удаляет только точные дубли (тот же document.id)."""
     if mode not in ("dry", "apply"):
         return
     log(f"== Cleanup ({mode})")
@@ -894,7 +918,7 @@ async def cleanup_target(state: dict, mode: str, deadline: float) -> None:
                 log(f"  [{key}] ошибка пересборки: {e}")
 
     orphans = []
-    async for m in tg.iter_messages(TARGET, limit=ORPHAN_SCAN):  # новейшие первыми
+    async for m in tg.iter_messages(TARGET, limit=ORPHAN_SCAN):
         if (m.document or m.photo) and m.id not in referenced:
             orphans.append(m.id)
     state["orphans"] = orphans[:1000]
@@ -909,8 +933,10 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> bool:
     ch_key = getattr(entity, "username", None) or ch_url
     min_id = int(state["last_ids"].get(ch_key, 0))
     log(f"== {ch_key}, с id {min_id}")
+
     msgs = [m async for m in tg.iter_messages(
-        entity, min_id=min_id, reverse=True, limit=MAX_MESSAGES_PER_RUN)]
+        entity, min_id=min_id, reverse=True, limit=MAX_MESSAGES_PER_RUN
+    )]
     units = build_units(msgs)
     if len(msgs) >= MAX_MESSAGES_PER_RUN and len(units) > 1:
         units = units[:-1]  # последний альбом мог обрезаться лимитом
@@ -973,6 +999,7 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> bool:
             if it:
                 items.append(it)
                 run_hashes.add(it["sha"])
+
         if stop_channel:
             break
 
@@ -990,6 +1017,7 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> bool:
             "names": [i["name"] for i in items],
             "inner": [n for i in items for n in i["inner"]],
         })
+
         if len(ai_queue) >= AI_BATCH_SIZE:
             try:
                 await flush_ai_and_publish(deadline)
@@ -998,14 +1026,13 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> bool:
                 stop_channel = True
                 break
 
-    # Всё, что собрано ДО сбоя/лимита времени, всё равно доводим до публикации (с небольшим запасом по времени).
     if ai_queue or pending:
         try:
             await flush_ai_and_publish(deadline + 180)
         except Exception as e:
             log(f"  сбой финальной публикации: {e}")
+        save_state(state)
 
-    save_state(state)
     progressed = committed_id > min_id
     return progressed and (len(msgs) >= MAX_MESSAGES_PER_RUN or time_up)
 
@@ -1016,15 +1043,17 @@ async def main() -> None:
     state = load_state()
     log(f"Модели Gemini: {GEMINI_MODELS}; batch={AI_BATCH_SIZE}; cleanup: {CLEANUP_MODE}")
     deadline = time.monotonic() + MAX_RUNTIME_MIN * 60
+
     await tg.connect()
     try:
         if not await tg.is_user_authorized():
             sys.exit("TG_SESSION невалидна: сгенерируйте её заново")
         TARGET = await resolve_entity(TARGET_CHANNEL_ID)
         await cleanup_target(state, CLEANUP_MODE, deadline)
+
         for ch in CHANNELS:
             if time.monotonic() > deadline:
-                has_more = True  # не дошли до этого канала
+                has_more = True
                 break
             try:
                 has_more |= bool(await process_channel(state, ch, deadline))
