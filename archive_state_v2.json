@@ -3,7 +3,7 @@
   "BIOSARCHIVE_PHOTOS": 582,
   "videocard_notebook_resistance": 469,
   "biosarchive": 1085,
-  "schematicslaptop": 5180
+  "schematicslaptop": 5200
  },
  "files": {
   "69c59ac25f5eb60cb9d24401ae5971bfcc6201980b10b22a0cf242a4ca9fab67": {
@@ -19861,6 +19861,86 @@
   "bc02308df6b7746444167e8ddf375db825fa1a25ce9d31d70291227e991a8c88": {
    "board": "MS1691",
    "name": "MSI X600 MS-1691 MS-16911 r10 MSI 16911 boardview.rar"
+  },
+  "260076964d7b91411f595088a7a4d205427285ea038684c576cea4e2be444c0c": {
+   "board": "MS1691",
+   "name": "MSI X600 MS-1691 MS-16911 r10 PDF.rar"
+  },
+  "ba0052e92f48803a7dfc33628734a3c698ea9613673ef05c78150c13c77ea4e8": {
+   "board": "6050A2545601",
+   "name": "HP ENVY M4 Inventec PANDA10-6050A2545601-MB-A02 Boardview.zip"
+  },
+  "fe82faaa826f322fbe8cb47f7ebf34ea997c8614fca0c4cfb7aec4a2162f4beb": {
+   "board": "X551MA",
+   "name": "ASUS X551MA_1.1.rar"
+  },
+  "e54abaa600946cfa6da150ed787743349139b7334ccc5654cf96eb83a400a949": {
+   "board": "X551MA",
+   "name": "ASUS_X551MA_2.0.rar"
+  },
+  "3b54973ec4879c275021be8bfc9d4935d8b6dc49ae482769be3b87e143e1408c": {
+   "board": "60NB0200",
+   "name": "ASUS_N750JV_60NB0200_MB5030_REV BVD.rar"
+  },
+  "a073151e724134fbbc66481e2800061e0a66c01180a92a62d3fe1c32e9684f6b": {
+   "board": "N750JV",
+   "name": "N750JV Repair Guide.rar"
+  },
+  "79c23634fa080e6e36c3546bce606e8dda3a2d727550f5a2b4c7c9d4fa6b1f7b": {
+   "board": "LAH901P",
+   "name": "Compal FH50P LA-H901P Rev1A.zip"
+  },
+  "7a2eb8f4c07dfbb0d9a70334f88af3a5a11440f521928da7c5fd8bf3b91ffdf9": {
+   "board": "NMA411",
+   "name": "LENOVO THINKPAD YOGA 900-13ISK LCFC NM-A411 BYG40 Rev1.0 PDF.rar"
+  },
+  "7e94a430d81ce1aa27f30ecc557845e411070a794ba90ccbdca4161fcc234f69": {
+   "board": "GL553VW",
+   "name": "GL553VW_RG ASUS RoG Strix.rar"
+  },
+  "c6c58d55f8f2772221918b1b96b726c332b9d9f86c97c427b262b84841f19fc1": {
+   "board": "GL553VW",
+   "name": "ASUS RoG GL553VW Rev 2.0 Strix BVD.rar"
+  },
+  "b1108c06700250c31e123de923f5d62c3eed2fa382d40c5aabf618608223e5bc": {
+   "board": "Q553UB",
+   "name": "Asus Q553UB_RG.rar"
+  },
+  "e54143f3efe927c4281c96ea3043b1195ea47f5434e9371012bdd957bee0fe4b": {
+   "board": "60NB0AZ0",
+   "name": "Asus Q553UB r2.0 60NB0AZ0-MB1040 boardview.rar"
+  },
+  "6013ec8b0188f5f1402b87254282aefbcbf4c2182c6e05e2f8d19ab351f9f145": {
+   "board": "6050A2264901",
+   "name": "Toshiba_L300_INVENTEC_PS10_6050A2264901-MB-A02.rar"
+  },
+  "95d2515c3b2a2906e89ef4dc085a8309714844975bdb1c667c4928954de287b6": {
+   "board": "XPS181820",
+   "name": "Dell XPS 18 1820 (Pegatron IMPBW-CS) boardview.zip"
+  },
+  "fdaea0c6f88e1718d03d535391fbdb6a373564f0244220e09c4fffaa73319c63": {
+   "board": "XPS181820",
+   "name": "Dell XPS 18 1820 (Pegatron IMPBW-CS) schematic.rar"
+  },
+  "ee33ac48ebcb80b946367188d4a688aa9a2e1014acf64970b00ef8518874ffb0": {
+   "board": "LAF331P",
+   "name": "Dell XPS 9560 Compal LA-F331P Rev 1.0 BoardView(.cad).rar"
+  },
+  "f31d4241234b4bd8cfde7674179c7fdf5ae1746c24f7ab695b2c42ecb961801e": {
+   "board": "GAG31MS2C",
+   "name": "GIGABYTE GA-G31M-S2C R1.11.rar"
+  },
+  "b975720757f6aae243237156a821243c9b250a6ee7575ff780c82d17bd4e7ff9": {
+   "board": "GAG31MS2L",
+   "name": "GIGABYTE GA-G31M-S2L R102.rar"
+  },
+  "d5558b46743ee4067d358f1d52a24e036ca059acbba4663a95f6321e41499bb0": {
+   "board": "GAH61MDS2",
+   "name": "GIGABYTE GA-H61 REV 3.0 (BOARDVIEW).zip"
+  },
+  "919751a00edbed42a59bf2c31e800f387db090e3ea50a8f3880dcec8392bf10f": {
+   "board": "GAZ270GAMINGK3",
+   "name": "GIGABYTE GA-Z270 GAMING-K3 REV 1.01 (BOARDVIEW).rar"
   }
  },
  "doc_ids": {
@@ -25647,7 +25727,27 @@
   "5841326406423807967": "c343c59df2c75bac803ff83d71ca9bec8c561922fc06d2e9242cec85085c3b48",
   "5841326406423808007": "acb4abc6f52e75644431496b4424a5f93769e6545655d621ed5ecdf8144ac59f",
   "5843578206237493726": "0fca139d42d509b3a7e39d1c4deb33c3d15109d3bf7acff11c43a8a735b78284",
-  "5843578206237493734": "bc02308df6b7746444167e8ddf375db825fa1a25ce9d31d70291227e991a8c88"
+  "5843578206237493734": "bc02308df6b7746444167e8ddf375db825fa1a25ce9d31d70291227e991a8c88",
+  "5843578206237493737": "260076964d7b91411f595088a7a4d205427285ea038684c576cea4e2be444c0c",
+  "5843578206237493739": "ba0052e92f48803a7dfc33628734a3c698ea9613673ef05c78150c13c77ea4e8",
+  "5843578206237493740": "fe82faaa826f322fbe8cb47f7ebf34ea997c8614fca0c4cfb7aec4a2162f4beb",
+  "5843578206237493741": "e54abaa600946cfa6da150ed787743349139b7334ccc5654cf96eb83a400a949",
+  "5843578206237493743": "3b54973ec4879c275021be8bfc9d4935d8b6dc49ae482769be3b87e143e1408c",
+  "5843578206237493744": "a073151e724134fbbc66481e2800061e0a66c01180a92a62d3fe1c32e9684f6b",
+  "5843578206237493750": "79c23634fa080e6e36c3546bce606e8dda3a2d727550f5a2b4c7c9d4fa6b1f7b",
+  "5845830006051180051": "7a2eb8f4c07dfbb0d9a70334f88af3a5a11440f521928da7c5fd8bf3b91ffdf9",
+  "5845830006051180056": "7e94a430d81ce1aa27f30ecc557845e411070a794ba90ccbdca4161fcc234f69",
+  "5845830006051180057": "c6c58d55f8f2772221918b1b96b726c332b9d9f86c97c427b262b84841f19fc1",
+  "5845830006051180065": "b1108c06700250c31e123de923f5d62c3eed2fa382d40c5aabf618608223e5bc",
+  "5845830006051180066": "e54143f3efe927c4281c96ea3043b1195ea47f5434e9371012bdd957bee0fe4b",
+  "5845830006051180067": "6013ec8b0188f5f1402b87254282aefbcbf4c2182c6e05e2f8d19ab351f9f145",
+  "5848065755572079832": "95d2515c3b2a2906e89ef4dc085a8309714844975bdb1c667c4928954de287b6",
+  "5848065755572079833": "fdaea0c6f88e1718d03d535391fbdb6a373564f0244220e09c4fffaa73319c63",
+  "5848065755572079834": "ee33ac48ebcb80b946367188d4a688aa9a2e1014acf64970b00ef8518874ffb0",
+  "5848065755572079835": "f31d4241234b4bd8cfde7674179c7fdf5ae1746c24f7ab695b2c42ecb961801e",
+  "5848065755572079836": "b975720757f6aae243237156a821243c9b250a6ee7575ff780c82d17bd4e7ff9",
+  "5848065755572079837": "d5558b46743ee4067d358f1d52a24e036ca059acbba4663a95f6321e41499bb0",
+  "5848065755572079838": "919751a00edbed42a59bf2c31e800f387db090e3ea50a8f3880dcec8392bf10f"
  },
  "boards": {
   "NMA331": {
@@ -68475,7 +68575,9 @@
   },
   "GAG31MS2L": {
    "board": "GA-G31M-S2L",
-   "models": [],
+   "models": [
+    "Gigabyte GA-G31M-S2L"
+   ],
    "files": [
     {
      "name": "GA-G31M-S2L.zip",
@@ -68483,7 +68585,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "c744b1e1727183e765c794afa3932a0cf2f20c809c77396b55ebdcd8748ab354",
-     "msg_id": 2878
+     "msg_id": 7201
     },
     {
      "name": "Gigabyte GA-G31M S2L schematics.pdf",
@@ -68491,7 +68593,15 @@
      "kind": "schematic",
      "rev": "",
      "sha": "f1280f58651f1f3d10504872207b16bd21b3e856056d94305b400cab017bdfcb",
-     "msg_id": 2879
+     "msg_id": 7202
+    },
+    {
+     "name": "GIGABYTE GA-G31M-S2L R102.rar",
+     "size": 983645,
+     "kind": "schematic",
+     "rev": "REV 1.02",
+     "sha": "b975720757f6aae243237156a821243c9b250a6ee7575ff780c82d17bd4e7ff9",
+     "msg_id": 7203
     },
     {
      "name": "GA-G31M-S2L (REV 1.2).zip",
@@ -68499,7 +68609,7 @@
      "kind": "schematic",
      "rev": "REV 1.2",
      "sha": "d51d719e6f543a62bcfad92753cade74375cf81b5a080f5f96187f3e18c0d09d",
-     "msg_id": 2880
+     "msg_id": 7204
     }
    ],
    "notes": [
@@ -68507,9 +68617,10 @@
     "Схема материнской платы"
    ],
    "post_ids": [
-    2878,
-    2879,
-    2880
+    7201,
+    7202,
+    7203,
+    7204
    ]
   },
   "GAG31MS3L": {
@@ -70920,7 +71031,9 @@
   },
   "GAG31MS2C": {
    "board": "GA-G31M-S2C",
-   "models": [],
+   "models": [
+    "Gigabyte GA-G31M-S2C"
+   ],
    "files": [
     {
      "name": "GA-G31M-S2C.zip",
@@ -70928,14 +71041,23 @@
      "kind": "schematic",
      "rev": "",
      "sha": "6a73e4cb0cb9fd3894fcada2ce55c8b929595f3e87ead7a4d79f20727ac72e75",
-     "msg_id": 2877
+     "msg_id": 7199
+    },
+    {
+     "name": "GIGABYTE GA-G31M-S2C R1.11.rar",
+     "size": 1243084,
+     "kind": "schematic",
+     "rev": "REV 1.11",
+     "sha": "f31d4241234b4bd8cfde7674179c7fdf5ae1746c24f7ab695b2c42ecb961801e",
+     "msg_id": 7200
     }
    ],
    "notes": [
     "Схема материнской платы"
    ],
    "post_ids": [
-    2877
+    7199,
+    7200
    ]
   },
   "GAG31S3L": {
@@ -71222,7 +71344,8 @@
    "board": "GA-H61M-DS2",
    "models": [
     "GA-H61M-DS2",
-    "Gigabyte GA-H61M-DS2"
+    "Gigabyte GA-H61M-DS2",
+    "Gigabyte GA-H61"
    ],
    "files": [
     {
@@ -71231,7 +71354,7 @@
      "kind": "bios",
      "rev": "REV 3.0",
      "sha": "639b9f8e400fcbcd3c0ccf0272da5e873af23913c9518a4e9b28807aed94d624",
-     "msg_id": 6898
+     "msg_id": 7205
     },
     {
      "name": "GA-H61M-DS2.zip",
@@ -71239,7 +71362,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "e3cbd4ecca6377e3e5372ee12ccb8f75a54a82066fbf64dcf9fb01922ce3dfec",
-     "msg_id": 6899
+     "msg_id": 7206
     },
     {
      "name": "GA-H61M-DS2 (REV 1.0).zip",
@@ -71247,7 +71370,7 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "3f8164ad71ca5e3b137b9fd6ca74171751639098eb84275dccc063b1b9c780fa",
-     "msg_id": 6900
+     "msg_id": 7207
     },
     {
      "name": "Gigabyte  GA-H61M-DS2 DVI Rev 1.0 .rar",
@@ -71255,7 +71378,7 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "6b5da36cc11325e4d57ac1954b8cab3680ac51dd94f3a337183ec699407f8cca",
-     "msg_id": 6901
+     "msg_id": 7208
     },
     {
      "name": "Gigabyte  GA-H61M-DS2 HDMI Rev 1.0 .rar",
@@ -71263,7 +71386,7 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "da9182f208319ccc03866fc2a7ac4a8fbbdaf8548dc426940333b55cce4d5134",
-     "msg_id": 6902
+     "msg_id": 7209
     },
     {
      "name": "Gigabyte  GA-H61M-DS2 DVI Rev 1.01 .rar",
@@ -71271,7 +71394,7 @@
      "kind": "schematic",
      "rev": "REV 1.01",
      "sha": "e893b6c206936fe5e1b9fd290800f11c2074ac55d1d138bf30e9d23505e036d7",
-     "msg_id": 6903
+     "msg_id": 7210
     },
     {
      "name": "GIGABYTE GA-H61M-DS2 HDMI REV. 1.01.rar",
@@ -71279,7 +71402,7 @@
      "kind": "schematic",
      "rev": "REV 1.01",
      "sha": "b4e5862262f7ec7d76d081dd03b72fe6e24a4a9a24855e26f571480e66eba1b1",
-     "msg_id": 6904
+     "msg_id": 7211
     },
     {
      "name": "GA-H61M-DS2 (REV 1.2).zip",
@@ -71287,7 +71410,7 @@
      "kind": "schematic",
      "rev": "REV 1.2",
      "sha": "597a3ae396b15f6b981e9baab6d1b09b5825d8498184a2c451233b61f04aa711",
-     "msg_id": 6905
+     "msg_id": 7212
     },
     {
      "name": "GA-H61M-DS2 (REV 2.1).zip",
@@ -71295,7 +71418,7 @@
      "kind": "schematic",
      "rev": "REV 2.1",
      "sha": "48213fc6885906af69e17e3ee3c2b26c1f8a6d0d05ece5d3ec5da125dfd119b2",
-     "msg_id": 6906
+     "msg_id": 7213
     },
     {
      "name": "GA-H61M-DS2 (REV 2.2).zip",
@@ -71303,7 +71426,7 @@
      "kind": "schematic",
      "rev": "REV 2.2",
      "sha": "6e27b31ee72eef5544a995599030b84057a3b0ad05a8ca443aeb231eae77ddcc",
-     "msg_id": 6907
+     "msg_id": 7214
     },
     {
      "name": "GIGABYTE GA-H61M-DS2 REV. 2.1 (PDF BOARDVIEW).rar",
@@ -71311,7 +71434,15 @@
      "kind": "boardview",
      "rev": "REV 2.1",
      "sha": "a0f100f67373691041ffc7dcaec56fe878437153883232d4690f9ed8c591b64a",
-     "msg_id": 6908
+     "msg_id": 7215
+    },
+    {
+     "name": "GIGABYTE GA-H61 REV 3.0 (BOARDVIEW).zip",
+     "size": 1486672,
+     "kind": "boardview",
+     "rev": "REV 3.0",
+     "sha": "d5558b46743ee4067d358f1d52a24e036ca059acbba4663a95f6321e41499bb0",
+     "msg_id": 7216
     },
     {
      "name": "GIGABYTE GA-H61M-DS2 REV 3.0 (BOARDVIEW).zip",
@@ -71319,7 +71450,7 @@
      "kind": "boardview",
      "rev": "REV 3.0",
      "sha": "5fde56f06c42895d84e23b1f059c07fe72be81396b376da5d1f5147ff077f9ca",
-     "msg_id": 6909
+     "msg_id": 7217
     },
     {
      "name": "GIGABYTE GA-H61M-DS2 REV. 3.0 (PDF BOARDVIEW).rar",
@@ -71327,7 +71458,7 @@
      "kind": "boardview",
      "rev": "REV 3.0",
      "sha": "f33fa0f74b90b879878c644b2dd1019578614da2a20b30d467b849513dbe9038",
-     "msg_id": 6910
+     "msg_id": 7218
     },
     {
      "name": "GIGABYTE GA-H61M-DS2 REV. 2.01.rar",
@@ -71335,7 +71466,7 @@
      "kind": "other",
      "rev": "REV 2.01",
      "sha": "21b94ef6ee32241a4cb4590801f1c917a8c32e80b83c31569495a231ab3bbefd",
-     "msg_id": 6911
+     "msg_id": 7219
     }
    ],
    "notes": [
@@ -71344,23 +71475,25 @@
     "BIOS дампы материнской платы",
     "Схема материнской платы Gigabyte",
     "Boardview для материнской платы",
-    "Файлы платы"
+    "Файлы платы",
+    "Бордвью платы"
    ],
    "post_ids": [
-    6898,
-    6899,
-    6900,
-    6901,
-    6902,
-    6903,
-    6904,
-    6905,
-    6906,
-    6907,
-    6908,
-    6909,
-    6910,
-    6911
+    7205,
+    7206,
+    7207,
+    7208,
+    7209,
+    7210,
+    7211,
+    7212,
+    7213,
+    7214,
+    7215,
+    7216,
+    7217,
+    7218,
+    7219
    ]
   },
   "GAH61MS2": {
@@ -76912,16 +77045,25 @@
   "LAH901P": {
    "board": "LA-H901P",
    "models": [
-    "Acer Nitro AN515-43"
+    "Acer Nitro AN515-43",
+    "Compal FH50P"
    ],
    "files": [
+    {
+     "name": "Compal FH50P LA-H901P Rev1A.zip",
+     "size": 2262378,
+     "kind": "schematic",
+     "rev": "REV 1A",
+     "sha": "79c23634fa080e6e36c3546bce606e8dda3a2d727550f5a2b4c7c9d4fa6b1f7b",
+     "msg_id": 7187
+    },
     {
      "name": "Compal LA-H901P boardview.zip",
      "size": 399192,
      "kind": "boardview",
      "rev": "",
      "sha": "2162c17bcf0b971a50a5cd2d7524bdedc0dbb5a55d505206a9b269641c4ff42c",
-     "msg_id": 5877
+     "msg_id": 7188
     },
     {
      "name": "Compal LA-H901P boardview .zip",
@@ -76929,16 +77071,18 @@
      "kind": "boardview",
      "rev": "REV R1A",
      "sha": "fa3948258d4b2e935bfedcd2817aea0854eb991bc1830fc70844fa8e24c81e31",
-     "msg_id": 5878
+     "msg_id": 7189
     }
    ],
    "notes": [
     "Boardview платы Compal",
-    "Boardview платы"
+    "Boardview платы",
+    "Схема материнской платы"
    ],
    "post_ids": [
-    5877,
-    5878
+    7187,
+    7188,
+    7189
    ]
   },
   "H11H4AD2": {
@@ -89364,23 +89508,43 @@
   "X551MA": {
    "board": "X551MA",
    "models": [
-    "X551MA"
+    "X551MA",
+    "ASUS X551MA"
    ],
    "files": [
+    {
+     "name": "ASUS X551MA_1.1.rar",
+     "size": 152989,
+     "kind": "schematic",
+     "rev": "REV 1.1",
+     "sha": "fe82faaa826f322fbe8cb47f7ebf34ea997c8614fca0c4cfb7aec4a2162f4beb",
+     "msg_id": 7182
+    },
+    {
+     "name": "ASUS_X551MA_2.0.rar",
+     "size": 154057,
+     "kind": "schematic",
+     "rev": "REV 2.0",
+     "sha": "e54abaa600946cfa6da150ed787743349139b7334ccc5654cf96eb83a400a949",
+     "msg_id": 7183
+    },
     {
      "name": "BOARDWIVE X551MA_2.0.rar",
      "size": 154041,
      "kind": "boardview",
      "rev": "REV 2.0",
      "sha": "6c176390352b2eb437ebf4d53def128c355a4def985850288405a49ae42ea5b8",
-     "msg_id": 4261
+     "msg_id": 7184
     }
    ],
    "notes": [
-    "Бордвью ASUS"
+    "Бордвью ASUS",
+    "Схема материнской платы"
    ],
    "post_ids": [
-    4261
+    7182,
+    7183,
+    7184
    ]
   },
   "DAX1BDMB6F0": {
@@ -96368,7 +96532,9 @@
   },
   "6050A2545601": {
    "board": "6050A2545601",
-   "models": [],
+   "models": [
+    "HP Envy M4"
+   ],
    "files": [
     {
      "name": "6050A2545601-MB-A02 BRD.zip",
@@ -96376,14 +96542,24 @@
      "kind": "boardview",
      "rev": "REV A02",
      "sha": "4a9f54ecdf2a8ba9caa08c22f850fe9c2c5fa29d75cb0d1c81f8e91826a431ba",
-     "msg_id": 5228
+     "msg_id": 7180
+    },
+    {
+     "name": "HP ENVY M4 Inventec PANDA10-6050A2545601-MB-A02 Boardview.zip",
+     "size": 137419,
+     "kind": "boardview",
+     "rev": "REV A02",
+     "sha": "ba0052e92f48803a7dfc33628734a3c698ea9613673ef05c78150c13c77ea4e8",
+     "msg_id": 7181
     }
    ],
    "notes": [
-    "Boardview платы"
+    "Boardview платы",
+    "Бордвью платы"
    ],
    "post_ids": [
-    5228
+    7180,
+    7181
    ]
   },
   "H110MA": {
@@ -114186,23 +114362,274 @@
    "models": [
     "X600",
     "MS-1691",
-    "MS-16911"
+    "MS-16911",
+    "MSI X600"
    ],
    "files": [
+    {
+     "name": "MSI X600 MS-1691 MS-16911 r10 PDF.rar",
+     "size": 1157417,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "260076964d7b91411f595088a7a4d205427285ea038684c576cea4e2be444c0c",
+     "msg_id": 7178
+    },
     {
      "name": "MSI X600 MS-1691 MS-16911 r10 MSI 16911 boardview.rar",
      "size": 125868,
      "kind": "boardview",
      "rev": "REV 1.0",
      "sha": "bc02308df6b7746444167e8ddf375db825fa1a25ce9d31d70291227e991a8c88",
-     "msg_id": 7177
+     "msg_id": 7179
     }
    ],
    "notes": [
-    "Boardview платы MS-1691"
+    "Boardview платы MS-1691",
+    "Схема материнской платы"
    ],
    "post_ids": [
-    7177
+    7178,
+    7179
+   ]
+  },
+  "60NB0200": {
+   "board": "60NB0200",
+   "models": [
+    "ASUS N750JV"
+   ],
+   "files": [
+    {
+     "name": "ASUS_N750JV_60NB0200_MB5030_REV BVD.rar",
+     "size": 172707,
+     "kind": "boardview",
+     "rev": "REV BVD",
+     "sha": "3b54973ec4879c275021be8bfc9d4935d8b6dc49ae482769be3b87e143e1408c",
+     "msg_id": 7185
+    }
+   ],
+   "notes": [
+    "Бордвью платы"
+   ],
+   "post_ids": [
+    7185
+   ]
+  },
+  "N750JV": {
+   "board": "ASUS N750JV",
+   "models": [
+    "ASUS N750JV"
+   ],
+   "files": [
+    {
+     "name": "N750JV Repair Guide.rar",
+     "size": 508666,
+     "kind": "other",
+     "rev": "",
+     "sha": "a073151e724134fbbc66481e2800061e0a66c01180a92a62d3fe1c32e9684f6b",
+     "msg_id": 7186
+    }
+   ],
+   "notes": [
+    "Руководство по ремонту"
+   ],
+   "post_ids": [
+    7186
+   ]
+  },
+  "NMA411": {
+   "board": "NM-A411",
+   "models": [
+    "Lenovo Yoga 900-13ISK"
+   ],
+   "files": [
+    {
+     "name": "LENOVO THINKPAD YOGA 900-13ISK LCFC NM-A411 BYG40 Rev1.0 PDF.rar",
+     "size": 988544,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "7a2eb8f4c07dfbb0d9a70334f88af3a5a11440f521928da7c5fd8bf3b91ffdf9",
+     "msg_id": 7190
+    }
+   ],
+   "notes": [
+    "Схема материнской платы"
+   ],
+   "post_ids": [
+    7190
+   ]
+  },
+  "GL553VW": {
+   "board": "ASUS GL553VW",
+   "models": [
+    "ASUS GL553VW"
+   ],
+   "files": [
+    {
+     "name": "ASUS RoG GL553VW Rev 2.0 Strix BVD.rar",
+     "size": 226528,
+     "kind": "boardview",
+     "rev": "REV 2.0",
+     "sha": "c6c58d55f8f2772221918b1b96b726c332b9d9f86c97c427b262b84841f19fc1",
+     "msg_id": 7191
+    },
+    {
+     "name": "GL553VW_RG ASUS RoG Strix.rar",
+     "size": 731496,
+     "kind": "other",
+     "rev": "",
+     "sha": "7e94a430d81ce1aa27f30ecc557845e411070a794ba90ccbdca4161fcc234f69",
+     "msg_id": 7192
+    }
+   ],
+   "notes": [
+    "Ремонтная документация",
+    "Бордвью платы"
+   ],
+   "post_ids": [
+    7191,
+    7192
+   ]
+  },
+  "Q553UB": {
+   "board": "ASUS Q553UB",
+   "models": [
+    "ASUS Q553UB"
+   ],
+   "files": [
+    {
+     "name": "Asus Q553UB_RG.rar",
+     "size": 833865,
+     "kind": "other",
+     "rev": "",
+     "sha": "b1108c06700250c31e123de923f5d62c3eed2fa382d40c5aabf618608223e5bc",
+     "msg_id": 7193
+    }
+   ],
+   "notes": [
+    "Ремонтная документация"
+   ],
+   "post_ids": [
+    7193
+   ]
+  },
+  "60NB0AZ0": {
+   "board": "60NB0AZ0",
+   "models": [
+    "ASUS Q553UB"
+   ],
+   "files": [
+    {
+     "name": "Asus Q553UB r2.0 60NB0AZ0-MB1040 boardview.rar",
+     "size": 205565,
+     "kind": "boardview",
+     "rev": "REV 1040",
+     "sha": "e54143f3efe927c4281c96ea3043b1195ea47f5434e9371012bdd957bee0fe4b",
+     "msg_id": 7194
+    }
+   ],
+   "notes": [
+    "Бордвью платы"
+   ],
+   "post_ids": [
+    7194
+   ]
+  },
+  "6050A2264901": {
+   "board": "6050A2264901",
+   "models": [
+    "Toshiba L300"
+   ],
+   "files": [
+    {
+     "name": "Toshiba_L300_INVENTEC_PS10_6050A2264901-MB-A02.rar",
+     "size": 934601,
+     "kind": "schematic",
+     "rev": "REV A02",
+     "sha": "6013ec8b0188f5f1402b87254282aefbcbf4c2182c6e05e2f8d19ab351f9f145",
+     "msg_id": 7195
+    }
+   ],
+   "notes": [
+    "Схема материнской платы"
+   ],
+   "post_ids": [
+    7195
+   ]
+  },
+  "XPS181820": {
+   "board": "Dell XPS 18 1820",
+   "models": [
+    "Dell XPS 18 1820"
+   ],
+   "files": [
+    {
+     "name": "Dell XPS 18 1820 (Pegatron IMPBW-CS) schematic.rar",
+     "size": 1238293,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "fdaea0c6f88e1718d03d535391fbdb6a373564f0244220e09c4fffaa73319c63",
+     "msg_id": 7196
+    },
+    {
+     "name": "Dell XPS 18 1820 (Pegatron IMPBW-CS) boardview.zip",
+     "size": 7388778,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "95d2515c3b2a2906e89ef4dc085a8309714844975bdb1c667c4928954de287b6",
+     "msg_id": 7197
+    }
+   ],
+   "notes": [
+    "Бордвью платы",
+    "Схема материнской платы"
+   ],
+   "post_ids": [
+    7196,
+    7197
+   ]
+  },
+  "LAF331P": {
+   "board": "LA-F331P",
+   "models": [
+    "Dell XPS 9560"
+   ],
+   "files": [
+    {
+     "name": "Dell XPS 9560 Compal LA-F331P Rev 1.0 BoardView(.cad).rar",
+     "size": 368772,
+     "kind": "boardview",
+     "rev": "REV 1.0",
+     "sha": "ee33ac48ebcb80b946367188d4a688aa9a2e1014acf64970b00ef8518874ffb0",
+     "msg_id": 7198
+    }
+   ],
+   "notes": [
+    "Бордвью платы"
+   ],
+   "post_ids": [
+    7198
+   ]
+  },
+  "GAZ270GAMINGK3": {
+   "board": "GA-Z270-GAMING-K3",
+   "models": [
+    "Gigabyte GA-Z270"
+   ],
+   "files": [
+    {
+     "name": "GIGABYTE GA-Z270 GAMING-K3 REV 1.01 (BOARDVIEW).rar",
+     "size": 1709750,
+     "kind": "boardview",
+     "rev": "REV 1.01",
+     "sha": "919751a00edbed42a59bf2c31e800f387db090e3ea50a8f3880dcec8392bf10f",
+     "msg_id": 7220
+    }
+   ],
+   "notes": [
+    "Бордвью платы"
+   ],
+   "post_ids": [
+    7220
    ]
   }
  },
