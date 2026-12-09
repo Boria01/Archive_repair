@@ -3,7 +3,7 @@
   "BIOSARCHIVE_PHOTOS": 582,
   "videocard_notebook_resistance": 469,
   "biosarchive": 1085,
-  "schematicslaptop": 5119
+  "schematicslaptop": 5140
  },
  "files": {
   "69c59ac25f5eb60cb9d24401ae5971bfcc6201980b10b22a0cf242a4ca9fab67": {
@@ -19625,6 +19625,86 @@
   "305ebfa7500d4264e512f1619e28d771170803c6f39d16c6c29cfb3399e1a596": {
    "board": "P8P67",
    "name": "ASUS P8P67 REV 1.02A (BOARDVIEW).rar"
+  },
+  "7c2c9478ccd6e66902940c32edf7719a11cb600ae6060c668cb5dff04cab4f13": {
+   "board": "P8P67",
+   "name": "ASUS P8P67 REV 3.1 (BOARDVIEW).rar"
+  },
+  "362567a6136870c0890d60c8c450a9e21a1193996d84ffd722c81ed3c93e80df": {
+   "board": "59MB0620",
+   "name": "ASUS P8P67-M 59MB0620-MB0A0MS REV 1.03W (BOARDVIEW).rar"
+  },
+  "53022f8d66fe5146a8e1dac6ebc3616d3476559d35caf19cdff0e6ccbb54c3a2": {
+   "board": "70MIBDV0B04",
+   "name": "ASUS P8P67-M 70-MIBDV0-B04 REV 3.00 (BOARDVIEW).rar"
+  },
+  "b052f1de83d9fe932ecb873429b54c3458479e4354d2dd166ad1ccfc7c459627": {
+   "board": "P8P67MPRO",
+   "name": "ASUS P8P67-M PRO REV 1.0 (BOARDVIEW).rar"
+  },
+  "58c2f0a901afe1c819417f1a54680104c111560a87410286b9fd2ea6b7b89168": {
+   "board": "P8Q77MDP",
+   "name": "ASUS P8Q77-M DP REV 1.01 (BOARDVIEW).rar"
+  },
+  "ac206d06eed08af6b66cdacc0b818b7f44c490170fb133d11a065a9fbe2ba195": {
+   "board": "P8Q77MDP",
+   "name": "ASUS P8Q77-M DP REV 1.02 (BOARDVIEW).rar"
+  },
+  "8acce785f94a009349a3b83bc82f703a480be6c5e0a4f9b559f330c6bfcb44cf": {
+   "board": "P8Q77M",
+   "name": "ASUS P8Q77-M REV 1.0X (BOARDVIEW).rar"
+  },
+  "289e081a50168f2ca2c452101d68b3c8e54944db5e9bb1772b4485539b334c78": {
+   "board": "KRUG15UMA",
+   "name": "Dell krug_15_uma_sch_a01_0216_mb_tpm.rar"
+  },
+  "24893b150a031b3092fe3426a2093bea08ab94502997df16e916ba834ec66b5f": {
+   "board": "KRUG14MV",
+   "name": "KRUG 14 MV-MB-UMA-SCH-A00-20110215.rar"
+  },
+  "6e9516184af4571803e59c1c47520cc621bb0a0519380f57ab3171976c80295a": {
+   "board": "N56VM",
+   "name": "Asus N56VM R2.3.rar"
+  },
+  "7dfcf1641bbf36fb4f82d5ef04b6b2c88873e9b4cc7db84a40045552e3c21a19": {
+   "board": "LAB111P",
+   "name": "Compal LA-B111P ZIVY2 ZIVY3 REV 1.0.rar"
+  },
+  "4c6b196ec5c696f6d6f120ecd472afdd3727e6a692395913b45a946ac546fb17": {
+   "board": "6050A2547701",
+   "name": "HP TouchSmart ENVY 15 15SBGU-6050A2547701-MB-A02.rar"
+  },
+  "4f27db26c9292e3e66e0154cdd609c494b80d608d7f6961723de7d4508d6b722": {
+   "board": "AN52",
+   "name": "abit AN52 .rar"
+  },
+  "cf903ae8ccaa64147443023d72d95892ae2d8584e6a5a870f9e70babc0537551": {
+   "board": "AX78",
+   "name": "abit AX78.rar"
+  },
+  "08a13b11465a08e9ab81a24c9ffa10b0b9fe572077e45e7db5e3994fe58723ce": {
+   "board": "IP35PRO",
+   "name": "abit IP35 pro.rar"
+  },
+  "735b2c8bd433acc999d8697e37b3ab87989f8ff17ec22756d7f8aac7a02dd087": {
+   "board": "KN9SLI",
+   "name": "abit KN9 SLI V0.1 .rar"
+  },
+  "5065d6fb7a20bc3a5bbd45a6b8f162baef7ff9ec7e502c862b300235187a8717": {
+   "board": "M514",
+   "name": "abit M514 (AW8D) .rar"
+  },
+  "da105f37b250605745c9e8c33f7d55683087ae948845ee9d0e5f1c9303009957": {
+   "board": "M630",
+   "name": "abit M630.rar"
+  },
+  "da7f2c044f3ac33b5d44132aede7b7b229a0ce6eb15a7c92256f8a2e6841a16d": {
+   "board": "M703",
+   "name": "abit M703 IX38 .rar"
+  },
+  "60bad47f469be1403591f3ee504de2b261af68146583813090029a43d65673d1": {
+   "board": "LA5271P",
+   "name": "ACER_ASPIRE_4336Z_4736Z_4937Z_COMPAL_LA_5271P_KALG1_REV_0_2SEC_2.rar"
   }
  },
  "doc_ids": {
@@ -25351,7 +25431,27 @@
   "5837112631189572576": "7a3c0e82a3aa68da0e17d0b6c092eec5dee65c23d257d71fc025f08167b59abf",
   "5837112631189572601": "025525215a033f06d24561884823d81b47b88a4407dfd2696211b6647d73b676",
   "5837112631189572602": "fa4caebfa5a0e923ef0d8d58a6d94f2f80ebb181f7793b9f32d50fe95119c56e",
-  "5837112631189572603": "305ebfa7500d4264e512f1619e28d771170803c6f39d16c6c29cfb3399e1a596"
+  "5837112631189572603": "305ebfa7500d4264e512f1619e28d771170803c6f39d16c6c29cfb3399e1a596",
+  "5837112631189572604": "7c2c9478ccd6e66902940c32edf7719a11cb600ae6060c668cb5dff04cab4f13",
+  "5837112631189572605": "362567a6136870c0890d60c8c450a9e21a1193996d84ffd722c81ed3c93e80df",
+  "5837112631189572606": "53022f8d66fe5146a8e1dac6ebc3616d3476559d35caf19cdff0e6ccbb54c3a2",
+  "5837112631189572607": "b052f1de83d9fe932ecb873429b54c3458479e4354d2dd166ad1ccfc7c459627",
+  "5837112631189572608": "58c2f0a901afe1c819417f1a54680104c111560a87410286b9fd2ea6b7b89168",
+  "5837112631189572609": "ac206d06eed08af6b66cdacc0b818b7f44c490170fb133d11a065a9fbe2ba195",
+  "5837112631189572610": "8acce785f94a009349a3b83bc82f703a480be6c5e0a4f9b559f330c6bfcb44cf",
+  "5839452495012694397": "289e081a50168f2ca2c452101d68b3c8e54944db5e9bb1772b4485539b334c78",
+  "5839452495012694398": "24893b150a031b3092fe3426a2093bea08ab94502997df16e916ba834ec66b5f",
+  "5839452495012694401": "6e9516184af4571803e59c1c47520cc621bb0a0519380f57ab3171976c80295a",
+  "5839452495012694414": "7dfcf1641bbf36fb4f82d5ef04b6b2c88873e9b4cc7db84a40045552e3c21a19",
+  "5839452495012694417": "4c6b196ec5c696f6d6f120ecd472afdd3727e6a692395913b45a946ac546fb17",
+  "5839452495012694418": "4f27db26c9292e3e66e0154cdd609c494b80d608d7f6961723de7d4508d6b722",
+  "5839452495012694419": "cf903ae8ccaa64147443023d72d95892ae2d8584e6a5a870f9e70babc0537551",
+  "5839452495012694420": "08a13b11465a08e9ab81a24c9ffa10b0b9fe572077e45e7db5e3994fe58723ce",
+  "5839452495012694421": "735b2c8bd433acc999d8697e37b3ab87989f8ff17ec22756d7f8aac7a02dd087",
+  "5839452495012694422": "5065d6fb7a20bc3a5bbd45a6b8f162baef7ff9ec7e502c862b300235187a8717",
+  "5839452495012694423": "da105f37b250605745c9e8c33f7d55683087ae948845ee9d0e5f1c9303009957",
+  "5839452495012694424": "da7f2c044f3ac33b5d44132aede7b7b229a0ce6eb15a7c92256f8a2e6841a16d",
+  "5841704294826379811": "60bad47f469be1403591f3ee504de2b261af68146583813090029a43d65673d1"
  },
  "boards": {
   "NMA331": {
@@ -43480,14 +43580,24 @@
      "kind": "bios",
      "rev": "REV 2.3",
      "sha": "3a3f91adfe032a764bbcd696980b708cb312ca5cceb9447c610cd4cf9e002abb",
-     "msg_id": 863
+     "msg_id": 7093
+    },
+    {
+     "name": "Asus N56VM R2.3.rar",
+     "size": 248321,
+     "kind": "boardview",
+     "rev": "REV R2.3",
+     "sha": "6e9516184af4571803e59c1c47520cc621bb0a0519380f57ab3171976c80295a",
+     "msg_id": 7094
     }
    ],
    "notes": [
-    "Дамп BIOS рабочий"
+    "Дамп BIOS рабочий",
+    "Boardview в формате FZ"
    ],
    "post_ids": [
-    863
+    7093,
+    7094
    ]
   },
   "ASPIRE5742G": {
@@ -44888,22 +44998,35 @@
   },
   "LAB111P": {
    "board": "LA-B111P",
-   "models": [],
+   "models": [
+    "ZIVY2",
+    "ZIVY3"
+   ],
    "files": [
+    {
+     "name": "Compal LA-B111P ZIVY2 ZIVY3 REV 1.0.rar",
+     "size": 398927,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "7dfcf1641bbf36fb4f82d5ef04b6b2c88873e9b4cc7db84a40045552e3c21a19",
+     "msg_id": 7095
+    },
     {
      "name": "compal_la-b111p_r1.0_schematics.pdf",
      "size": 2032718,
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "a25aa556b0993ce49ca6a68f6b991ff26d851243e2b399775eab977858b7f9fe",
-     "msg_id": 961
+     "msg_id": 7096
     }
    ],
    "notes": [
-    "Принципиальная схема платы"
+    "Принципиальная схема платы",
+    "Схема материнской платы Compal"
    ],
    "post_ids": [
-    961
+    7095,
+    7096
    ]
   },
   "LA5892P": {
@@ -112868,7 +112991,7 @@
      "kind": "boardview",
      "rev": "REV 1",
      "sha": "305ebfa7500d4264e512f1619e28d771170803c6f39d16c6c29cfb3399e1a596",
-     "msg_id": 7080
+     "msg_id": 7082
     },
     {
      "name": "ASUS P8P67 REV 1.02 (BOARDVIEW).rar",
@@ -112876,15 +112999,390 @@
      "kind": "boardview",
      "rev": "REV 1.02",
      "sha": "fa4caebfa5a0e923ef0d8d58a6d94f2f80ebb181f7793b9f32d50fe95119c56e",
-     "msg_id": 7081
+     "msg_id": 7083
+    },
+    {
+     "name": "ASUS P8P67 REV 3.1 (BOARDVIEW).rar",
+     "size": 175272,
+     "kind": "boardview",
+     "rev": "REV 3.1",
+     "sha": "7c2c9478ccd6e66902940c32edf7719a11cb600ae6060c668cb5dff04cab4f13",
+     "msg_id": 7084
     }
    ],
    "notes": [
-    "Boardview материнской платы"
+    "Boardview материнской платы",
+    "Boardview для материнской платы ASUS"
    ],
    "post_ids": [
-    7080,
-    7081
+    7082,
+    7083,
+    7084
+   ]
+  },
+  "59MB0620": {
+   "board": "59MB0620",
+   "models": [
+    "ASUS P8P67-M"
+   ],
+   "files": [
+    {
+     "name": "ASUS P8P67-M 59MB0620-MB0A0MS REV 1.03W (BOARDVIEW).rar",
+     "size": 169592,
+     "kind": "boardview",
+     "rev": "REV 1",
+     "sha": "362567a6136870c0890d60c8c450a9e21a1193996d84ffd722c81ed3c93e80df",
+     "msg_id": 7085
+    }
+   ],
+   "notes": [
+    "Boardview для материнской платы ASUS"
+   ],
+   "post_ids": [
+    7085
+   ]
+  },
+  "70MIBDV0B04": {
+   "board": "70-MIBDV0-B04",
+   "models": [
+    "ASUS P8P67-M"
+   ],
+   "files": [
+    {
+     "name": "ASUS P8P67-M 70-MIBDV0-B04 REV 3.00 (BOARDVIEW).rar",
+     "size": 175394,
+     "kind": "boardview",
+     "rev": "REV 3.00",
+     "sha": "53022f8d66fe5146a8e1dac6ebc3616d3476559d35caf19cdff0e6ccbb54c3a2",
+     "msg_id": 7086
+    }
+   ],
+   "notes": [
+    "Boardview для материнской платы ASUS"
+   ],
+   "post_ids": [
+    7086
+   ]
+  },
+  "P8P67MPRO": {
+   "board": "P8P67-M-PRO",
+   "models": [
+    "ASUS P8P67-M PRO"
+   ],
+   "files": [
+    {
+     "name": "ASUS P8P67-M PRO REV 1.0 (BOARDVIEW).rar",
+     "size": 181586,
+     "kind": "boardview",
+     "rev": "REV 1.0",
+     "sha": "b052f1de83d9fe932ecb873429b54c3458479e4354d2dd166ad1ccfc7c459627",
+     "msg_id": 7087
+    }
+   ],
+   "notes": [
+    "Boardview для материнской платы ASUS"
+   ],
+   "post_ids": [
+    7087
+   ]
+  },
+  "P8Q77MDP": {
+   "board": "P8Q77-M-DP",
+   "models": [
+    "ASUS P8Q77-M DP"
+   ],
+   "files": [
+    {
+     "name": "ASUS P8Q77-M DP REV 1.01 (BOARDVIEW).rar",
+     "size": 163314,
+     "kind": "boardview",
+     "rev": "REV 1.01",
+     "sha": "58c2f0a901afe1c819417f1a54680104c111560a87410286b9fd2ea6b7b89168",
+     "msg_id": 7088
+    },
+    {
+     "name": "ASUS P8Q77-M DP REV 1.02 (BOARDVIEW).rar",
+     "size": 176594,
+     "kind": "boardview",
+     "rev": "REV 1.02",
+     "sha": "ac206d06eed08af6b66cdacc0b818b7f44c490170fb133d11a065a9fbe2ba195",
+     "msg_id": 7089
+    }
+   ],
+   "notes": [
+    "Boardview для материнской платы ASUS"
+   ],
+   "post_ids": [
+    7088,
+    7089
+   ]
+  },
+  "P8Q77M": {
+   "board": "P8Q77-M",
+   "models": [
+    "ASUS P8Q77-M"
+   ],
+   "files": [
+    {
+     "name": "ASUS P8Q77-M REV 1.0X (BOARDVIEW).rar",
+     "size": 547944,
+     "kind": "boardview",
+     "rev": "REV 1",
+     "sha": "8acce785f94a009349a3b83bc82f703a480be6c5e0a4f9b559f330c6bfcb44cf",
+     "msg_id": 7090
+    }
+   ],
+   "notes": [
+    "Boardview для материнской платы ASUS"
+   ],
+   "post_ids": [
+    7090
+   ]
+  },
+  "KRUG15UMA": {
+   "board": "KRUG-15-UMA",
+   "models": [
+    "Dell"
+   ],
+   "files": [
+    {
+     "name": "Dell krug_15_uma_sch_a01_0216_mb_tpm.rar",
+     "size": 1003007,
+     "kind": "schematic",
+     "rev": "REV A01",
+     "sha": "289e081a50168f2ca2c452101d68b3c8e54944db5e9bb1772b4485539b334c78",
+     "msg_id": 7091
+    }
+   ],
+   "notes": [
+    "Схема материнской платы Dell"
+   ],
+   "post_ids": [
+    7091
+   ]
+  },
+  "KRUG14MV": {
+   "board": "KRUG-14-MV",
+   "models": [
+    "Dell"
+   ],
+   "files": [
+    {
+     "name": "KRUG 14 MV-MB-UMA-SCH-A00-20110215.rar",
+     "size": 2258017,
+     "kind": "schematic",
+     "rev": "REV A00",
+     "sha": "24893b150a031b3092fe3426a2093bea08ab94502997df16e916ba834ec66b5f",
+     "msg_id": 7092
+    }
+   ],
+   "notes": [
+    "Схема материнской платы Dell"
+   ],
+   "post_ids": [
+    7092
+   ]
+  },
+  "6050A2547701": {
+   "board": "6050A2547701",
+   "models": [
+    "HP TouchSmart ENVY 15"
+   ],
+   "files": [
+    {
+     "name": "HP TouchSmart ENVY 15 15SBGU-6050A2547701-MB-A02.rar",
+     "size": 113013,
+     "kind": "schematic",
+     "rev": "REV A02",
+     "sha": "4c6b196ec5c696f6d6f120ecd472afdd3727e6a692395913b45a946ac546fb17",
+     "msg_id": 7097
+    }
+   ],
+   "notes": [
+    "Схема материнской платы HP"
+   ],
+   "post_ids": [
+    7097
+   ]
+  },
+  "AN52": {
+   "board": "AN52",
+   "models": [
+    "abit AN52"
+   ],
+   "files": [
+    {
+     "name": "abit AN52 .rar",
+     "size": 742719,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "4f27db26c9292e3e66e0154cdd609c494b80d608d7f6961723de7d4508d6b722",
+     "msg_id": 7098
+    }
+   ],
+   "notes": [
+    "Схема материнской платы abit"
+   ],
+   "post_ids": [
+    7098
+   ]
+  },
+  "AX78": {
+   "board": "AX78",
+   "models": [
+    "abit AX78"
+   ],
+   "files": [
+    {
+     "name": "abit AX78.rar",
+     "size": 671120,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "cf903ae8ccaa64147443023d72d95892ae2d8584e6a5a870f9e70babc0537551",
+     "msg_id": 7099
+    }
+   ],
+   "notes": [
+    "Схема материнской платы abit"
+   ],
+   "post_ids": [
+    7099
+   ]
+  },
+  "IP35PRO": {
+   "board": "IP35-PRO",
+   "models": [
+    "abit IP35 pro"
+   ],
+   "files": [
+    {
+     "name": "abit IP35 pro.rar",
+     "size": 754072,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "08a13b11465a08e9ab81a24c9ffa10b0b9fe572077e45e7db5e3994fe58723ce",
+     "msg_id": 7100
+    }
+   ],
+   "notes": [
+    "Схема материнской платы abit"
+   ],
+   "post_ids": [
+    7100
+   ]
+  },
+  "KN9SLI": {
+   "board": "KN9-SLI",
+   "models": [
+    "abit KN9 SLI"
+   ],
+   "files": [
+    {
+     "name": "abit KN9 SLI V0.1 .rar",
+     "size": 910849,
+     "kind": "schematic",
+     "rev": "REV 0.1",
+     "sha": "735b2c8bd433acc999d8697e37b3ab87989f8ff17ec22756d7f8aac7a02dd087",
+     "msg_id": 7101
+    }
+   ],
+   "notes": [
+    "Схема материнской платы abit"
+   ],
+   "post_ids": [
+    7101
+   ]
+  },
+  "M514": {
+   "board": "M514",
+   "models": [
+    "abit M514",
+    "AW8D"
+   ],
+   "files": [
+    {
+     "name": "abit M514 (AW8D) .rar",
+     "size": 673929,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "5065d6fb7a20bc3a5bbd45a6b8f162baef7ff9ec7e502c862b300235187a8717",
+     "msg_id": 7102
+    }
+   ],
+   "notes": [
+    "Схема материнской платы abit"
+   ],
+   "post_ids": [
+    7102
+   ]
+  },
+  "M630": {
+   "board": "M630",
+   "models": [
+    "abit M630"
+   ],
+   "files": [
+    {
+     "name": "abit M630.rar",
+     "size": 675896,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "da105f37b250605745c9e8c33f7d55683087ae948845ee9d0e5f1c9303009957",
+     "msg_id": 7103
+    }
+   ],
+   "notes": [
+    "Схема материнской платы abit"
+   ],
+   "post_ids": [
+    7103
+   ]
+  },
+  "M703": {
+   "board": "M703",
+   "models": [
+    "abit M703",
+    "IX38"
+   ],
+   "files": [
+    {
+     "name": "abit M703 IX38 .rar",
+     "size": 779965,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "da7f2c044f3ac33b5d44132aede7b7b229a0ce6eb15a7c92256f8a2e6841a16d",
+     "msg_id": 7104
+    }
+   ],
+   "notes": [
+    "Схема материнской платы abit"
+   ],
+   "post_ids": [
+    7104
+   ]
+  },
+  "LA5271P": {
+   "board": "LA-5271P",
+   "models": [
+    "Acer Aspire 4336Z",
+    "4736Z",
+    "4937Z"
+   ],
+   "files": [
+    {
+     "name": "ACER_ASPIRE_4336Z_4736Z_4937Z_COMPAL_LA_5271P_KALG1_REV_0_2SEC_2.rar",
+     "size": 1399598,
+     "kind": "schematic",
+     "rev": "REV 0.2",
+     "sha": "60bad47f469be1403591f3ee504de2b261af68146583813090029a43d65673d1",
+     "msg_id": 7105
+    }
+   ],
+   "notes": [
+    "Схема платы Compal KALG1"
+   ],
+   "post_ids": [
+    7105
    ]
   }
  },
