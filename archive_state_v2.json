@@ -3,7 +3,7 @@
   "BIOSARCHIVE_PHOTOS": 582,
   "videocard_notebook_resistance": 469,
   "biosarchive": 1085,
-  "schematicslaptop": 5098
+  "schematicslaptop": 5119
  },
  "files": {
   "69c59ac25f5eb60cb9d24401ae5971bfcc6201980b10b22a0cf242a4ca9fab67": {
@@ -19553,6 +19553,78 @@
   "8526acc38251368b7e0c68c674834ab427789469a9702b80ea1b4feec03f37c0": {
    "board": "6050A2559101",
    "name": "Comet DIS 6050A2559101-MB-AX1 SI2 20130227.rar"
+  },
+  "7f848a69368bf8d0832ea550c7a97c1e7a86aeb18b1d8aae264c242c88d11d90": {
+   "board": "31MBLX600CO",
+   "name": "QUANTA LX6 LX7 HP DV6 PCH DIS_31MBLX600CO lx_dis_0202 R1A.rar"
+  },
+  "956327e5ea66df2d5462d0bd86a9369b7bfa2fc53d5ffe9c613ee46d32e0be67": {
+   "board": "LX67",
+   "name": "LX67-MB-F.rar"
+  },
+  "c26910ae11e0c4ee67b66445e07fd947baeebc34ed244871b10b5de19ff06549": {
+   "board": "MS7557",
+   "name": "MS-7557 V20.cad.zip"
+  },
+  "94508a96440389e0b3036c1a6acd414d3870ce3bbfc90cba62f3b493b249c222": {
+   "board": "F80Q",
+   "name": "Asus F80Q.rar"
+  },
+  "32c72d8758aaa44db30cdf7e4c92aa2f5b3cd822289d063e869d05ffba61b7a8": {
+   "board": "PS10AP",
+   "name": "TOSHIBA SATELLITE PRO L300 - INVENTEC PS10AP.rar"
+  },
+  "1020532d98430eef170d33dae75d56a018b102bce73b061c29f6f2bb89e125a1": {
+   "board": "LA5821P",
+   "name": "TOSHIBA SATELLITE PRO L450 - COMPAL LA-5821P - REV 1.0.rar"
+  },
+  "818814982e7ea59c291eb79a489f00952b8a8254a2aa5318febff73bed8493b9": {
+   "board": "LA5821P",
+   "name": "TOSHIBA SATELLITE PRO L450 L455 - COMPAL LA-5821P - REV 1.0.rar"
+  },
+  "cc2b33734305a86772bbeb8e8c0175e905032b9d742f0a142e7383f295494e0d": {
+   "board": "SATELLITET110",
+   "name": "TOSHIBA SATELLITE T110-T130-T135.rar"
+  },
+  "2d72732dbf997c9a1be4e1cb71b225b2a1af568b892224fa3be81c0105c49d27": {
+   "board": "LA6031P",
+   "name": "TOSHIBA SATELLITE T210 - COMPAL LA-6031P NDU00 - REV 1.0.rar"
+  },
+  "8028f90e05181cc344192442e7e050c2c8e99721e24ad3514cb06c53e490408c": {
+   "board": "SATELLITEU400D",
+   "name": "TOSHIBA SATELLITE U400D - QUANTA BU2 - REV 1A.rar"
+  },
+  "8177bda27a6802887693016750f8a949ea53ccff827d7a82b366ed87d876ad57": {
+   "board": "LA3441P",
+   "name": "TOSHIBA_SATELLITE_X200_X205_COMPAL_LA_3441P_ISRAA_REV_0_1.rar"
+  },
+  "e9346b6353031d76c79ed64d04969be267ca50413d74648c4f136fb5910e4bb6": {
+   "board": "QDBU1MB",
+   "name": "TOSHIBA U305 BU1 QD-BU1-MB-REV 3A-0401.rar"
+  },
+  "9b7ab76250df28de0bce1e39cc51d31811d14a85ceb054e3f36abaee4a6fe2b9": {
+   "board": "QDBU1MB",
+   "name": "TOSHIBA U305 M600  BU1 QD-BU1-MB-REV 3A-0401.rar"
+  },
+  "02a6eea9007e8cee620534191a08eb6e240b9f96a9184360bc17630fee2f393a": {
+   "board": "X200",
+   "name": "TOSHIBA X200X205, P200P205.rar"
+  },
+  "7a3c0e82a3aa68da0e17d0b6c092eec5dee65c23d257d71fc025f08167b59abf": {
+   "board": "H61MHVS",
+   "name": "H61M-HVS_1.00.rar"
+  },
+  "025525215a033f06d24561884823d81b47b88a4407dfd2696211b6647d73b676": {
+   "board": "59MB07T0",
+   "name": "ASUS P8P67 PRO 59MB07T0-MB0B03D REV 3.1 - 1.00AX (BOARDVIEW).rar"
+  },
+  "fa4caebfa5a0e923ef0d8d58a6d94f2f80ebb181f7793b9f32d50fe95119c56e": {
+   "board": "P8P67",
+   "name": "ASUS P8P67 REV 1.02 (BOARDVIEW).rar"
+  },
+  "305ebfa7500d4264e512f1619e28d771170803c6f39d16c6c29cfb3399e1a596": {
+   "board": "P8P67",
+   "name": "ASUS P8P67 REV 1.02A (BOARDVIEW).rar"
   }
  },
  "doc_ids": {
@@ -25259,7 +25331,27 @@
   "5825714561080101381": "e0a8f0979b90d0d2c7860771b429dd4de0603dc5492b1cd0a57a2d2b1208e447",
   "5825714561080101383": "71d36bea5517cd04be523461ad2556056dadfc29d5781032d2276032bd371d35",
   "5825714561080101382": "b34d8c2547c2615c585e3925fe68098a56c9657f6df833de713ee7062bf95586",
-  "5825714561080101384": "8526acc38251368b7e0c68c674834ab427789469a9702b80ea1b4feec03f37c0"
+  "5825714561080101384": "8526acc38251368b7e0c68c674834ab427789469a9702b80ea1b4feec03f37c0",
+  "5825714561080101402": "unsorted",
+  "5834860831375887183": "unsorted",
+  "5825714561080101401": "7f848a69368bf8d0832ea550c7a97c1e7a86aeb18b1d8aae264c242c88d11d90",
+  "5825714561080101403": "956327e5ea66df2d5462d0bd86a9369b7bfa2fc53d5ffe9c613ee46d32e0be67",
+  "5827966360893786765": "c26910ae11e0c4ee67b66445e07fd947baeebc34ed244871b10b5de19ff06549",
+  "5834860831375887184": "94508a96440389e0b3036c1a6acd414d3870ce3bbfc90cba62f3b493b249c222",
+  "5834860831375887186": "32c72d8758aaa44db30cdf7e4c92aa2f5b3cd822289d063e869d05ffba61b7a8",
+  "5834860831375887187": "1020532d98430eef170d33dae75d56a018b102bce73b061c29f6f2bb89e125a1",
+  "5834860831375887188": "818814982e7ea59c291eb79a489f00952b8a8254a2aa5318febff73bed8493b9",
+  "5834860831375887189": "cc2b33734305a86772bbeb8e8c0175e905032b9d742f0a142e7383f295494e0d",
+  "5834860831375887190": "2d72732dbf997c9a1be4e1cb71b225b2a1af568b892224fa3be81c0105c49d27",
+  "5834860831375887191": "8028f90e05181cc344192442e7e050c2c8e99721e24ad3514cb06c53e490408c",
+  "5834860831375887192": "8177bda27a6802887693016750f8a949ea53ccff827d7a82b366ed87d876ad57",
+  "5834860831375887193": "e9346b6353031d76c79ed64d04969be267ca50413d74648c4f136fb5910e4bb6",
+  "5834860831375887194": "9b7ab76250df28de0bce1e39cc51d31811d14a85ceb054e3f36abaee4a6fe2b9",
+  "5834860831375887195": "02a6eea9007e8cee620534191a08eb6e240b9f96a9184360bc17630fee2f393a",
+  "5837112631189572576": "7a3c0e82a3aa68da0e17d0b6c092eec5dee65c23d257d71fc025f08167b59abf",
+  "5837112631189572601": "025525215a033f06d24561884823d81b47b88a4407dfd2696211b6647d73b676",
+  "5837112631189572602": "fa4caebfa5a0e923ef0d8d58a6d94f2f80ebb181f7793b9f32d50fe95119c56e",
+  "5837112631189572603": "305ebfa7500d4264e512f1619e28d771170803c6f39d16c6c29cfb3399e1a596"
  },
  "boards": {
   "NMA331": {
@@ -56368,10 +56460,12 @@
    ]
   },
   "X200": {
-   "board": "Lenovo X200",
+   "board": "Toshiba X200",
    "models": [
     "Lenovo X200",
-    "X200"
+    "X200",
+    "Toshiba X200",
+    "Toshiba P200"
    ],
    "files": [
     {
@@ -56380,7 +56474,15 @@
      "kind": "schematic",
      "rev": "",
      "sha": "9473d9df1ed96dbd6e8bbfb749aafb3bd50099baabf817ace22d238de073ef66",
-     "msg_id": 1714
+     "msg_id": 7075
+    },
+    {
+     "name": "TOSHIBA X200X205, P200P205.rar",
+     "size": 831743,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "02a6eea9007e8cee620534191a08eb6e240b9f96a9184360bc17630fee2f393a",
+     "msg_id": 7076
     },
     {
      "name": "X200.pdf",
@@ -56388,16 +56490,18 @@
      "kind": "schematic",
      "rev": "",
      "sha": "549b51af65ed1c8bf789ab9cfe6c5231d34bff75f19ed0471eef67aa3975b3ad",
-     "msg_id": 1715
+     "msg_id": 7077
     }
    ],
    "notes": [
     "Схема ноутбука Lenovo X200",
-    "Схема ноутбука"
+    "Схема ноутбука",
+    "Сборка схем ноутбуков"
    ],
    "post_ids": [
-    1714,
-    1715
+    7075,
+    7076,
+    7077
    ]
   },
   "X200T": {
@@ -112448,6 +112552,340 @@
     7057,
     7058
    ]
+  },
+  "31MBLX600CO": {
+   "board": "31MBLX600CO",
+   "models": [
+    "HP DV6"
+   ],
+   "files": [
+    {
+     "name": "QUANTA LX6 LX7 HP DV6 PCH DIS_31MBLX600CO lx_dis_0202 R1A.rar",
+     "size": 1598565,
+     "kind": "schematic",
+     "rev": "REV R1A",
+     "sha": "7f848a69368bf8d0832ea550c7a97c1e7a86aeb18b1d8aae264c242c88d11d90",
+     "msg_id": 7062
+    }
+   ],
+   "notes": [
+    "Схема платы дискрет"
+   ],
+   "post_ids": [
+    7062
+   ]
+  },
+  "LX67": {
+   "board": "LX67",
+   "models": [],
+   "files": [
+    {
+     "name": "LX67-MB-F.rar",
+     "size": 390222,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "956327e5ea66df2d5462d0bd86a9369b7bfa2fc53d5ffe9c613ee46d32e0be67",
+     "msg_id": 7063
+    }
+   ],
+   "notes": [
+    "Схема платы"
+   ],
+   "post_ids": [
+    7063
+   ]
+  },
+  "MS7557": {
+   "board": "MS-7557",
+   "models": [],
+   "files": [
+    {
+     "name": "MS-7557 V20.cad.zip",
+     "size": 920803,
+     "kind": "boardview",
+     "rev": "REV 20",
+     "sha": "c26910ae11e0c4ee67b66445e07fd947baeebc34ed244871b10b5de19ff06549",
+     "msg_id": 7064
+    }
+   ],
+   "notes": [
+    "Boardview платы"
+   ],
+   "post_ids": [
+    7064
+   ]
+  },
+  "F80Q": {
+   "board": "Asus F80Q",
+   "models": [
+    "Asus F80Q"
+   ],
+   "files": [
+    {
+     "name": "Asus F80Q.rar",
+     "size": 1441728,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "94508a96440389e0b3036c1a6acd414d3870ce3bbfc90cba62f3b493b249c222",
+     "msg_id": 7065
+    }
+   ],
+   "notes": [
+    "Схема ноутбука"
+   ],
+   "post_ids": [
+    7065
+   ]
+  },
+  "PS10AP": {
+   "board": "PS10AP",
+   "models": [
+    "Toshiba Satellite Pro L300"
+   ],
+   "files": [
+    {
+     "name": "TOSHIBA SATELLITE PRO L300 - INVENTEC PS10AP.rar",
+     "size": 873766,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "32c72d8758aaa44db30cdf7e4c92aa2f5b3cd822289d063e869d05ffba61b7a8",
+     "msg_id": 7066
+    }
+   ],
+   "notes": [
+    "Схема ноутбука"
+   ],
+   "post_ids": [
+    7066
+   ]
+  },
+  "LA5821P": {
+   "board": "LA-5821P",
+   "models": [
+    "Toshiba Satellite Pro L450",
+    "Toshiba Satellite L455"
+   ],
+   "files": [
+    {
+     "name": "TOSHIBA SATELLITE PRO L450 - COMPAL LA-5821P - REV 1.0.rar",
+     "size": 1220312,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "1020532d98430eef170d33dae75d56a018b102bce73b061c29f6f2bb89e125a1",
+     "msg_id": 7067
+    },
+    {
+     "name": "TOSHIBA SATELLITE PRO L450 L455 - COMPAL LA-5821P - REV 1.0.rar",
+     "size": 1220317,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "818814982e7ea59c291eb79a489f00952b8a8254a2aa5318febff73bed8493b9",
+     "msg_id": 7068
+    }
+   ],
+   "notes": [
+    "Схема ноутбука"
+   ],
+   "post_ids": [
+    7067,
+    7068
+   ]
+  },
+  "SATELLITET110": {
+   "board": "Toshiba Satellite T110",
+   "models": [
+    "Toshiba Satellite T110",
+    "Toshiba Satellite T130",
+    "Toshiba Satellite T135"
+   ],
+   "files": [
+    {
+     "name": "TOSHIBA SATELLITE T110-T130-T135.rar",
+     "size": 794731,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "cc2b33734305a86772bbeb8e8c0175e905032b9d742f0a142e7383f295494e0d",
+     "msg_id": 7069
+    }
+   ],
+   "notes": [
+    "Схема ноутбука"
+   ],
+   "post_ids": [
+    7069
+   ]
+  },
+  "LA6031P": {
+   "board": "LA-6031P",
+   "models": [
+    "Toshiba Satellite T210"
+   ],
+   "files": [
+    {
+     "name": "TOSHIBA SATELLITE T210 - COMPAL LA-6031P NDU00 - REV 1.0.rar",
+     "size": 1286162,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "2d72732dbf997c9a1be4e1cb71b225b2a1af568b892224fa3be81c0105c49d27",
+     "msg_id": 7070
+    }
+   ],
+   "notes": [
+    "Схема ноутбука"
+   ],
+   "post_ids": [
+    7070
+   ]
+  },
+  "SATELLITEU400D": {
+   "board": "Toshiba Satellite U400D",
+   "models": [
+    "Toshiba Satellite U400D"
+   ],
+   "files": [
+    {
+     "name": "TOSHIBA SATELLITE U400D - QUANTA BU2 - REV 1A.rar",
+     "size": 1277085,
+     "kind": "schematic",
+     "rev": "REV 1A",
+     "sha": "8028f90e05181cc344192442e7e050c2c8e99721e24ad3514cb06c53e490408c",
+     "msg_id": 7071
+    }
+   ],
+   "notes": [
+    "Схема ноутбука"
+   ],
+   "post_ids": [
+    7071
+   ]
+  },
+  "LA3441P": {
+   "board": "LA-3441P",
+   "models": [
+    "Toshiba Satellite X200",
+    "Toshiba Satellite X205"
+   ],
+   "files": [
+    {
+     "name": "TOSHIBA_SATELLITE_X200_X205_COMPAL_LA_3441P_ISRAA_REV_0_1.rar",
+     "size": 1409970,
+     "kind": "schematic",
+     "rev": "REV 0.1",
+     "sha": "8177bda27a6802887693016750f8a949ea53ccff827d7a82b366ed87d876ad57",
+     "msg_id": 7072
+    }
+   ],
+   "notes": [
+    "Схема ноутбука"
+   ],
+   "post_ids": [
+    7072
+   ]
+  },
+  "QDBU1MB": {
+   "board": "QD-BU1-MB",
+   "models": [
+    "Toshiba U305",
+    "Toshiba M600"
+   ],
+   "files": [
+    {
+     "name": "TOSHIBA U305 BU1 QD-BU1-MB-REV 3A-0401.rar",
+     "size": 1224090,
+     "kind": "schematic",
+     "rev": "REV 3A",
+     "sha": "e9346b6353031d76c79ed64d04969be267ca50413d74648c4f136fb5910e4bb6",
+     "msg_id": 7073
+    },
+    {
+     "name": "TOSHIBA U305 M600  BU1 QD-BU1-MB-REV 3A-0401.rar",
+     "size": 1224096,
+     "kind": "schematic",
+     "rev": "REV 3A",
+     "sha": "9b7ab76250df28de0bce1e39cc51d31811d14a85ceb054e3f36abaee4a6fe2b9",
+     "msg_id": 7074
+    }
+   ],
+   "notes": [
+    "Схема ноутбука"
+   ],
+   "post_ids": [
+    7073,
+    7074
+   ]
+  },
+  "H61MHVS": {
+   "board": "H61M-HVS",
+   "models": [],
+   "files": [
+    {
+     "name": "H61M-HVS_1.00.rar",
+     "size": 345297,
+     "kind": "bios",
+     "rev": "REV 1.00",
+     "sha": "7a3c0e82a3aa68da0e17d0b6c092eec5dee65c23d257d71fc025f08167b59abf",
+     "msg_id": 7078
+    }
+   ],
+   "notes": [
+    "Дамп BIOS материнской платы"
+   ],
+   "post_ids": [
+    7078
+   ]
+  },
+  "59MB07T0": {
+   "board": "59MB07T0",
+   "models": [
+    "ASUS P8P67 PRO"
+   ],
+   "files": [
+    {
+     "name": "ASUS P8P67 PRO 59MB07T0-MB0B03D REV 3.1 - 1.00AX (BOARDVIEW).rar",
+     "size": 186285,
+     "kind": "boardview",
+     "rev": "REV 3.1",
+     "sha": "025525215a033f06d24561884823d81b47b88a4407dfd2696211b6647d73b676",
+     "msg_id": 7079
+    }
+   ],
+   "notes": [
+    "Boardview материнской платы"
+   ],
+   "post_ids": [
+    7079
+   ]
+  },
+  "P8P67": {
+   "board": "ASUS P8P67",
+   "models": [
+    "ASUS P8P67"
+   ],
+   "files": [
+    {
+     "name": "ASUS P8P67 REV 1.02A (BOARDVIEW).rar",
+     "size": 188748,
+     "kind": "boardview",
+     "rev": "REV 1",
+     "sha": "305ebfa7500d4264e512f1619e28d771170803c6f39d16c6c29cfb3399e1a596",
+     "msg_id": 7080
+    },
+    {
+     "name": "ASUS P8P67 REV 1.02 (BOARDVIEW).rar",
+     "size": 189075,
+     "kind": "boardview",
+     "rev": "REV 1.02",
+     "sha": "fa4caebfa5a0e923ef0d8d58a6d94f2f80ebb181f7793b9f32d50fe95119c56e",
+     "msg_id": 7081
+    }
+   ],
+   "notes": [
+    "Boardview материнской платы"
+   ],
+   "post_ids": [
+    7080,
+    7081
+   ]
   }
  },
  "unsorted": [
@@ -114310,6 +114748,16 @@
    "channel": "schematicslaptop",
    "msg_id": 5024,
    "name": "IPPSB-SFA.rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 5100,
+   "name": "LX6-MB-I.rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 5104,
+   "name": "ASUS F7Z - REV 2.0.rar"
   }
  ],
  "fails": {},
