@@ -3,7 +3,7 @@
   "BIOSARCHIVE_PHOTOS": 582,
   "videocard_notebook_resistance": 477,
   "biosarchive": 1098,
-  "schematicslaptop": 9968
+  "schematicslaptop": 10209
  },
  "files": {
   "69c59ac25f5eb60cb9d24401ae5971bfcc6201980b10b22a0cf242a4ca9fab67": {
@@ -37181,6 +37181,790 @@
   "0f3899e8efbd4bb9f2afb7e18498c905e66cc8817dc1ef8074c3b84b859f0211": {
    "board": "GT6X0DP",
    "name": "GT6X0_DP_1.01(BV)(FZ) .rar"
+  },
+  "392c9c64cc73d2b563f0b3b9afdb7efa61a2d1af668736f6d43ee54995b15f8e": {
+   "board": "GTX7502GD5",
+   "name": "GTX750-2GD5_DP_CARD_1.00 (BV)(FZ).rar"
+  },
+  "8c2fe516b19f8641e26743076040ab1ac1023f3180c05f2e1fe2e8a1d40ca9a4": {
+   "board": "GTX7454GD3",
+   "name": "GTX745-4GD3_DP_CARD_1.0A (BV)(FZ).rar"
+  },
+  "01e0249c6e4fdf57ee819e1b23da0c193258a06f3ae88b3facf41d558f2453a7": {
+   "board": "GT6X0",
+   "name": "GT6X0_DP_1.02 (BV)(FZ).rar"
+  },
+  "ab73e746f9b5a9a8adca430c036c859cbdbebba4f66dbe9ab7a03e8adfd8bf0a": {
+   "board": "H61MAG2",
+   "name": "H61M-AG2_M32AA1_DP_MB_1.00 (BDV) (FZ).rar"
+  },
+  "179d26884501507e299c86bdd7cfa8795d7a8c3ee9ab8aa96226ff573b77aef6": {
+   "board": "H61MAG",
+   "name": "H61M-AG_M33AAG_DP_MB_1.01B (BDV) (FZ).rar"
+  },
+  "5e5a6f91722f876b7af8f98239ee3ef9fa94abd2359d21df823abef016fba803": {
+   "board": "H61MAG",
+   "name": "H61M-AG_M33AAG_DP_MB_1.01A (BDV) (FZ) .rar"
+  },
+  "44bd79e745fe04d3fd71a32af1d5d49396735b910580cf2f07cce071ff2a7a54": {
+   "board": "H61MAS",
+   "name": "H61M-AS_M32AAS_DP_MB_1.01 (BDV) (FZ).rar"
+  },
+  "c9d06237d7e2decbeabf39a0109f1b25646154ce667cfea3caac296f7a6097cb": {
+   "board": "GAH55MUSB3P",
+   "name": "GA-H55M-USB3P r10 PDF .rar"
+  },
+  "5d27da0c10de08eb583fa2c8ab131d3b3990fdd33210c7a9f58102229c411901": {
+   "board": "LAG871P",
+   "name": "DELL Latitude 7400-LA-G871P (BDV) (CAD) .rar"
+  },
+  "c53b0a39d0555873bd19e2b65537570ffe89abe7d6a0b52710eaca3103528cdd": {
+   "board": "X552",
+   "name": "ASUS X552 PDF .rar"
+  },
+  "42374323e825f80bd055e876bb80836e70d5e367e82dec3da46a274c4010e3f4": {
+   "board": "MSV341",
+   "name": "MS-V341 r1.0 PDF .rar"
+  },
+  "41969b64e3425002cbdca6ecbf1c83db0f7855422ec738b2df01d111d82fa044": {
+   "board": "MSV341",
+   "name": "MS-V341 r1.1 PDF .rar"
+  },
+  "85f68773478a0954306d47a8e075feff1a979a634179d5e3236f0a61f1237c2b": {
+   "board": "MSV341",
+   "name": "MS-V341 r1.2 PDF.rar"
+  },
+  "3dfdb7018d3bdf51fa9a67a8194ac63a38f940ce7b2981919e18e1a6ce68cff0": {
+   "board": "MSV341",
+   "name": "MS-V341 r1.3 PDF .rar"
+  },
+  "cc77c6e32952bb49f22bd577fabf21d6038f4662660e3ef4dace522acc905f32": {
+   "board": "MSV341",
+   "name": "MS-V341 r2.1 PDF .rar"
+  },
+  "cfafbc9ddf9f8655e4e401dc3215d3b7572c3f8d915cf8d0f832a202ed2b5ba5": {
+   "board": "MSV341",
+   "name": "MS-V341 r1.1  (BDV) (.CAD).rar"
+  },
+  "1fa59baf0900bd54478a349cf1b44d585ace260e3031ee78c6176d229ae37a34": {
+   "board": "MSV341",
+   "name": "MS-V341 r1.2  (BDV) (.CAD).rar"
+  },
+  "a9c3e3028e1c6fff4184b3532f75e331d7f7579f9b7d68627733f1ecd9730a20": {
+   "board": "MSV341",
+   "name": "MS-V341 r1.3  (BDV) (.CAD).rar"
+  },
+  "99c764d63147734aaccd16a16ff7c14f919930b49bd7170f586373e9c0336f2a": {
+   "board": "MSV341",
+   "name": "MS-V341 r1.4  (BDV) (.CAD).rar"
+  },
+  "8b0a04176dcb592521ade08e12b23b4c59c951d4e222c026a64efe157727f3da": {
+   "board": "H87ME",
+   "name": "H87M-E_1.03A (BDV) (FZ) .rar"
+  },
+  "ccf625a8a2c349238ab70b251c9e4e60f0f7e80d956606fdc278d1d2a2876774": {
+   "board": "H87MPLUS",
+   "name": "H87M-PLUS_1.04 (BDV) (FZ) .rar"
+  },
+  "5e9d911251221239cbd370424bff35c6550f7800425a77840629f05f550f5f97": {
+   "board": "H87MPLUS",
+   "name": "H87M-PLUS_1.03 (BDV) (FZ) .rar"
+  },
+  "43f30f01d9cdfb1b21e0d4c3d405801c40c84234f32e82e0200e65d932a63be9": {
+   "board": "H87MPLUS",
+   "name": "H87M-PLUS_1.04A (BDV) (FZ).rar"
+  },
+  "0c7acc80f12c65f92aacfa2a2fbc48bda017076c067159255081be3dea6bf0fb": {
+   "board": "H87ME",
+   "name": "H87M-E_1.03 (BDV) (FZ) .rar"
+  },
+  "a6fdfa83d71e487ff3c711d5d0491c22b3a99b1a6d1867966bb1f11de9475545": {
+   "board": "82001779",
+   "name": "P7G_N14F4703_F4712F4703_F4712820_01779_03_PVT_BDV_BRD_.rar"
+  },
+  "e3c6ee37e9eca21c402089f4386d422428186f5d955b05f37f0a6cfb8aef5817": {
+   "board": "05104705",
+   "name": "j185_mlb_navi14_051-04705_1.18.0 PDF .rar"
+  },
+  "e9589a5224f094575ebd4a4f14b5ee993ceb822e9513084778c810af781b4f37": {
+   "board": "05104826",
+   "name": "j185_mlb_navi10_051-04826_4.0.0 PDF .rar"
+  },
+  "fbe8f6e7f9ec19b2d7bbc379a76e92ca527d8be2697dcaba64b42d914b7a361b": {
+   "board": "82001823",
+   "name": "P7G N10(F4701-F4702(820-01823_04)-PVT) (BDV) (BRD) .rar"
+  },
+  "61fbf336c47833d6ca9750900f52da071fdcb99ddf80e33a38a99bcab9b5f49a": {
+   "board": "MBX226",
+   "name": "SONY_MBX-226_FOXCONN_M9A0_MP_Sony_Vaio_VPC_CW PDF.rar"
+  },
+  "ca789e03a669e2dd041a75c4967e82eabac8ab53cab8187b2c67ecb473fafa69": {
+   "board": "MS16R3",
+   "name": "MS16R3 (BDV) (.CAD) .rar"
+  },
+  "a7362eb45a00dec68aac8294c2e9f5a999e6597f14975a62658b439f1f635c49": {
+   "board": "175291",
+   "name": "DELL_17529-1 VER A00 PDF .rar"
+  },
+  "caee93687e0497ab402a49948a1464379d47a641f8c258364e760ad41115520c": {
+   "board": "F1A75IDELUXE",
+   "name": "F1A75-I_DELUXE_1.01AX (BDV) (.FZ) .rar"
+  },
+  "6b5f87dd5e48f7a2c1276a70fa8152ea24c3899f40d57ed2153897a4206ff81f": {
+   "board": "M4A78E",
+   "name": "M4A78-E_1.01GAX (BDV) (.FZ) .rar"
+  },
+  "f608094141b4296bd7d72a421e826ac20c3b066b59b59ead5e85315d663acb7f": {
+   "board": "M4A87TD",
+   "name": "M4A87TD_1.01GAX  (BDV) (.FZ) .rar"
+  },
+  "03735283ed13c0f2a8ef49dd2be3afd1add3ce2b783a22abcf0b8d37c042e3cd": {
+   "board": "M4A89GTDPRO",
+   "name": "M4A89GTD_PRO_1.01GAX  (BDV) (.FZ) .rar"
+  },
+  "3527b40a1ee65a817d26f5658ec8bf3aee2e64e3b0ec59bb97f29f2464a33be5": {
+   "board": "M4A785TDVEVO",
+   "name": "M4A785TD-V_EVO_1.01GAX  (BDV) (.FZ) .rar"
+  },
+  "5a55b449583e52232e96114b9d628b20930fad93d80dc7fbb16947acfa0c7c32": {
+   "board": "152921",
+   "name": "ACER VN7-592G 15292-1 PDF.rar"
+  },
+  "9198673fe8ec65718d2590f89e1747cc6f9966eaffe4dcfa393ecc70205ef0cf": {
+   "board": "71RS14BW4T811",
+   "name": "XCI3650  S14BW01 71r-s14bw4-t811 PDF .rar"
+  },
+  "6f0154175a6b24254ca2543650f1a070eb9fb71dd652090e6803c1cec397d530": {
+   "board": "X441NC",
+   "name": "X441NC (BDV) (.FZ) .rar"
+  },
+  "6ec53e89481606b09171fe192fe4e3ed5e39b5ecb5502a10f03514a692e25b2c": {
+   "board": "H110MCS",
+   "name": "ASUS H110M-CS_1.02 (BDV) (.FZ).rar"
+  },
+  "6beed2965b23965a816c5cd8322eec87ff4765eeb7a7108ccb1c9f544a52e261": {
+   "board": "LAC611P",
+   "name": "COMPAL LA-C611P R10 (BDV).rar"
+  },
+  "2d2ca83ac0c40e040c02b5a472ca60e27f6b1aab2fa4f4086975d2688a149ad8": {
+   "board": "LAC611P",
+   "name": "LA-C611P R10 PDF .rar"
+  },
+  "48867346fcd4a302e6666c23330a05907930a4d12daafe527dbb1cb848246c8c": {
+   "board": "6050A0066801",
+   "name": "NC6220_6050A0066801_MB_A04_ASPENDISCRETESI_2_FINAL_09172004_PDF.rar"
+  },
+  "f164bae6bdf3256c478a1c1336f723b5a167d27b2e8278ff473caf40bc29c315": {
+   "board": "PRIMEH410M",
+   "name": "ASUS PRIME H410M-(BDV) (CAD).rar"
+  },
+  "766a890f173029a55435361c7c9e03064c7c5c9cf4d956073a62610eb80d7d55": {
+   "board": "PRIMEZ270AR",
+   "name": "Asus PRIME-Z270-AR Repair Guide PDF.rar"
+  },
+  "94af0df17ed36001a96efdbb95141411e3c05608060938b6adbb2c12cb7204c3": {
+   "board": "LAF292P",
+   "name": "Dell Latitude_7390 - LA-F292P (BAV)  (.CAD).rar"
+  },
+  "230754657c6c1243e75f135ca753a51dfbd5116667cf6ec4b974d27b3c6a91d3": {
+   "board": "122531M",
+   "name": "ACER EG50-KB 12253-1M (BDV)(.BRD) .rar"
+  },
+  "7314e23f9b9663a3d1477de62b6d19413c71939a9c1c180ff817cf618e1148c9": {
+   "board": "122531M",
+   "name": "Acer_Aspire_E1_522_EG50_KB_MB_12253_1M_48_4ZK05_01M_Wistron_Corporation.rar"
+  },
+  "16fc54047be2cdbbd56f3b396fad78976192060249c56694444d2d6bea4374a7": {
+   "board": "IG31KM7S",
+   "name": "BIOSTAR IG31K-M7S-V6.2S PDF .rar"
+  },
+  "f5104e1ae5a3db3bf23e7745c61d9d97ed36bfa34b37591de76586b788fed9fd": {
+   "board": "8202915",
+   "name": "820_2915_Apple_Macbook_Pro_A1286_FLYING_DUTCHMAN_MLB_K91F_Rev_B.zip"
+  },
+  "923bf2cd3679e3689dbd74979e6572ae5abfa4bc5ed819622de7a0b6235e13ea": {
+   "board": "A78DDM2T",
+   "name": "biostar A78DD-M2T PDF .rar"
+  },
+  "1f562a20fbe0418d760b25408acdd9c0ebe7b5b0f9448b9043ef02526a1acb47": {
+   "board": "I915PA7",
+   "name": "biostar I915P-A7_combo_v10 PDF .rar"
+  },
+  "9e5cd23612a4c184f8a5784493226132797dd815b9028dd379b126ac676f7b52": {
+   "board": "IG41BM7S",
+   "name": "BIOSTAR IG41B-M7S PDF .rar"
+  },
+  "afa41527259db80106096cd063eff7c043fc545dee6bf00500eb7ae5f90d6309": {
+   "board": "P4M8PM7",
+   "name": "biostar P4M8P-M7 V8_0 PDF .rar"
+  },
+  "98f43aa78753a1c9147856cd7ebc4a032e45b70171d2a0c1f2ece6723be9e2c1": {
+   "board": "P4M8PM7A",
+   "name": "Biostar P4M8P-M7A PDF .rar"
+  },
+  "c2b6f2facc332fd4035e9fddfb6289a333890508dea59e6de5971f87cab93879": {
+   "board": "U8798PV13",
+   "name": "biostar U8798PV13 PDF .rar"
+  },
+  "f8ed8d030895113451a6a3632f829dc02e085e15375f1fd2fd8f2c3629d82766": {
+   "board": "DAD91AMB6E0",
+   "name": "QUANTA D91A DAD91AMB6E0 REV 1A (HP PAVILION X2 10-P) PDF .rar"
+  },
+  "e5d0afbafdf6fb8a210b0395a65f3eb2551e9f3a266c69ec5dc7e2dc7d92925c": {
+   "board": "DAD91AMB6E0",
+   "name": "HP Pavilion X210-P Qanta D91A (BDV) (.brd).zip"
+  },
+  "77a58b40f5490a84b7de544605b79c96704aa2004924d3cc2da02c29cd05ceb7": {
+   "board": "LAF115P",
+   "name": "Dell_Inspiron_15_5570_LA_F115P_CAL50_DAL10_REV_1_0_A00_PDF_.rar"
+  },
+  "51ba05babd8bbf787ca1b310f779c71e476feedea8b19f9c83272dbdb5792d04": {
+   "board": "LAF115P",
+   "name": "LA-F115P R10-0728D_Gerber (BDV) (.CAD) .rar"
+  },
+  "bdde2600c2400010cecebcadaef63118b8994e9178b7a453dcdb1b75b1765b4f": {
+   "board": "69N0JGM10B01P",
+   "name": "ASUS B43J 69N0JGM10B01P 69N0JGM10B11P R2.0 (BDV).zip"
+  },
+  "2ecd81b1781c61f757d009d303f5ec5bbea31f697522faee9b076fcd6b46c46a": {
+   "board": "DA0LI5MB6H0",
+   "name": "Lenovo_IdeaPad_Yoga_11e_Quanta_LI5_DA0LI5MB6H0_Rev_H_BoardView.rar"
+  },
+  "3b37325f064823900b5060b26fcea44c68ce3c38ce8f117e1c1fd9af4d8b89f6": {
+   "board": "DA0LI5MB6H0",
+   "name": "IdeaPad Yoga 11e Quanta LI5 DA0LI5MB6H0 r 1A PDF .rar"
+  },
+  "3c53f7dfa2d6097df1baa4ffc0b0002a67bc8f98749dced5c81670a1187a894e": {
+   "board": "B43JRG",
+   "name": "Asus B43J-RG PDF .rar"
+  },
+  "7c6a1d6d093f2dcb7936ccc591e470ae3766a6391593ed1b7d83e5e6162e2656": {
+   "board": "B43MB",
+   "name": "B43_MB_2.0 (BDV) (.FZ).rar"
+  },
+  "c84f4b89d865319cc4cb2bf17f09906839aa355776522b779e6d4391d4981ef6": {
+   "board": "6050A2454801",
+   "name": "RKY15HR-6050A2454801-MB-A01 (BDV) (.BRD) .rar"
+  },
+  "bb7de84dbf732c301f67afd47c1262020894297570521ea0c0499b35c5b4a498": {
+   "board": "6050A2454801",
+   "name": "RKY15HR-6050A2454801-MB-A01 PDF.rar"
+  },
+  "25ef8ac54b8b8757f03fc02b107b6c29c1a921aff0bb04e467bf91694f9f48e7": {
+   "board": "MS7681",
+   "name": "MSI 7681-2.01 ICT (BDV) (.CAD) .rar"
+  },
+  "16d34382abe6baea0db2e55cbe4115aaeb2dd29289f780360e5ff9b30d30448c": {
+   "board": "MS7681",
+   "name": "MSI MS-7681 REV 0A PDF.rar"
+  },
+  "c8aa15731da30087b3e85c7fc5214b550af7bcfd85d5706bded4f3079c375518": {
+   "board": "8202610",
+   "name": "820-2610-A (BDV) (.BRD) .rar"
+  },
+  "d747b18563bcab2b4ca3ac9649d2f74211d527ab17e6fea05d53ff73606c3795": {
+   "board": "DA0V02MB6E0",
+   "name": "Dell Vostro 3450 da0v02mb6e0_Quanta_V02A_R01A_DIS_Rev1A PDF .rar"
+  },
+  "4ca55b617656599bad58148bc4c947880a856fd114bf9faeda4ddb4d30fd423a": {
+   "board": "DA0Z8IMBAC0",
+   "name": "Quanta Z8I DA0Z8IMBAC0 Rev C (BDV) (.BRD) .zip"
+  },
+  "9e93496cdd431b7086d535ce42c7559eeffa6cd9f6c1b11f4456c06e589c1497": {
+   "board": "DAZ8IAMBAC0",
+   "name": "TM P214 - DAZ8IAMBAC0 -Z8IA-ZAIA Z8I PDF .rar"
+  },
+  "3a3b2cdc03b44f47b6d91998b69b3ff63d9ca9a6fd096ff398cd11602bedbe66": {
+   "board": "X550VX",
+   "name": "ASUS_X550VX (BDV).rar"
+  },
+  "bc90da2d97a8c711fbbb70d686d1fc8b3d7a0fad22919396bdc5a94cb4184d16": {
+   "board": "LAK201P",
+   "name": "GPT52 LA-K201P (REV 1.0) (BDV)(.CAD).zip"
+  },
+  "9cdb71f4ab4fbbe9791e8c1c86f1eb7d158402417626ebc80df78011e34194a2": {
+   "board": "H97PLUS",
+   "name": "ASUS_H97-PLUS_1.05 (BDV) (.FZ).rar"
+  },
+  "756e2eb338c1809c45bfaf6f618c86b7de65113a9d6891c44f35fd029df450b4": {
+   "board": "H97PLUS",
+   "name": "ASUS_H97-PLUS_2.01 (BDV) (.FZ).rar"
+  },
+  "02096ffabbc48092c05c907e1ba43eea7289cc4a97874f66967bec0d06ff12bd": {
+   "board": "Z8IC",
+   "name": "QUANTA Z8I-C (BDV)(.CAD).rar"
+  },
+  "77ac474df670086e33ebd302174b87d0601d620ffb5cfedb9556c4bade1c8c03": {
+   "board": "82000281A",
+   "name": "2016_3072_820_00281_A_A1707_SCHEM_MLB_BAFFIN_X363G_BDV_BRD.rar"
+  },
+  "ac21d9c1b9b6c91e80f03775984449fc65423aa715d1e173c77e113fd9eedc87": {
+   "board": "82000281A",
+   "name": "2016-3072-820-00281-A-A1707 SCHEM MLB BAFFIN X363G PDF .rar"
+  },
+  "0654ff8af036c8ecaac562e316d33d45a1344acbfaf0bc0f1e8a1004e0f3aa03": {
+   "board": "188111",
+   "name": "Dell Inspiron 3195 2-in-1-18811-1 (BDV) (.CAD).rar"
+  },
+  "362d840bf2188ba80881f9c2ba0033df1c7152db0e1704acebaec3313ca9cfa0": {
+   "board": "H11H4AD",
+   "name": "ECS H11H4-AD v1.0 PDF .rar"
+  },
+  "46dccc67611b63e604f3ab86f628bde2a4064879f966c7dd465036a6997ff899": {
+   "board": "SABERTOOTH990FX",
+   "name": "SABERTOOTH_990FX_GEN3_R2.0_1.01AX  (BDV) (.FZ) .rar"
+  },
+  "72cf836e8539353291f3ba621796e649ffa06d56165d7e1d59560905a74cb028": {
+   "board": "SABERTOOTH990FX",
+   "name": "SABERTOOTH_990FX_1.01AX (BDV) (.FZ) .rar"
+  },
+  "2704ff4e8dd607dedc31e869d3b12679bbb4cf159a7fc1047be83db4d04b542c": {
+   "board": "MSV372",
+   "name": "MS-V372 r8.0 (BDV) (.CAD).rar"
+  },
+  "2622a81215312416fd208791555e8c2a41889b085fb3a9d3abdc3eec66eae9c5": {
+   "board": "MSV372",
+   "name": "MS-V372 r7.1 (BDV) (.CAD).rar"
+  },
+  "ee384dc74a498baccaaa0529eaadf4303078dc184efbad3b897011c86bf52a01": {
+   "board": "MSV372",
+   "name": "MS-V372 r7.0 PDF .rar"
+  },
+  "6791afb5889676c842724b4dc470b6a3e73446ed8e53e1126787991bdd17a112": {
+   "board": "MSV372",
+   "name": "MS-V372 r7.1 PDF .rar"
+  },
+  "887ea0198c49f403a891e6109698d93ac394650511a3f3231350050721fcd2a7": {
+   "board": "LAE141P",
+   "name": "Dell_Latitude_5480_CDP70_LA-E141P R0.2 2016-07-01  PDF .rar"
+  },
+  "16252cae89db03fe1caa55c2b63ccfa1f60d891950c3c0d6fc550c4a48487b9f": {
+   "board": "THINKPADT520",
+   "name": "THINKPAD_T520_W520_WISTRON_KN3_KENDO_3_UMA_H0220_SE_H0220_3_SIT.rar"
+  },
+  "6e1a66dc757dba0ece29aa53953285239e5f77c75d362631c3717437404356e9": {
+   "board": "LAG07DP",
+   "name": "EPK50 LA-G07DP (REV 1.0) (BDV)(.cad).rar"
+  },
+  "71c7a471b8b0df5a973b7c97bef205d9d4bab528b9205a511ea5905065a4e7b3": {
+   "board": "MILWAUKEE10A",
+   "name": "Milwaukee10A MW10A A01_CS-MB-A02 (BDV).rar"
+  },
+  "39f090174f609006897b6e4c09cda0d43b8f3c3db18ee617498e88ce2d0924c7": {
+   "board": "6050A2127101",
+   "name": "MW10A_CS BUILD MB_A01_0709_gerber 6050A2127101-MB-A01 PDF .rar"
+  },
+  "68353270fc817180209aed320f5aa250782cdedeb0ed7a3cac6e2c43e904c509": {
+   "board": "6050A2127101",
+   "name": "MW10A_preMP_BUILD_MB_A02_0805_gerber_6050A2127101_MB_A02_PDF_.rar"
+  },
+  "3e1656f6eedb34a08b891591320a167d24acdd880fbb7d0cbc0ef6a4c7dd045e": {
+   "board": "MW10A",
+   "name": "MW10A-MB-A02_new (BDV) .rar"
+  },
+  "4d3af940888133cbbea79ba602978a37dd65b06173bbb26e89b3656a5df244be": {
+   "board": "LA6841P",
+   "name": "COMPAL LA-6841P R0.1 PDF SCHEMATICS.rar"
+  },
+  "0e3212e8a419c870e9230337cfe289c15799c74b74590b33dcb51372261b28b6": {
+   "board": "DA0Z8EMB8C0",
+   "name": "Quanta Z8E da0z8emb8c0-c (BDV)(.CAD).zip"
+  },
+  "f2d9d74632c9071c140947eed08d15631e785a7ed212c29e76d0af7b0780778e": {
+   "board": "08245SA",
+   "name": "Aspire_5738 08245-SA_JV50_MV_-1_0109 PDF.rar"
+  },
+  "256e4e0e92ea6c6cca5c005c3062e0ea695be0ecce2e776e12b7630c541345f6": {
+   "board": "08252",
+   "name": "WISTRON 08252- -SB JV50-PU - REV SB PDF.rar"
+  },
+  "9d0ea3886467f4283d38973b6f0736b3cb9ad34d5698eb6b273220ae418fd6a5": {
+   "board": "F5SL",
+   "name": "ASUS F5SL Rev2.0 (BDV) (FZ).rar"
+  },
+  "3a6c8611163263f3ac30e7238d5de54546c1d174f243cf816804b8ddbe82fd55": {
+   "board": "LS9412P",
+   "name": "LS-9412P R10 Led baord pdf .rar"
+  },
+  "2d8dc9713f90ba2ef9c80cefa3543dee4a985f50f63e2d27300b93704dd73ba2": {
+   "board": "DA0R03MB6E0",
+   "name": "Dell_Inspiron_17R_N7110_Quanta_R03_V03_UMA_DA0R03MB6E0_Rev_E_PDF.rar"
+  },
+  "316b4fdfc7f484c5dd5a6427656653c35a972e66505d4a7d612ed803d9275477": {
+   "board": "LA9411P",
+   "name": "LA-9411P R10-0403 (BDV)(.brd).zip"
+  },
+  "f606324cd798c6357c95438742a5b6bc26fdb16c35032283156d8676bcdd9cc1": {
+   "board": "NMC781",
+   "name": "GS452 GS552 GS752 NM-C781 (REV 1.0) (BDV)(.TVW).rar"
+  },
+  "99111ff00a033da22e585e5ee9941442f4ca0be6e821f2b3cf1db8f1490ac9dd": {
+   "board": "N68SCM3S",
+   "name": "Biostar_N68SC-M3S_r6_1 PDF.rar"
+  },
+  "c06a7a61d7be9c98b1185a624855aafef9163717eac40e50ec1541faacd399f6": {
+   "board": "MSV372",
+   "name": "MS-V372 r5.0 PDF .rar"
+  },
+  "2713bc51fc8a209f165e3e5a21c6f35fbd031ca2471707f67e7918e20a4f9597": {
+   "board": "MSV372",
+   "name": "MS-V372 r5.1 PDF .rar"
+  },
+  "c9f9276e0b2ff408376c00c95351f47c475a7e31e92a9f41f3a4e347936586c9": {
+   "board": "MSV372",
+   "name": "MS-V372 r6.0 PDF .rar"
+  },
+  "2a5de385352f40e5c1c21db39da967ea4779378961caf94adb8305be4548a9bd": {
+   "board": "MSV372",
+   "name": "MS-V372 r6.1 (BV)(.CAD).rar"
+  },
+  "283e842b264a403fb0d04470a60980cd7723b5bcfab6fd8bc4238ffb612daf7a": {
+   "board": "MSV372",
+   "name": "MS-V372 r6.1 PDF .rar"
+  },
+  "8793fb95b7a8d0bf24940137104b8f45ceb42fc39f829e2e0e63eb25bbd7701e": {
+   "board": "MSV372",
+   "name": "MS-V372 r7.0 (BV)(.CAD).rar"
+  },
+  "1c74b57ff7b40e99d373484853e73333f950e4533aaa35b0f8cb5dff58199844": {
+   "board": "LA8671P",
+   "name": "COMPAL LA-8671P R1A 1004A PDF .rar"
+  },
+  "29d40b50b007e5bbbdf88d426f22b508dc3e484efeccb3b539b441a751393232": {
+   "board": "LA8671P",
+   "name": "COMPAL LA-8671P R1.0 0727A PDF .rar"
+  },
+  "d0c4f85931fd5657e6037299b54ab324568484411735e40f6b65b94bf93eaef0": {
+   "board": "LAB331P",
+   "name": "Dell Latitude 7350 - LA-B331P Boardview (.CAD).rar"
+  },
+  "c054bf99dcff021f0936df1cd43c1b260ca266e4dd596d03e28c848d2de0afdc": {
+   "board": "NMD341",
+   "name": "Lenovo ThinkPad X1 Yoga Gen 6 - NM-D341 Ver 3.13 PDF .rar"
+  },
+  "ab925976a933e98ee08af09c31f2a1abb5aabe5fa18201d84e4300ac04d2fd68": {
+   "board": "NMC631",
+   "name": "Thinkpad L14 GEN 1 - GL40-GL5A0 NM-C631 BoardView PDF.rar"
+  },
+  "6435b03a9b39d2e86d5e027486cf66e94c9ccc8ba601d1b5e3c99508df216400": {
+   "board": "N71JA",
+   "name": "ASUS N71JA_2.1 (BV) (.FZ).rar"
+  },
+  "f694779d0b76727bd1c156cf4ebf217a3ff6b85c96a6f4dfd94e5f390c284dbc": {
+   "board": "187241M",
+   "name": "Lenovo ThinkPad L390 - LKL-2 MB 18724-1M PDF .rar"
+  },
+  "c82b12ba0bb94c2482f10691f1689491b75cd301951e1288e90c4c372b272fe7": {
+   "board": "LIG41M",
+   "name": "LENOVO L-IG41M REV1.0 PDF .rar"
+  },
+  "041b63625c7aa19ff30cf1d346affd758a51df5d715728701604e3203da387f2": {
+   "board": "MSV341",
+   "name": "MS-V341 2.0  (BDV) (.CAD) .rar"
+  },
+  "0a1a2c0164355e3570aae0187604ba04276a491c428703c98dedc420eefaab59": {
+   "board": "MSV341",
+   "name": "MS-V341 2.2  (BDV) (.CAD) .rar"
+  },
+  "296c6acf3e6eb888a1c5c1cd7f4764da10888b619b9c9d12deef17c5528f3552": {
+   "board": "MSV341",
+   "name": "MS-V341 r2.0 PDF .rar"
+  },
+  "fa25e5b8e32945e023c36de14086df2cde61f3cf205753af6ba6bd3c10c65cd3": {
+   "board": "GC5A",
+   "name": "LENOVO THINKPAD E40 QUANTA LD-NOTE GC5A REV. E (BVD)(.BRD).rar"
+  },
+  "3e6f893ca25d9c3a139013544d762e7af810235c42f78277928795643e33a522": {
+   "board": "DAGC5AMB8H0",
+   "name": "LENOVO_THINKPAD_E40_QUANTA_LD_NOTE_GC5A_UMA_DAGC5AMB8H0_PDF.rar"
+  },
+  "7c628a9000734257873f16111899ccfd87359922bd94d0190e2ecf8e351b82b1": {
+   "board": "GAH97D3H",
+   "name": "Gigabyte GA-H97-D3H Rev1.0 PDF .zip"
+  },
+  "af9e7d9617845797dd14bb9ae300df325ef7acbd521f9ca29418c759c18972eb": {
+   "board": "DA0IM5MBAD0",
+   "name": "DELL_XPS1340 DA0IM5MBAD0 PDF  .rar"
+  },
+  "3564bcdb0f9e1a71c38ac57b0f05803ac17660bc0a19212a576f888bed0395b1": {
+   "board": "1340B",
+   "name": "DELL_1340B_DIS_MB_D2D_20090505 PDF .rar"
+  },
+  "9d7fb24d6a6d3425d237252c3f53e3226f766e845495f19f4e2832f2f00e2369": {
+   "board": "DA0IM5MBAD0",
+   "name": "Dell XPS 1340 DA0IM5MBAD0 REV D (BDV)(.BRD).rar"
+  },
+  "4abc702defee31c7ef3ba350dc704a6c505c82c04d5f9cb2710bf3368305d4ce": {
+   "board": "MSV341",
+   "name": "MS-V341 r2.1  (BDV) (.CAD).rar"
+  },
+  "03b145edd9811394fdbf3d736a09fb57a6d9c8eb7f43d8d1c1752eeb5e0182db": {
+   "board": "MSV341",
+   "name": "MS-V341 r2.2 PDF .rar"
+  },
+  "552a4e148eba467e2bff42eb75b8235b5050e7ca6e0926fd5aa64d2330a5c6d9": {
+   "board": "MSV341",
+   "name": "MS-V341 r3.0  (BDV) (.CAD).rar"
+  },
+  "c37896955b2e707e9dbd5b2ac3b77602cc2344fc9abb1e40ca7bf122274bc07c": {
+   "board": "MS7778",
+   "name": "MSI MS-7778 Rev 0A PDF .rar"
+  },
+  "fad3a8551804a8a0467f32430673820dcf89687cfdf02385b10fd12048b7768f": {
+   "board": "60PT0181",
+   "name": "Asus_ET2232I_ET2232IUK_AiO_Rev1_2_60PT0181_MB3C02_BDV_FZ_.rar"
+  },
+  "17b183b69d818e63dc5d1aa15cecd2c41ef6940e0634d43d0c28b5118dc44379": {
+   "board": "DA0RM3MBAD0",
+   "name": "DA0RM3MBAD0 Y505R REV A00 _RM3-MB  (BDV)(.BRD).rar"
+  },
+  "82d92619f47a362c23d7252a8def3aeb8a2c8209f689e524f66b971bb81cbab5": {
+   "board": "DA0RM3MBAD0",
+   "name": "DA0RM3MBAD0 Y505R REV A00  _RM3 DELL XPS1640 PDF .rar"
+  },
+  "e77464c096cb2c5bc4b0d5f178077a5aa7ba6443ff4b08253281b7195e988ea5": {
+   "board": "DA0ZS8MB8E0",
+   "name": "QUANTA ZS8 DA0ZS8MB8E0 (BDV) (.BRD).rar"
+  },
+  "dfe112a27559aef844b197f8b0e45da998503cec60a01542022ae3ac2bf640eb": {
+   "board": "DA0ZS8MB8E0",
+   "name": "QUANTA ZS8 DA0ZS8MB8E0  PDF SCHEMATIC.rar"
+  },
+  "6dd20cc6f9b976dc78a83016da9ff4ccf3ad59bbde60117471616a9cf9913a3c": {
+   "board": "LA6561P",
+   "name": "PAL61 LA-6561P (REV 1.0) (A00) (BDV) )(.CAD) .zip"
+  },
+  "68ca4f085aa774656ad243a791d9b48999f8103579a58e2f77496c4df8f6064c": {
+   "board": "LAK092P",
+   "name": "Acer_Aspire_AV15-51_Compal_LA-K092P_r2A PDF.rar"
+  },
+  "67a9666801377145a85053560f5d220662486eea1e3f88182d52d949f4555db1": {
+   "board": "BA4102239A",
+   "name": "BA92-12441B-BA41-02239A Samsung NP275E5E (BDV) (.CAD).rar"
+  },
+  "bb8a3ad9d7f9aa2a9618d4ddba355ff5014083c1908f6284596c12f93f458f16": {
+   "board": "GK5CP5Z",
+   "name": "GK5CP5Z_MB_BRD_REVA2-1126-1800 (BDV)(.CAD).rar"
+  },
+  "4802e3b3167106b7c89b94015eb8d2229ac574507fe19839f11e31676818bf56": {
+   "board": "DA0ZARMBAG0",
+   "name": "Acer Chromebook 871 Quanta DA0ZARMBAG0 (bdv) (.cad) .rar"
+  },
+  "9362f2af5b4aaf96f759c4d939b94bc4c151dc6c37dc090e112df5c7f388fac8": {
+   "board": "DA0ZARMBAG0",
+   "name": "DA0ZARMBAG0 Quanta ZAR r1C PDF .rar"
+  },
+  "4417781fddf1dc204cb913d7c2161f8dc4876c224d1aa5d3dd935edafbd5d912": {
+   "board": "MSV341",
+   "name": "MS-V341 r3.0 PDF.rar"
+  },
+  "82b7b9e298ba1ac8f108da3e6062a586a9bc51ecdbf7d0d80427d72cb9962a6b": {
+   "board": "MSV342",
+   "name": "MS-V342 r3.0 PDF .rar"
+  },
+  "e365bce2f0cdac9bac9b60a102046d92d706abe4bc81dafaf2a0d1cd4f8b733b": {
+   "board": "NTSN1413",
+   "name": "NTSN1413 PDF .rar"
+  },
+  "29e57b612c474c6dc6fa7d5df8434ca81ea40130957f9a353145ba06918f29e1": {
+   "board": "6050A2256501",
+   "name": "VULCAIN UMA PV BUILD 20090223 HP 510 6050A2256501-MB-A04 PDF.rar"
+  },
+  "b55a79d5537c08ddab7beceb263dcc5090e963975dc691a1d568ad56e22f84ba": {
+   "board": "6050A2257101",
+   "name": "VULCAIN_DIS_AX1_20081226_6050A2257101_MB_A03_INTEL_HP_CQ511_PDF.rar"
+  },
+  "ca99c9631e1e5509b92edffb542e8f7d92ccee3d07e2d3cd0fa4b083e410d7e1": {
+   "board": "6050A2257101",
+   "name": "VV09_Inter_DIS_A03_2_6050A2257101_MB_A03_HP_CQ511_DIS_BDV_BRD.rar"
+  },
+  "483c08924d873a71540d1cd0257f8c09337bbe7d1703ca66c2bf2f4f84115a5f": {
+   "board": "6050A2258801",
+   "name": "VV09 AMDD-6050A2258801-MB-A03 PP (BDV) (.BRD)  .rar"
+  },
+  "bc4d09766b343da4a82e3ff2cbaa905b834964b03f20340ba776c1873dbc066b": {
+   "board": "6050A2256501",
+   "name": "HP 510  6050A2256501-MB-A04 PDF.rar"
+  },
+  "b9e1c740efcf42f30d0b88593a25cd212e871c643f95b458d00b23dab1623d1b": {
+   "board": "GAH61MDS2",
+   "name": "GA-H61M-DS2_R4.0 PDF.rar"
+  },
+  "a3e371e4145ed3f4379b7174772c3a1f1bf9226e13bbcf00c22b358702074b8b": {
+   "board": "GAH61MDS2",
+   "name": "GIGABYTE GA-H61M-DS2 REV. 3.0 PDF.rar"
+  },
+  "4e83a56ac3504f89ea8fe9904451891080bbb7b5cc26d4baf418d5eb14a637a3": {
+   "board": "GAH61MDS2",
+   "name": "GIGABYTE GA-H61M-DS2 REV. 4.0 (PDF BOARDVIEW).rar"
+  },
+  "08c2a9938384b5c624986743e6e32ff88d23bd33584c49880034da0f7278acd5": {
+   "board": "GAH61MDS2",
+   "name": "GIGABYTE GA-H61M-DS2 REV. 4.01.rar"
+  },
+  "a68ee099240adebc061550f1c73a4b4b7a57aa9a33fa0d9e4656615280fb8a0c": {
+   "board": "GAH61MDS2",
+   "name": "IT8620E-GA-H61M-DS2_R4.0.rar"
+  },
+  "a0e1ee886f94f2c4541d75a025baf0e83d5937629fe3b15723c0bc8766c625fd": {
+   "board": "M5A99FXPROR20",
+   "name": "M5A99FX_PRO_R2.0_1.00 (BV) (.FZ).rar"
+  },
+  "bb0aba2185330042c2fc105f85bd14e54444c7e310409e834fd7d12cdcff2121": {
+   "board": "M5A99FXPROR20",
+   "name": "M5A99FX_PRO_R2.0_1.01 (BV) (.FZ) .rar"
+  },
+  "b99deebbaf34aae9f6d156d465f7c5ba9ae2e29235eaa0e1d6dbd56c05d37fe3": {
+   "board": "M5A99FXPROR20",
+   "name": "M5A99FX_PRO_R2.0_1.01A (BV) (.FZ).rar"
+  },
+  "ee61a45cad4521f9fcf1431bd95174088cf7169d319e7e2cc8a713ec086f131c": {
+   "board": "GAZ77XD3H",
+   "name": "Gigabyte GA-Z77X-D3H Rev1.2 PDF .rar"
+  },
+  "b50e7a32148fbb251a7331d9a4d08d6639810fa40a12ffdd03fa29511bf22695": {
+   "board": "GAZ77XD3H",
+   "name": "Gigabyte GA-Z77X-D3H Rev1.02 PDF .rar"
+  },
+  "2d599749cd72a8dd50712e1d1bdfed6e7460e9ac7154e7adb92a0c08173002b3": {
+   "board": "GAZ77XD3H",
+   "name": "Gigabyte GA-Z77X-D3H Rev1.1 PDF .rar"
+  },
+  "6057ebe830ee5150b1dde282a329856c55856b9166ddf0a88637c997573bc664": {
+   "board": "GAZ77XD3H",
+   "name": "Gigabyte GA-Z77X-D3H Rev 1.01 PDF .rar"
+  },
+  "3ea7286c44b9e7592dfba89b4ab4262bb663ed133b56a433b47e81b15bcbe0cb": {
+   "board": "LA9982P",
+   "name": "COMPAL _ LA-9982P _r3.0 PDF .rar"
+  },
+  "83918b68e54bcadc91597ac176acc57b1077a5e835e0091c279cfb913d79cd69": {
+   "board": "LA9982P",
+   "name": "Compal LA-9982P Rev0.3 (BV) (.BRD).rar"
+  },
+  "27343ad6b76412bb752062a22aec2e70aa133d9667930129577db44247599a46": {
+   "board": "A75M02",
+   "name": "FOXCONN A75M02 R1.0 PDF .rar"
+  },
+  "9124c4eedee0bd1100e07f81bd4349eb74ebf47cf78b33c2ff2ab145133f5543": {
+   "board": "BYTX1",
+   "name": "PEGATRON_BYT-X1 HDMI_J2900_AR_R1.02B (BV)(.FZ) .rar"
+  },
+  "472c73d0803225a786d0fb10b8bef1a86945e2abae935702ca6058791d31cad8": {
+   "board": "H81MCS",
+   "name": "H81M-CS_RG PDF .rar"
+  },
+  "9fc6935ceef0c62517473d1b2825621aac9ae20d166f0777997feadc8130bff8": {
+   "board": "GK5CN5ZMB",
+   "name": "GK5CN5ZMB PDF .rar"
+  },
+  "49a15a9bb929f3087ee5af950db24d3a2f0cd0a64c885f69643c66deb5e6c05e": {
+   "board": "AAB70",
+   "name": "PEGATRON AAB70 REV 2.0 PDF SCHEMATIC.rar"
+  },
+  "5a941095c15dde66229dc2f325919157f07a5de7371a3fbda930b5eb7bfe9cc0": {
+   "board": "168521",
+   "name": "Dell Latitude 3480 - Taos - 16852-1 (Boardview )(.CAD).rar"
+  },
+  "58b2fe863490d393511c5be961bfc3d2e44bbae60c61ef7be729ec51fbaeb842": {
+   "board": "IQ1X0MS",
+   "name": "IQ1X0MS Q170 Q150 0F PDF .rar"
+  },
+  "c408d0dd223609e5d20439bff890bc408484fa39fbf94921729f3eee9a9afbcc": {
+   "board": "ARMANI13MB",
+   "name": "Dell inspiron 5370 - Pegatron Armani13 MB (BDV)(.CAD).rar"
+  },
+  "50a6cd2c6dbba8373cdec2a5a69ffa20853dbcdc8e6d6d28e0fe5f22b0d36687": {
+   "board": "ARMANI13",
+   "name": "DELL INSPIRON 5370 - Pegatron Armani13 MB PDF.rar"
+  },
+  "7e198db9d5da8b0dd7409c5cd75e6792dc478ad10e226e8c8addc7790981bb7c": {
+   "board": "ARMANI13",
+   "name": "DELL 5370 ARMANI13 (BV)(.CAD).rar"
+  },
+  "fd5343943a6ae2913f83e90fba8fac6e319aad88f9600d645fdbd1c4ba39454e": {
+   "board": "DA0AT6MB8E2",
+   "name": "DA0AT6MB8E2 AT6 REV E PDF.rar"
+  },
+  "21aeef34f1f0585f2b4d560799dec3a34888e78a382926268b78fa002444c622": {
+   "board": "DA0AT6MB8E2",
+   "name": "HP DV6000 AT6 DA0AT6MB8E2 AT6 REV E (BV)(.BRD) .rar"
+  },
+  "e59f0c4fab7ebd157da58b5584655f32f321aba6d204ee49a4d996bbfedb137d": {
+   "board": "LA9771P",
+   "name": "VAQ10 LA-9771P (REV 1.0) (A00) (BDV)(.CAD).zip"
+  },
+  "1b0b50e67eea06b17a3883ee5923216bbb55a30cc67c5b369e3066221c2977dd": {
+   "board": "LA9771P",
+   "name": "Dell Precision M4800 VAQ10 LA-9771P Rev 1.0 PDF .rar"
+  },
+  "6c2a51f249e04c8c30c53eea810610cecaf1a2a9d6cb492a2817a4c67eaf92f9": {
+   "board": "AT6D",
+   "name": "AT6-D (BDV)(.BRD).rar"
+  },
+  "644b58d2d580e9325e85d37bbc90b0a10c0a52250080392ea92700f71003967f": {
+   "board": "A2179",
+   "name": "A2179 (BDV)(.brd).zip"
+  },
+  "ecfaabe650f51a76827fe6f07ced9e2926b0fe66a51ecb3c650192093ee2f6db": {
+   "board": "168011M",
+   "name": "16801-1M (BDV)(.BRD).rar"
+  },
+  "7ac7cf5883bbe45dbaab029c0e14e142d696ade746c526e6ec25e004a44d817c": {
+   "board": "168011M",
+   "name": "Acer Spin 5 SP513-51 - IRONHIDE_APL - 16801-1M PDF .rar"
+  },
+  "dadc7e8e9e0f3493914f2e023358abc70d66439a39a130b7b6a21137153d0e92": {
+   "board": "MS7948",
+   "name": "MSI_Motherboard_MS-7948.0B PDF .rar"
+  },
+  "90ef450a39a5375ff25ea2d401ea6ecaee554feeb11fad804c254ed0b5fd9008": {
+   "board": "MS7948",
+   "name": "MS-7948_10 (BDV)(.CAD) .rar"
+  },
+  "b521e3d4a7f3ab2fa7a74e6a32ad222bce1daa67ee9576458fdd48838091e792": {
+   "board": "60NKOMB1O00C01",
+   "name": "Asus  ZenBook UX21A 60-NKOMB1O00-C01 (BDV)(.FZ) .rar"
+  },
+  "0ba0b9cf92c45946b22c8dcc0f5a0aa4b90df91e7711d92958bebf8d3ba88da2": {
+   "board": "POSPIQ57BQ",
+   "name": "Pegatron IPMIP-DP(POS-PIQ57BQ) r1.01PDF.zip"
+  },
+  "0b198ad8e4d68744ae847d42252b113a998a06499fcc688234162c82bac5d81f": {
+   "board": "P5KPLAM",
+   "name": "ASUS P5KPL-AM_PS_2.01G (bdv)(.fz) .rar"
+  },
+  "445c09e7cfe1df8492a50b8c608b41fb25de3c34976f4ea3dd6dfa843218dca6": {
+   "board": "MS7529",
+   "name": "MSI_MS-7529_G31TM-P31_REV_1_6 PDF.rar"
+  },
+  "3174a45a1ff3df7fb128a4a5a24f9f16738378acb85ad07e190a487541e177cc": {
+   "board": "MS7592",
+   "name": "MSI_MS-7592_G41M-P26_r1_0 (BDV) (.CAD).rar"
+  },
+  "60cf288298e1a02549ae6b6d36607e6221b397356f8c7dd9de60c016c9f7a693": {
+   "board": "197701",
+   "name": "THINKPAD P1 GEN 3 LPM-3 MB 19770-1 PDF.rar"
+  },
+  "73dfc7dab92e572d93a28c334951fdcc8b046fd8cbdb1927341fdc85713f235b": {
+   "board": "197701",
+   "name": "THINKPAD P1 GEN 3 LPM-3 MB 19770-1 (BDV)(.BRD) .rar"
+  },
+  "21e35f75ca2b8af4043b79627a8e856020264a22abdbaf8dd06171b910eb0f37": {
+   "board": "MS17G1",
+   "name": "MSI MS- 17G11 MS-17G1 REV 1.1 (BDV)(.CAD).rar"
+  },
+  "3f43fb87031c8915da4f934d5af4317925df9e111caf217b3ad526f01a5e77e9": {
+   "board": "MS16K4",
+   "name": "MS-16K4 MS-17B4 0A PDF.rar"
+  },
+  "485ca5e819058e4a5477dfcd483908889e498c8b0108c33439c63078172e1f47": {
+   "board": "LAA996P",
+   "name": "HP_15_G_Series_AMD_Compal_LA_A996P_ZSO51_ULC_DIS_Beema_Kabini_PDF.rar"
+  },
+  "8e449bbc7adedb61cc3953fceefb2a88804497730974f92397cfb6ee0f319841": {
+   "board": "153001",
+   "name": "Acer Aspire ES1-571 Wistron Domino_BH 15300-1 (BDV)(.BRD) .rar"
   }
  },
  "doc_ids": {
@@ -47445,7 +48229,235 @@
   "5891238350219644890": "6b05685d86f3430057c7798895a71d90722f2f99413facbb744636805e7cd092",
   "5892979950868237663": "03fffd3ddc1cf72764e6c4b3d87de0cfe877eab019c34cf69df7689bdd7891cf",
   "5892979950868237664": "1ae5f26c026de5e3058e77fbf3ba68398a98917f4b03baed830847ac61868ba8",
-  "5892979950868237665": "0f3899e8efbd4bb9f2afb7e18498c905e66cc8817dc1ef8074c3b84b859f0211"
+  "5892979950868237665": "0f3899e8efbd4bb9f2afb7e18498c905e66cc8817dc1ef8074c3b84b859f0211",
+  "5892979950868237666": "392c9c64cc73d2b563f0b3b9afdb7efa61a2d1af668736f6d43ee54995b15f8e",
+  "5892979950868237667": "8c2fe516b19f8641e26743076040ab1ac1023f3180c05f2e1fe2e8a1d40ca9a4",
+  "5892979950868237668": "01e0249c6e4fdf57ee819e1b23da0c193258a06f3ae88b3facf41d558f2453a7",
+  "5892979950868237670": "ab73e746f9b5a9a8adca430c036c859cbdbebba4f66dbe9ab7a03e8adfd8bf0a",
+  "5892979950868237671": "179d26884501507e299c86bdd7cfa8795d7a8c3ee9ab8aa96226ff573b77aef6",
+  "5892979950868237672": "5e5a6f91722f876b7af8f98239ee3ef9fa94abd2359d21df823abef016fba803",
+  "5892979950868237673": "44bd79e745fe04d3fd71a32af1d5d49396735b910580cf2f07cce071ff2a7a54",
+  "5895231750681924312": "c9d06237d7e2decbeabf39a0109f1b25646154ce667cfea3caac296f7a6097cb",
+  "5895231750681924329": "5d27da0c10de08eb583fa2c8ab131d3b3990fdd33210c7a9f58102229c411901",
+  "5897483550495608841": "c53b0a39d0555873bd19e2b65537570ffe89abe7d6a0b52710eaca3103528cdd",
+  "5899900079484964746": "42374323e825f80bd055e876bb80836e70d5e367e82dec3da46a274c4010e3f4",
+  "5899900079484964747": "41969b64e3425002cbdca6ecbf1c83db0f7855422ec738b2df01d111d82fa044",
+  "5899900079484964748": "85f68773478a0954306d47a8e075feff1a979a634179d5e3236f0a61f1237c2b",
+  "5899900079484964749": "3dfdb7018d3bdf51fa9a67a8194ac63a38f940ce7b2981919e18e1a6ce68cff0",
+  "5899900079484964750": "cc77c6e32952bb49f22bd577fabf21d6038f4662660e3ef4dace522acc905f32",
+  "5899900079484964751": "cfafbc9ddf9f8655e4e401dc3215d3b7572c3f8d915cf8d0f832a202ed2b5ba5",
+  "5899900079484964752": "1fa59baf0900bd54478a349cf1b44d585ace260e3031ee78c6176d229ae37a34",
+  "5899900079484964753": "a9c3e3028e1c6fff4184b3532f75e331d7f7579f9b7d68627733f1ecd9730a20",
+  "5899900079484964754": "99c764d63147734aaccd16a16ff7c14f919930b49bd7170f586373e9c0336f2a",
+  "5902060271941193555": "8b0a04176dcb592521ade08e12b23b4c59c951d4e222c026a64efe157727f3da",
+  "5902060271941193556": "ccf625a8a2c349238ab70b251c9e4e60f0f7e80d956606fdc278d1d2a2876774",
+  "5902060271941193558": "5e9d911251221239cbd370424bff35c6550f7800425a77840629f05f550f5f97",
+  "5902060271941193559": "43f30f01d9cdfb1b21e0d4c3d405801c40c84234f32e82e0200e65d932a63be9",
+  "5902060271941193557": "0c7acc80f12c65f92aacfa2a2fbc48bda017076c067159255081be3dea6bf0fb",
+  "5902060271941193578": "a6fdfa83d71e487ff3c711d5d0491c22b3a99b1a6d1867966bb1f11de9475545",
+  "5902060271941193579": "e3c6ee37e9eca21c402089f4386d422428186f5d955b05f37f0a6cfb8aef5817",
+  "5902060271941193580": "e9589a5224f094575ebd4a4f14b5ee993ceb822e9513084778c810af781b4f37",
+  "5902060271941193581": "fbe8f6e7f9ec19b2d7bbc379a76e92ca527d8be2697dcaba64b42d914b7a361b",
+  "5902060271941193608": "61fbf336c47833d6ca9750900f52da071fdcb99ddf80e33a38a99bcab9b5f49a",
+  "5904312071754878261": "ca789e03a669e2dd041a75c4967e82eabac8ab53cab8187b2c67ecb473fafa69",
+  "5904312071754878276": "a7362eb45a00dec68aac8294c2e9f5a999e6597f14975a62658b439f1f635c49",
+  "5904312071754878293": "caee93687e0497ab402a49948a1464379d47a641f8c258364e760ad41115520c",
+  "5904312071754878294": "6b5f87dd5e48f7a2c1276a70fa8152ea24c3899f40d57ed2153897a4206ff81f",
+  "5904312071754878295": "f608094141b4296bd7d72a421e826ac20c3b066b59b59ead5e85315d663acb7f",
+  "5904312071754878296": "03735283ed13c0f2a8ef49dd2be3afd1add3ce2b783a22abcf0b8d37c042e3cd",
+  "5904312071754878297": "3527b40a1ee65a817d26f5658ec8bf3aee2e64e3b0ec59bb97f29f2464a33be5",
+  "5904312071754878353": "5a55b449583e52232e96114b9d628b20930fad93d80dc7fbb16947acfa0c7c32",
+  "5904312071754878358": "9198673fe8ec65718d2590f89e1747cc6f9966eaffe4dcfa393ecc70205ef0cf",
+  "5904312071754878359": "6f0154175a6b24254ca2543650f1a070eb9fb71dd652090e6803c1cec397d530",
+  "5911434501921181345": "6ec53e89481606b09171fe192fe4e3ed5e39b5ecb5502a10f03514a692e25b2c",
+  "5911434501921181359": "unsorted",
+  "5911434501921181350": "6beed2965b23965a816c5cd8322eec87ff4765eeb7a7108ccb1c9f544a52e261",
+  "5911434501921181351": "2d2ca83ac0c40e040c02b5a472ca60e27f6b1aab2fa4f4086975d2688a149ad8",
+  "5911434501921181352": "48867346fcd4a302e6666c23330a05907930a4d12daafe527dbb1cb848246c8c",
+  "5911434501921181356": "f164bae6bdf3256c478a1c1336f723b5a167d27b2e8278ff473caf40bc29c315",
+  "5911434501921181378": "unsorted",
+  "5915938101548551123": "unsorted",
+  "5915938101548551124": "unsorted",
+  "5911434501921181373": "766a890f173029a55435361c7c9e03064c7c5c9cf4d956073a62610eb80d7d55",
+  "5915938101548551122": "94af0df17ed36001a96efdbb95141411e3c05608060938b6adbb2c12cb7204c3",
+  "5915938101548551125": "unsorted",
+  "5915938101548551139": "230754657c6c1243e75f135ca753a51dfbd5116667cf6ec4b974d27b3c6a91d3",
+  "5915938101548551140": "7314e23f9b9663a3d1477de62b6d19413c71939a9c1c180ff817cf618e1148c9",
+  "5915938101548551141": "16fc54047be2cdbbd56f3b396fad78976192060249c56694444d2d6bea4374a7",
+  "5915938101548551145": "f5104e1ae5a3db3bf23e7745c61d9d97ed36bfa34b37591de76586b788fed9fd",
+  "5920515488714067095": "923bf2cd3679e3689dbd74979e6572ae5abfa4bc5ed819622de7a0b6235e13ea",
+  "5920515488714067096": "1f562a20fbe0418d760b25408acdd9c0ebe7b5b0f9448b9043ef02526a1acb47",
+  "5920515488714067097": "9e5cd23612a4c184f8a5784493226132797dd815b9028dd379b126ac676f7b52",
+  "5920515488714067098": "afa41527259db80106096cd063eff7c043fc545dee6bf00500eb7ae5f90d6309",
+  "5920515488714067099": "98f43aa78753a1c9147856cd7ebc4a032e45b70171d2a0c1f2ece6723be9e2c1",
+  "5920515488714067100": "c2b6f2facc332fd4035e9fddfb6289a333890508dea59e6de5971f87cab93879",
+  "5920515488714067103": "f8ed8d030895113451a6a3632f829dc02e085e15375f1fd2fd8f2c3629d82766",
+  "5920515488714067104": "e5d0afbafdf6fb8a210b0395a65f3eb2551e9f3a266c69ec5dc7e2dc7d92925c",
+  "5920515488714067105": "77a58b40f5490a84b7de544605b79c96704aa2004924d3cc2da02c29cd05ceb7",
+  "5920515488714067106": "51ba05babd8bbf787ca1b310f779c71e476feedea8b19f9c83272dbdb5792d04",
+  "5920515488714067107": "bdde2600c2400010cecebcadaef63118b8994e9178b7a453dcdb1b75b1765b4f",
+  "5920515488714067109": "2ecd81b1781c61f757d009d303f5ec5bbea31f697522faee9b076fcd6b46c46a",
+  "5920515488714067110": "3b37325f064823900b5060b26fcea44c68ce3c38ce8f117e1c1fd9af4d8b89f6",
+  "5920515488714067111": "3c53f7dfa2d6097df1baa4ffc0b0002a67bc8f98749dced5c81670a1187a894e",
+  "5920515488714067112": "7c6a1d6d093f2dcb7936ccc591e470ae3766a6391593ed1b7d83e5e6162e2656",
+  "5922248366284082634": "c84f4b89d865319cc4cb2bf17f09906839aa355776522b779e6d4391d4981ef6",
+  "5922248366284082635": "bb7de84dbf732c301f67afd47c1262020894297570521ea0c0499b35c5b4a498",
+  "5922248366284082637": "25ef8ac54b8b8757f03fc02b107b6c29c1a921aff0bb04e467bf91694f9f48e7",
+  "5922248366284082638": "16d34382abe6baea0db2e55cbe4115aaeb2dd29289f780360e5ff9b30d30448c",
+  "5922248366284082647": "c8aa15731da30087b3e85c7fc5214b550af7bcfd85d5706bded4f3079c375518",
+  "5922248366284082648": "d747b18563bcab2b4ca3ac9649d2f74211d527ab17e6fea05d53ff73606c3795",
+  "5922248366284082673": "4ca55b617656599bad58148bc4c947880a856fd114bf9faeda4ddb4d30fd423a",
+  "5922248366284082675": "9e93496cdd431b7086d535ce42c7559eeffa6cd9f6c1b11f4456c06e589c1497",
+  "5922248366284082764": "3a3b2cdc03b44f47b6d91998b69b3ff63d9ca9a6fd096ff398cd11602bedbe66",
+  "5922248366284082765": "bc90da2d97a8c711fbbb70d686d1fc8b3d7a0fad22919396bdc5a94cb4184d16",
+  "5922248366284082766": "9cdb71f4ab4fbbe9791e8c1c86f1eb7d158402417626ebc80df78011e34194a2",
+  "5922248366284082767": "756e2eb338c1809c45bfaf6f618c86b7de65113a9d6891c44f35fd029df450b4",
+  "5922248366284082768": "02096ffabbc48092c05c907e1ba43eea7289cc4a97874f66967bec0d06ff12bd",
+  "5924500166097767947": "77ac474df670086e33ebd302174b87d0601d620ffb5cfedb9556c4bade1c8c03",
+  "5924500166097767948": "ac21d9c1b9b6c91e80f03775984449fc65423aa715d1e173c77e113fd9eedc87",
+  "5926803329425346830": "unsorted",
+  "5926803329425346831": "unsorted",
+  "5926803329425346832": "unsorted",
+  "5926803329425346833": "unsorted",
+  "5924500166097768029": "0654ff8af036c8ecaac562e316d33d45a1344acbfaf0bc0f1e8a1004e0f3aa03",
+  "5926803329425346834": "unsorted",
+  "5926803329425346835": "unsorted",
+  "5926803329425346836": "unsorted",
+  "5926803329425346837": "unsorted",
+  "5926803329425346838": "unsorted",
+  "5926803329425346839": "unsorted",
+  "5926803329425346880": "362d840bf2188ba80881f9c2ba0033df1c7152db0e1704acebaec3313ca9cfa0",
+  "5933648927474585802": "46dccc67611b63e604f3ab86f628bde2a4064879f966c7dd465036a6997ff899",
+  "5933648927474585803": "72cf836e8539353291f3ba621796e649ffa06d56165d7e1d59560905a74cb028",
+  "5933648927474585809": "2704ff4e8dd607dedc31e869d3b12679bbb4cf159a7fc1047be83db4d04b542c",
+  "5933648927474585810": "2622a81215312416fd208791555e8c2a41889b085fb3a9d3abdc3eec66eae9c5",
+  "5933648927474585811": "ee384dc74a498baccaaa0529eaadf4303078dc184efbad3b897011c86bf52a01",
+  "5933648927474585813": "6791afb5889676c842724b4dc470b6a3e73446ed8e53e1126787991bdd17a112",
+  "5933648927474585816": "887ea0198c49f403a891e6109698d93ac394650511a3f3231350050721fcd2a7",
+  "5933648927474585832": "16252cae89db03fe1caa55c2b63ccfa1f60d891950c3c0d6fc550c4a48487b9f",
+  "5933648927474585848": "6e1a66dc757dba0ece29aa53953285239e5f77c75d362631c3717437404356e9",
+  "5933648927474585849": "71c7a471b8b0df5a973b7c97bef205d9d4bab528b9205a511ea5905065a4e7b3",
+  "5933648927474585850": "39f090174f609006897b6e4c09cda0d43b8f3c3db18ee617498e88ce2d0924c7",
+  "5933648927474585851": "68353270fc817180209aed320f5aa250782cdedeb0ed7a3cac6e2c43e904c509",
+  "5933648927474585852": "3e1656f6eedb34a08b891591320a167d24acdd880fbb7d0cbc0ef6a4c7dd045e",
+  "5933648927474585853": "4d3af940888133cbbea79ba602978a37dd65b06173bbb26e89b3656a5df244be",
+  "5933648927474585860": "0e3212e8a419c870e9230337cfe289c15799c74b74590b33dcb51372261b28b6",
+  "5933648927474585863": "f2d9d74632c9071c140947eed08d15631e785a7ed212c29e76d0af7b0780778e",
+  "5933648927474585864": "256e4e0e92ea6c6cca5c005c3062e0ea695be0ecce2e776e12b7630c541345f6",
+  "5933648927474585873": "9d0ea3886467f4283d38973b6f0736b3cb9ad34d5698eb6b273220ae418fd6a5",
+  "5936057983220846823": "3a6c8611163263f3ac30e7238d5de54546c1d174f243cf816804b8ddbe82fd55",
+  "5936057983220846824": "2d8dc9713f90ba2ef9c80cefa3543dee4a985f50f63e2d27300b93704dd73ba2",
+  "5936057983220846826": "316b4fdfc7f484c5dd5a6427656653c35a972e66505d4a7d612ed803d9275477",
+  "5938103787813080047": "unsorted",
+  "5938103787813080108": "unsorted",
+  "5938103787813080109": "unsorted",
+  "5936057983220846829": "f606324cd798c6357c95438742a5b6bc26fdb16c35032283156d8676bcdd9cc1",
+  "5936057983220846869": "99111ff00a033da22e585e5ee9941442f4ca0be6e821f2b3cf1db8f1490ac9dd",
+  "5938103787813080110": "unsorted",
+  "5938103787813080170": "c06a7a61d7be9c98b1185a624855aafef9163717eac40e50ec1541faacd399f6",
+  "5938103787813080173": "2713bc51fc8a209f165e3e5a21c6f35fbd031ca2471707f67e7918e20a4f9597",
+  "5938103787813080174": "c9f9276e0b2ff408376c00c95351f47c475a7e31e92a9f41f3a4e347936586c9",
+  "5938103787813080175": "2a5de385352f40e5c1c21db39da967ea4779378961caf94adb8305be4548a9bd",
+  "5938103787813080176": "283e842b264a403fb0d04470a60980cd7723b5bcfab6fd8bc4238ffb612daf7a",
+  "5938103787813080177": "8793fb95b7a8d0bf24940137104b8f45ceb42fc39f829e2e0e63eb25bbd7701e",
+  "5940355587626765916": "1c74b57ff7b40e99d373484853e73333f950e4533aaa35b0f8cb5dff58199844",
+  "5940355587626765917": "29d40b50b007e5bbbdf88d426f22b508dc3e484efeccb3b539b441a751393232",
+  "5940355587626765926": "d0c4f85931fd5657e6037299b54ab324568484411735e40f6b65b94bf93eaef0",
+  "5940355587626765927": "c054bf99dcff021f0936df1cd43c1b260ca266e4dd596d03e28c848d2de0afdc",
+  "5940355587626765937": "ab925976a933e98ee08af09c31f2a1abb5aabe5fa18201d84e4300ac04d2fd68",
+  "5940355587626765984": "6435b03a9b39d2e86d5e027486cf66e94c9ccc8ba601d1b5e3c99508df216400",
+  "5942607387440451146": "f694779d0b76727bd1c156cf4ebf217a3ff6b85c96a6f4dfd94e5f390c284dbc",
+  "5942607387440451168": "c82b12ba0bb94c2482f10691f1689491b75cd301951e1288e90c4c372b272fe7",
+  "5944931325524839387": "unsorted",
+  "5944931325524839388": "unsorted",
+  "5944931325524839389": "unsorted",
+  "5944931325524839390": "041b63625c7aa19ff30cf1d346affd758a51df5d715728701604e3203da387f2",
+  "5944931325524839391": "0a1a2c0164355e3570aae0187604ba04276a491c428703c98dedc420eefaab59",
+  "5944931325524839392": "296c6acf3e6eb888a1c5c1cd7f4764da10888b619b9c9d12deef17c5528f3552",
+  "5944931325524839429": "fa25e5b8e32945e023c36de14086df2cde61f3cf205753af6ba6bd3c10c65cd3",
+  "5944931325524839430": "3e6f893ca25d9c3a139013544d762e7af810235c42f78277928795643e33a522",
+  "5944931325524839437": "7c628a9000734257873f16111899ccfd87359922bd94d0190e2ecf8e351b82b1",
+  "5944931325524839438": "af9e7d9617845797dd14bb9ae300df325ef7acbd521f9ca29418c759c18972eb",
+  "5947183125338524750": "unsorted",
+  "5944931325524839439": "3564bcdb0f9e1a71c38ac57b0f05803ac17660bc0a19212a576f888bed0395b1",
+  "5944931325524839440": "9d7fb24d6a6d3425d237252c3f53e3226f766e845495f19f4e2832f2f00e2369",
+  "5947183125338524749": "4abc702defee31c7ef3ba350dc704a6c505c82c04d5f9cb2710bf3368305d4ce",
+  "5947183125338524751": "03b145edd9811394fdbf3d736a09fb57a6d9c8eb7f43d8d1c1752eeb5e0182db",
+  "5947183125338524752": "unsorted",
+  "5947183125338524753": "unsorted",
+  "5947183125338524754": "552a4e148eba467e2bff42eb75b8235b5050e7ca6e0926fd5aa64d2330a5c6d9",
+  "5947296443755662896": "c37896955b2e707e9dbd5b2ac3b77602cc2344fc9abb1e40ca7bf122274bc07c",
+  "5947296443755662897": "fad3a8551804a8a0467f32430673820dcf89687cfdf02385b10fd12048b7768f",
+  "5947296443755662900": "17b183b69d818e63dc5d1aa15cecd2c41ef6940e0634d43d0c28b5118dc44379",
+  "5949548243569347596": "82d92619f47a362c23d7252a8def3aeb8a2c8209f689e524f66b971bb81cbab5",
+  "5949548243569347656": "e77464c096cb2c5bc4b0d5f178077a5aa7ba6443ff4b08253281b7195e988ea5",
+  "5949548243569347657": "dfe112a27559aef844b197f8b0e45da998503cec60a01542022ae3ac2bf640eb",
+  "5949548243569347658": "6dd20cc6f9b976dc78a83016da9ff4ccf3ad59bbde60117471616a9cf9913a3c",
+  "5949548243569347659": "68ca4f085aa774656ad243a791d9b48999f8103579a58e2f77496c4df8f6064c",
+  "5949548243569347667": "67a9666801377145a85053560f5d220662486eea1e3f88182d52d949f4555db1",
+  "5949548243569347669": "bb8a3ad9d7f9aa2a9618d4ddba355ff5014083c1908f6284596c12f93f458f16",
+  "5954152474280463242": "4802e3b3167106b7c89b94015eb8d2229ac574507fe19839f11e31676818bf56",
+  "5954152474280463243": "9362f2af5b4aaf96f759c4d939b94bc4c151dc6c37dc090e112df5c7f388fac8",
+  "5954152474280463256": "unsorted",
+  "5954152474280463257": "unsorted",
+  "5954152474280463258": "unsorted",
+  "5954152474280463254": "4417781fddf1dc204cb913d7c2161f8dc4876c224d1aa5d3dd935edafbd5d912",
+  "5954152474280463255": "82b7b9e298ba1ac8f108da3e6062a586a9bc51ecdbf7d0d80427d72cb9962a6b",
+  "5954152474280463305": "unsorted",
+  "5954152474280463303": "e365bce2f0cdac9bac9b60a102046d92d706abe4bc81dafaf2a0d1cd4f8b733b",
+  "5954152474280463304": "29e57b612c474c6dc6fa7d5df8434ca81ea40130957f9a353145ba06918f29e1",
+  "5954152474280463306": "b55a79d5537c08ddab7beceb263dcc5090e963975dc691a1d568ad56e22f84ba",
+  "5954152474280463307": "ca99c9631e1e5509b92edffb542e8f7d92ccee3d07e2d3cd0fa4b083e410d7e1",
+  "5954152474280463308": "483c08924d873a71540d1cd0257f8c09337bbe7d1703ca66c2bf2f4f84115a5f",
+  "5954152474280463309": "bc4d09766b343da4a82e3ff2cbaa905b834964b03f20340ba776c1873dbc066b",
+  "5954152474280463313": "b9e1c740efcf42f30d0b88593a25cd212e871c643f95b458d00b23dab1623d1b",
+  "5954152474280463315": "a3e371e4145ed3f4379b7174772c3a1f1bf9226e13bbcf00c22b358702074b8b",
+  "5954152474280463316": "4e83a56ac3504f89ea8fe9904451891080bbb7b5cc26d4baf418d5eb14a637a3",
+  "5954152474280463317": "08c2a9938384b5c624986743e6e32ff88d23bd33584c49880034da0f7278acd5",
+  "5954152474280463318": "a68ee099240adebc061550f1c73a4b4b7a57aa9a33fa0d9e4656615280fb8a0c",
+  "5956404274094148703": "a0e1ee886f94f2c4541d75a025baf0e83d5937629fe3b15723c0bc8766c625fd",
+  "5956404274094148704": "bb0aba2185330042c2fc105f85bd14e54444c7e310409e834fd7d12cdcff2121",
+  "5956404274094148705": "b99deebbaf34aae9f6d156d465f7c5ba9ae2e29235eaa0e1d6dbd56c05d37fe3",
+  "5956404274094148706": "ee61a45cad4521f9fcf1431bd95174088cf7169d319e7e2cc8a713ec086f131c",
+  "5956404274094148707": "b50e7a32148fbb251a7331d9a4d08d6639810fa40a12ffdd03fa29511bf22695",
+  "5956404274094148708": "2d599749cd72a8dd50712e1d1bdfed6e7460e9ac7154e7adb92a0c08173002b3",
+  "5956404274094148709": "6057ebe830ee5150b1dde282a329856c55856b9166ddf0a88637c997573bc664",
+  "5956404274094148710": "3ea7286c44b9e7592dfba89b4ab4262bb663ed133b56a433b47e81b15bcbe0cb",
+  "5956338969116413174": "unsorted",
+  "5956404274094148711": "83918b68e54bcadc91597ac176acc57b1077a5e835e0091c279cfb913d79cd69",
+  "5958590768930098152": "27343ad6b76412bb752062a22aec2e70aa133d9667930129577db44247599a46",
+  "5958590768930098157": "9124c4eedee0bd1100e07f81bd4349eb74ebf47cf78b33c2ff2ab145133f5543",
+  "5958590768930098163": "472c73d0803225a786d0fb10b8bef1a86945e2abae935702ca6058791d31cad8",
+  "5958590768930098172": "9fc6935ceef0c62517473d1b2825621aac9ae20d166f0777997feadc8130bff8",
+  "5958590768930098183": "49a15a9bb929f3087ee5af950db24d3a2f0cd0a64c885f69643c66deb5e6c05e",
+  "5960842568743783371": "5a941095c15dde66229dc2f325919157f07a5de7371a3fbda930b5eb7bfe9cc0",
+  "5960842568743783385": "58b2fe863490d393511c5be961bfc3d2e44bbae60c61ef7be729ec51fbaeb842",
+  "5963009577313111524": "c408d0dd223609e5d20439bff890bc408484fa39fbf94921729f3eee9a9afbcc",
+  "5963009577313111527": "50a6cd2c6dbba8373cdec2a5a69ffa20853dbcdc8e6d6d28e0fe5f22b0d36687",
+  "5963009577313111530": "7e198db9d5da8b0dd7409c5cd75e6792dc478ad10e226e8c8addc7790981bb7c",
+  "5963009577313111616": "fd5343943a6ae2913f83e90fba8fac6e319aad88f9600d645fdbd1c4ba39454e",
+  "5963009577313111617": "21aeef34f1f0585f2b4d560799dec3a34888e78a382926268b78fa002444c622",
+  "5963009577313111636": "e59f0c4fab7ebd157da58b5584655f32f321aba6d204ee49a4d996bbfedb137d",
+  "5963009577313111642": "unsorted",
+  "5963009577313111637": "1b0b50e67eea06b17a3883ee5923216bbb55a30cc67c5b369e3066221c2977dd",
+  "5963009577313111643": "6c2a51f249e04c8c30c53eea810610cecaf1a2a9d6cb492a2817a4c67eaf92f9",
+  "5963009577313111644": "644b58d2d580e9325e85d37bbc90b0a10c0a52250080392ea92700f71003967f",
+  "5965261377126796166": "ecfaabe650f51a76827fe6f07ced9e2926b0fe66a51ecb3c650192093ee2f6db",
+  "5967439917683314595": "unsorted",
+  "5965261377126796168": "7ac7cf5883bbe45dbaab029c0e14e142d696ade746c526e6ec25e004a44d817c",
+  "5965261377126796196": "dadc7e8e9e0f3493914f2e023358abc70d66439a39a130b7b6a21137153d0e92",
+  "5965261377126796197": "90ef450a39a5375ff25ea2d401ea6ecaee554feeb11fad804c254ed0b5fd9008",
+  "5967439917683314584": "b521e3d4a7f3ab2fa7a74e6a32ad222bce1daa67ee9576458fdd48838091e792",
+  "5967439917683314596": "0ba0b9cf92c45946b22c8dcc0f5a0aa4b90df91e7711d92958bebf8d3ba88da2",
+  "5967439917683314761": "0b198ad8e4d68744ae847d42252b113a998a06499fcc688234162c82bac5d81f",
+  "5967439917683314762": "445c09e7cfe1df8492a50b8c608b41fb25de3c34976f4ea3dd6dfa843218dca6",
+  "5967439917683314763": "3174a45a1ff3df7fb128a4a5a24f9f16738378acb85ad07e190a487541e177cc",
+  "5967439917683314764": "60cf288298e1a02549ae6b6d36607e6221b397356f8c7dd9de60c016c9f7a693",
+  "5967439917683314765": "73dfc7dab92e572d93a28c334951fdcc8b046fd8cbdb1927341fdc85713f235b",
+  "5969691717497006500": "21e35f75ca2b8af4043b79627a8e856020264a22abdbaf8dd06171b910eb0f37",
+  "5969691717497006503": "3f43fb87031c8915da4f934d5af4317925df9e111caf217b3ad526f01a5e77e9",
+  "5969691717497006521": "485ca5e819058e4a5477dfcd483908889e498c8b0108c33439c63078172e1f47",
+  "5974332519854640688": "8e449bbc7adedb61cc3953fceefb2a88804497730974f92397cfb6ee0f319841"
  },
  "boards": {
   "NMA331": {
@@ -48059,7 +49071,9 @@
     "Фото платы LA-F115P ревизии 1.0",
     "Схема платы",
     "Схема платы CAL50",
-    "Boardview LA-F115P"
+    "Boardview LA-F115P",
+    "Схема Dell Inspiron 15",
+    "Gerber и boardview LA-F115P"
    ],
    "files": [
     {
@@ -48068,7 +49082,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "4316e6b8e2cf401fa4185970aa5dde2dd67c3a495d3b6d8fd9894c9ae87af355",
-     "msg_id": 10702
+     "msg_id": 14709
     },
     {
      "name": "Dell Inspiron 15 5570 LA-F115P CAL50 DAL10 REV 1.0 (A00).rar",
@@ -48076,7 +49090,15 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "37b737aabada129a7a225584205e3f20401c4ee017ea11126bafcb0818f8ff5a",
-     "msg_id": 10703
+     "msg_id": 14710
+    },
+    {
+     "name": "Dell_Inspiron_15_5570_LA_F115P_CAL50_DAL10_REV_1_0_A00_PDF_.rar",
+     "size": 3819843,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "77a58b40f5490a84b7de544605b79c96704aa2004924d3cc2da02c29cd05ceb7",
+     "msg_id": 14711
     },
     {
      "name": "CAL50 DAL10 LA-F115P (REV 1.0) (A00) (BDV).zip",
@@ -48084,7 +49106,15 @@
      "kind": "boardview",
      "rev": "REV 1.0",
      "sha": "eb03875a8f01989066174627f970f018f0efbeef630cca1fae6a3eec3e3b7411",
-     "msg_id": 10704
+     "msg_id": 14712
+    },
+    {
+     "name": "LA-F115P R10-0728D_Gerber (BDV) (.CAD) .rar",
+     "size": 319890,
+     "kind": "boardview",
+     "rev": "REV R10",
+     "sha": "51ba05babd8bbf787ca1b310f779c71e476feedea8b19f9c83272dbdb5792d04",
+     "msg_id": 14713
     },
     {
      "name": "Dell_Inspiron_15_5570_LA_F115P_CAL50_DAL10_REV_1_0_CAL50_DAL10_LA.zip",
@@ -48093,14 +49123,16 @@
      "kind": "other",
      "rev": "REV 1.0",
      "sha": "chan-16-8970086",
-     "msg_id": 10705
+     "msg_id": 14714
     }
    ],
    "post_ids": [
-    10702,
-    10703,
-    10704,
-    10705
+    14709,
+    14710,
+    14711,
+    14712,
+    14713,
+    14714
    ]
   },
   "168521": {
@@ -48112,7 +49144,8 @@
    ],
    "notes": [
     "Фото платы материнской",
-    "Дамп BIOS ноутбука"
+    "Дамп BIOS ноутбука",
+    "Boardview платы Taos"
    ],
    "files": [
     {
@@ -48121,7 +49154,15 @@
      "kind": "bios",
      "rev": "",
      "sha": "e6448bc04791240c20550d77c2424708ef9a76e64d3ae7cf7ee524aaf454adba",
-     "msg_id": 3559
+     "msg_id": 15035
+    },
+    {
+     "name": "Dell Latitude 3480 - Taos - 16852-1 (Boardview )(.CAD).rar",
+     "size": 253987,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "5a941095c15dde66229dc2f325919157f07a5de7371a3fbda930b5eb7bfe9cc0",
+     "msg_id": 15036
     },
     {
      "name": "DELL Latitude 3480 MB Taos 16852-1 TAOS 16852-1 D5FVH  photo.zip",
@@ -48130,12 +49171,13 @@
      "kind": "other",
      "rev": "",
      "sha": "chan-17-7753657",
-     "msg_id": 3560
+     "msg_id": 15037
     }
    ],
    "post_ids": [
-    3559,
-    3560
+    15035,
+    15036,
+    15037
    ]
   },
   "LAA491P": {
@@ -48346,11 +49388,22 @@
   },
   "6050A0066801": {
    "board": "6050A0066801",
-   "models": [],
+   "models": [
+    "NC6220"
+   ],
    "notes": [
-    "Дамп BIOS и фото платы"
+    "Дамп BIOS и фото платы",
+    "Схема и boardview HP"
    ],
    "files": [
+    {
+     "name": "NC6220_6050A0066801_MB_A04_ASPENDISCRETESI_2_FINAL_09172004_PDF.rar",
+     "size": 1276786,
+     "kind": "schematic",
+     "rev": "REV A04",
+     "sha": "48867346fcd4a302e6666c23330a05907930a4d12daafe527dbb1cb848246c8c",
+     "msg_id": 14683
+    },
     {
      "name": "6050A0066801-MB-A02.ZIP",
      "size": 6193879,
@@ -48358,11 +49411,12 @@
      "kind": "other",
      "rev": "REV A02",
      "sha": "chan-23-6193879",
-     "msg_id": 23
+     "msg_id": 14684
     }
    ],
    "post_ids": [
-    23
+    14683,
+    14684
    ]
   },
   "6050A2371701": {
@@ -55261,7 +56315,9 @@
     "Схема платы Compal LA-9982P",
     "Файл схемы или платы",
     "Boardview платы LA-9982P",
-    "Схема и boardview LA-9982P"
+    "Схема и boardview LA-9982P",
+    "Схема и boardview",
+    "Boardview для Compal LA-9982P"
    ],
    "files": [
     {
@@ -55270,7 +56326,7 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "a3732823f8c01df2d7f51ff73ef526bbb3bea330690148b30fe161df501590c9",
-     "msg_id": 8507
+     "msg_id": 15023
     },
     {
      "name": "compal_la-9982p_r3.0_schematics .rar",
@@ -55278,7 +56334,23 @@
      "kind": "schematic",
      "rev": "REV 3.0",
      "sha": "0236ee516ab6ffb078f56cf4e6a380a7091d42e603b2e13b56ee348e2679d7c6",
-     "msg_id": 8508
+     "msg_id": 15024
+    },
+    {
+     "name": "COMPAL _ LA-9982P _r3.0 PDF .rar",
+     "size": 2232497,
+     "kind": "schematic",
+     "rev": "REV R3.0",
+     "sha": "3ea7286c44b9e7592dfba89b4ab4262bb663ed133b56a433b47e81b15bcbe0cb",
+     "msg_id": 15025
+    },
+    {
+     "name": "Compal LA-9982P Rev0.3 (BV) (.BRD).rar",
+     "size": 6319060,
+     "kind": "boardview",
+     "rev": "REV 0.3",
+     "sha": "83918b68e54bcadc91597ac176acc57b1077a5e835e0091c279cfb913d79cd69",
+     "msg_id": 15026
     },
     {
      "name": "VBW01 LA-9982P (REV 1.0) (A00) (BDV).zip",
@@ -55286,7 +56358,7 @@
      "kind": "boardview",
      "rev": "REV 1.0",
      "sha": "59b3963619b0684cc274a1230412a4a821cd5181dda10abf986296f7fbfd2851",
-     "msg_id": 8509
+     "msg_id": 15027
     },
     {
      "name": "dell - 15r - LA-9982P.zip",
@@ -55295,7 +56367,7 @@
      "kind": "other",
      "rev": "",
      "sha": "chan-234-7134588",
-     "msg_id": 8510
+     "msg_id": 15028
     },
     {
      "name": "Inpiron 15R LA-9982P V3.0.rar",
@@ -55303,15 +56375,17 @@
      "kind": "other",
      "rev": "REV 3.0",
      "sha": "83dbd0f7045a0c95630e1c65b89b46c5dc4812afc3c04fb9042095fe23e0ca2a",
-     "msg_id": 8511
+     "msg_id": 15029
     }
    ],
    "post_ids": [
-    8507,
-    8508,
-    8509,
-    8510,
-    8511
+    15023,
+    15024,
+    15025,
+    15026,
+    15027,
+    15028,
+    15029
    ]
   },
   "HPELITEBOOK8440P": {
@@ -70385,7 +71459,23 @@
      "kind": "schematic",
      "rev": "REV A03",
      "sha": "31791c53d97d0112a934cea0a7e0d6524c62d5f39f93321029bf5183e59f4746",
-     "msg_id": 11806
+     "msg_id": 14952
+    },
+    {
+     "name": "HP 510  6050A2256501-MB-A04 PDF.rar",
+     "size": 531498,
+     "kind": "schematic",
+     "rev": "REV A04",
+     "sha": "bc4d09766b343da4a82e3ff2cbaa905b834964b03f20340ba776c1873dbc066b",
+     "msg_id": 14953
+    },
+    {
+     "name": "VULCAIN UMA PV BUILD 20090223 HP 510 6050A2256501-MB-A04 PDF.rar",
+     "size": 2408844,
+     "kind": "schematic",
+     "rev": "REV A04",
+     "sha": "29e57b612c474c6dc6fa7d5df8434ca81ea40130957f9a353145ba06918f29e1",
+     "msg_id": 14954
     },
     {
      "name": "VULCAIN UMA 6050A2256501-MB-A04 (BDV).zip",
@@ -70393,7 +71483,7 @@
      "kind": "boardview",
      "rev": "REV A04",
      "sha": "275828c81df8ebd589f3ad6b6ed3b4d6fc3102d492736668a1dc873586b7df68",
-     "msg_id": 11807
+     "msg_id": 14955
     },
     {
      "name": "VV09-6050A2256501-MB-A01 (BDV).rar",
@@ -70401,7 +71491,7 @@
      "kind": "boardview",
      "rev": "REV V09",
      "sha": "5158388e4506f6e076a0b9719c24af25a7452c26c3a38e9ff11710c6a43c4772",
-     "msg_id": 11808
+     "msg_id": 14956
     },
     {
      "name": "VULCAIN_UMA_PV_BUILD_20090223_HP_510_板号_6050A2256501_MB_A04.rar",
@@ -70409,20 +71499,24 @@
      "kind": "other",
      "rev": "REV A04",
      "sha": "7035f1a46e50757f73e9a46545771e1cb5d577e3f0ceb029d6f1da3ee63d0e68",
-     "msg_id": 11809
+     "msg_id": 14957
     }
    ],
    "notes": [
     "Схема платы ноутбука",
     "Дамп или материалы по платах",
     "Boardview files",
-    "Бордвью платы"
+    "Бордвью платы",
+    "Схема и бордвив",
+    "Схема HP 510"
    ],
    "post_ids": [
-    11806,
-    11807,
-    11808,
-    11809
+    14952,
+    14953,
+    14954,
+    14955,
+    14956,
+    14957
    ]
   },
   "LA6901P": {
@@ -70826,12 +71920,20 @@
    ],
    "files": [
     {
+     "name": "SONY_MBX-226_FOXCONN_M9A0_MP_Sony_Vaio_VPC_CW PDF.rar",
+     "size": 967467,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "61fbf336c47833d6ca9750900f52da071fdcb99ddf80e33a38a99bcab9b5f49a",
+     "msg_id": 14659
+    },
+    {
      "name": "Sony_Vaio_VPC_CW_MBX_226_Schematics.pdf",
      "size": 947102,
      "kind": "schematic",
      "rev": "",
      "sha": "0afe694b8428d96b4f88b1c17d345a384cceed08a586b5e47773884b0ced5537",
-     "msg_id": 4192
+     "msg_id": 14660
     },
     {
      "name": "Sony_Vaio_VPC_CW_MBX_226_Schematics.rar",
@@ -70839,16 +71941,18 @@
      "kind": "schematic",
      "rev": "",
      "sha": "ab5a7634365435bb4115f16b02124c5eb9d30ef4a272dcfe4335170255391948",
-     "msg_id": 4193
+     "msg_id": 14661
     }
    ],
    "notes": [
     "Схема Sony Vaio VPC-CW MBX-226",
-    "Схема платы"
+    "Схема платы",
+    "Схема материнской платы"
    ],
    "post_ids": [
-    4192,
-    4193
+    14659,
+    14660,
+    14661
    ]
   },
   "LA1691": {
@@ -88152,7 +89256,7 @@
      "kind": "boardview",
      "rev": "",
      "sha": "292147817a30e237b1e51257bd2e311ad9154073088b0ac1f47febfec417ba11",
-     "msg_id": 10709
+     "msg_id": 14733
     },
     {
      "name": "ASUS X550VX.asc.rar",
@@ -88160,7 +89264,15 @@
      "kind": "boardview",
      "rev": "",
      "sha": "bf865fea6651d9e02bcb668e2941304af24c7a236b6b93eee4da379c08281fcb",
-     "msg_id": 10710
+     "msg_id": 14734
+    },
+    {
+     "name": "ASUS_X550VX (BDV).rar",
+     "size": 243570,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "3a3b2cdc03b44f47b6d91998b69b3ff63d9ca9a6fd096ff398cd11602bedbe66",
+     "msg_id": 14735
     },
     {
      "name": "ASUS X550VX (REV 2.0).zip",
@@ -88168,7 +89280,7 @@
      "kind": "boardview",
      "rev": "REV 2.0",
      "sha": "afc34f86951d07e076092bcf56a3fe3ca1a32f923875c56fae8642b724819fa9",
-     "msg_id": 10711
+     "msg_id": 14736
     }
    ],
    "notes": [
@@ -88176,9 +89288,10 @@
     "Boardview ASUS X550VX"
    ],
    "post_ids": [
-    10709,
-    10710,
-    10711
+    14733,
+    14734,
+    14735,
+    14736
    ]
   },
   "X453MA": {
@@ -91997,7 +93110,9 @@
   },
   "LAA996P": {
    "board": "LA-A996P",
-   "models": [],
+   "models": [
+    "HP 15 G Series"
+   ],
    "files": [
     {
      "name": "Compal_LA_A996P_ZSO51_ULC_AMD_DIS.pdf",
@@ -92005,7 +93120,15 @@
      "kind": "schematic",
      "rev": "",
      "sha": "8263698f92b91ad4bdd6e0df2447be669d77bebbe88e08f607340477d8d954c9",
-     "msg_id": 9343
+     "msg_id": 15084
+    },
+    {
+     "name": "HP_15_G_Series_AMD_Compal_LA_A996P_ZSO51_ULC_DIS_Beema_Kabini_PDF.rar",
+     "size": 840092,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "485ca5e819058e4a5477dfcd483908889e498c8b0108c33439c63078172e1f47",
+     "msg_id": 15085
     },
     {
      "name": "COMPAL LA-A996P R4.0 SCHEMATICS PDF.rar",
@@ -92013,16 +93136,18 @@
      "kind": "schematic",
      "rev": "REV R4.0",
      "sha": "f6184c29e7814f27db849bd6b77a71050395de3ff85c309035b5ddd4b1e1d57b",
-     "msg_id": 9344
+     "msg_id": 15086
     }
    ],
    "notes": [
     "Схема материнской платы",
-    "Схема платы"
+    "Схема платы",
+    "Схема платформы Compal"
    ],
    "post_ids": [
-    9343,
-    9344
+    15084,
+    15085,
+    15086
    ]
   },
   "DG15": {
@@ -92051,7 +93176,8 @@
    "board": "820-2915",
    "models": [
     "MacBook Pro 15",
-    "MacBook Pro"
+    "MacBook Pro",
+    "MacBook Pro A1286"
    ],
    "files": [
     {
@@ -92060,7 +93186,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "51fd0af0f4f3928626eb9bda8710e2e78614d334a10ffbdbb7b03b8d21ba5869",
-     "msg_id": 10512
+     "msg_id": 14694
     },
     {
      "name": "MBP 820-2915 BDV & PDF.rar",
@@ -92068,7 +93194,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "27f8612aec75928ff2245d2183e7eeb9d863866da9f894653212cf2f9421013a",
-     "msg_id": 10513
+     "msg_id": 14695
     },
     {
      "name": "820-2915-B PDF.rar",
@@ -92076,7 +93202,7 @@
      "kind": "schematic",
      "rev": "REV B",
      "sha": "d939491190d3d005a35ef1c7d2416f1602b90af93ec284fc7c03b8134d21a1c2",
-     "msg_id": 10514
+     "msg_id": 14696
     },
     {
      "name": "820-2915-B BDV .rar",
@@ -92084,7 +93210,7 @@
      "kind": "boardview",
      "rev": "REV B",
      "sha": "8254650bb7372db7a397ef132971c310904d85c2d6c5233faadcd5dafe500fa9",
-     "msg_id": 10515
+     "msg_id": 14697
     },
     {
      "name": "820-2915-B PCB with the AMD GPU disable TESTED OK.rar",
@@ -92092,7 +93218,15 @@
      "kind": "boardview",
      "rev": "REV B",
      "sha": "0160e22094754041744008019f22dfd67ff5f65a32f811fcf76690715d4d20ca",
-     "msg_id": 10516
+     "msg_id": 14698
+    },
+    {
+     "name": "820_2915_Apple_Macbook_Pro_A1286_FLYING_DUTCHMAN_MLB_K91F_Rev_B.zip",
+     "size": 231686,
+     "kind": "boardview",
+     "rev": "REV B",
+     "sha": "f5104e1ae5a3db3bf23e7745c61d9d97ed36bfa34b37591de76586b788fed9fd",
+     "msg_id": 14699
     }
    ],
    "notes": [
@@ -92100,14 +93234,16 @@
     "Boardview платы",
     "Схема платы",
     "Boardview с отключенным AMD GPU",
-    "Boardview and schematic"
+    "Boardview and schematic",
+    "Boardview для MacBook Pro A1286"
    ],
    "post_ids": [
-    10512,
-    10513,
-    10514,
-    10515,
-    10516
+    14694,
+    14695,
+    14696,
+    14697,
+    14698,
+    14699
    ]
   },
   "LAB161P": {
@@ -93466,14 +94602,24 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "7f5250ceab67637d79e702baaec5f5a2260f7b0a894233086a1e6955e90d912f",
-     "msg_id": 2556
+     "msg_id": 14910
+    },
+    {
+     "name": "PAL61 LA-6561P (REV 1.0) (A00) (BDV) )(.CAD) .zip",
+     "size": 421802,
+     "kind": "boardview",
+     "rev": "REV 1.0",
+     "sha": "6dd20cc6f9b976dc78a83016da9ff4ccf3ad59bbde60117471616a9cf9913a3c",
+     "msg_id": 14911
     }
    ],
    "notes": [
-    "Схема Dell Latitude E6520"
+    "Схема Dell Latitude E6520",
+    "Boardview платы LA-6561P"
    ],
    "post_ids": [
-    2556
+    14910,
+    14911
    ]
   },
   "SATELLITEPROL300": {
@@ -98391,7 +99537,7 @@
      "kind": "bios",
      "rev": "REV 1.01",
      "sha": "46dcbac5e3d90ac2e93a4308a7a511db7f4b3be7e6a4f80dd67d16426de22393",
-     "msg_id": 14058
+     "msg_id": 14982
     },
     {
      "name": "GIGABYTE GA-H61M-DS2 REV. 3.0.rar",
@@ -98399,7 +99545,7 @@
      "kind": "bios",
      "rev": "REV 3.0",
      "sha": "639b9f8e400fcbcd3c0ccf0272da5e873af23913c9518a4e9b28807aed94d624",
-     "msg_id": 14059
+     "msg_id": 14983
     },
     {
      "name": "GIGABYTE GA-H61M-DS2 REV. 4.01.rar",
@@ -98407,7 +99553,7 @@
      "kind": "bios",
      "rev": "REV 4.01",
      "sha": "070abf2671433cf17485c5b709a8680af8a69513134d1460140b1c17671467a0",
-     "msg_id": 14060
+     "msg_id": 14984
     },
     {
      "name": "GA-H61M-DS2.zip",
@@ -98415,7 +99561,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "e3cbd4ecca6377e3e5372ee12ccb8f75a54a82066fbf64dcf9fb01922ce3dfec",
-     "msg_id": 14061
+     "msg_id": 14985
     },
     {
      "name": "GA-H61M-DS2 (REV 1.0).zip",
@@ -98423,7 +99569,7 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "3f8164ad71ca5e3b137b9fd6ca74171751639098eb84275dccc063b1b9c780fa",
-     "msg_id": 14062
+     "msg_id": 14986
     },
     {
      "name": "Gigabyte  GA-H61M-DS2 DVI Rev 1.0 .rar",
@@ -98431,7 +99577,7 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "6b5da36cc11325e4d57ac1954b8cab3680ac51dd94f3a337183ec699407f8cca",
-     "msg_id": 14063
+     "msg_id": 14987
     },
     {
      "name": "Gigabyte  GA-H61M-DS2 HDMI Rev 1.0 .rar",
@@ -98439,7 +99585,7 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "da9182f208319ccc03866fc2a7ac4a8fbbdaf8548dc426940333b55cce4d5134",
-     "msg_id": 14064
+     "msg_id": 14988
     },
     {
      "name": "Gigabyte  GA-H61M-DS2 DVI Rev 1.01 .rar",
@@ -98447,7 +99593,7 @@
      "kind": "schematic",
      "rev": "REV 1.01",
      "sha": "e893b6c206936fe5e1b9fd290800f11c2074ac55d1d138bf30e9d23505e036d7",
-     "msg_id": 14065
+     "msg_id": 14989
     },
     {
      "name": "GIGABYTE GA-H61M-DS2 HDMI REV. 1.01.rar",
@@ -98455,7 +99601,7 @@
      "kind": "schematic",
      "rev": "REV 1.01",
      "sha": "b4e5862262f7ec7d76d081dd03b72fe6e24a4a9a24855e26f571480e66eba1b1",
-     "msg_id": 14066
+     "msg_id": 14990
     },
     {
      "name": "GA-H61M-DS2 (REV 1.2).zip",
@@ -98463,7 +99609,7 @@
      "kind": "schematic",
      "rev": "REV 1.2",
      "sha": "597a3ae396b15f6b981e9baab6d1b09b5825d8498184a2c451233b61f04aa711",
-     "msg_id": 14067
+     "msg_id": 14991
     },
     {
      "name": "GIGABYTE GA-H61M-DS2 REV 2.01 PDF .rar",
@@ -98471,7 +99617,7 @@
      "kind": "schematic",
      "rev": "REV 2.01",
      "sha": "9d555b9412c5b34f7d9f76134d3b4543b8a1a095b5d75e286060a8e9da825f1d",
-     "msg_id": 14068
+     "msg_id": 14992
     },
     {
      "name": "GA-H61M-DS2 (REV 2.1).zip",
@@ -98479,7 +99625,7 @@
      "kind": "schematic",
      "rev": "REV 2.1",
      "sha": "48213fc6885906af69e17e3ee3c2b26c1f8a6d0d05ece5d3ec5da125dfd119b2",
-     "msg_id": 14069
+     "msg_id": 14993
     },
     {
      "name": "GA-H61M-DS2 (REV 2.2).zip",
@@ -98487,7 +99633,15 @@
      "kind": "schematic",
      "rev": "REV 2.2",
      "sha": "6e27b31ee72eef5544a995599030b84057a3b0ad05a8ca443aeb231eae77ddcc",
-     "msg_id": 14070
+     "msg_id": 14994
+    },
+    {
+     "name": "GIGABYTE GA-H61M-DS2 REV. 3.0 PDF.rar",
+     "size": 633098,
+     "kind": "schematic",
+     "rev": "REV 3.0",
+     "sha": "a3e371e4145ed3f4379b7174772c3a1f1bf9226e13bbcf00c22b358702074b8b",
+     "msg_id": 14995
     },
     {
      "name": "GIGABYTE_GA-H61M-DS2-3.0 PDF .rar",
@@ -98495,7 +99649,23 @@
      "kind": "schematic",
      "rev": "REV 3.0",
      "sha": "362520e89392cf3ac27383686fc4c0754ee0cb78ac4e43e2fd81bafe7469fecc",
-     "msg_id": 14071
+     "msg_id": 14996
+    },
+    {
+     "name": "IT8620E-GA-H61M-DS2_R4.0.rar",
+     "size": 77273,
+     "kind": "schematic",
+     "rev": "REV 4.0",
+     "sha": "a68ee099240adebc061550f1c73a4b4b7a57aa9a33fa0d9e4656615280fb8a0c",
+     "msg_id": 14997
+    },
+    {
+     "name": "GIGABYTE GA-H61M-DS2 REV. 4.01.rar",
+     "size": 743876,
+     "kind": "schematic",
+     "rev": "REV 4.01",
+     "sha": "08c2a9938384b5c624986743e6e32ff88d23bd33584c49880034da0f7278acd5",
+     "msg_id": 14998
     },
     {
      "name": "GA-H61M-DS2 R2.01 PDF .rar",
@@ -98503,7 +99673,15 @@
      "kind": "schematic",
      "rev": "REV R2.01",
      "sha": "83e2c86e72efea3d9174fa4cc172137b776c8a7da7b761eb6125bd8bcb767028",
-     "msg_id": 14072
+     "msg_id": 14999
+    },
+    {
+     "name": "GA-H61M-DS2_R4.0 PDF.rar",
+     "size": 582902,
+     "kind": "schematic",
+     "rev": "REV R4.0",
+     "sha": "b9e1c740efcf42f30d0b88593a25cd212e871c643f95b458d00b23dab1623d1b",
+     "msg_id": 15000
     },
     {
      "name": "GIGABYTE GA-H61M-DS2 REV. 2.1 (PDF BOARDVIEW).rar",
@@ -98511,7 +99689,7 @@
      "kind": "boardview",
      "rev": "REV 2.1",
      "sha": "a0f100f67373691041ffc7dcaec56fe878437153883232d4690f9ed8c591b64a",
-     "msg_id": 14073
+     "msg_id": 15001
     },
     {
      "name": "GIGABYTE GA-H61 REV 3.0 (BOARDVIEW).zip",
@@ -98519,7 +99697,7 @@
      "kind": "boardview",
      "rev": "REV 3.0",
      "sha": "d5558b46743ee4067d358f1d52a24e036ca059acbba4663a95f6321e41499bb0",
-     "msg_id": 14074
+     "msg_id": 15002
     },
     {
      "name": "GIGABYTE GA-H61M-DS2 REV 3.0 (BOARDVIEW).zip",
@@ -98527,7 +99705,7 @@
      "kind": "boardview",
      "rev": "REV 3.0",
      "sha": "5fde56f06c42895d84e23b1f059c07fe72be81396b376da5d1f5147ff077f9ca",
-     "msg_id": 14075
+     "msg_id": 15003
     },
     {
      "name": "GIGABYTE GA-H61M-DS2 REV. 3.0 (PDF BOARDVIEW).rar",
@@ -98535,7 +99713,7 @@
      "kind": "boardview",
      "rev": "REV 3.0",
      "sha": "f33fa0f74b90b879878c644b2dd1019578614da2a20b30d467b849513dbe9038",
-     "msg_id": 14076
+     "msg_id": 15004
     },
     {
      "name": "GIGABYTE GA-H61M-DS2 REV. 4.0 (PDF BOARDVIEW).rar",
@@ -98543,7 +99721,15 @@
      "kind": "boardview",
      "rev": "REV 4.0",
      "sha": "255a7793d191ca5d625251bf79aaacab65ceb7a1229f99fd8bd1c6e711c42f18",
-     "msg_id": 14077
+     "msg_id": 15005
+    },
+    {
+     "name": "GIGABYTE GA-H61M-DS2 REV. 4.0 (PDF BOARDVIEW).rar",
+     "size": 110755,
+     "kind": "boardview",
+     "rev": "REV 4.0",
+     "sha": "4e83a56ac3504f89ea8fe9904451891080bbb7b5cc26d4baf418d5eb14a637a3",
+     "msg_id": 15006
     },
     {
      "name": "GIGABYTE GA-H61M-DS2 REV. 2.01.rar",
@@ -98551,7 +99737,7 @@
      "kind": "other",
      "rev": "REV 2.01",
      "sha": "21b94ef6ee32241a4cb4590801f1c917a8c32e80b83c31569495a231ab3bbefd",
-     "msg_id": 14078
+     "msg_id": 15007
     }
    ],
    "notes": [
@@ -98564,30 +99750,39 @@
     "Бордвью платы",
     "BIOS дамп платы",
     "Boardview в формате PDF",
-    "Схема платы Gigabyte"
+    "Схема платы Gigabyte",
+    "Схема материнской платы",
+    "Boardview материнской платы",
+    "Схема и бордвью платы",
+    "Даташит IT8620E и бордвью"
    ],
    "post_ids": [
-    14058,
-    14059,
-    14060,
-    14061,
-    14062,
-    14063,
-    14064,
-    14065,
-    14066,
-    14067,
-    14068,
-    14069,
-    14070,
-    14071,
-    14072,
-    14073,
-    14074,
-    14075,
-    14076,
-    14077,
-    14078
+    14982,
+    14983,
+    14984,
+    14985,
+    14986,
+    14987,
+    14988,
+    14989,
+    14990,
+    14991,
+    14992,
+    14993,
+    14994,
+    14995,
+    14996,
+    14997,
+    14998,
+    14999,
+    15000,
+    15001,
+    15002,
+    15003,
+    15004,
+    15005,
+    15006,
+    15007
    ]
   },
   "GAH61MS2": {
@@ -106021,7 +107216,8 @@
     "ASUS P5KPL-AM",
     "ASUS P5KPL-AM IN",
     "ASUS P5KPL-AM SE",
-    "ASUS"
+    "ASUS",
+    "ASUS P5KPL-AM PS"
    ],
    "files": [
     {
@@ -106030,7 +107226,7 @@
      "kind": "boardview",
      "rev": "REV 1.01G",
      "sha": "9f04f60e71acbb7377e1c00fdcede11ba0d10876be223f71b621fd593caa9658",
-     "msg_id": 6643
+     "msg_id": 15059
     },
     {
      "name": "ASUS P5KPL-AM IN 1.01G BOARDVIEW.rar",
@@ -106038,7 +107234,7 @@
      "kind": "boardview",
      "rev": "REV 1.01G",
      "sha": "dd7ea6a5f2fb66212123fc9bc5bfe62423cf84bcfd90f82faee0023366277cb4",
-     "msg_id": 6644
+     "msg_id": 15060
     },
     {
      "name": "ASUS P5KPL-AM SE 1.01G BOARDVIEW.rar",
@@ -106046,7 +107242,7 @@
      "kind": "boardview",
      "rev": "REV 1.01G",
      "sha": "87134e979cb9fa102295360406731e427dee5ef2eb2b4e9f573c3b9f6fca4f11",
-     "msg_id": 6645
+     "msg_id": 15061
     },
     {
      "name": "ASUS P5KPL-AM SE REV. 2.00G BOARDVIEW.rar",
@@ -106054,7 +107250,15 @@
      "kind": "boardview",
      "rev": "REV 2",
      "sha": "54b6db96791880b8fe0493a46750176af31bf3f6bc83c43f0a1ecf3a8f6268ee",
-     "msg_id": 6646
+     "msg_id": 15062
+    },
+    {
+     "name": "ASUS P5KPL-AM_PS_2.01G (bdv)(.fz) .rar",
+     "size": 147616,
+     "kind": "boardview",
+     "rev": "REV 2.01G",
+     "sha": "0b198ad8e4d68744ae847d42252b113a998a06499fcc688234162c82bac5d81f",
+     "msg_id": 15063
     },
     {
      "name": "ASUS P5KPL-AM 2.03G (BOARDVIEW).rar",
@@ -106062,7 +107266,7 @@
      "kind": "boardview",
      "rev": "REV 2.03G",
      "sha": "6a4dea52e78df3b3109d4b3e20e2bd5cb9beff282a0c3e7737dce781923c75d5",
-     "msg_id": 6647
+     "msg_id": 15064
     },
     {
      "name": "ASUS P5KPL-AM 2.03G BOARDVIEW.rar",
@@ -106070,20 +107274,22 @@
      "kind": "boardview",
      "rev": "REV 2.03G",
      "sha": "6da57ee445c22102855718e5835af60b7e8b353e5b1ea8ee9a593f6d93fed1bc",
-     "msg_id": 6648
+     "msg_id": 15065
     }
    ],
    "notes": [
     "Boardview материнской платы",
-    "Бордвив материнской платы"
+    "Бордвив материнской платы",
+    "Бордвью материнской платы"
    ],
    "post_ids": [
-    6643,
-    6644,
-    6645,
-    6646,
-    6647,
-    6648
+    15059,
+    15060,
+    15061,
+    15062,
+    15063,
+    15064,
+    15065
    ]
   },
   "P5QPLAM": {
@@ -110422,7 +111628,7 @@
      "kind": "schematic",
      "rev": "REV 0A",
      "sha": "0e70d88ff09beb9fd3a92540197ca2a2218c41317a236f035cb75cfd1373e550",
-     "msg_id": 10352
+     "msg_id": 15069
     },
     {
      "name": "MSI G41TM-P33 MS-7592 VER. 1.0.rar",
@@ -110430,7 +111636,7 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "1c228aeaaa2f2c505b81b6e85c34872da995501e3a749dc8f4335da8ca383002",
-     "msg_id": 10353
+     "msg_id": 15070
     },
     {
      "name": "MSI G41M-P23 MS-7592 REV 1.1 PDF .rar",
@@ -110438,7 +111644,7 @@
      "kind": "schematic",
      "rev": "REV 1.1",
      "sha": "41df1855d976bef9b01b69996a2015e4bb94b1d756382758b184b910b474a07a",
-     "msg_id": 10354
+     "msg_id": 15071
     },
     {
      "name": "MSI MS-7592 (G41TM-P33) V10 PDF.rar",
@@ -110446,7 +111652,7 @@
      "kind": "schematic",
      "rev": "REV 10",
      "sha": "7d7ee77760d1c387cfce4ed70903c3ec803c5667cda5e3e89632f1fa9a2d32b6",
-     "msg_id": 10355
+     "msg_id": 15072
     },
     {
      "name": "MSI G41M-P23 MS-7592 REV 2.0 PDF .rar",
@@ -110454,7 +111660,7 @@
      "kind": "schematic",
      "rev": "REV 2.0",
      "sha": "37b35a98504a42c77980428637fa22f5c74adf4380dbbf8545d0d4859ca70f59",
-     "msg_id": 10356
+     "msg_id": 15073
     },
     {
      "name": "MSI G41M-S01 MS-7592 VER. 5.2 PDF .rar",
@@ -110462,7 +111668,7 @@
      "kind": "schematic",
      "rev": "REV 5.2",
      "sha": "442d14d6f51abdbdfc97e0de1b66b70e19cb662523b651d3e26aef67c4173f56",
-     "msg_id": 10357
+     "msg_id": 15074
     },
     {
      "name": "MSI G41TM-P33 MS-7592 VER. 1.0 (BOARDVIEW).rar",
@@ -110470,7 +111676,7 @@
      "kind": "boardview",
      "rev": "REV 1.0",
      "sha": "6e791e0bf88574c069c5db6f24b009cd819e7f87e6c1603fb7f809e72985af99",
-     "msg_id": 10358
+     "msg_id": 15075
     },
     {
      "name": "MSI_MS-7592_G41M-P26_r1_0_boardview.rar",
@@ -110478,7 +111684,15 @@
      "kind": "boardview",
      "rev": "REV 1.0",
      "sha": "62427ea4cb4ee33e0450c923a1fd5c02f4383b1e2d11797fb41b4b2f7193f347",
-     "msg_id": 10359
+     "msg_id": 15076
+    },
+    {
+     "name": "MSI_MS-7592_G41M-P26_r1_0 (BDV) (.CAD).rar",
+     "size": 858705,
+     "kind": "boardview",
+     "rev": "REV R1.0",
+     "sha": "3174a45a1ff3df7fb128a4a5a24f9f16738378acb85ad07e190a487541e177cc",
+     "msg_id": 15077
     },
     {
      "name": "MSI_MS-7592_G41M-P26_r1_0_boardview.rar",
@@ -110486,7 +111700,7 @@
      "kind": "boardview",
      "rev": "REV R1.0",
      "sha": "b0501eade897ea784076d23d592935619192c10bc729bde39f095692a2801a1d",
-     "msg_id": 10360
+     "msg_id": 15078
     }
    ],
    "notes": [
@@ -110495,18 +111709,20 @@
     "Схема материнской платы ПК",
     "Boardview материнской платы ПК",
     "Схема материнской платы",
-    "Схема и boardview"
+    "Схема и boardview",
+    "Бордвью материнской платы"
    ],
    "post_ids": [
-    10352,
-    10353,
-    10354,
-    10355,
-    10356,
-    10357,
-    10358,
-    10359,
-    10360
+    15069,
+    15070,
+    15071,
+    15072,
+    15073,
+    15074,
+    15075,
+    15076,
+    15077,
+    15078
    ]
   },
   "EA53BM": {
@@ -111922,7 +113138,7 @@
      "kind": "bios",
      "rev": "REV A",
      "sha": "c2363030d8e411b25de23f391a812c6db2cae57bcdafbf8b794d8e5fc00e42ee",
-     "msg_id": 10495
+     "msg_id": 14726
     },
     {
      "name": "MBP 820-2610 BDV & PDF.rar",
@@ -111930,16 +113146,26 @@
      "kind": "boardview",
      "rev": "",
      "sha": "a89536cbbba33f97ed50dbde8746380cf788a49b1925c2666f741b77b699e598",
-     "msg_id": 10496
+     "msg_id": 14727
+    },
+    {
+     "name": "820-2610-A (BDV) (.BRD) .rar",
+     "size": 193897,
+     "kind": "boardview",
+     "rev": "REV A",
+     "sha": "c8aa15731da30087b3e85c7fc5214b550af7bcfd85d5706bded4f3079c375518",
+     "msg_id": 14728
     }
    ],
    "notes": [
     "Дамп BIOS",
-    "Boardview и схема"
+    "Boardview и схема",
+    "Boardview платы Apple"
    ],
    "post_ids": [
-    10495,
-    10496
+    14726,
+    14727,
+    14728
    ]
   },
   "LA3732P": {
@@ -113318,22 +114544,34 @@
   },
   "6050A2258801": {
    "board": "6050A2258801",
-   "models": [],
+   "models": [
+    "VV09"
+   ],
    "files": [
+    {
+     "name": "VV09 AMDD-6050A2258801-MB-A03 PP (BDV) (.BRD)  .rar",
+     "size": 140631,
+     "kind": "boardview",
+     "rev": "REV V09",
+     "sha": "483c08924d873a71540d1cd0257f8c09337bbe7d1703ca66c2bf2f4f84115a5f",
+     "msg_id": 14950
+    },
     {
      "name": "VV09AMDD-6050A2258801-MB-A03  PP.rar",
      "size": 94270,
      "kind": "other",
      "rev": "REV A03",
      "sha": "1bb28965f6d6bd336a2b1990d7515e0fc02ba3bfc5fd99f1271f57341ef23e34",
-     "msg_id": 3845
+     "msg_id": 14951
     }
    ],
    "notes": [
-    "Дамп или материалы по платах"
+    "Дамп или материалы по платах",
+    "Boardview платы VV09"
    ],
    "post_ids": [
-    3845
+    14950,
+    14951
    ]
   },
   "178411": {
@@ -114035,23 +115273,35 @@
   "60PT0181": {
    "board": "60PT0181",
    "models": [
-    "Asus ET2232I"
+    "Asus ET2232I",
+    "ET2232I",
+    "ET2232IUK"
    ],
    "files": [
+    {
+     "name": "Asus_ET2232I_ET2232IUK_AiO_Rev1_2_60PT0181_MB3C02_BDV_FZ_.rar",
+     "size": 195118,
+     "kind": "boardview",
+     "rev": "REV 1.2",
+     "sha": "fad3a8551804a8a0467f32430673820dcf89687cfdf02385b10fd12048b7768f",
+     "msg_id": 14903
+    },
     {
      "name": "Asus_ET2232I_ET2232IUK_AiO_Rev1_2_60PT0181_MB3C02_Boardview.rar",
      "size": 148770,
      "kind": "boardview",
      "rev": "REV 1.2",
      "sha": "df2c103e38dfeaa147778ceabd9613cb7c1ab0272bcf78454ecf5bb7028fec60",
-     "msg_id": 3881
+     "msg_id": 14904
     }
    ],
    "notes": [
-    "Boardview платы"
+    "Boardview платы",
+    "Boardview моноблока Asus"
    ],
    "post_ids": [
-    3881
+    14903,
+    14904
    ]
   },
   "A78ME": {
@@ -114245,22 +115495,34 @@
   },
   "P4M8PM7A": {
    "board": "P4M8P-M7A",
-   "models": [],
+   "models": [
+    "Biostar P4M8P-M7A"
+   ],
    "files": [
+    {
+     "name": "Biostar P4M8P-M7A PDF .rar",
+     "size": 836628,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "98f43aa78753a1c9147856cd7ebc4a032e45b70171d2a0c1f2ece6723be9e2c1",
+     "msg_id": 14704
+    },
     {
      "name": "BIOSTAR-P4M8P-M7A.zip",
      "size": 793872,
      "kind": "schematic",
      "rev": "",
      "sha": "18915962acd7c7ecc01dc1b1a2bc605eeba2a64d2d32fc8e0118e944d64c6c4d",
-     "msg_id": 3898
+     "msg_id": 14705
     }
    ],
    "notes": [
-    "Схема Biostar P4M8P-M7A"
+    "Схема Biostar P4M8P-M7A",
+    "Схема и boardview"
    ],
    "post_ids": [
-    3898
+    14704,
+    14705
    ]
   },
   "LA6759P": {
@@ -115786,7 +117048,8 @@
   "ARMANI13MB": {
    "board": "ARMANI13-MB",
    "models": [
-    "Inspiron 5370"
+    "Inspiron 5370",
+    "Dell Inspiron 5370"
    ],
    "files": [
     {
@@ -115795,14 +117058,24 @@
      "kind": "schematic",
      "rev": "",
      "sha": "807467ae17c5bca324010e8e50d1073cf9597a2f2c4be37dc11a671fffdb3271",
-     "msg_id": 4010
+     "msg_id": 15039
+    },
+    {
+     "name": "Dell inspiron 5370 - Pegatron Armani13 MB (BDV)(.CAD).rar",
+     "size": 246368,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "c408d0dd223609e5d20439bff890bc408484fa39fbf94921729f3eee9a9afbcc",
+     "msg_id": 15040
     }
    ],
    "notes": [
-    "Schematic and boardview"
+    "Schematic and boardview",
+    "Boardview платы"
    ],
    "post_ids": [
-    4010
+    15039,
+    15040
    ]
   },
   "DATWBMB16A0": {
@@ -123744,16 +125017,33 @@
   "ARMANI13": {
    "board": "ARMANI13",
    "models": [
-    "Vostro 5471"
+    "Vostro 5471",
+    "Dell Inspiron 5370"
    ],
    "files": [
+    {
+     "name": "DELL INSPIRON 5370 - Pegatron Armani13 MB PDF.rar",
+     "size": 8043061,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "50a6cd2c6dbba8373cdec2a5a69ffa20853dbcdc8e6d6d28e0fe5f22b0d36687",
+     "msg_id": 15041
+    },
     {
      "name": "Dell Vostro 5471 (Pegatron Armani13) Schematic.rar",
      "size": 6027488,
      "kind": "schematic",
      "rev": "",
      "sha": "5085743de3e469a8acba507e839c27e230b1100acda86af71908746b10d5b0ca",
-     "msg_id": 10069
+     "msg_id": 15042
+    },
+    {
+     "name": "DELL 5370 ARMANI13 (BV)(.CAD).rar",
+     "size": 1066232,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "7e198db9d5da8b0dd7409c5cd75e6792dc478ad10e226e8c8addc7790981bb7c",
+     "msg_id": 15043
     },
     {
      "name": "PEGATRON ARMANI13 (REV A00) (BDV).zip",
@@ -123761,16 +125051,20 @@
      "kind": "boardview",
      "rev": "REV A00",
      "sha": "e93749cea72aec36cf7c2de875015cabb8e788a724c7f58d8858e3b2cc85a2d2",
-     "msg_id": 10070
+     "msg_id": 15044
     }
    ],
    "notes": [
     "Схема платы",
-    "Boardview Pegatron"
+    "Boardview Pegatron",
+    "Схема и boardview платы",
+    "Boardview платы"
    ],
    "post_ids": [
-    10069,
-    10070
+    15041,
+    15042,
+    15043,
+    15044
    ]
   },
   "187291": {
@@ -124304,7 +125598,9 @@
    "models": [
     "Positivo Stilo XCI3650",
     "Stilo XCI3650",
-    "Positivo Xc3620"
+    "Positivo Xc3620",
+    "XCI3650",
+    "S14BW01"
    ],
    "files": [
     {
@@ -124313,7 +125609,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "27a20f98fc94c60da0f888a39a8588d51c015af218506a3ae68e6a768308f915",
-     "msg_id": 7656
+     "msg_id": 14672
     },
     {
      "name": "Positivo Xc3620 shuttle S14BW01 71r-s14bw4-t811.rar",
@@ -124321,7 +125617,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "3d9223c00a278c40840bc3fcb166ba98da3db64dfacb789f4e99b34934f08894",
-     "msg_id": 7657
+     "msg_id": 14673
     },
     {
      "name": "Positivo_Stilo_XCI3650_Shuttle_S14BW01_71R_S14BW4_T811_Schematic.rar",
@@ -124329,7 +125625,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "65fe2fd6dcbe5a785684a75ed2134c1d030c42e9530c12317160d0000924028a",
-     "msg_id": 7658
+     "msg_id": 14674
     },
     {
      "name": "Positivo_Stilo_XCI3650_Shuttle_S14BW01_71R_S14BW4_T811_Schematic.rar",
@@ -124337,19 +125633,29 @@
      "kind": "schematic",
      "rev": "",
      "sha": "d8e5681b43a7a815a6f44059d8ddf7eac91e71d7ae2ab0645a1f8127cb4f623c",
-     "msg_id": 7659
+     "msg_id": 14675
+    },
+    {
+     "name": "XCI3650  S14BW01 71r-s14bw4-t811 PDF .rar",
+     "size": 992769,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "9198673fe8ec65718d2590f89e1747cc6f9966eaffe4dcfa393ecc70205ef0cf",
+     "msg_id": 14676
     }
    ],
    "notes": [
     "Схема и бордвив",
     "Схема платы Shuttle S14BW01",
-    "Схема материнской платы"
+    "Схема материнской платы",
+    "Схема и boardview ноутбука"
    ],
    "post_ids": [
-    7656,
-    7657,
-    7658,
-    7659
+    14672,
+    14673,
+    14674,
+    14675,
+    14676
    ]
   },
   "BA4101976A": {
@@ -124728,7 +126034,23 @@
      "kind": "schematic",
      "rev": "",
      "sha": "fd8e827ff7ed38997ee4e4026cf2c337ab32af488a2b7fe4e470e28972f62369",
-     "msg_id": 10067
+     "msg_id": 14716
+    },
+    {
+     "name": "IdeaPad Yoga 11e Quanta LI5 DA0LI5MB6H0 r 1A PDF .rar",
+     "size": 881432,
+     "kind": "schematic",
+     "rev": "REV 1A",
+     "sha": "3b37325f064823900b5060b26fcea44c68ce3c38ce8f117e1c1fd9af4d8b89f6",
+     "msg_id": 14717
+    },
+    {
+     "name": "Lenovo_IdeaPad_Yoga_11e_Quanta_LI5_DA0LI5MB6H0_Rev_H_BoardView.rar",
+     "size": 116862,
+     "kind": "boardview",
+     "rev": "REV H",
+     "sha": "2ecd81b1781c61f757d009d303f5ec5bbea31f697522faee9b076fcd6b46c46a",
+     "msg_id": 14718
     },
     {
      "name": "Lenovo_IdeaPad_Yoga_11E_Quanta_LI5_DA0LI5MB6H0_Rev_H_BoardView_brd.rar",
@@ -124736,16 +126058,20 @@
      "kind": "boardview",
      "rev": "REV H",
      "sha": "a1829b00d68a09c0d59fae487bc0f8a11929155874b3e1b599dbd94a296f9fc9",
-     "msg_id": 10068
+     "msg_id": 14719
     }
    ],
    "notes": [
     "Бордвив платы",
-    "Схема и boardview"
+    "Схема и boardview",
+    "Boardview для Quanta LI5",
+    "Схема для Quanta LI5"
    ],
    "post_ids": [
-    10067,
-    10068
+    14716,
+    14717,
+    14718,
+    14719
    ]
   },
   "DA0LI6MBAD0": {
@@ -127042,19 +128368,39 @@
    "models": [],
    "files": [
     {
+     "name": "QUANTA ZS8 DA0ZS8MB8E0  PDF SCHEMATIC.rar",
+     "size": 2545610,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "dfe112a27559aef844b197f8b0e45da998503cec60a01542022ae3ac2bf640eb",
+     "msg_id": 14907
+    },
+    {
      "name": "DA0ZS8MB8E0 BOARD VIEW.rar",
      "size": 31644158,
      "kind": "boardview",
      "rev": "",
      "sha": "fc442d8445c1645a3330f31d727762e5ffd2e445c6d0381465ac79918cb7fd26",
-     "msg_id": 5071
+     "msg_id": 14908
+    },
+    {
+     "name": "QUANTA ZS8 DA0ZS8MB8E0 (BDV) (.BRD).rar",
+     "size": 6782164,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "e77464c096cb2c5bc4b0d5f178077a5aa7ba6443ff4b08253281b7195e988ea5",
+     "msg_id": 14909
     }
    ],
    "notes": [
-    "Boardview материнской платы"
+    "Boardview материнской платы",
+    "Boardview платы DA0ZS8MB8E0",
+    "Схема платы DA0ZS8MB8E0"
    ],
    "post_ids": [
-    5071
+    14907,
+    14908,
+    14909
    ]
   },
   "DELLD500": {
@@ -130793,7 +132139,15 @@
      "kind": "schematic",
      "rev": "REV A03",
      "sha": "8e860abc7c5fd5151868f3b179909753d1014a2d57747277790b0a602b0a120f",
-     "msg_id": 5457
+     "msg_id": 14946
+    },
+    {
+     "name": "VULCAIN_DIS_AX1_20081226_6050A2257101_MB_A03_INTEL_HP_CQ511_PDF.rar",
+     "size": 2711602,
+     "kind": "schematic",
+     "rev": "REV A03",
+     "sha": "b55a79d5537c08ddab7beceb263dcc5090e963975dc691a1d568ad56e22f84ba",
+     "msg_id": 14947
     },
     {
      "name": "VV09_Inter_DIS_A03_2 6050A2257101-MB-A03 HP CQ511 DIS.rar",
@@ -130801,15 +132155,27 @@
      "kind": "schematic",
      "rev": "REV A03",
      "sha": "5a8e815ab09dfe09c87bb163fe4901442a8c6941a7342fdda043209232cc8fca",
-     "msg_id": 5458
+     "msg_id": 14948
+    },
+    {
+     "name": "VV09_Inter_DIS_A03_2_6050A2257101_MB_A03_HP_CQ511_DIS_BDV_BRD.rar",
+     "size": 146180,
+     "kind": "boardview",
+     "rev": "REV A03",
+     "sha": "ca99c9631e1e5509b92edffb542e8f7d92ccee3d07e2d3cd0fa4b083e410d7e1",
+     "msg_id": 14949
     }
    ],
    "notes": [
-    "Схема материнской платы"
+    "Схема материнской платы",
+    "Схема и бордвив",
+    "Бордвив платы"
    ],
    "post_ids": [
-    5457,
-    5458
+    14946,
+    14947,
+    14948,
+    14949
    ]
   },
   "X456UV": {
@@ -141966,7 +143332,8 @@
   "H11H4AD": {
    "board": "H11H4-AD",
    "models": [
-    "Acer Aspire T3-710"
+    "Acer Aspire T3-710",
+    "H11H4-AD"
    ],
    "files": [
     {
@@ -141975,14 +143342,23 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "1627575b95da1a099c1cb8810e80ae1d91889e5361f57c6b171175e5f579d696",
-     "msg_id": 6535
+     "msg_id": 14746
+    },
+    {
+     "name": "ECS H11H4-AD v1.0 PDF .rar",
+     "size": 1690072,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "362d840bf2188ba80881f9c2ba0033df1c7152db0e1704acebaec3313ca9cfa0",
+     "msg_id": 14747
     }
    ],
    "notes": [
     "Схема материнской платы"
    ],
    "post_ids": [
-    6535
+    14746,
+    14747
    ]
   },
   "GAB75MD2V": {
@@ -143617,7 +144993,7 @@
      "kind": "bios",
      "rev": "REV 341",
      "sha": "9f51ab2e6dd536f0c9f13514c8dc5c4d3fb69b5b05be82a82a7e7ae8fe7f7f81",
-     "msg_id": 11725
+     "msg_id": 14917
     },
     {
      "name": "rx580 rx570 rx480 rx470 RX MS-V341.rar",
@@ -143625,7 +145001,71 @@
      "kind": "bios",
      "rev": "REV 341",
      "sha": "db9b39b5254830bf60787743c7362a725e7118b84b8297a0bbac8bcc3e7f2863",
-     "msg_id": 11726
+     "msg_id": 14918
+    },
+    {
+     "name": "MS-V341 r1.0 PDF .rar",
+     "size": 696949,
+     "kind": "schematic",
+     "rev": "REV 341",
+     "sha": "42374323e825f80bd055e876bb80836e70d5e367e82dec3da46a274c4010e3f4",
+     "msg_id": 14919
+    },
+    {
+     "name": "MS-V341 r1.1 PDF .rar",
+     "size": 704816,
+     "kind": "schematic",
+     "rev": "REV 341",
+     "sha": "41969b64e3425002cbdca6ecbf1c83db0f7855422ec738b2df01d111d82fa044",
+     "msg_id": 14920
+    },
+    {
+     "name": "MS-V341 r1.2 PDF.rar",
+     "size": 705688,
+     "kind": "schematic",
+     "rev": "REV 341",
+     "sha": "85f68773478a0954306d47a8e075feff1a979a634179d5e3236f0a61f1237c2b",
+     "msg_id": 14921
+    },
+    {
+     "name": "MS-V341 r1.3 PDF .rar",
+     "size": 704817,
+     "kind": "schematic",
+     "rev": "REV 341",
+     "sha": "3dfdb7018d3bdf51fa9a67a8194ac63a38f940ce7b2981919e18e1a6ce68cff0",
+     "msg_id": 14922
+    },
+    {
+     "name": "MS-V341 r2.0 PDF .rar",
+     "size": 1456432,
+     "kind": "schematic",
+     "rev": "REV 341",
+     "sha": "296c6acf3e6eb888a1c5c1cd7f4764da10888b619b9c9d12deef17c5528f3552",
+     "msg_id": 14923
+    },
+    {
+     "name": "MS-V341 r2.1 PDF .rar",
+     "size": 1492351,
+     "kind": "schematic",
+     "rev": "REV 341",
+     "sha": "cc77c6e32952bb49f22bd577fabf21d6038f4662660e3ef4dace522acc905f32",
+     "msg_id": 14924
+    },
+    {
+     "name": "MS-V341 r2.2 PDF .rar",
+     "size": 1565211,
+     "kind": "schematic",
+     "rev": "REV 341",
+     "sha": "03b145edd9811394fdbf3d736a09fb57a6d9c8eb7f43d8d1c1752eeb5e0182db",
+     "msg_id": 14925
+    },
+    {
+     "name": "MS-V341 r3.0 PDF.rar",
+     "size": 902969,
+     "kind": "schematic",
+     "rev": "REV 341",
+     "sha": "4417781fddf1dc204cb913d7c2161f8dc4876c224d1aa5d3dd935edafbd5d912",
+     "msg_id": 14926
     },
     {
      "name": "RX580-rx570-rx480-rx470-RX-MS-V341 PDF.rar",
@@ -143633,7 +145073,7 @@
      "kind": "schematic",
      "rev": "REV 341",
      "sha": "019053c0296b44d7be0e9b27229cb97b5a996ee954721a47945f136f3cf27262",
-     "msg_id": 11727
+     "msg_id": 14927
     },
     {
      "name": "MSI_MS_V341_RX580,_RX570,_RX480,_RX470_Boardview_CAD_MSI_MS_V341.zip",
@@ -143641,7 +145081,71 @@
      "kind": "boardview",
      "rev": "REV 1.3",
      "sha": "b9e8649fd893632903d95a83ec205c754fa8eb4e0adeaa15fd43cee5f8c29c36",
-     "msg_id": 11728
+     "msg_id": 14928
+    },
+    {
+     "name": "MS-V341 2.0  (BDV) (.CAD) .rar",
+     "size": 401505,
+     "kind": "boardview",
+     "rev": "REV 341",
+     "sha": "041b63625c7aa19ff30cf1d346affd758a51df5d715728701604e3203da387f2",
+     "msg_id": 14929
+    },
+    {
+     "name": "MS-V341 2.2  (BDV) (.CAD) .rar",
+     "size": 378102,
+     "kind": "boardview",
+     "rev": "REV 341",
+     "sha": "0a1a2c0164355e3570aae0187604ba04276a491c428703c98dedc420eefaab59",
+     "msg_id": 14930
+    },
+    {
+     "name": "MS-V341 r1.1  (BDV) (.CAD).rar",
+     "size": 389459,
+     "kind": "boardview",
+     "rev": "REV 341",
+     "sha": "cfafbc9ddf9f8655e4e401dc3215d3b7572c3f8d915cf8d0f832a202ed2b5ba5",
+     "msg_id": 14931
+    },
+    {
+     "name": "MS-V341 r1.2  (BDV) (.CAD).rar",
+     "size": 389873,
+     "kind": "boardview",
+     "rev": "REV 341",
+     "sha": "1fa59baf0900bd54478a349cf1b44d585ace260e3031ee78c6176d229ae37a34",
+     "msg_id": 14932
+    },
+    {
+     "name": "MS-V341 r1.3  (BDV) (.CAD).rar",
+     "size": 391529,
+     "kind": "boardview",
+     "rev": "REV 341",
+     "sha": "a9c3e3028e1c6fff4184b3532f75e331d7f7579f9b7d68627733f1ecd9730a20",
+     "msg_id": 14933
+    },
+    {
+     "name": "MS-V341 r1.4  (BDV) (.CAD).rar",
+     "size": 391983,
+     "kind": "boardview",
+     "rev": "REV 341",
+     "sha": "99c764d63147734aaccd16a16ff7c14f919930b49bd7170f586373e9c0336f2a",
+     "msg_id": 14934
+    },
+    {
+     "name": "MS-V341 r2.1  (BDV) (.CAD).rar",
+     "size": 403955,
+     "kind": "boardview",
+     "rev": "REV 341",
+     "sha": "4abc702defee31c7ef3ba350dc704a6c505c82c04d5f9cb2710bf3368305d4ce",
+     "msg_id": 14935
+    },
+    {
+     "name": "MS-V341 r3.0  (BDV) (.CAD).rar",
+     "size": 405135,
+     "kind": "boardview",
+     "rev": "REV 341",
+     "sha": "552a4e148eba467e2bff42eb75b8235b5050e7ca6e0926fd5aa64d2330a5c6d9",
+     "msg_id": 14936
     },
     {
      "name": "MS-V341 RX580 RX570 RX480 RX470 Rev 2.1 BDV .rar",
@@ -143649,7 +145153,7 @@
      "kind": "boardview",
      "rev": "REV 341",
      "sha": "40db57396bcd8a3d66f909a79d827129a099a7ee3e26897d5b7f96b6db4d9f81",
-     "msg_id": 11729
+     "msg_id": 14937
     },
     {
      "name": "MSI MS-V341 RX580 RX570 RX480 RX470 Rev2.1 .rar",
@@ -143657,7 +145161,7 @@
      "kind": "boardview",
      "rev": "REV 341",
      "sha": "3dee926bbecc69f3ab9bb1ae93d56be59bbe5ba25c7063c9de85a6d107728bb1",
-     "msg_id": 11730
+     "msg_id": 14938
     }
    ],
    "notes": [
@@ -143666,15 +145170,37 @@
     "Boardview платы MS-V341",
     "Boardview видеокарты RX580 RX570",
     "Дамп BIOS видеокарты RX580",
-    "Схема видеокарты"
+    "Схема видеокарты",
+    "Схема и boardview платы",
+    "Boardview для платы MS-V341",
+    "Boardview для видеокарты MSI",
+    "Схема и бордвир видеокарты",
+    "Boardview видеокарты",
+    "Boardview для видеокарты"
    ],
    "post_ids": [
-    11725,
-    11726,
-    11727,
-    11728,
-    11729,
-    11730
+    14917,
+    14918,
+    14919,
+    14920,
+    14921,
+    14922,
+    14923,
+    14924,
+    14925,
+    14926,
+    14927,
+    14928,
+    14929,
+    14930,
+    14931,
+    14932,
+    14933,
+    14934,
+    14935,
+    14936,
+    14937,
+    14938
    ]
   },
   "IPM41D3": {
@@ -143956,7 +145482,8 @@
   "H110MCS": {
    "board": "H110M-CS",
    "models": [
-    "H110M-CS"
+    "H110M-CS",
+    "ASUS H110M-CS"
    ],
    "files": [
     {
@@ -143965,14 +145492,24 @@
      "kind": "bios",
      "rev": "",
      "sha": "fb9d3d060a92a733fdbac8cadf76cffc5de3b79296c23c50c8c4ced8934206ab",
-     "msg_id": 6782
+     "msg_id": 14679
+    },
+    {
+     "name": "ASUS H110M-CS_1.02 (BDV) (.FZ).rar",
+     "size": 164167,
+     "kind": "boardview",
+     "rev": "REV 1.02",
+     "sha": "6ec53e89481606b09171fe192fe4e3ed5e39b5ecb5502a10f03514a692e25b2c",
+     "msg_id": 14680
     }
    ],
    "notes": [
-    "Дамп BIOS материнской платы"
+    "Дамп BIOS материнской платы",
+    "Boardview материнской платы"
    ],
    "post_ids": [
-    6782
+    14679,
+    14680
    ]
   },
   "BA4101223A": {
@@ -147081,14 +148618,34 @@
      "kind": "boardview",
      "rev": "REV 1",
      "sha": "22223507fe6cde3a72b65ef0d3ac94d639d925c78bd91ac93f0042d47d8caa0a",
-     "msg_id": 7041
+     "msg_id": 14613
+    },
+    {
+     "name": "H61M-AG_M33AAG_DP_MB_1.01A (BDV) (FZ) .rar",
+     "size": 179167,
+     "kind": "boardview",
+     "rev": "REV 1.01A",
+     "sha": "5e5a6f91722f876b7af8f98239ee3ef9fa94abd2359d21df823abef016fba803",
+     "msg_id": 14614
+    },
+    {
+     "name": "H61M-AG_M33AAG_DP_MB_1.01B (BDV) (FZ).rar",
+     "size": 179043,
+     "kind": "boardview",
+     "rev": "REV 1.01B",
+     "sha": "179d26884501507e299c86bdd7cfa8795d7a8c3ee9ab8aa96226ff573b77aef6",
+     "msg_id": 14615
     }
    ],
    "notes": [
-    "Boardview file"
+    "Boardview file",
+    "Boardview материнской платы",
+    "Boardview платы H61M-AG"
    ],
    "post_ids": [
-    7041
+    14613,
+    14614,
+    14615
    ]
   },
   "H61ME": {
@@ -150094,7 +151651,8 @@
   "GAZ77XD3H": {
    "board": "GA-Z77X-D3H",
    "models": [
-    "Gigabyte GA-Z77X-D3H"
+    "Gigabyte GA-Z77X-D3H",
+    "GA-Z77X-D3H"
    ],
    "files": [
     {
@@ -150103,7 +151661,39 @@
      "kind": "bios",
      "rev": "REV R1.03",
      "sha": "f7a185bb64e3e4b88c1ceaf9e9ec306934f738d33d7954e98ae2a901f4162137",
-     "msg_id": 8487
+     "msg_id": 15011
+    },
+    {
+     "name": "Gigabyte GA-Z77X-D3H Rev 1.01 PDF .rar",
+     "size": 1020602,
+     "kind": "schematic",
+     "rev": "REV 1.01",
+     "sha": "6057ebe830ee5150b1dde282a329856c55856b9166ddf0a88637c997573bc664",
+     "msg_id": 15012
+    },
+    {
+     "name": "Gigabyte GA-Z77X-D3H Rev1.02 PDF .rar",
+     "size": 1020613,
+     "kind": "schematic",
+     "rev": "REV 1.02",
+     "sha": "b50e7a32148fbb251a7331d9a4d08d6639810fa40a12ffdd03fa29511bf22695",
+     "msg_id": 15013
+    },
+    {
+     "name": "Gigabyte GA-Z77X-D3H Rev1.1 PDF .rar",
+     "size": 1023394,
+     "kind": "schematic",
+     "rev": "REV 1.1",
+     "sha": "2d599749cd72a8dd50712e1d1bdfed6e7460e9ac7154e7adb92a0c08173002b3",
+     "msg_id": 15014
+    },
+    {
+     "name": "Gigabyte GA-Z77X-D3H Rev1.2 PDF .rar",
+     "size": 1006685,
+     "kind": "schematic",
+     "rev": "REV 1.2",
+     "sha": "ee61a45cad4521f9fcf1431bd95174088cf7169d319e7e2cc8a713ec086f131c",
+     "msg_id": 15015
     },
     {
      "name": "GIGABYTE GA-Z77X-D3H R103.rar",
@@ -150111,7 +151701,7 @@
      "kind": "schematic",
      "rev": "REV R103",
      "sha": "bf643837b5c31334995e792d226d4b0049442372651374df96554ef29f29e6fa",
-     "msg_id": 8488
+     "msg_id": 15016
     }
    ],
    "notes": [
@@ -150119,8 +151709,12 @@
     "Схема и boardview"
    ],
    "post_ids": [
-    8487,
-    8488
+    15011,
+    15012,
+    15013,
+    15014,
+    15015,
+    15016
    ]
   },
   "M11AD": {
@@ -155556,7 +157150,8 @@
   "188111": {
    "board": "18811-1",
    "models": [
-    "Inspiron 3195"
+    "Inspiron 3195",
+    "Dell Inspiron 3195"
    ],
    "files": [
     {
@@ -155565,14 +157160,24 @@
      "kind": "schematic",
      "rev": "",
      "sha": "14509d596446c99175dfeb2cdbbc33f05418b2a1eb883d874f200ff2f316765f",
-     "msg_id": 7848
+     "msg_id": 14744
+    },
+    {
+     "name": "Dell Inspiron 3195 2-in-1-18811-1 (BDV) (.CAD).rar",
+     "size": 191631,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "0654ff8af036c8ecaac562e316d33d45a1344acbfaf0bc0f1e8a1004e0f3aa03",
+     "msg_id": 14745
     }
    ],
    "notes": [
-    "Схема и boardview Dell"
+    "Схема и boardview Dell",
+    "Boardview в формате CAD"
    ],
    "post_ids": [
-    7848
+    14744,
+    14745
    ]
   },
   "8201599": {
@@ -155931,7 +157536,8 @@
    "board": "LA-G871P",
    "models": [
     "DELL Latitude 7300",
-    "DELL Latitude 7400"
+    "DELL Latitude 7400",
+    "Latitude 7400"
    ],
    "files": [
     {
@@ -155940,7 +157546,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "e98036055bf818d0d54d31d2dca42d83c3be6248638b31602878b7137972dc23",
-     "msg_id": 9852
+     "msg_id": 14618
     },
     {
      "name": "LA-G871P R10 DELLL atitude 7300 7400 MERION 14ARMB A00. PDF .rar",
@@ -155948,7 +157554,15 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "76f6823867bc9869b62e06d31856d0106ed3ebe8d958621fc7caaa5bce2d96be",
-     "msg_id": 9853
+     "msg_id": 14619
+    },
+    {
+     "name": "DELL Latitude 7400-LA-G871P (BDV) (CAD) .rar",
+     "size": 330250,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "5d27da0c10de08eb583fa2c8ab131d3b3990fdd33210c7a9f58102229c411901",
+     "msg_id": 14620
     },
     {
      "name": "LA-G871P R10-0220.brd.zip",
@@ -155956,17 +157570,19 @@
      "kind": "boardview",
      "rev": "REV 1.0",
      "sha": "8ecbdbc8fb4a7db23aa23b0e08c384485f491f797b0e44471884c62f6c3057a5",
-     "msg_id": 9854
+     "msg_id": 14621
     }
    ],
    "notes": [
     "Схема платы",
-    "Boardview платы"
+    "Boardview платы",
+    "Boardview DELL Latitude 7400"
    ],
    "post_ids": [
-    9852,
-    9853,
-    9854
+    14618,
+    14619,
+    14620,
+    14621
    ]
   },
   "6050A2423901": {
@@ -156233,7 +157849,15 @@
      "kind": "schematic",
      "rev": "",
      "sha": "0022c0844641173841b47ead15850d07355a0ccc40dadd0b46d0ee2a735ea78b",
-     "msg_id": 8629
+     "msg_id": 14687
+    },
+    {
+     "name": "Dell Latitude_7390 - LA-F292P (BAV)  (.CAD).rar",
+     "size": 342465,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "94af0df17ed36001a96efdbb95141411e3c05608060938b6adbb2c12cb7204c3",
+     "msg_id": 14688
     },
     {
      "name": "Dell Latitude_7390 LA-F292P_cad.zip",
@@ -156241,7 +157865,7 @@
      "kind": "boardview",
      "rev": "",
      "sha": "f01100825f0868cd7cfe21c695e9517c97ccbacda54f1d0edc88c30d3ccaf420",
-     "msg_id": 8630
+     "msg_id": 14689
     },
     {
      "name": "Dell Latitude 7390 Compal LA-F292P Rev1.0 Boardview.rar",
@@ -156249,18 +157873,20 @@
      "kind": "boardview",
      "rev": "REV 1.0",
      "sha": "c4b47f30aad68f3a9b8ebeb7924457faea4c8af716040447d6cc41397f71a8d4",
-     "msg_id": 8631
+     "msg_id": 14690
     }
    ],
    "notes": [
     "Boardview file",
     "Схема и boardview платы",
-    "Boardview платы"
+    "Boardview платы",
+    "Бордивью платы LA-F292P"
    ],
    "post_ids": [
-    8629,
-    8630,
-    8631
+    14687,
+    14688,
+    14689,
+    14690
    ]
   },
   "LAC551P": {
@@ -157097,7 +158723,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "2e0945024db5f4c14e7fcba43f352eb98483b775e21a2569c4f0d9a39d903a73",
-     "msg_id": 13667
+     "msg_id": 14759
     },
     {
      "name": "SCHEMATIC LA-G07DP LA-G07EP.rar",
@@ -157105,7 +158731,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "9c03d7a78f7a8ad071af63e4b764c7ceeb7aa8dedd9e4b36d58b64c030fac848",
-     "msg_id": 13668
+     "msg_id": 14760
     },
     {
      "name": "SCHEMATIC LA-G07DP LA-G07EP.rar",
@@ -157113,7 +158739,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "0d8353f81ef5d3ff935f8eebca6a87976cd5d8155f1c3fd7bb0053c9db7590c7",
-     "msg_id": 13669
+     "msg_id": 14761
     },
     {
      "name": "EPK50 LA-G07DP (REV 1.0)pdf.rar",
@@ -157121,7 +158747,15 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "a09ffa966cd1c5a5448c63b559156adbc83b371433dbb3e2d24257fe37d2e077",
-     "msg_id": 13670
+     "msg_id": 14762
+    },
+    {
+     "name": "EPK50 LA-G07DP (REV 1.0) (BDV)(.cad).rar",
+     "size": 212984,
+     "kind": "boardview",
+     "rev": "REV 1.0",
+     "sha": "6e1a66dc757dba0ece29aa53953285239e5f77c75d362631c3717437404356e9",
+     "msg_id": 14763
     },
     {
      "name": "EPK50 LA-G07DP (REV 1.0) (BDV).zip",
@@ -157129,7 +158763,7 @@
      "kind": "boardview",
      "rev": "REV 1.0",
      "sha": "4eecad0e27c35531b2068829c8192661dd240da9f5fd1dada6933929aeb60237",
-     "msg_id": 13671
+     "msg_id": 14764
     }
    ],
    "notes": [
@@ -157137,14 +158771,16 @@
     "Схема и бордвир",
     "Схема EPK50 LA-G07DP",
     "Схема HP 15-DA",
-    "Boardview ноутбука"
+    "Boardview ноутбука",
+    "Boardview платы"
    ],
    "post_ids": [
-    13667,
-    13668,
-    13669,
-    13670,
-    13671
+    14759,
+    14760,
+    14761,
+    14762,
+    14763,
+    14764
    ]
   },
   "LA480": {
@@ -159815,7 +161451,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "451398dff388ffa2ce543a9fc2ba254352b7fe516392098482a0274f1044b561",
-     "msg_id": 11795
+     "msg_id": 14778
     },
     {
      "name": "VALA0 LA-9411P (REV 1.0) (A00) PDF.rar",
@@ -159823,7 +161459,7 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "f7037da46554bf6152531165bc0a6422aa41ede2e73158428bde864ae1654c64",
-     "msg_id": 11796
+     "msg_id": 14779
     },
     {
      "name": "Dell Latitude E6540 LA-9411P BDV.rar",
@@ -159831,18 +161467,28 @@
      "kind": "boardview",
      "rev": "",
      "sha": "f3b428376c67c70a037175a741f1460b1d7816b3ff5fd6d655d464f3ddb1d091",
-     "msg_id": 11797
+     "msg_id": 14780
+    },
+    {
+     "name": "LA-9411P R10-0403 (BDV)(.brd).zip",
+     "size": 18817887,
+     "kind": "boardview",
+     "rev": "REV R10",
+     "sha": "316b4fdfc7f484c5dd5a6427656653c35a972e66505d4a7d612ed803d9275477",
+     "msg_id": 14781
     }
    ],
    "notes": [
     "Boardview для LA-9411P",
     "Схема LA-9411P VALA0",
-    "Схема материнской платы"
+    "Схема материнской платы",
+    "Boardview платы LA-9411P"
    ],
    "post_ids": [
-    11795,
-    11796,
-    11797
+    14778,
+    14779,
+    14780,
+    14781
    ]
   },
   "DA0FJ8MB6F0": {
@@ -165738,7 +167384,8 @@
   "LAB331P": {
    "board": "LA-B331P",
    "models": [
-    "Latitude 7350"
+    "Latitude 7350",
+    "Dell Latitude 7350"
    ],
    "files": [
     {
@@ -165747,14 +167394,24 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "d7ef72dabcb4afcc76ace873a874881dfc008294aa50b7fb84af5cfadafbf749",
-     "msg_id": 9059
+     "msg_id": 14810
+    },
+    {
+     "name": "Dell Latitude 7350 - LA-B331P Boardview (.CAD).rar",
+     "size": 236348,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "d0c4f85931fd5657e6037299b54ab324568484411735e40f6b65b94bf93eaef0",
+     "msg_id": 14811
     }
    ],
    "notes": [
-    "Схема платы"
+    "Схема платы",
+    "Бордвью ноутбука"
    ],
    "post_ids": [
-    9059
+    14810,
+    14811
    ]
   },
   "LA7201P": {
@@ -165975,7 +167632,8 @@
   "MS7529": {
    "board": "MS-7529",
    "models": [
-    "G31TM-P31"
+    "G31TM-P31",
+    "MSI G31TM-P31"
    ],
    "files": [
     {
@@ -165984,7 +167642,15 @@
      "kind": "schematic",
      "rev": "REV 1.1",
      "sha": "173e40ff777bfbf4de6168225b22566e88ae463fc9a9f6e7583d800bfe6b6754",
-     "msg_id": 14553
+     "msg_id": 15066
+    },
+    {
+     "name": "MSI_MS-7529_G31TM-P31_REV_1_6 PDF.rar",
+     "size": 1174185,
+     "kind": "schematic",
+     "rev": "REV 1.6",
+     "sha": "445c09e7cfe1df8492a50b8c608b41fb25de3c34976f4ea3dd6dfa843218dca6",
+     "msg_id": 15067
     },
     {
      "name": "MSI MS-7529 (G31TM-P31) REV 1.6 (BDV) (CAD).rar",
@@ -165992,16 +167658,18 @@
      "kind": "boardview",
      "rev": "REV 1.6",
      "sha": "a6e38e69912bd7f10486b5f797bb2933995bab9c2ec6aff2a2e2c4e5b8fe088a",
-     "msg_id": 14554
+     "msg_id": 15068
     }
    ],
    "notes": [
     "Схема материнской платы MS-7529",
-    "Бордвью платы"
+    "Бордвью платы",
+    "Схема материнской платы"
    ],
    "post_ids": [
-    14553,
-    14554
+    15066,
+    15067,
+    15068
    ]
   },
   "LA5822P": {
@@ -171203,7 +172871,8 @@
   "187241M": {
    "board": "18724-1M",
    "models": [
-    "ThinkPad L390 Yoga"
+    "ThinkPad L390 Yoga",
+    "Lenovo ThinkPad L390"
    ],
    "files": [
     {
@@ -171212,14 +172881,24 @@
      "kind": "schematic",
      "rev": "",
      "sha": "7471be61f40be363ae2cd2f346493e6a87b4b9fc6b42b498946c39cb085229a8",
-     "msg_id": 9812
+     "msg_id": 14816
+    },
+    {
+     "name": "Lenovo ThinkPad L390 - LKL-2 MB 18724-1M PDF .rar",
+     "size": 2861917,
+     "kind": "schematic",
+     "rev": "REV 18724",
+     "sha": "f694779d0b76727bd1c156cf4ebf217a3ff6b85c96a6f4dfd94e5f390c284dbc",
+     "msg_id": 14817
     }
    ],
    "notes": [
-    "Схема материнской платы ноутбука"
+    "Схема материнской платы ноутбука",
+    "Схема и boardview платы"
    ],
    "post_ids": [
-    9812
+    14816,
+    14817
    ]
   },
   "X560UD": {
@@ -172429,22 +174108,34 @@
   },
   "175291": {
    "board": "17529-1",
-   "models": [],
+   "models": [
+    "Dell"
+   ],
    "files": [
+    {
+     "name": "DELL_17529-1 VER A00 PDF .rar",
+     "size": 1788052,
+     "kind": "schematic",
+     "rev": "REV A00",
+     "sha": "a7362eb45a00dec68aac8294c2e9f5a999e6597f14975a62658b439f1f635c49",
+     "msg_id": 14664
+    },
     {
      "name": "17529-1.brd BDV .zip",
      "size": 17518635,
      "kind": "boardview",
      "rev": "",
      "sha": "3db558bd0f1b388d97332583aaf93406700e4faa9bc981a7707d5dd71dc6a921",
-     "msg_id": 9932
+     "msg_id": 14665
     }
    ],
    "notes": [
-    "Boardview платы"
+    "Boardview платы",
+    "Схема и boardview платы"
    ],
    "post_ids": [
-    9932
+    14664,
+    14665
    ]
   },
   "NMB421": {
@@ -175637,22 +177328,34 @@
   },
   "DA0Z8EMB8C0": {
    "board": "DA0Z8EMB8C0",
-   "models": [],
+   "models": [
+    "Quanta Z8E"
+   ],
    "files": [
+    {
+     "name": "Quanta Z8E da0z8emb8c0-c (BDV)(.CAD).zip",
+     "size": 350278,
+     "kind": "boardview",
+     "rev": "REV C",
+     "sha": "0e3212e8a419c870e9230337cfe289c15799c74b74590b33dcb51372261b28b6",
+     "msg_id": 14771
+    },
     {
      "name": "Quanta Z8E_DA0Z8EMB8C0_REV .C_boardview PDF .rar",
      "size": 756054,
      "kind": "boardview",
      "rev": "REV C",
      "sha": "65300c31d10e6e841820d02be81a64e88baa70362a7c20fadcb27f39b31f95a7",
-     "msg_id": 10420
+     "msg_id": 14772
     }
    ],
    "notes": [
-    "Boardview платы Quanta Z8E"
+    "Boardview платы Quanta Z8E",
+    "Boardview платы"
    ],
    "post_ids": [
-    10420
+    14771,
+    14772
    ]
   },
   "Z97DELUXE": {
@@ -178405,7 +180108,15 @@
      "kind": "schematic",
      "rev": "",
      "sha": "869cd6d14d27690c77fd37bb2d0adbe4171331074bd0ae5e56ee9350b6fffef9",
-     "msg_id": 10859
+     "msg_id": 14782
+    },
+    {
+     "name": "GS452 GS552 GS752 NM-C781 (REV 1.0) (BDV)(.TVW).rar",
+     "size": 899820,
+     "kind": "boardview",
+     "rev": "REV 1.0",
+     "sha": "f606324cd798c6357c95438742a5b6bc26fdb16c35032283156d8676bcdd9cc1",
+     "msg_id": 14783
     },
     {
      "name": "GS452 GS552 GS752 NM-C781 (REV 1.0) (BDV).zip",
@@ -178413,16 +180124,18 @@
      "kind": "boardview",
      "rev": "REV 1.0",
      "sha": "5186ef0e1d420daf2fcb8bbfd5d8bb0e2988f1871641f376f4732337bc222411",
-     "msg_id": 10860
+     "msg_id": 14784
     }
    ],
    "notes": [
     "Boardview платы NM-C781",
-    "Схема платы NM-C781"
+    "Схема платы NM-C781",
+    "Boardview для платформы NM-C781"
    ],
    "post_ids": [
-    10859,
-    10860
+    14782,
+    14783,
+    14784
    ]
   },
   "E4120MB": {
@@ -182502,14 +184215,24 @@
      "kind": "schematic",
      "rev": "",
      "sha": "5f8027153371d28f304c2ec9ea49593031de43e12066abdb47cf93a719623fe6",
-     "msg_id": 11428
+     "msg_id": 14662
+    },
+    {
+     "name": "MS16R3 (BDV) (.CAD) .rar",
+     "size": 710799,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "ca789e03a669e2dd041a75c4967e82eabac8ab53cab8187b2c67ecb473fafa69",
+     "msg_id": 14663
     }
    ],
    "notes": [
-    "Схема ноутбука MSI"
+    "Схема ноутбука MSI",
+    "Boardview платы"
    ],
    "post_ids": [
-    11428
+    14662,
+    14663
    ]
   },
   "LAF571P": {
@@ -190783,15 +192506,65 @@
   },
   "MSV372": {
    "board": "MS-V372",
-   "models": [],
+   "models": [
+    "MS-V372"
+   ],
    "files": [
+    {
+     "name": "MS-V372 r5.0 PDF .rar",
+     "size": 1391583,
+     "kind": "schematic",
+     "rev": "REV 372",
+     "sha": "c06a7a61d7be9c98b1185a624855aafef9163717eac40e50ec1541faacd399f6",
+     "msg_id": 14796
+    },
+    {
+     "name": "MS-V372 r5.1 PDF .rar",
+     "size": 1386320,
+     "kind": "schematic",
+     "rev": "REV 372",
+     "sha": "2713bc51fc8a209f165e3e5a21c6f35fbd031ca2471707f67e7918e20a4f9597",
+     "msg_id": 14797
+    },
+    {
+     "name": "MS-V372 r6.0 PDF .rar",
+     "size": 1396462,
+     "kind": "schematic",
+     "rev": "REV 372",
+     "sha": "c9f9276e0b2ff408376c00c95351f47c475a7e31e92a9f41f3a4e347936586c9",
+     "msg_id": 14798
+    },
+    {
+     "name": "MS-V372 r6.1 PDF .rar",
+     "size": 1636393,
+     "kind": "schematic",
+     "rev": "REV 372",
+     "sha": "283e842b264a403fb0d04470a60980cd7723b5bcfab6fd8bc4238ffb612daf7a",
+     "msg_id": 14799
+    },
+    {
+     "name": "MS-V372 r7.0 PDF .rar",
+     "size": 2471976,
+     "kind": "schematic",
+     "rev": "REV 372",
+     "sha": "ee384dc74a498baccaaa0529eaadf4303078dc184efbad3b897011c86bf52a01",
+     "msg_id": 14800
+    },
+    {
+     "name": "MS-V372 r7.1 PDF .rar",
+     "size": 2481605,
+     "kind": "schematic",
+     "rev": "REV 372",
+     "sha": "6791afb5889676c842724b4dc470b6a3e73446ed8e53e1126787991bdd17a112",
+     "msg_id": 14801
+    },
     {
      "name": "MS-V372 r1.0 boardview.rar",
      "size": 1349763,
      "kind": "boardview",
      "rev": "REV 372",
      "sha": "25bd289a9323d46823a33c69d636cd3b023ff4bc36242b265cbf7c1e9ad54c90",
-     "msg_id": 12630
+     "msg_id": 14802
     },
     {
      "name": "MS-V372 r2.1 boardview.rar",
@@ -190799,15 +192572,61 @@
      "kind": "boardview",
      "rev": "REV 372",
      "sha": "aeabbe84f96cc7d844ab59e1ddafcbc4ff161293bed7a8ba2d8dd5901c1d9647",
-     "msg_id": 12631
+     "msg_id": 14803
+    },
+    {
+     "name": "MS-V372 r6.1 (BV)(.CAD).rar",
+     "size": 936926,
+     "kind": "boardview",
+     "rev": "REV 372",
+     "sha": "2a5de385352f40e5c1c21db39da967ea4779378961caf94adb8305be4548a9bd",
+     "msg_id": 14804
+    },
+    {
+     "name": "MS-V372 r7.0 (BV)(.CAD).rar",
+     "size": 1025371,
+     "kind": "boardview",
+     "rev": "REV 372",
+     "sha": "8793fb95b7a8d0bf24940137104b8f45ceb42fc39f829e2e0e63eb25bbd7701e",
+     "msg_id": 14805
+    },
+    {
+     "name": "MS-V372 r7.1 (BDV) (.CAD).rar",
+     "size": 1073573,
+     "kind": "boardview",
+     "rev": "REV 372",
+     "sha": "2622a81215312416fd208791555e8c2a41889b085fb3a9d3abdc3eec66eae9c5",
+     "msg_id": 14806
+    },
+    {
+     "name": "MS-V372 r8.0 (BDV) (.CAD).rar",
+     "size": 1348610,
+     "kind": "boardview",
+     "rev": "REV 372",
+     "sha": "2704ff4e8dd607dedc31e869d3b12679bbb4cf159a7fc1047be83db4d04b542c",
+     "msg_id": 14807
     }
    ],
    "notes": [
-    "Boardview видеокарты"
+    "Boardview видеокарты",
+    "Схема видеокарты PDF",
+    "Схема и boardview видеокарты",
+    "Схема видеокарты",
+    "Бордвью видеокарты"
    ],
    "post_ids": [
-    12630,
-    12631
+    14796,
+    14797,
+    14798,
+    14799,
+    14800,
+    14801,
+    14802,
+    14803,
+    14804,
+    14805,
+    14806,
+    14807
    ]
   },
   "MSV371": {
@@ -192752,23 +194571,34 @@
    "board": "NM-C631",
    "models": [
     "GL4A0",
-    "GL5A0"
+    "GL5A0",
+    "Thinkpad L14 GEN 1"
    ],
    "files": [
+    {
+     "name": "Thinkpad L14 GEN 1 - GL40-GL5A0 NM-C631 BoardView PDF.rar",
+     "size": 639044,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "ab925976a933e98ee08af09c31f2a1abb5aabe5fa18201d84e4300ac04d2fd68",
+     "msg_id": 14813
+    },
     {
      "name": "GL4A0 GL5A0 NM-C631 REV 1.0 PDF.rar",
      "size": 3449396,
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "8724eb0fcb5ba3811fe5546934c238025e25fb6f30600ecb577564d0681f6963",
-     "msg_id": 13018
+     "msg_id": 14814
     }
    ],
    "notes": [
-    "Схема и boardview"
+    "Схема и boardview",
+    "Схема и boardview платы"
    ],
    "post_ids": [
-    13018
+    14813,
+    14814
    ]
   },
   "UX31A2MB": {
@@ -194333,7 +196163,8 @@
   "GTX7502GD5": {
    "board": "GTX750-2GD5",
    "models": [
-    "GTX750-2GD5"
+    "GTX750-2GD5",
+    "GTX 750"
    ],
    "files": [
     {
@@ -194342,14 +196173,24 @@
      "kind": "boardview",
      "rev": "",
      "sha": "bf32d7fd74e892a1e8305f820880456d24342dfe5f7a53576487809ed7926dc3",
-     "msg_id": 13338
+     "msg_id": 14606
+    },
+    {
+     "name": "GTX750-2GD5_DP_CARD_1.00 (BV)(FZ).rar",
+     "size": 100003,
+     "kind": "boardview",
+     "rev": "REV 1.00",
+     "sha": "392c9c64cc73d2b563f0b3b9afdb7efa61a2d1af668736f6d43ee54995b15f8e",
+     "msg_id": 14607
     }
    ],
    "notes": [
-    "Boardview видеокарты GTX750"
+    "Boardview видеокарты GTX750",
+    "Boardview платы видеокарты"
    ],
    "post_ids": [
-    13338
+    14606,
+    14607
    ]
   },
   "GTX750DF2GD5": {
@@ -201098,14 +202939,24 @@
      "kind": "boardview",
      "rev": "REV 1.0",
      "sha": "0919f7e1b584a54e6269bb5bd9c9c40cd699f02a52064987b6d0d243a18489b6",
-     "msg_id": 14262
+     "msg_id": 14737
+    },
+    {
+     "name": "GPT52 LA-K201P (REV 1.0) (BDV)(.CAD).zip",
+     "size": 287818,
+     "kind": "boardview",
+     "rev": "REV 1.0",
+     "sha": "bc90da2d97a8c711fbbb70d686d1fc8b3d7a0fad22919396bdc5a94cb4184d16",
+     "msg_id": 14738
     }
    ],
    "notes": [
-    "Схема и boardview"
+    "Схема и boardview",
+    "Boardview платы"
    ],
    "post_ids": [
-    14262
+    14737,
+    14738
    ]
   },
   "MS16L41": {
@@ -201723,23 +203574,34 @@
   "DAZ8IAMBAC0": {
    "board": "DAZ8IAMBAC0",
    "models": [
-    "Quanta Z8IA"
+    "Quanta Z8IA",
+    "TM P214"
    ],
    "files": [
+    {
+     "name": "TM P214 - DAZ8IAMBAC0 -Z8IA-ZAIA Z8I PDF .rar",
+     "size": 1743564,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "9e93496cdd431b7086d535ce42c7559eeffa6cd9f6c1b11f4456c06e589c1497",
+     "msg_id": 14731
+    },
     {
      "name": "Quanta Z8IA_ZAIA DAZ8IAMBAC0 rev 1A PDF .rar",
      "size": 1743555,
      "kind": "schematic",
      "rev": "REV 1A",
      "sha": "932673a2475428270fc69c331347837228e911b000f856a9cc7671babb457368",
-     "msg_id": 14385
+     "msg_id": 14732
     }
    ],
    "notes": [
-    "Схема платы"
+    "Схема платы",
+    "Схема ноутбука"
    ],
    "post_ids": [
-    14385
+    14731,
+    14732
    ]
   },
   "DAG7ALMB8C0": {
@@ -202329,14 +204191,24 @@
      "kind": "boardview",
      "rev": "",
      "sha": "4ebb4a2af00935ccef56fa4920ea99c0aa16789fd21b64e4eb914b46ba067d2d",
-     "msg_id": 14548
+     "msg_id": 14677
+    },
+    {
+     "name": "X441NC (BDV) (.FZ) .rar",
+     "size": 147748,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "6f0154175a6b24254ca2543650f1a070eb9fb71dd652090e6803c1cec397d530",
+     "msg_id": 14678
     }
    ],
    "notes": [
-    "Бордвью платы"
+    "Бордвью платы",
+    "Boardview материнской платы"
    ],
    "post_ids": [
-    14548
+    14677,
+    14678
    ]
   },
   "MS7881": {
@@ -202668,6 +204540,2127 @@
    ],
    "post_ids": [
     14605
+   ]
+  },
+  "GTX7454GD3": {
+   "board": "GTX745-4GD3",
+   "models": [
+    "GTX 745"
+   ],
+   "files": [
+    {
+     "name": "GTX745-4GD3_DP_CARD_1.0A (BV)(FZ).rar",
+     "size": 91137,
+     "kind": "boardview",
+     "rev": "REV 1.0A",
+     "sha": "8c2fe516b19f8641e26743076040ab1ac1023f3180c05f2e1fe2e8a1d40ca9a4",
+     "msg_id": 14608
+    }
+   ],
+   "notes": [
+    "Boardview платы видеокарты"
+   ],
+   "post_ids": [
+    14608
+   ]
+  },
+  "GT6X0": {
+   "board": "GT6X0",
+   "models": [
+    "GT 600"
+   ],
+   "files": [
+    {
+     "name": "GT6X0_DP_1.02 (BV)(FZ).rar",
+     "size": 93366,
+     "kind": "boardview",
+     "rev": "REV 1.02",
+     "sha": "01e0249c6e4fdf57ee819e1b23da0c193258a06f3ae88b3facf41d558f2453a7",
+     "msg_id": 14609
+    }
+   ],
+   "notes": [
+    "Boardview платы видеокарты"
+   ],
+   "post_ids": [
+    14609
+   ]
+  },
+  "H61MAG2": {
+   "board": "H61M-AG2",
+   "models": [
+    "M32AA1"
+   ],
+   "files": [
+    {
+     "name": "H61M-AG2_M32AA1_DP_MB_1.00 (BDV) (FZ).rar",
+     "size": 164254,
+     "kind": "boardview",
+     "rev": "REV 1.00",
+     "sha": "ab73e746f9b5a9a8adca430c036c859cbdbebba4f66dbe9ab7a03e8adfd8bf0a",
+     "msg_id": 14610
+    }
+   ],
+   "notes": [
+    "Boardview материнской платы"
+   ],
+   "post_ids": [
+    14610
+   ]
+  },
+  "H61MAS": {
+   "board": "H61M-AS",
+   "models": [],
+   "files": [
+    {
+     "name": "H61M-AS_M32AAS_DP_MB_1.01 (BDV) (FZ).rar",
+     "size": 163107,
+     "kind": "boardview",
+     "rev": "REV 1.01",
+     "sha": "44bd79e745fe04d3fd71a32af1d5d49396735b910580cf2f07cce071ff2a7a54",
+     "msg_id": 14616
+    }
+   ],
+   "notes": [
+    "Boardview платы H61M-AS"
+   ],
+   "post_ids": [
+    14616
+   ]
+  },
+  "GAH55MUSB3P": {
+   "board": "GA-H55M-USB3P",
+   "models": [],
+   "files": [
+    {
+     "name": "GA-H55M-USB3P r10 PDF .rar",
+     "size": 3258495,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "c9d06237d7e2decbeabf39a0109f1b25646154ce667cfea3caac296f7a6097cb",
+     "msg_id": 14617
+    }
+   ],
+   "notes": [
+    "Схема и boardview GA-H55M-USB3P"
+   ],
+   "post_ids": [
+    14617
+   ]
+  },
+  "X552": {
+   "board": "X552",
+   "models": [
+    "X552"
+   ],
+   "files": [
+    {
+     "name": "ASUS X552 PDF .rar",
+     "size": 1835322,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "c53b0a39d0555873bd19e2b65537570ffe89abe7d6a0b52710eaca3103528cdd",
+     "msg_id": 14622
+    }
+   ],
+   "notes": [
+    "Схема ноутбука ASUS X552"
+   ],
+   "post_ids": [
+    14622
+   ]
+  },
+  "H87ME": {
+   "board": "H87M-E",
+   "models": [
+    "H87M-E"
+   ],
+   "files": [
+    {
+     "name": "H87M-E_1.03 (BDV) (FZ) .rar",
+     "size": 163764,
+     "kind": "boardview",
+     "rev": "REV 1.03",
+     "sha": "0c7acc80f12c65f92aacfa2a2fbc48bda017076c067159255081be3dea6bf0fb",
+     "msg_id": 14653
+    },
+    {
+     "name": "H87M-E_1.03A (BDV) (FZ) .rar",
+     "size": 163293,
+     "kind": "boardview",
+     "rev": "REV 1.03A",
+     "sha": "8b0a04176dcb592521ade08e12b23b4c59c951d4e222c026a64efe157727f3da",
+     "msg_id": 14654
+    }
+   ],
+   "notes": [
+    "Boardview для материнской платы"
+   ],
+   "post_ids": [
+    14653,
+    14654
+   ]
+  },
+  "H87MPLUS": {
+   "board": "H87M-PLUS",
+   "models": [
+    "H87M-PLUS"
+   ],
+   "files": [
+    {
+     "name": "H87M-PLUS_1.03 (BDV) (FZ) .rar",
+     "size": 176478,
+     "kind": "boardview",
+     "rev": "REV 1.03",
+     "sha": "5e9d911251221239cbd370424bff35c6550f7800425a77840629f05f550f5f97",
+     "msg_id": 14650
+    },
+    {
+     "name": "H87M-PLUS_1.04 (BDV) (FZ) .rar",
+     "size": 176323,
+     "kind": "boardview",
+     "rev": "REV 1.04",
+     "sha": "ccf625a8a2c349238ab70b251c9e4e60f0f7e80d956606fdc278d1d2a2876774",
+     "msg_id": 14651
+    },
+    {
+     "name": "H87M-PLUS_1.04A (BDV) (FZ).rar",
+     "size": 176244,
+     "kind": "boardview",
+     "rev": "REV 1.04A",
+     "sha": "43f30f01d9cdfb1b21e0d4c3d405801c40c84234f32e82e0200e65d932a63be9",
+     "msg_id": 14652
+    }
+   ],
+   "notes": [
+    "Boardview для материнской платы"
+   ],
+   "post_ids": [
+    14650,
+    14651,
+    14652
+   ]
+  },
+  "82001779": {
+   "board": "820-01779",
+   "models": [
+    "P7G"
+   ],
+   "files": [
+    {
+     "name": "P7G_N14F4703_F4712F4703_F4712820_01779_03_PVT_BDV_BRD_.rar",
+     "size": 254263,
+     "kind": "boardview",
+     "rev": "REV 03",
+     "sha": "a6fdfa83d71e487ff3c711d5d0491c22b3a99b1a6d1867966bb1f11de9475545",
+     "msg_id": 14655
+    }
+   ],
+   "notes": [
+    "Boardview платы P7G"
+   ],
+   "post_ids": [
+    14655
+   ]
+  },
+  "05104705": {
+   "board": "051-04705",
+   "models": [
+    "J185"
+   ],
+   "files": [
+    {
+     "name": "j185_mlb_navi14_051-04705_1.18.0 PDF .rar",
+     "size": 3403894,
+     "kind": "schematic",
+     "rev": "REV 1.18.0",
+     "sha": "e3c6ee37e9eca21c402089f4386d422428186f5d955b05f37f0a6cfb8aef5817",
+     "msg_id": 14656
+    }
+   ],
+   "notes": [
+    "Схема и boardview платы Navi14"
+   ],
+   "post_ids": [
+    14656
+   ]
+  },
+  "05104826": {
+   "board": "051-04826",
+   "models": [
+    "J185"
+   ],
+   "files": [
+    {
+     "name": "j185_mlb_navi10_051-04826_4.0.0 PDF .rar",
+     "size": 3839999,
+     "kind": "schematic",
+     "rev": "REV 4.0.0",
+     "sha": "e9589a5224f094575ebd4a4f14b5ee993ceb822e9513084778c810af781b4f37",
+     "msg_id": 14657
+    }
+   ],
+   "notes": [
+    "Схема и boardview платы Navi10"
+   ],
+   "post_ids": [
+    14657
+   ]
+  },
+  "82001823": {
+   "board": "820-01823",
+   "models": [
+    "P7G"
+   ],
+   "files": [
+    {
+     "name": "P7G N10(F4701-F4702(820-01823_04)-PVT) (BDV) (BRD) .rar",
+     "size": 248426,
+     "kind": "boardview",
+     "rev": "REV PVT",
+     "sha": "fbe8f6e7f9ec19b2d7bbc379a76e92ca527d8be2697dcaba64b42d914b7a361b",
+     "msg_id": 14658
+    }
+   ],
+   "notes": [
+    "Boardview и схема платы"
+   ],
+   "post_ids": [
+    14658
+   ]
+  },
+  "F1A75IDELUXE": {
+   "board": "F1A75-I-DELUXE",
+   "models": [
+    "F1A75-I DELUXE"
+   ],
+   "files": [
+    {
+     "name": "F1A75-I_DELUXE_1.01AX (BDV) (.FZ) .rar",
+     "size": 138303,
+     "kind": "boardview",
+     "rev": "REV 1.01AX",
+     "sha": "caee93687e0497ab402a49948a1464379d47a641f8c258364e760ad41115520c",
+     "msg_id": 14666
+    }
+   ],
+   "notes": [
+    "Boardview платы"
+   ],
+   "post_ids": [
+    14666
+   ]
+  },
+  "M4A78E": {
+   "board": "M4A78-E",
+   "models": [
+    "M4A78-E"
+   ],
+   "files": [
+    {
+     "name": "M4A78-E_1.01GAX (BDV) (.FZ) .rar",
+     "size": 170040,
+     "kind": "boardview",
+     "rev": "REV 1.01GAX",
+     "sha": "6b5f87dd5e48f7a2c1276a70fa8152ea24c3899f40d57ed2153897a4206ff81f",
+     "msg_id": 14667
+    }
+   ],
+   "notes": [
+    "Boardview платы"
+   ],
+   "post_ids": [
+    14667
+   ]
+  },
+  "M4A87TD": {
+   "board": "M4A87TD",
+   "models": [
+    "M4A87TD"
+   ],
+   "files": [
+    {
+     "name": "M4A87TD_1.01GAX  (BDV) (.FZ) .rar",
+     "size": 163829,
+     "kind": "boardview",
+     "rev": "REV 1.01GAX",
+     "sha": "f608094141b4296bd7d72a421e826ac20c3b066b59b59ead5e85315d663acb7f",
+     "msg_id": 14668
+    }
+   ],
+   "notes": [
+    "Boardview платы"
+   ],
+   "post_ids": [
+    14668
+   ]
+  },
+  "M4A89GTDPRO": {
+   "board": "M4A89GTD-PRO",
+   "models": [
+    "M4A89GTD PRO"
+   ],
+   "files": [
+    {
+     "name": "M4A89GTD_PRO_1.01GAX  (BDV) (.FZ) .rar",
+     "size": 191376,
+     "kind": "boardview",
+     "rev": "REV 1.01GAX",
+     "sha": "03735283ed13c0f2a8ef49dd2be3afd1add3ce2b783a22abcf0b8d37c042e3cd",
+     "msg_id": 14669
+    }
+   ],
+   "notes": [
+    "Boardview платы"
+   ],
+   "post_ids": [
+    14669
+   ]
+  },
+  "M4A785TDVEVO": {
+   "board": "M4A785TD-V-EVO",
+   "models": [
+    "M4A785TD-V EVO"
+   ],
+   "files": [
+    {
+     "name": "M4A785TD-V_EVO_1.01GAX  (BDV) (.FZ) .rar",
+     "size": 179792,
+     "kind": "boardview",
+     "rev": "REV 1.01GAX",
+     "sha": "3527b40a1ee65a817d26f5658ec8bf3aee2e64e3b0ec59bb97f29f2464a33be5",
+     "msg_id": 14670
+    }
+   ],
+   "notes": [
+    "Boardview материнской платы"
+   ],
+   "post_ids": [
+    14670
+   ]
+  },
+  "152921": {
+   "board": "15292-1",
+   "models": [
+    "Acer VN7-592G"
+   ],
+   "files": [
+    {
+     "name": "ACER VN7-592G 15292-1 PDF.rar",
+     "size": 3860146,
+     "kind": "schematic",
+     "rev": "REV N7",
+     "sha": "5a55b449583e52232e96114b9d628b20930fad93d80dc7fbb16947acfa0c7c32",
+     "msg_id": 14671
+    }
+   ],
+   "notes": [
+    "Схема и boardview ноутбука"
+   ],
+   "post_ids": [
+    14671
+   ]
+  },
+  "LAC611P": {
+   "board": "LA-C611P",
+   "models": [],
+   "files": [
+    {
+     "name": "LA-C611P R10 PDF .rar",
+     "size": 2320277,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "2d2ca83ac0c40e040c02b5a472ca60e27f6b1aab2fa4f4086975d2688a149ad8",
+     "msg_id": 14681
+    },
+    {
+     "name": "COMPAL LA-C611P R10 (BDV).rar",
+     "size": 364958,
+     "kind": "boardview",
+     "rev": "REV 1.0",
+     "sha": "6beed2965b23965a816c5cd8322eec87ff4765eeb7a7108ccb1c9f544a52e261",
+     "msg_id": 14682
+    }
+   ],
+   "notes": [
+    "Boardview платы Compal",
+    "Схема платы Compal"
+   ],
+   "post_ids": [
+    14681,
+    14682
+   ]
+  },
+  "PRIMEH410M": {
+   "board": "PRIME-H410M",
+   "models": [
+    "PRIME H410M"
+   ],
+   "files": [
+    {
+     "name": "ASUS PRIME H410M-(BDV) (CAD).rar",
+     "size": 236033,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "f164bae6bdf3256c478a1c1336f723b5a167d27b2e8278ff473caf40bc29c315",
+     "msg_id": 14685
+    }
+   ],
+   "notes": [
+    "Boardview материнской платы Asus"
+   ],
+   "post_ids": [
+    14685
+   ]
+  },
+  "PRIMEZ270AR": {
+   "board": "PRIME-Z270-AR",
+   "models": [
+    "Asus PRIME-Z270-AR"
+   ],
+   "files": [
+    {
+     "name": "Asus PRIME-Z270-AR Repair Guide PDF.rar",
+     "size": 1592293,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "766a890f173029a55435361c7c9e03064c7c5c9cf4d956073a62610eb80d7d55",
+     "msg_id": 14686
+    }
+   ],
+   "notes": [
+    "Комплект документации, схема и бордивью"
+   ],
+   "post_ids": [
+    14686
+   ]
+  },
+  "122531M": {
+   "board": "12253-1M",
+   "models": [
+    "Acer Aspire E1-522"
+   ],
+   "files": [
+    {
+     "name": "Acer_Aspire_E1_522_EG50_KB_MB_12253_1M_48_4ZK05_01M_Wistron_Corporation.rar",
+     "size": 1221418,
+     "kind": "schematic",
+     "rev": "REV 12253",
+     "sha": "7314e23f9b9663a3d1477de62b6d19413c71939a9c1c180ff817cf618e1148c9",
+     "msg_id": 14691
+    },
+    {
+     "name": "ACER EG50-KB 12253-1M (BDV)(.BRD) .rar",
+     "size": 111593,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "230754657c6c1243e75f135ca753a51dfbd5116667cf6ec4b974d27b3c6a91d3",
+     "msg_id": 14692
+    }
+   ],
+   "notes": [
+    "Boardview платы EG50-KB",
+    "Схема платы EG50-KB"
+   ],
+   "post_ids": [
+    14691,
+    14692
+   ]
+  },
+  "IG31KM7S": {
+   "board": "IG31K-M7S",
+   "models": [],
+   "files": [
+    {
+     "name": "BIOSTAR IG31K-M7S-V6.2S PDF .rar",
+     "size": 998735,
+     "kind": "schematic",
+     "rev": "REV 6",
+     "sha": "16fc54047be2cdbbd56f3b396fad78976192060249c56694444d2d6bea4374a7",
+     "msg_id": 14693
+    }
+   ],
+   "notes": [
+    "Схема материнской платы Biostar"
+   ],
+   "post_ids": [
+    14693
+   ]
+  },
+  "A78DDM2T": {
+   "board": "A78DD-M2T",
+   "models": [
+    "Biostar A78DD-M2T"
+   ],
+   "files": [
+    {
+     "name": "biostar A78DD-M2T PDF .rar",
+     "size": 932060,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "923bf2cd3679e3689dbd74979e6572ae5abfa4bc5ed819622de7a0b6235e13ea",
+     "msg_id": 14700
+    }
+   ],
+   "notes": [
+    "Схема и boardview"
+   ],
+   "post_ids": [
+    14700
+   ]
+  },
+  "I915PA7": {
+   "board": "I915P-A7",
+   "models": [
+    "Biostar I915P-A7"
+   ],
+   "files": [
+    {
+     "name": "biostar I915P-A7_combo_v10 PDF .rar",
+     "size": 876929,
+     "kind": "schematic",
+     "rev": "REV V1.0",
+     "sha": "1f562a20fbe0418d760b25408acdd9c0ebe7b5b0f9448b9043ef02526a1acb47",
+     "msg_id": 14701
+    }
+   ],
+   "notes": [
+    "Схема и boardview"
+   ],
+   "post_ids": [
+    14701
+   ]
+  },
+  "IG41BM7S": {
+   "board": "IG41B-M7S",
+   "models": [
+    "Biostar IG41B-M7S"
+   ],
+   "files": [
+    {
+     "name": "BIOSTAR IG41B-M7S PDF .rar",
+     "size": 1011949,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "9e5cd23612a4c184f8a5784493226132797dd815b9028dd379b126ac676f7b52",
+     "msg_id": 14702
+    }
+   ],
+   "notes": [
+    "Схема и boardview"
+   ],
+   "post_ids": [
+    14702
+   ]
+  },
+  "P4M8PM7": {
+   "board": "P4M8P-M7",
+   "models": [
+    "Biostar P4M8P-M7"
+   ],
+   "files": [
+    {
+     "name": "biostar P4M8P-M7 V8_0 PDF .rar",
+     "size": 851476,
+     "kind": "schematic",
+     "rev": "REV V8.0",
+     "sha": "afa41527259db80106096cd063eff7c043fc545dee6bf00500eb7ae5f90d6309",
+     "msg_id": 14703
+    }
+   ],
+   "notes": [
+    "Схема и boardview"
+   ],
+   "post_ids": [
+    14703
+   ]
+  },
+  "U8798PV13": {
+   "board": "U8798PV13",
+   "models": [],
+   "files": [
+    {
+     "name": "biostar U8798PV13 PDF .rar",
+     "size": 841876,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "c2b6f2facc332fd4035e9fddfb6289a333890508dea59e6de5971f87cab93879",
+     "msg_id": 14706
+    }
+   ],
+   "notes": [
+    "Схема Biostar"
+   ],
+   "post_ids": [
+    14706
+   ]
+  },
+  "DAD91AMB6E0": {
+   "board": "DAD91AMB6E0",
+   "models": [
+    "HP Pavilion X2 10-P"
+   ],
+   "files": [
+    {
+     "name": "QUANTA D91A DAD91AMB6E0 REV 1A (HP PAVILION X2 10-P) PDF .rar",
+     "size": 916453,
+     "kind": "schematic",
+     "rev": "REV 1A",
+     "sha": "f8ed8d030895113451a6a3632f829dc02e085e15375f1fd2fd8f2c3629d82766",
+     "msg_id": 14707
+    },
+    {
+     "name": "HP Pavilion X210-P Qanta D91A (BDV) (.brd).zip",
+     "size": 101051,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "e5d0afbafdf6fb8a210b0395a65f3eb2551e9f3a266c69ec5dc7e2dc7d92925c",
+     "msg_id": 14708
+    }
+   ],
+   "notes": [
+    "Схема и boardview Quanta D91A",
+    "Boardview HP Pavilion X2"
+   ],
+   "post_ids": [
+    14707,
+    14708
+   ]
+  },
+  "69N0JGM10B01P": {
+   "board": "69N0JGM10B01P",
+   "models": [
+    "ASUS B43J"
+   ],
+   "files": [
+    {
+     "name": "ASUS B43J 69N0JGM10B01P 69N0JGM10B11P R2.0 (BDV).zip",
+     "size": 1482031,
+     "kind": "boardview",
+     "rev": "REV R2.0",
+     "sha": "bdde2600c2400010cecebcadaef63118b8994e9178b7a453dcdb1b75b1765b4f",
+     "msg_id": 14715
+    }
+   ],
+   "notes": [
+    "Boardview для материнской платы ASUS"
+   ],
+   "post_ids": [
+    14715
+   ]
+  },
+  "B43JRG": {
+   "board": "ASUS B43J-RG",
+   "models": [
+    "ASUS B43J-RG"
+   ],
+   "files": [
+    {
+     "name": "Asus B43J-RG PDF .rar",
+     "size": 608500,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "3c53f7dfa2d6097df1baa4ffc0b0002a67bc8f98749dced5c81670a1187a894e",
+     "msg_id": 14720
+    }
+   ],
+   "notes": [
+    "Схема ноутбука ASUS"
+   ],
+   "post_ids": [
+    14720
+   ]
+  },
+  "B43MB": {
+   "board": "B43-MB",
+   "models": [
+    "ASUS B43"
+   ],
+   "files": [
+    {
+     "name": "B43_MB_2.0 (BDV) (.FZ).rar",
+     "size": 415122,
+     "kind": "boardview",
+     "rev": "REV 2.0",
+     "sha": "7c6a1d6d093f2dcb7936ccc591e470ae3766a6391593ed1b7d83e5e6162e2656",
+     "msg_id": 14721
+    }
+   ],
+   "notes": [
+    "Boardview материнской платы"
+   ],
+   "post_ids": [
+    14721
+   ]
+  },
+  "6050A2454801": {
+   "board": "6050A2454801",
+   "models": [],
+   "files": [
+    {
+     "name": "RKY15HR-6050A2454801-MB-A01 PDF.rar",
+     "size": 891219,
+     "kind": "schematic",
+     "rev": "REV A01",
+     "sha": "bb7de84dbf732c301f67afd47c1262020894297570521ea0c0499b35c5b4a498",
+     "msg_id": 14722
+    },
+    {
+     "name": "RKY15HR-6050A2454801-MB-A01 (BDV) (.BRD) .rar",
+     "size": 119861,
+     "kind": "boardview",
+     "rev": "REV A01",
+     "sha": "c84f4b89d865319cc4cb2bf17f09906839aa355776522b779e6d4391d4981ef6",
+     "msg_id": 14723
+    }
+   ],
+   "notes": [
+    "Boardview платы RKY15HR",
+    "Схема платы RKY15HR"
+   ],
+   "post_ids": [
+    14722,
+    14723
+   ]
+  },
+  "MS7681": {
+   "board": "MS-7681",
+   "models": [],
+   "files": [
+    {
+     "name": "MSI MS-7681 REV 0A PDF.rar",
+     "size": 1694444,
+     "kind": "schematic",
+     "rev": "REV 0A",
+     "sha": "16d34382abe6baea0db2e55cbe4115aaeb2dd29289f780360e5ff9b30d30448c",
+     "msg_id": 14724
+    },
+    {
+     "name": "MSI 7681-2.01 ICT (BDV) (.CAD) .rar",
+     "size": 828684,
+     "kind": "boardview",
+     "rev": "REV 2.01",
+     "sha": "25ef8ac54b8b8757f03fc02b107b6c29c1a921aff0bb04e467bf91694f9f48e7",
+     "msg_id": 14725
+    }
+   ],
+   "notes": [
+    "Boardview платы MSI",
+    "Схема платы MSI"
+   ],
+   "post_ids": [
+    14724,
+    14725
+   ]
+  },
+  "DA0V02MB6E0": {
+   "board": "DA0V02MB6E0",
+   "models": [
+    "Dell Vostro 3450"
+   ],
+   "files": [
+    {
+     "name": "Dell Vostro 3450 da0v02mb6e0_Quanta_V02A_R01A_DIS_Rev1A PDF .rar",
+     "size": 986097,
+     "kind": "schematic",
+     "rev": "REV 1A",
+     "sha": "d747b18563bcab2b4ca3ac9649d2f74211d527ab17e6fea05d53ff73606c3795",
+     "msg_id": 14729
+    }
+   ],
+   "notes": [
+    "Схема и boardview"
+   ],
+   "post_ids": [
+    14729
+   ]
+  },
+  "DA0Z8IMBAC0": {
+   "board": "DA0Z8IMBAC0",
+   "models": [],
+   "files": [
+    {
+     "name": "Quanta Z8I DA0Z8IMBAC0 Rev C (BDV) (.BRD) .zip",
+     "size": 20932879,
+     "kind": "boardview",
+     "rev": "REV C",
+     "sha": "4ca55b617656599bad58148bc4c947880a856fd114bf9faeda4ddb4d30fd423a",
+     "msg_id": 14730
+    }
+   ],
+   "notes": [
+    "Boardview платы"
+   ],
+   "post_ids": [
+    14730
+   ]
+  },
+  "H97PLUS": {
+   "board": "H97-PLUS",
+   "models": [
+    "ASUS H97-PLUS"
+   ],
+   "files": [
+    {
+     "name": "ASUS_H97-PLUS_1.05 (BDV) (.FZ).rar",
+     "size": 179233,
+     "kind": "boardview",
+     "rev": "REV 1.05",
+     "sha": "9cdb71f4ab4fbbe9791e8c1c86f1eb7d158402417626ebc80df78011e34194a2",
+     "msg_id": 14739
+    },
+    {
+     "name": "ASUS_H97-PLUS_2.01 (BDV) (.FZ).rar",
+     "size": 180249,
+     "kind": "boardview",
+     "rev": "REV 2.01",
+     "sha": "756e2eb338c1809c45bfaf6f618c86b7de65113a9d6891c44f35fd029df450b4",
+     "msg_id": 14740
+    }
+   ],
+   "notes": [
+    "Boardview и схема платы"
+   ],
+   "post_ids": [
+    14739,
+    14740
+   ]
+  },
+  "Z8IC": {
+   "board": "Z8I-C",
+   "models": [],
+   "files": [
+    {
+     "name": "QUANTA Z8I-C (BDV)(.CAD).rar",
+     "size": 351633,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "02096ffabbc48092c05c907e1ba43eea7289cc4a97874f66967bec0d06ff12bd",
+     "msg_id": 14741
+    }
+   ],
+   "notes": [
+    "Boardview и схема платы"
+   ],
+   "post_ids": [
+    14741
+   ]
+  },
+  "82000281A": {
+   "board": "820-00281-A",
+   "models": [
+    "A1707"
+   ],
+   "files": [
+    {
+     "name": "2016-3072-820-00281-A-A1707 SCHEM MLB BAFFIN X363G PDF .rar",
+     "size": 2229225,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "ac21d9c1b9b6c91e80f03775984449fc65423aa715d1e173c77e113fd9eedc87",
+     "msg_id": 14742
+    },
+    {
+     "name": "2016_3072_820_00281_A_A1707_SCHEM_MLB_BAFFIN_X363G_BDV_BRD.rar",
+     "size": 232894,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "77ac474df670086e33ebd302174b87d0601d620ffb5cfedb9556c4bade1c8c03",
+     "msg_id": 14743
+    }
+   ],
+   "notes": [
+    "Boardview и схема MacBook",
+    "Схема платы MacBook"
+   ],
+   "post_ids": [
+    14742,
+    14743
+   ]
+  },
+  "SABERTOOTH990FX": {
+   "board": "SABERTOOTH-990FX",
+   "models": [
+    "SABERTOOTH 990FX",
+    "ASUS SABERTOOTH 990FX"
+   ],
+   "files": [
+    {
+     "name": "SABERTOOTH_990FX_1.01AX (BDV) (.FZ) .rar",
+     "size": 183020,
+     "kind": "boardview",
+     "rev": "REV 1.01AX",
+     "sha": "72cf836e8539353291f3ba621796e649ffa06d56165d7e1d59560905a74cb028",
+     "msg_id": 14749
+    },
+    {
+     "name": "SABERTOOTH_990FX_GEN3_R2.0_1.01AX  (BDV) (.FZ) .rar",
+     "size": 227434,
+     "kind": "boardview",
+     "rev": "REV R2.01.01AX",
+     "sha": "46dccc67611b63e604f3ab86f628bde2a4064879f966c7dd465036a6997ff899",
+     "msg_id": 14750
+    }
+   ],
+   "notes": [
+    "Boardview материнской платы",
+    "Boardview платы"
+   ],
+   "post_ids": [
+    14749,
+    14750
+   ]
+  },
+  "LAE141P": {
+   "board": "LA-E141P",
+   "models": [
+    "Dell Latitude 5480"
+   ],
+   "files": [
+    {
+     "name": "Dell_Latitude_5480_CDP70_LA-E141P R0.2 2016-07-01  PDF .rar",
+     "size": 3795521,
+     "kind": "schematic",
+     "rev": "REV R0.2",
+     "sha": "887ea0198c49f403a891e6109698d93ac394650511a3f3231350050721fcd2a7",
+     "msg_id": 14757
+    }
+   ],
+   "notes": [
+    "Схема и boardview"
+   ],
+   "post_ids": [
+    14757
+   ]
+  },
+  "THINKPADT520": {
+   "board": "ThinkPad T520",
+   "models": [
+    "ThinkPad T520",
+    "ThinkPad W520"
+   ],
+   "files": [
+    {
+     "name": "THINKPAD_T520_W520_WISTRON_KN3_KENDO_3_UMA_H0220_SE_H0220_3_SIT.rar",
+     "size": 1522623,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "16252cae89db03fe1caa55c2b63ccfa1f60d891950c3c0d6fc550c4a48487b9f",
+     "msg_id": 14758
+    }
+   ],
+   "notes": [
+    "Схема и boardview"
+   ],
+   "post_ids": [
+    14758
+   ]
+  },
+  "MILWAUKEE10A": {
+   "board": "Milwaukee10A",
+   "models": [
+    "Milwaukee10A"
+   ],
+   "files": [
+    {
+     "name": "Milwaukee10A MW10A A01_CS-MB-A02 (BDV).rar",
+     "size": 331957,
+     "kind": "boardview",
+     "rev": "REV A02",
+     "sha": "71c7a471b8b0df5a973b7c97bef205d9d4bab528b9205a511ea5905065a4e7b3",
+     "msg_id": 14765
+    }
+   ],
+   "notes": [
+    "Boardview платы"
+   ],
+   "post_ids": [
+    14765
+   ]
+  },
+  "6050A2127101": {
+   "board": "6050A2127101",
+   "models": [
+    "Milwaukee10A",
+    "MW10A"
+   ],
+   "files": [
+    {
+     "name": "MW10A_CS BUILD MB_A01_0709_gerber 6050A2127101-MB-A01 PDF .rar",
+     "size": 777972,
+     "kind": "schematic",
+     "rev": "REV A01",
+     "sha": "39f090174f609006897b6e4c09cda0d43b8f3c3db18ee617498e88ce2d0924c7",
+     "msg_id": 14767
+    },
+    {
+     "name": "MW10A_preMP_BUILD_MB_A02_0805_gerber_6050A2127101_MB_A02_PDF_.rar",
+     "size": 758275,
+     "kind": "schematic",
+     "rev": "REV A02",
+     "sha": "68353270fc817180209aed320f5aa250782cdedeb0ed7a3cac6e2c43e904c509",
+     "msg_id": 14768
+    }
+   ],
+   "notes": [
+    "Схема и Gerber",
+    "Схема и герберы платы"
+   ],
+   "post_ids": [
+    14767,
+    14768
+   ]
+  },
+  "MW10A": {
+   "board": "MW10A",
+   "models": [
+    "MW10A"
+   ],
+   "files": [
+    {
+     "name": "MW10A-MB-A02_new (BDV) .rar",
+     "size": 240168,
+     "kind": "boardview",
+     "rev": "REV A02",
+     "sha": "3e1656f6eedb34a08b891591320a167d24acdd880fbb7d0cbc0ef6a4c7dd045e",
+     "msg_id": 14769
+    }
+   ],
+   "notes": [
+    "Boardview платы"
+   ],
+   "post_ids": [
+    14769
+   ]
+  },
+  "LA6841P": {
+   "board": "LA-6841P",
+   "models": [],
+   "files": [
+    {
+     "name": "COMPAL LA-6841P R0.1 PDF SCHEMATICS.rar",
+     "size": 1201446,
+     "kind": "schematic",
+     "rev": "REV R0.1",
+     "sha": "4d3af940888133cbbea79ba602978a37dd65b06173bbb26e89b3656a5df244be",
+     "msg_id": 14770
+    }
+   ],
+   "notes": [
+    "Схема платы"
+   ],
+   "post_ids": [
+    14770
+   ]
+  },
+  "08245SA": {
+   "board": "08245-SA",
+   "models": [
+    "Aspire 5738",
+    "JV50_MV"
+   ],
+   "files": [
+    {
+     "name": "Aspire_5738 08245-SA_JV50_MV_-1_0109 PDF.rar",
+     "size": 1661000,
+     "kind": "schematic",
+     "rev": "REV 1",
+     "sha": "f2d9d74632c9071c140947eed08d15631e785a7ed212c29e76d0af7b0780778e",
+     "msg_id": 14773
+    }
+   ],
+   "notes": [
+    "Схема платы"
+   ],
+   "post_ids": [
+    14773
+   ]
+  },
+  "08252": {
+   "board": "08252",
+   "models": [
+    "JV50-PU"
+   ],
+   "files": [
+    {
+     "name": "WISTRON 08252- -SB JV50-PU - REV SB PDF.rar",
+     "size": 1671373,
+     "kind": "schematic",
+     "rev": "REV SB",
+     "sha": "256e4e0e92ea6c6cca5c005c3062e0ea695be0ecce2e776e12b7630c541345f6",
+     "msg_id": 14774
+    }
+   ],
+   "notes": [
+    "Схема и boardview Wistron JV50-PU"
+   ],
+   "post_ids": [
+    14774
+   ]
+  },
+  "F5SL": {
+   "board": "ASUS F5SL",
+   "models": [
+    "ASUS F5SL"
+   ],
+   "files": [
+    {
+     "name": "ASUS F5SL Rev2.0 (BDV) (FZ).rar",
+     "size": 219763,
+     "kind": "boardview",
+     "rev": "REV 2.0",
+     "sha": "9d0ea3886467f4283d38973b6f0736b3cb9ad34d5698eb6b273220ae418fd6a5",
+     "msg_id": 14775
+    }
+   ],
+   "notes": [
+    "Boardview для ASUS F5SL"
+   ],
+   "post_ids": [
+    14775
+   ]
+  },
+  "LS9412P": {
+   "board": "LS-9412P",
+   "models": [],
+   "files": [
+    {
+     "name": "LS-9412P R10 Led baord pdf .rar",
+     "size": 72500,
+     "kind": "schematic",
+     "rev": "REV R10",
+     "sha": "3a6c8611163263f3ac30e7238d5de54546c1d174f243cf816804b8ddbe82fd55",
+     "msg_id": 14776
+    }
+   ],
+   "notes": [
+    "Схема платы светодиодов"
+   ],
+   "post_ids": [
+    14776
+   ]
+  },
+  "DA0R03MB6E0": {
+   "board": "DA0R03MB6E0",
+   "models": [
+    "Dell Inspiron 17R N7110"
+   ],
+   "files": [
+    {
+     "name": "Dell_Inspiron_17R_N7110_Quanta_R03_V03_UMA_DA0R03MB6E0_Rev_E_PDF.rar",
+     "size": 888012,
+     "kind": "schematic",
+     "rev": "REV E",
+     "sha": "2d8dc9713f90ba2ef9c80cefa3543dee4a985f50f63e2d27300b93704dd73ba2",
+     "msg_id": 14777
+    }
+   ],
+   "notes": [
+    "Схема платы Quanta R03"
+   ],
+   "post_ids": [
+    14777
+   ]
+  },
+  "N68SCM3S": {
+   "board": "N68SC-M3S",
+   "models": [
+    "Biostar N68SC-M3S"
+   ],
+   "files": [
+    {
+     "name": "Biostar_N68SC-M3S_r6_1 PDF.rar",
+     "size": 1480416,
+     "kind": "schematic",
+     "rev": "REV R6.1",
+     "sha": "99111ff00a033da22e585e5ee9941442f4ca0be6e821f2b3cf1db8f1490ac9dd",
+     "msg_id": 14785
+    }
+   ],
+   "notes": [
+    "Схема материнской платы"
+   ],
+   "post_ids": [
+    14785
+   ]
+  },
+  "LA8671P": {
+   "board": "LA-8671P",
+   "models": [],
+   "files": [
+    {
+     "name": "COMPAL LA-8671P R1.0 0727A PDF .rar",
+     "size": 1262616,
+     "kind": "schematic",
+     "rev": "REV R1.0",
+     "sha": "29d40b50b007e5bbbdf88d426f22b508dc3e484efeccb3b539b441a751393232",
+     "msg_id": 14808
+    },
+    {
+     "name": "COMPAL LA-8671P R1A 1004A PDF .rar",
+     "size": 2336362,
+     "kind": "schematic",
+     "rev": "REV R1A",
+     "sha": "1c74b57ff7b40e99d373484853e73333f950e4533aaa35b0f8cb5dff58199844",
+     "msg_id": 14809
+    }
+   ],
+   "notes": [
+    "Схема и бордвью платы"
+   ],
+   "post_ids": [
+    14808,
+    14809
+   ]
+  },
+  "NMD341": {
+   "board": "NM-D341",
+   "models": [
+    "Lenovo ThinkPad X1 Yoga Gen 6"
+   ],
+   "files": [
+    {
+     "name": "Lenovo ThinkPad X1 Yoga Gen 6 - NM-D341 Ver 3.13 PDF .rar",
+     "size": 1453532,
+     "kind": "schematic",
+     "rev": "REV 3.13",
+     "sha": "c054bf99dcff021f0936df1cd43c1b260ca266e4dd596d03e28c848d2de0afdc",
+     "msg_id": 14812
+    }
+   ],
+   "notes": [
+    "Схема и boardview платы"
+   ],
+   "post_ids": [
+    14812
+   ]
+  },
+  "N71JA": {
+   "board": "N71JA",
+   "models": [
+    "ASUS N71JA"
+   ],
+   "files": [
+    {
+     "name": "ASUS N71JA_2.1 (BV) (.FZ).rar",
+     "size": 216938,
+     "kind": "boardview",
+     "rev": "REV 2.1",
+     "sha": "6435b03a9b39d2e86d5e027486cf66e94c9ccc8ba601d1b5e3c99508df216400",
+     "msg_id": 14815
+    }
+   ],
+   "notes": [
+    "Boardview платы"
+   ],
+   "post_ids": [
+    14815
+   ]
+  },
+  "LIG41M": {
+   "board": "L-IG41M",
+   "models": [
+    "Lenovo L-IG41M"
+   ],
+   "files": [
+    {
+     "name": "LENOVO L-IG41M REV1.0 PDF .rar",
+     "size": 1602251,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "c82b12ba0bb94c2482f10691f1689491b75cd301951e1288e90c4c372b272fe7",
+     "msg_id": 14818
+    }
+   ],
+   "notes": [
+    "Схема и boardview платы"
+   ],
+   "post_ids": [
+    14818
+   ]
+  },
+  "GC5A": {
+   "board": "GC5A",
+   "models": [
+    "Lenovo ThinkPad E40"
+   ],
+   "files": [
+    {
+     "name": "LENOVO THINKPAD E40 QUANTA LD-NOTE GC5A REV. E (BVD)(.BRD).rar",
+     "size": 125638,
+     "kind": "boardview",
+     "rev": "REV E",
+     "sha": "fa25e5b8e32945e023c36de14086df2cde61f3cf205753af6ba6bd3c10c65cd3",
+     "msg_id": 14854
+    }
+   ],
+   "notes": [
+    "Бордвир ноутбука"
+   ],
+   "post_ids": [
+    14854
+   ]
+  },
+  "DAGC5AMB8H0": {
+   "board": "DAGC5AMB8H0",
+   "models": [
+    "Lenovo ThinkPad E40"
+   ],
+   "files": [
+    {
+     "name": "LENOVO_THINKPAD_E40_QUANTA_LD_NOTE_GC5A_UMA_DAGC5AMB8H0_PDF.rar",
+     "size": 1299382,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "3e6f893ca25d9c3a139013544d762e7af810235c42f78277928795643e33a522",
+     "msg_id": 14855
+    }
+   ],
+   "notes": [
+    "Схема ноутбука"
+   ],
+   "post_ids": [
+    14855
+   ]
+  },
+  "GAH97D3H": {
+   "board": "GA-H97-D3H",
+   "models": [
+    "Gigabyte GA-H97-D3H"
+   ],
+   "files": [
+    {
+     "name": "Gigabyte GA-H97-D3H Rev1.0 PDF .zip",
+     "size": 1359906,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "7c628a9000734257873f16111899ccfd87359922bd94d0190e2ecf8e351b82b1",
+     "msg_id": 14856
+    }
+   ],
+   "notes": [
+    "Схема материнской платы"
+   ],
+   "post_ids": [
+    14856
+   ]
+  },
+  "DA0IM5MBAD0": {
+   "board": "DA0IM5MBAD0",
+   "models": [
+    "Dell XPS 1340"
+   ],
+   "files": [
+    {
+     "name": "DELL_XPS1340 DA0IM5MBAD0 PDF  .rar",
+     "size": 1782761,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "af9e7d9617845797dd14bb9ae300df325ef7acbd521f9ca29418c759c18972eb",
+     "msg_id": 14859
+    },
+    {
+     "name": "Dell XPS 1340 DA0IM5MBAD0 REV D (BDV)(.BRD).rar",
+     "size": 6867451,
+     "kind": "boardview",
+     "rev": "REV D",
+     "sha": "9d7fb24d6a6d3425d237252c3f53e3226f766e845495f19f4e2832f2f00e2369",
+     "msg_id": 14860
+    }
+   ],
+   "notes": [
+    "Схема ноутбука",
+    "Boardview платы"
+   ],
+   "post_ids": [
+    14859,
+    14860
+   ]
+  },
+  "1340B": {
+   "board": "1340B",
+   "models": [
+    "Dell XPS 1340"
+   ],
+   "files": [
+    {
+     "name": "DELL_1340B_DIS_MB_D2D_20090505 PDF .rar",
+     "size": 1638400,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "3564bcdb0f9e1a71c38ac57b0f05803ac17660bc0a19212a576f888bed0395b1",
+     "msg_id": 14858
+    }
+   ],
+   "notes": [
+    "Схема и boardview плата дис"
+   ],
+   "post_ids": [
+    14858
+   ]
+  },
+  "MS7778": {
+   "board": "MS-7778",
+   "models": [
+    "MS-7778"
+   ],
+   "files": [
+    {
+     "name": "MSI MS-7778 Rev 0A PDF .rar",
+     "size": 1859959,
+     "kind": "schematic",
+     "rev": "REV 0A",
+     "sha": "c37896955b2e707e9dbd5b2ac3b77602cc2344fc9abb1e40ca7bf122274bc07c",
+     "msg_id": 14902
+    }
+   ],
+   "notes": [
+    "Схема материнской платы"
+   ],
+   "post_ids": [
+    14902
+   ]
+  },
+  "DA0RM3MBAD0": {
+   "board": "DA0RM3MBAD0",
+   "models": [
+    "Dell XPS 1640"
+   ],
+   "files": [
+    {
+     "name": "DA0RM3MBAD0 Y505R REV A00  _RM3 DELL XPS1640 PDF .rar",
+     "size": 1994620,
+     "kind": "schematic",
+     "rev": "REV A00",
+     "sha": "82d92619f47a362c23d7252a8def3aeb8a2c8209f689e524f66b971bb81cbab5",
+     "msg_id": 14905
+    },
+    {
+     "name": "DA0RM3MBAD0 Y505R REV A00 _RM3-MB  (BDV)(.BRD).rar",
+     "size": 191328,
+     "kind": "boardview",
+     "rev": "REV A00",
+     "sha": "17b183b69d818e63dc5d1aa15cecd2c41ef6940e0634d43d0c28b5118dc44379",
+     "msg_id": 14906
+    }
+   ],
+   "notes": [
+    "Boardview платы DA0RM3MBAD0",
+    "Схема платы DA0RM3MBAD0"
+   ],
+   "post_ids": [
+    14905,
+    14906
+   ]
+  },
+  "LAK092P": {
+   "board": "LA-K092P",
+   "models": [
+    "Acer Aspire AV15-51"
+   ],
+   "files": [
+    {
+     "name": "Acer_Aspire_AV15-51_Compal_LA-K092P_r2A PDF.rar",
+     "size": 6252708,
+     "kind": "schematic",
+     "rev": "REV 2.0",
+     "sha": "68ca4f085aa774656ad243a791d9b48999f8103579a58e2f77496c4df8f6064c",
+     "msg_id": 14912
+    }
+   ],
+   "notes": [
+    "Схема и boardview платы"
+   ],
+   "post_ids": [
+    14912
+   ]
+  },
+  "BA4102239A": {
+   "board": "BA41-02239A",
+   "models": [
+    "Samsung NP275E5E"
+   ],
+   "files": [
+    {
+     "name": "BA92-12441B-BA41-02239A Samsung NP275E5E (BDV) (.CAD).rar",
+     "size": 256597,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "67a9666801377145a85053560f5d220662486eea1e3f88182d52d949f4555db1",
+     "msg_id": 14913
+    }
+   ],
+   "notes": [
+    "Boardview платы"
+   ],
+   "post_ids": [
+    14913
+   ]
+  },
+  "GK5CP5Z": {
+   "board": "GK5CP5Z",
+   "models": [],
+   "files": [
+    {
+     "name": "GK5CP5Z_MB_BRD_REVA2-1126-1800 (BDV)(.CAD).rar",
+     "size": 307321,
+     "kind": "boardview",
+     "rev": "REV A2",
+     "sha": "bb8a3ad9d7f9aa2a9618d4ddba355ff5014083c1908f6284596c12f93f458f16",
+     "msg_id": 14914
+    }
+   ],
+   "notes": [
+    "Boardview платы"
+   ],
+   "post_ids": [
+    14914
+   ]
+  },
+  "DA0ZARMBAG0": {
+   "board": "DA0ZARMBAG0",
+   "models": [
+    "Acer Chromebook 871"
+   ],
+   "files": [
+    {
+     "name": "DA0ZARMBAG0 Quanta ZAR r1C PDF .rar",
+     "size": 2725961,
+     "kind": "schematic",
+     "rev": "REV 1.3",
+     "sha": "9362f2af5b4aaf96f759c4d939b94bc4c151dc6c37dc090e112df5c7f388fac8",
+     "msg_id": 14915
+    },
+    {
+     "name": "Acer Chromebook 871 Quanta DA0ZARMBAG0 (bdv) (.cad) .rar",
+     "size": 234145,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "4802e3b3167106b7c89b94015eb8d2229ac574507fe19839f11e31676818bf56",
+     "msg_id": 14916
+    }
+   ],
+   "notes": [
+    "Boardview платы",
+    "Схема платы"
+   ],
+   "post_ids": [
+    14915,
+    14916
+   ]
+  },
+  "MSV342": {
+   "board": "MS-V342",
+   "models": [],
+   "files": [
+    {
+     "name": "MS-V342 r3.0 PDF .rar",
+     "size": 443455,
+     "kind": "schematic",
+     "rev": "REV 342",
+     "sha": "82b7b9e298ba1ac8f108da3e6062a586a9bc51ecdbf7d0d80427d72cb9962a6b",
+     "msg_id": 14939
+    }
+   ],
+   "notes": [
+    "Схема и boardview платы"
+   ],
+   "post_ids": [
+    14939
+   ]
+  },
+  "NTSN1413": {
+   "board": "NTSN1413",
+   "models": [],
+   "files": [
+    {
+     "name": "NTSN1413 PDF .rar",
+     "size": 1776693,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "e365bce2f0cdac9bac9b60a102046d92d706abe4bc81dafaf2a0d1cd4f8b733b",
+     "msg_id": 14940
+    }
+   ],
+   "notes": [
+    "Схема и бордвив"
+   ],
+   "post_ids": [
+    14940
+   ]
+  },
+  "M5A99FXPROR20": {
+   "board": "M5A99FX-PRO-R2.0",
+   "models": [
+    "M5A99FX PRO R2.0"
+   ],
+   "files": [
+    {
+     "name": "M5A99FX_PRO_R2.0_1.00 (BV) (.FZ).rar",
+     "size": 176713,
+     "kind": "boardview",
+     "rev": "REV 1.00",
+     "sha": "a0e1ee886f94f2c4541d75a025baf0e83d5937629fe3b15723c0bc8766c625fd",
+     "msg_id": 15008
+    },
+    {
+     "name": "M5A99FX_PRO_R2.0_1.01 (BV) (.FZ) .rar",
+     "size": 195454,
+     "kind": "boardview",
+     "rev": "REV 1.01",
+     "sha": "bb0aba2185330042c2fc105f85bd14e54444c7e310409e834fd7d12cdcff2121",
+     "msg_id": 15009
+    },
+    {
+     "name": "M5A99FX_PRO_R2.0_1.01A (BV) (.FZ).rar",
+     "size": 195308,
+     "kind": "boardview",
+     "rev": "REV 1.01A",
+     "sha": "b99deebbaf34aae9f6d156d465f7c5ba9ae2e29235eaa0e1d6dbd56c05d37fe3",
+     "msg_id": 15010
+    }
+   ],
+   "notes": [
+    "Бордвью платы"
+   ],
+   "post_ids": [
+    15008,
+    15009,
+    15010
+   ]
+  },
+  "A75M02": {
+   "board": "A75M02",
+   "models": [],
+   "files": [
+    {
+     "name": "FOXCONN A75M02 R1.0 PDF .rar",
+     "size": 984813,
+     "kind": "schematic",
+     "rev": "REV R1.0",
+     "sha": "27343ad6b76412bb752062a22aec2e70aa133d9667930129577db44247599a46",
+     "msg_id": 15030
+    }
+   ],
+   "notes": [
+    "Схема Foxconn A75M02"
+   ],
+   "post_ids": [
+    15030
+   ]
+  },
+  "BYTX1": {
+   "board": "BYT-X1",
+   "models": [],
+   "files": [
+    {
+     "name": "PEGATRON_BYT-X1 HDMI_J2900_AR_R1.02B (BV)(.FZ) .rar",
+     "size": 339326,
+     "kind": "boardview",
+     "rev": "REV R1.02B",
+     "sha": "9124c4eedee0bd1100e07f81bd4349eb74ebf47cf78b33c2ff2ab145133f5543",
+     "msg_id": 15031
+    }
+   ],
+   "notes": [
+    "Boardview Pegatron BYT-X1 J2900"
+   ],
+   "post_ids": [
+    15031
+   ]
+  },
+  "H81MCS": {
+   "board": "H81M-CS",
+   "models": [
+    "H81M-CS"
+   ],
+   "files": [
+    {
+     "name": "H81M-CS_RG PDF .rar",
+     "size": 795816,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "472c73d0803225a786d0fb10b8bef1a86945e2abae935702ca6058791d31cad8",
+     "msg_id": 15032
+    }
+   ],
+   "notes": [
+    "Схема материнской платы H81M-CS"
+   ],
+   "post_ids": [
+    15032
+   ]
+  },
+  "GK5CN5ZMB": {
+   "board": "GK5CN5ZMB",
+   "models": [],
+   "files": [
+    {
+     "name": "GK5CN5ZMB PDF .rar",
+     "size": 2276304,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "9fc6935ceef0c62517473d1b2825621aac9ae20d166f0777997feadc8130bff8",
+     "msg_id": 15033
+    }
+   ],
+   "notes": [
+    "Схема и boardview плат"
+   ],
+   "post_ids": [
+    15033
+   ]
+  },
+  "AAB70": {
+   "board": "AAB70",
+   "models": [],
+   "files": [
+    {
+     "name": "PEGATRON AAB70 REV 2.0 PDF SCHEMATIC.rar",
+     "size": 1510761,
+     "kind": "schematic",
+     "rev": "REV 2.0",
+     "sha": "49a15a9bb929f3087ee5af950db24d3a2f0cd0a64c885f69643c66deb5e6c05e",
+     "msg_id": 15034
+    }
+   ],
+   "notes": [
+    "Схема платы"
+   ],
+   "post_ids": [
+    15034
+   ]
+  },
+  "IQ1X0MS": {
+   "board": "IQ1X0MS",
+   "models": [],
+   "files": [
+    {
+     "name": "IQ1X0MS Q170 Q150 0F PDF .rar",
+     "size": 2386232,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "58b2fe863490d393511c5be961bfc3d2e44bbae60c61ef7be729ec51fbaeb842",
+     "msg_id": 15038
+    }
+   ],
+   "notes": [
+    "Схема и boardview плат"
+   ],
+   "post_ids": [
+    15038
+   ]
+  },
+  "DA0AT6MB8E2": {
+   "board": "DA0AT6MB8E2",
+   "models": [
+    "HP DV6000"
+   ],
+   "files": [
+    {
+     "name": "DA0AT6MB8E2 AT6 REV E PDF.rar",
+     "size": 1647324,
+     "kind": "schematic",
+     "rev": "REV E",
+     "sha": "fd5343943a6ae2913f83e90fba8fac6e319aad88f9600d645fdbd1c4ba39454e",
+     "msg_id": 15045
+    },
+    {
+     "name": "HP DV6000 AT6 DA0AT6MB8E2 AT6 REV E (BV)(.BRD) .rar",
+     "size": 159498,
+     "kind": "boardview",
+     "rev": "REV E",
+     "sha": "21aeef34f1f0585f2b4d560799dec3a34888e78a382926268b78fa002444c622",
+     "msg_id": 15046
+    }
+   ],
+   "notes": [
+    "Схема платы",
+    "Boardview платы"
+   ],
+   "post_ids": [
+    15045,
+    15046
+   ]
+  },
+  "LA9771P": {
+   "board": "LA-9771P",
+   "models": [
+    "Dell Precision M4800"
+   ],
+   "files": [
+    {
+     "name": "Dell Precision M4800 VAQ10 LA-9771P Rev 1.0 PDF .rar",
+     "size": 5037703,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "1b0b50e67eea06b17a3883ee5923216bbb55a30cc67c5b369e3066221c2977dd",
+     "msg_id": 15048
+    },
+    {
+     "name": "VAQ10 LA-9771P (REV 1.0) (A00) (BDV)(.CAD).zip",
+     "size": 329036,
+     "kind": "boardview",
+     "rev": "REV 1.0",
+     "sha": "e59f0c4fab7ebd157da58b5584655f32f321aba6d204ee49a4d996bbfedb137d",
+     "msg_id": 15049
+    }
+   ],
+   "notes": [
+    "Boardview платы",
+    "Схема и boardview платы"
+   ],
+   "post_ids": [
+    15048,
+    15049
+   ]
+  },
+  "AT6D": {
+   "board": "AT6-D",
+   "models": [],
+   "files": [
+    {
+     "name": "AT6-D (BDV)(.BRD).rar",
+     "size": 169546,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "6c2a51f249e04c8c30c53eea810610cecaf1a2a9d6cb492a2817a4c67eaf92f9",
+     "msg_id": 15050
+    }
+   ],
+   "notes": [
+    "Boardview платы"
+   ],
+   "post_ids": [
+    15050
+   ]
+  },
+  "A2179": {
+   "board": "A2179",
+   "models": [
+    "MacBook Air A2179"
+   ],
+   "files": [
+    {
+     "name": "A2179 (BDV)(.brd).zip",
+     "size": 154528,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "644b58d2d580e9325e85d37bbc90b0a10c0a52250080392ea92700f71003967f",
+     "msg_id": 15051
+    }
+   ],
+   "notes": [
+    "Boardview платы"
+   ],
+   "post_ids": [
+    15051
+   ]
+  },
+  "168011M": {
+   "board": "16801-1M",
+   "models": [
+    "Acer Spin 5 SP513-51"
+   ],
+   "files": [
+    {
+     "name": "Acer Spin 5 SP513-51 - IRONHIDE_APL - 16801-1M PDF .rar",
+     "size": 2562159,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "7ac7cf5883bbe45dbaab029c0e14e142d696ade746c526e6ec25e004a44d817c",
+     "msg_id": 15053
+    },
+    {
+     "name": "16801-1M (BDV)(.BRD).rar",
+     "size": 98689,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "ecfaabe650f51a76827fe6f07ced9e2926b0fe66a51ecb3c650192093ee2f6db",
+     "msg_id": 15054
+    }
+   ],
+   "notes": [
+    "Boardview платы",
+    "Схема и бордвиью платы IRONHIDE_APL"
+   ],
+   "post_ids": [
+    15053,
+    15054
+   ]
+  },
+  "MS7948": {
+   "board": "MS-7948",
+   "models": [],
+   "files": [
+    {
+     "name": "MSI_Motherboard_MS-7948.0B PDF .rar",
+     "size": 148880,
+     "kind": "schematic",
+     "rev": "REV 0B",
+     "sha": "dadc7e8e9e0f3493914f2e023358abc70d66439a39a130b7b6a21137153d0e92",
+     "msg_id": 15055
+    },
+    {
+     "name": "MS-7948_10 (BDV)(.CAD) .rar",
+     "size": 478587,
+     "kind": "boardview",
+     "rev": "REV 1.0",
+     "sha": "90ef450a39a5375ff25ea2d401ea6ecaee554feeb11fad804c254ed0b5fd9008",
+     "msg_id": 15056
+    }
+   ],
+   "notes": [
+    "Схема и бордвиью материнской платы",
+    "Бордвиью платы MS-7948"
+   ],
+   "post_ids": [
+    15055,
+    15056
+   ]
+  },
+  "60NKOMB1O00C01": {
+   "board": "60-NKOMB1O00-C01",
+   "models": [
+    "Asus ZenBook UX21A"
+   ],
+   "files": [
+    {
+     "name": "Asus  ZenBook UX21A 60-NKOMB1O00-C01 (BDV)(.FZ) .rar",
+     "size": 151749,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "b521e3d4a7f3ab2fa7a74e6a32ad222bce1daa67ee9576458fdd48838091e792",
+     "msg_id": 15057
+    }
+   ],
+   "notes": [
+    "Бордвиью платы ультрабука"
+   ],
+   "post_ids": [
+    15057
+   ]
+  },
+  "POSPIQ57BQ": {
+   "board": "POS-PIQ57BQ",
+   "models": [
+    "Pegatron IPMIP-DP",
+    "POS-PIQ57BQ"
+   ],
+   "files": [
+    {
+     "name": "Pegatron IPMIP-DP(POS-PIQ57BQ) r1.01PDF.zip",
+     "size": 1780345,
+     "kind": "schematic",
+     "rev": "REV 1.01",
+     "sha": "0ba0b9cf92c45946b22c8dcc0f5a0aa4b90df91e7711d92958bebf8d3ba88da2",
+     "msg_id": 15058
+    }
+   ],
+   "notes": [
+    "Схема и бордвью материнской платы"
+   ],
+   "post_ids": [
+    15058
+   ]
+  },
+  "197701": {
+   "board": "19770-1",
+   "models": [
+    "ThinkPad P1 Gen 3"
+   ],
+   "files": [
+    {
+     "name": "THINKPAD P1 GEN 3 LPM-3 MB 19770-1 PDF.rar",
+     "size": 2640701,
+     "kind": "schematic",
+     "rev": "REV 19770",
+     "sha": "60cf288298e1a02549ae6b6d36607e6221b397356f8c7dd9de60c016c9f7a693",
+     "msg_id": 15080
+    },
+    {
+     "name": "THINKPAD P1 GEN 3 LPM-3 MB 19770-1 (BDV)(.BRD) .rar",
+     "size": 186177,
+     "kind": "boardview",
+     "rev": "REV 19770",
+     "sha": "73dfc7dab92e572d93a28c334951fdcc8b046fd8cbdb1927341fdc85713f235b",
+     "msg_id": 15081
+    }
+   ],
+   "notes": [
+    "Схема материнской платы",
+    "Boardview платы LPM-3 MB"
+   ],
+   "post_ids": [
+    15080,
+    15081
+   ]
+  },
+  "MS17G1": {
+   "board": "MS-17G1",
+   "models": [
+    "MSI MS-17G11"
+   ],
+   "files": [
+    {
+     "name": "MSI MS- 17G11 MS-17G1 REV 1.1 (BDV)(.CAD).rar",
+     "size": 1092815,
+     "kind": "boardview",
+     "rev": "REV 1.1",
+     "sha": "21e35f75ca2b8af4043b79627a8e856020264a22abdbaf8dd06171b910eb0f37",
+     "msg_id": 15082
+    }
+   ],
+   "notes": [
+    "Boardview платы MS-17G1"
+   ],
+   "post_ids": [
+    15082
+   ]
+  },
+  "MS16K4": {
+   "board": "MS-16K4",
+   "models": [
+    "MS-16K4",
+    "MS-17B4"
+   ],
+   "files": [
+    {
+     "name": "MS-16K4 MS-17B4 0A PDF.rar",
+     "size": 1560457,
+     "kind": "schematic",
+     "rev": "REV 0A",
+     "sha": "3f43fb87031c8915da4f934d5af4317925df9e111caf217b3ad526f01a5e77e9",
+     "msg_id": 15083
+    }
+   ],
+   "notes": [
+    "Схема и boardview платы"
+   ],
+   "post_ids": [
+    15083
+   ]
+  },
+  "153001": {
+   "board": "15300-1",
+   "models": [
+    "Acer Aspire ES1-571"
+   ],
+   "files": [
+    {
+     "name": "Acer Aspire ES1-571 Wistron Domino_BH 15300-1 (BDV)(.BRD) .rar",
+     "size": 94806,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "8e449bbc7adedb61cc3953fceefb2a88804497730974f92397cfb6ee0f319841",
+     "msg_id": 15087
+    }
+   ],
+   "notes": [
+    "Boardview платы Wistron Domino"
+   ],
+   "post_ids": [
+    15087
    ]
   }
  },
@@ -204986,6 +208979,166 @@
    "channel": "biosarchive",
    "msg_id": 1088,
    "name": "G62-b26ER - PM_I_HPC_S MV_MB_V3.rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10016,
+   "name": "MAXIMUS_III_FORMULA_1.02G (BDV) (.FZ) .rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10018,
+   "name": "MAXIMUS_IV_EXTREME_1.02 (BDV) (.FZ) .rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10020,
+   "name": "MAXIMUS_IV_EXTREME_3.00 (BDV) (.FZ) .rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10021,
+   "name": "MAXIMUS_IV_EXTREME-Z_1.00A (BDV) (.FZ)  .rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10022,
+   "name": "MAXIMUS_IV_GENE-Z_1.01A (BDV) (.FZ) .rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10059,
+   "name": "MAXIMUS_IV_EXTREME_1.02 (BDV) (.FZ).rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10060,
+   "name": "MAXIMUS_III_FORMULA_1.02G (BDV) (.FZ) .rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10061,
+   "name": "MAXIMUS_IV_EXTREME_3.00 (BDV) (.FZ).rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10062,
+   "name": "MAXIMUS_IV_EXTREME-Z_1.00A (BDV) (.FZ) .rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10063,
+   "name": "MAXIMUS_V_EXTREME_1.01A (BDV) (.FZ).rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10064,
+   "name": "MAXIMUS_IV_GENE-Z_1.01A (BDV) (.FZ) .rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10065,
+   "name": "MAXIMUS_V_FORMULA_1.02A (BDV) (.FZ) .rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10066,
+   "name": "MAXIMUS_V_GENE_1.00 (BDV) (.FZ) .rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10067,
+   "name": "MAXIMUS_V_GENE_1.01D (BDV) (.FZ).rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10068,
+   "name": "MAXIMUS_V_GENE_1.01 (BDV) (.FZ) .rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10097,
+   "name": "MAXIMUS_VI_EXTREME_1.02A (BV)(.FZ) .rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10098,
+   "name": "MAXIMUS_VI_EXTREME_1.02B (BV)(.FZ).rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10099,
+   "name": "MAXIMUS_VI_EXTREME_1.02C (BV)(.FZ) .rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10100,
+   "name": "MAXIMUS_VI_FORMULA_1.02A (BV)(.FZ).rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10116,
+   "name": "MAXIMUS_VII_IMPACT_1.02A (BV) (.FZ) .rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10117,
+   "name": "MAXIMUS_VII_RANGER_1.02 (BV) (.FZ) .rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10118,
+   "name": "MAXIMUS_VII_RANGER_1.02A (BV) (.FZ) .rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10129,
+   "name": "MAXIMUS_VII_FORMULA_1.01C  (BDV) (.FZ) .rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10131,
+   "name": "MAXIMUS_VII_GENE_1.01A (BDV) (.FZ) .rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10132,
+   "name": "MAXIMUS_VII_HERO_1.01A  (BDV) (.FZ) .rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10151,
+   "name": "MAXIMUS_VI_IMPACT_1.02A (BDV) (.FZ) .rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10152,
+   "name": "MAXIMUS_VI_HERO_1.02A  (BDV) (.FZ).rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10153,
+   "name": "MAXIMUS_VII_FORMULA_1.01B  (BDV) (.FZ) .rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10156,
+   "name": "VV09_Inter_UMA_A01_HP510_VULCAIN_UMA_AX1_20081226_final_BDV_BRD.rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10175,
+   "name": "ASUS CROSSHAIR IV FORMULA REV 1.02GX (BOARDVIEW).rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10191,
+   "name": "AT6 (BDV)(BRD).rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10199,
+   "name": "PEGATRON IPMIP-GS PDF.rar"
   }
  ],
  "fails": {},
