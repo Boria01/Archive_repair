@@ -76,7 +76,7 @@ MAX_AI_ATTEMPTS = require_int_env("MAX_AI_ATTEMPTS", 12)  # попыток на 
 AI_MIN_INTERVAL = require_float_env("AI_MIN_INTERVAL", 3.5)  # мин. пауза между успешными запросами (сек)
 CLEANUP_MODE = require_str_env("CLEANUP_MODE", "off").lower()  # off | dry | apply
 ORPHAN_SCAN = require_int_env("ORPHAN_SCAN", 2000)
-AI_BATCH_SIZE = require_int_env("AI_BATCH_SIZE", 20)  # постов за один запрос к Gemini
+AI_BATCH_SIZE = require_int_env("AI_BATCH_SIZE", 50)  # постов за один запрос к Gemini
 
 FLUSH_EVERY = 40
 CAPTION_LIMIT = 1024
