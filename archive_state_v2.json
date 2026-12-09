@@ -2,8 +2,8 @@
  "last_ids": {
   "BIOSARCHIVE_PHOTOS": 582,
   "videocard_notebook_resistance": 477,
-  "biosarchive": 1085,
-  "schematicslaptop": 9952
+  "biosarchive": 1098,
+  "schematicslaptop": 9968
  },
  "files": {
   "69c59ac25f5eb60cb9d24401ae5971bfcc6201980b10b22a0cf242a4ca9fab67": {
@@ -37109,6 +37109,78 @@
   "2d2fc038735c878bfb8e8aaada31af2d1ea8d645bdcebd24ebd49b721dd3ca11": {
    "board": "MS16P1",
    "name": "MS-16P1-MS-16P11 - MS-17C1- MS-17C11 PDF.rar"
+  },
+  "a64f93cd760b0e399a505e2b84250e2cab625efdcc55c6a36da68be2e2ac7d32": {
+   "board": "INSPIRONM5010",
+   "name": "dell_inspiron_m5010-6379.rar"
+  },
+  "928f218dca15917537629fd111dbee9c006019158de7b9de44b4ad00819f0e99": {
+   "board": "LATITUDED630",
+   "name": "dell-latitude-atg-d630-notebook.rar"
+  },
+  "d6b21f4595cf2301639edeb10323ee4d65f73ce269031c1b6b687efca57049a8": {
+   "board": "LATITUDED620",
+   "name": "Dell-d620.rar"
+  },
+  "f65b162529a2aba532ed43e7aa980bdfb53a93525faac95b95db5c759d24e241": {
+   "board": "NMD741",
+   "name": "NM-D741 (BDV) (TVW) .rar"
+  },
+  "5c031ad96f3e43618bac3cbb619c59577d90b6aa52ee68e0c48d75cb83376351": {
+   "board": "70MXB6P0A01",
+   "name": "ASRock A320M-HD Rev1.04 70-MXB6P0-A01 (BDV) (FZ).zip"
+  },
+  "1c2f646335dd4f1f315082e2c84490ab90a39968675fa390ffd0ad064497399f": {
+   "board": "70MXB970A01",
+   "name": "AsRock A320M-HDV R3 Rev3.01 (70-MXB970-A01) (BDV) (FZ).zip"
+  },
+  "c44a93419560457839954b22069ec40f89029a73ec966a813999fdfc48a48d3f": {
+   "board": "ASROCKA320MHDV",
+   "name": "ASROCK A320M-HDV REV 1.04 (BDV) (FZ).zip"
+  },
+  "bf277bd7d402d2c332e74fdaa63a26622b6b8c87b40ea6f240bad9946d331d33": {
+   "board": "TP550LD",
+   "name": "Asus TP550LD_RG_pdf.rar"
+  },
+  "d6dbc8f32dca7d7f4b5ba7439f0a5aa4e4b041ffa2f358addd0e95825a395bbe": {
+   "board": "B150MPLUSD3",
+   "name": "Asus B150M-PLUS D3 (80-MB0M80-A01) Boardview(ASC).zip"
+  },
+  "ec26c613cbc17f6a7bdcbe20c281158c0a07119f66254fd59b21c0e4f5bb9af9": {
+   "board": "B150METM2",
+   "name": "ASUS B150M-ET M2 REV 1.00A (BDV) (FZ).rar"
+  },
+  "dbde64b8029bde482879e72ac15fd5fd7a5160d63db3fa119f3544702edeff5e": {
+   "board": "B150MK",
+   "name": "Asus B150M-K Rev1.02 (BDV) (FZ).zip"
+  },
+  "49d04ee3b9ad73f6af5b16bf9578f15dcd061e6fb116a826e03e2ae26a2bab6c": {
+   "board": "MS7C67",
+   "name": "MS-7C67 REV 1.0 PDF .rar"
+  },
+  "a34ade449bfa5404b86c37fd407ece587375dd7dd6a1167dc14481f7a19ffa83": {
+   "board": "MSV349",
+   "name": "MS-V349 r1.0 PDF.rar"
+  },
+  "fd2302090c3eb3905c31e522a6076eb45c2915038e1f40f1ea2d173d99dc57c6": {
+   "board": "MSV349",
+   "name": "MS-V349 r1.0 (BDV) (CAD).rar"
+  },
+  "6b05685d86f3430057c7798895a71d90722f2f99413facbb744636805e7cd092": {
+   "board": "X299MEXTREME4",
+   "name": "ASROCK X299M EXTREME4 r1.0 170-MXB7D0-A01.rar"
+  },
+  "03fffd3ddc1cf72764e6c4b3d87de0cfe877eab019c34cf69df7689bdd7891cf": {
+   "board": "A55C",
+   "name": "ASUS A55-C RG PDF .rar"
+  },
+  "1ae5f26c026de5e3058e77fbf3ba68398a98917f4b03baed830847ac61868ba8": {
+   "board": "A55C",
+   "name": "ASUS A55-C_1.00 (BDV) (.FZ).rar"
+  },
+  "0f3899e8efbd4bb9f2afb7e18498c905e66cc8817dc1ef8074c3b84b859f0211": {
+   "board": "GT6X0DP",
+   "name": "GT6X0_DP_1.01(BV)(FZ) .rar"
   }
  },
  "doc_ids": {
@@ -47353,7 +47425,27 @@
   "5886336160447335933": "893cc9b9beaed52e8b6fd314580d8ceeadedb055a0a34cde9545dbda64394762",
   "5886336160447335934": "53f92b02d44dc996f374c75c79fc0e93d430f4103d1727e74219fc9e7b815593",
   "5886336160447335935": "5a264db0dcf4b477ac118b8e72baf201aa9f6f20fb0b4c8c5d5bda477807a26e",
-  "5886336160447335948": "2d2fc038735c878bfb8e8aaada31af2d1ea8d645bdcebd24ebd49b721dd3ca11"
+  "5886336160447335948": "2d2fc038735c878bfb8e8aaada31af2d1ea8d645bdcebd24ebd49b721dd3ca11",
+  "181215721169092650": "unsorted",
+  "355324306550424983": "unsorted",
+  "405677343487557886": "a64f93cd760b0e399a505e2b84250e2cab625efdcc55c6a36da68be2e2ac7d32",
+  "718001670126043241": "928f218dca15917537629fd111dbee9c006019158de7b9de44b4ad00819f0e99",
+  "718001670126043242": "d6b21f4595cf2301639edeb10323ee4d65f73ce269031c1b6b687efca57049a8",
+  "5886336160447335949": "f65b162529a2aba532ed43e7aa980bdfb53a93525faac95b95db5c759d24e241",
+  "5891238350219644770": "5c031ad96f3e43618bac3cbb619c59577d90b6aa52ee68e0c48d75cb83376351",
+  "5891238350219644771": "1c2f646335dd4f1f315082e2c84490ab90a39968675fa390ffd0ad064497399f",
+  "5891238350219644772": "c44a93419560457839954b22069ec40f89029a73ec966a813999fdfc48a48d3f",
+  "5891238350219644774": "bf277bd7d402d2c332e74fdaa63a26622b6b8c87b40ea6f240bad9946d331d33",
+  "5891238350219644792": "d6dbc8f32dca7d7f4b5ba7439f0a5aa4e4b041ffa2f358addd0e95825a395bbe",
+  "5891238350219644800": "ec26c613cbc17f6a7bdcbe20c281158c0a07119f66254fd59b21c0e4f5bb9af9",
+  "5891238350219644801": "dbde64b8029bde482879e72ac15fd5fd7a5160d63db3fa119f3544702edeff5e",
+  "5891238350219644807": "49d04ee3b9ad73f6af5b16bf9578f15dcd061e6fb116a826e03e2ae26a2bab6c",
+  "5891238350219644882": "a34ade449bfa5404b86c37fd407ece587375dd7dd6a1167dc14481f7a19ffa83",
+  "5891238350219644883": "fd2302090c3eb3905c31e522a6076eb45c2915038e1f40f1ea2d173d99dc57c6",
+  "5891238350219644890": "6b05685d86f3430057c7798895a71d90722f2f99413facbb744636805e7cd092",
+  "5892979950868237663": "03fffd3ddc1cf72764e6c4b3d87de0cfe877eab019c34cf69df7689bdd7891cf",
+  "5892979950868237664": "1ae5f26c026de5e3058e77fbf3ba68398a98917f4b03baed830847ac61868ba8",
+  "5892979950868237665": "0f3899e8efbd4bb9f2afb7e18498c905e66cc8817dc1ef8074c3b84b859f0211"
  },
  "boards": {
   "NMA331": {
@@ -62565,19 +62657,29 @@
    "models": [],
    "files": [
     {
+     "name": "NM-D741 (BDV) (TVW) .rar",
+     "size": 2558272,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "f65b162529a2aba532ed43e7aa980bdfb53a93525faac95b95db5c759d24e241",
+     "msg_id": 14585
+    },
+    {
      "name": "NM-D741 (SRKT3  i7-11800H RTX3050 GN20-P0-A1).jpg",
      "size": 6261205,
      "kind": "measurements",
      "rev": "",
      "sha": "b580cde5277b682a7bd6143c62d1dce09d9acbeff808fdbc7a6b017ceb4cc3e1",
-     "msg_id": 587
+     "msg_id": 14586
     }
    ],
    "notes": [
-    "Фото платы ноутбука"
+    "Фото платы ноутбука",
+    "Boardview и схема NM-D741"
    ],
    "post_ids": [
-    587
+    14585,
+    14586
    ]
   },
   "FX516PR": {
@@ -70456,7 +70558,15 @@
      "kind": "bios",
      "rev": "",
      "sha": "6781d6261669811984c7fd1e9c4e9d671907c7a25129c646aa38f82e38fb1abe",
-     "msg_id": 4899
+     "msg_id": 14579
+    },
+    {
+     "name": "Dell-d620.rar",
+     "size": 3218553,
+     "kind": "bios",
+     "rev": "",
+     "sha": "d6b21f4595cf2301639edeb10323ee4d65f73ce269031c1b6b687efca57049a8",
+     "msg_id": 14580
     },
     {
      "name": "Dell Latitude D620 schematics.pdf",
@@ -70464,7 +70574,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "6931f5adbddf7d4192d81cf3b8e8fde7e72f20672cdc9c05ed72423416445d09",
-     "msg_id": 4900
+     "msg_id": 14581
     },
     {
      "name": "Dell Latitude D620.rar",
@@ -70472,7 +70582,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "23406af0c267be64f46cfb5bb9c4b56d5dcc31021e407eaedf7a19c8c6ec1b5e",
-     "msg_id": 4901
+     "msg_id": 14582
     },
     {
      "name": "Dell_Latitude_D620_Schematics_Version.pdf",
@@ -70480,7 +70590,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "4b8c752fd690f85f9b3d17cd4ac5e4d6352d92e416faf7edfc913b4094add968",
-     "msg_id": 4902
+     "msg_id": 14583
     },
     {
      "name": "Dell_Latitude_D620_Schematics_Version.pdf",
@@ -70488,7 +70598,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "fabf03348ba400e7c848baf23ea566d22bf67c68d7c87929995e4a45e1935da3",
-     "msg_id": 4903
+     "msg_id": 14584
     }
    ],
    "notes": [
@@ -70498,11 +70608,12 @@
     "Дамп BIOS ноутбука"
    ],
    "post_ids": [
-    4899,
-    4900,
-    4901,
-    4902,
-    4903
+    14579,
+    14580,
+    14581,
+    14582,
+    14583,
+    14584
    ]
   },
   "INSPIRON1525": {
@@ -79618,12 +79729,20 @@
    ],
    "files": [
     {
+     "name": "dell-latitude-atg-d630-notebook.rar",
+     "size": 3068654,
+     "kind": "bios",
+     "rev": "",
+     "sha": "928f218dca15917537629fd111dbee9c006019158de7b9de44b4ad00819f0e99",
+     "msg_id": 14576
+    },
+    {
      "name": "Dell_Latitude_D630_Schematics_Version.pdf",
      "size": 1447291,
      "kind": "schematic",
      "rev": "",
      "sha": "2e0abed5a23e5f97d40305c83b42de11b393c36905d3bf0a4f71eba6b5c616b2",
-     "msg_id": 1566
+     "msg_id": 14577
     },
     {
      "name": "Dell_Latitude_D630_Schematics_Version.pdf",
@@ -79631,15 +79750,17 @@
      "kind": "schematic",
      "rev": "",
      "sha": "aa338a7d7e1a26e80f8f661ee32cb4c3519e8a5828a192e95c12deeb0f45c584",
-     "msg_id": 1567
+     "msg_id": 14578
     }
    ],
    "notes": [
-    "Принципиальная схема ноутбука"
+    "Принципиальная схема ноутбука",
+    "Дамп BIOS ноутбука"
    ],
    "post_ids": [
-    1566,
-    1567
+    14576,
+    14577,
+    14578
    ]
   },
   "LATITUDED800": {
@@ -96966,19 +97087,29 @@
    ],
    "files": [
     {
+     "name": "Asus TP550LD_RG_pdf.rar",
+     "size": 1042102,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "bf277bd7d402d2c332e74fdaa63a26622b6b8c87b40ea6f240bad9946d331d33",
+     "msg_id": 14591
+    },
+    {
      "name": "TP550LD_2.0.rar",
      "size": 146068,
      "kind": "boardview",
      "rev": "REV 2.0",
      "sha": "57adea1beb01f45eb1e3141a741223383446d6067a8abf3069489d1e36e9464a",
-     "msg_id": 2812
+     "msg_id": 14592
     }
    ],
    "notes": [
-    "Boardview материнской платы"
+    "Boardview материнской платы",
+    "Схема Asus TP550LD"
    ],
    "post_ids": [
-    2812
+    14591,
+    14592
    ]
   },
   "M1530": {
@@ -182078,14 +182209,34 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "f93000e71cccd335001483d1fdaafdce54938e33270e7e224938350f48d0c151",
-     "msg_id": 11403
+     "msg_id": 14599
+    },
+    {
+     "name": "MS-V349 r1.0 (BDV) (CAD).rar",
+     "size": 715389,
+     "kind": "boardview",
+     "rev": "REV 349",
+     "sha": "fd2302090c3eb3905c31e522a6076eb45c2915038e1f40f1ea2d173d99dc57c6",
+     "msg_id": 14600
+    },
+    {
+     "name": "MS-V349 r1.0 PDF.rar",
+     "size": 1021240,
+     "kind": "boardview",
+     "rev": "REV 349",
+     "sha": "a34ade449bfa5404b86c37fd407ece587375dd7dd6a1167dc14481f7a19ffa83",
+     "msg_id": 14601
     }
    ],
    "notes": [
-    "Схема видеокарты"
+    "Схема видеокарты",
+    "Boardview для видеокарты MSI",
+    "Boardview и схема платы"
    ],
    "post_ids": [
-    11403
+    14599,
+    14600,
+    14601
    ]
   },
   "CG210PL3": {
@@ -192091,23 +192242,34 @@
   "70MXB970A01": {
    "board": "70-MXB970-A01",
    "models": [
-    "AsRock A320M-HDV R3"
+    "AsRock A320M-HDV R3",
+    "AsRock A320M-HDV"
    ],
    "files": [
+    {
+     "name": "AsRock A320M-HDV R3 Rev3.01 (70-MXB970-A01) (BDV) (FZ).zip",
+     "size": 381752,
+     "kind": "boardview",
+     "rev": "REV 3.01",
+     "sha": "1c2f646335dd4f1f315082e2c84490ab90a39968675fa390ffd0ad064497399f",
+     "msg_id": 14588
+    },
     {
      "name": "AsRock A320M-HDV R3 Rev3.01 (70-MXB970-A01) Boardview(fz).zip",
      "size": 381733,
      "kind": "boardview",
      "rev": "REV 3.01",
      "sha": "f744336b7c5acefaebf3868c152aad635afa85db01af717f061ed153c1cfb9bb",
-     "msg_id": 12911
+     "msg_id": 14589
     }
    ],
    "notes": [
-    "Boardview платы"
+    "Boardview платы",
+    "Boardview материнской платы A320M-HDV"
    ],
    "post_ids": [
-    12911
+    14588,
+    14589
    ]
   },
   "MS7379": {
@@ -202281,6 +202443,232 @@
    "post_ids": [
     14574
    ]
+  },
+  "INSPIRONM5010": {
+   "board": "Dell Inspiron M5010",
+   "models": [
+    "Dell Inspiron M5010"
+   ],
+   "files": [
+    {
+     "name": "dell_inspiron_m5010-6379.rar",
+     "size": 1215336,
+     "kind": "bios",
+     "rev": "",
+     "sha": "a64f93cd760b0e399a505e2b84250e2cab625efdcc55c6a36da68be2e2ac7d32",
+     "msg_id": 14575
+    }
+   ],
+   "notes": [
+    "Дамп BIOS ноутбука"
+   ],
+   "post_ids": [
+    14575
+   ]
+  },
+  "70MXB6P0A01": {
+   "board": "70-MXB6P0-A01",
+   "models": [
+    "ASRock A320M-HD"
+   ],
+   "files": [
+    {
+     "name": "ASRock A320M-HD Rev1.04 70-MXB6P0-A01 (BDV) (FZ).zip",
+     "size": 393335,
+     "kind": "boardview",
+     "rev": "REV 1.04",
+     "sha": "5c031ad96f3e43618bac3cbb619c59577d90b6aa52ee68e0c48d75cb83376351",
+     "msg_id": 14587
+    }
+   ],
+   "notes": [
+    "Boardview материнской платы A320M-HD"
+   ],
+   "post_ids": [
+    14587
+   ]
+  },
+  "ASROCKA320MHDV": {
+   "board": "ASROCK-A320M-HDV",
+   "models": [
+    "ASROCK A320M-HDV"
+   ],
+   "files": [
+    {
+     "name": "ASROCK A320M-HDV REV 1.04 (BDV) (FZ).zip",
+     "size": 393613,
+     "kind": "boardview",
+     "rev": "REV 1.04",
+     "sha": "c44a93419560457839954b22069ec40f89029a73ec966a813999fdfc48a48d3f",
+     "msg_id": 14590
+    }
+   ],
+   "notes": [
+    "Boardview материнской платы A320M-HDV"
+   ],
+   "post_ids": [
+    14590
+   ]
+  },
+  "B150MPLUSD3": {
+   "board": "B150M-PLUS D3",
+   "models": [
+    "B150M-PLUS D3"
+   ],
+   "files": [
+    {
+     "name": "Asus B150M-PLUS D3 (80-MB0M80-A01) Boardview(ASC).zip",
+     "size": 1875954,
+     "kind": "boardview",
+     "rev": "REV A01",
+     "sha": "d6dbc8f32dca7d7f4b5ba7439f0a5aa4e4b041ffa2f358addd0e95825a395bbe",
+     "msg_id": 14593
+    }
+   ],
+   "notes": [
+    "Boardview для материнской платы Asus"
+   ],
+   "post_ids": [
+    14593
+   ]
+  },
+  "B150METM2": {
+   "board": "B150M-ET-M2",
+   "models": [
+    "B150M-ET M2"
+   ],
+   "files": [
+    {
+     "name": "ASUS B150M-ET M2 REV 1.00A (BDV) (FZ).rar",
+     "size": 164912,
+     "kind": "boardview",
+     "rev": "REV 1",
+     "sha": "ec26c613cbc17f6a7bdcbe20c281158c0a07119f66254fd59b21c0e4f5bb9af9",
+     "msg_id": 14594
+    }
+   ],
+   "notes": [
+    "Boardview для материнской платы Asus"
+   ],
+   "post_ids": [
+    14594
+   ]
+  },
+  "B150MK": {
+   "board": "B150M-K",
+   "models": [
+    "B150M-K"
+   ],
+   "files": [
+    {
+     "name": "Asus B150M-K Rev1.02 (BDV) (FZ).zip",
+     "size": 164688,
+     "kind": "boardview",
+     "rev": "REV 1.02",
+     "sha": "dbde64b8029bde482879e72ac15fd5fd7a5160d63db3fa119f3544702edeff5e",
+     "msg_id": 14595
+    }
+   ],
+   "notes": [
+    "Boardview для материнской платы Asus"
+   ],
+   "post_ids": [
+    14595
+   ]
+  },
+  "MS7C67": {
+   "board": "MS-7C67",
+   "models": [],
+   "files": [
+    {
+     "name": "MS-7C67 REV 1.0 PDF .rar",
+     "size": 1089595,
+     "kind": "boardview",
+     "rev": "REV 1.0",
+     "sha": "49d04ee3b9ad73f6af5b16bf9578f15dcd061e6fb116a826e03e2ae26a2bab6c",
+     "msg_id": 14596
+    }
+   ],
+   "notes": [
+    "Boardview для материнской платы MSI"
+   ],
+   "post_ids": [
+    14596
+   ]
+  },
+  "X299MEXTREME4": {
+   "board": "X299M-EXTREME4",
+   "models": [
+    "ASROCK X299M EXTREME4"
+   ],
+   "files": [
+    {
+     "name": "ASROCK X299M EXTREME4 r1.0 170-MXB7D0-A01.rar",
+     "size": 562156,
+     "kind": "boardview",
+     "rev": "REV R1.0",
+     "sha": "6b05685d86f3430057c7798895a71d90722f2f99413facbb744636805e7cd092",
+     "msg_id": 14602
+    }
+   ],
+   "notes": [
+    "Схема и boardview материнской платы"
+   ],
+   "post_ids": [
+    14602
+   ]
+  },
+  "A55C": {
+   "board": "A55-C",
+   "models": [
+    "ASUS A55-C"
+   ],
+   "files": [
+    {
+     "name": "ASUS A55-C RG PDF .rar",
+     "size": 770529,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "03fffd3ddc1cf72764e6c4b3d87de0cfe877eab019c34cf69df7689bdd7891cf",
+     "msg_id": 14603
+    },
+    {
+     "name": "ASUS A55-C_1.00 (BDV) (.FZ).rar",
+     "size": 145356,
+     "kind": "boardview",
+     "rev": "REV 1.00",
+     "sha": "1ae5f26c026de5e3058e77fbf3ba68398a98917f4b03baed830847ac61868ba8",
+     "msg_id": 14604
+    }
+   ],
+   "notes": [
+    "Схема платы в формате PDF",
+    "Boardview материнской платы"
+   ],
+   "post_ids": [
+    14603,
+    14604
+   ]
+  },
+  "GT6X0DP": {
+   "board": "GT6X0-DP",
+   "models": [],
+   "files": [
+    {
+     "name": "GT6X0_DP_1.01(BV)(FZ) .rar",
+     "size": 94995,
+     "kind": "boardview",
+     "rev": "REV 1.01",
+     "sha": "0f3899e8efbd4bb9f2afb7e18498c905e66cc8817dc1ef8074c3b84b859f0211",
+     "msg_id": 14605
+    }
+   ],
+   "notes": [
+    "Boardview видеокарты"
+   ],
+   "post_ids": [
+    14605
+   ]
   }
  },
  "unsorted": [
@@ -204588,6 +204976,16 @@
    "channel": "schematicslaptop",
    "msg_id": 9940,
    "name": "Quanta ZQ0 r3A PDF .rar"
+  },
+  {
+   "channel": "biosarchive",
+   "msg_id": 1087,
+   "name": "G62-GREEN.bin"
+  },
+  {
+   "channel": "biosarchive",
+   "msg_id": 1088,
+   "name": "G62-b26ER - PM_I_HPC_S MV_MB_V3.rar"
   }
  ],
  "fails": {},
