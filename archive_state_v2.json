@@ -3,7 +3,7 @@
   "BIOSARCHIVE_PHOTOS": 582,
   "videocard_notebook_resistance": 477,
   "biosarchive": 1085,
-  "schematicslaptop": 9338
+  "schematicslaptop": 9378
  },
  "files": {
   "69c59ac25f5eb60cb9d24401ae5971bfcc6201980b10b22a0cf242a4ca9fab67": {
@@ -34853,6 +34853,166 @@
   "7be9849aaad54a02670e40758b2d27bf2f1ebe42722fee9ecb21d0be9d003f09": {
    "board": "X407UA",
    "name": "ASUS X407UA (BDV) (FZ).rar"
+  },
+  "88ab9752b2331c09d0aaf98d971d083217af0267d2f7e61155e935880b09df31": {
+   "board": "60NB0HP0",
+   "name": "Asus X407MA 60NB0HP0-MB1220 Rev 2.0 BoardView(.fz).rar"
+  },
+  "c8f17898be45382444ef03f3ea8d922a2b66f29262412e5a2aa01bf1d584ab59": {
+   "board": "LAD131P",
+   "name": "Compal LA-D131P BIZY1 r1A boardview (bdv).rar"
+  },
+  "47d51f128e48277d606e83a926628c13e4da1efcea3aecdb24c08d3c8a480999": {
+   "board": "LAD131P",
+   "name": "Compal LA-D131P BIZY1 r1.0 PDF.rar"
+  },
+  "2ed53d5a0a888593fe0b5c55b5fde9a68c0f287f849ee73535669d7cfe4b093d": {
+   "board": "AA32AM4S",
+   "name": "A320MH-PRO - AA32A-M4S REV6.0-PDF.rar"
+  },
+  "5dcc4ebcca7aa6d5c9976113703e0ddd7f944ed4a3277d08ba63bd69765fd9b7": {
+   "board": "AA32AM4S",
+   "name": "AA32A-M4S BV-PDF .rar"
+  },
+  "8773c80eeffd6e2f1875e38f5b9e511fc3e6d781387d604178374340ff0f4dea": {
+   "board": "G711GW",
+   "name": "G711GW REV 1.1_G531GW PDF .rar"
+  },
+  "fcfa3997688d9e3f0db40f8a2cdfbb41e6822c235228522d2061921ceadb9585": {
+   "board": "Z87DELUXEDUAL",
+   "name": "Asus Z87-DELUXE DUAL Rev 1.01C BoardView.rar"
+  },
+  "cc1dc62c0c6f0570504616a22d1383d49cdf478f4f4d2c3ce838fdef609e74e9": {
+   "board": "Z87DELUXEDUAL",
+   "name": "Asus Z87-DELUXE DUAL Rev 1.01A BoardView.rar"
+  },
+  "1fe91dfc6c651e39cf7ff3023cdff49c72e83df6aa99f7ceebad33670b79fb56": {
+   "board": "Z87DELUXEDUAL",
+   "name": "Asus ]Z87-DELUXE DUAL Rev 1.01D BoardView.rar"
+  },
+  "4beed47976f20a201238f62a8cf97e7ac44b37ab2b13f9281f45bc4803acf375": {
+   "board": "Z450LA",
+   "name": "Z450LA_RG PDF .rar"
+  },
+  "fb810c0d27a4ccbe1be7c3924c554b0d0d9bcc53681b4177fd586515142f9116": {
+   "board": "LAE801P",
+   "name": "CSL50 CSL52 LA-E801P (REV 1.0) PDF.rar"
+  },
+  "f74f76c2b6833d26cb8e227f5b91ccb979f18b6068a33b4972829096fd5dd284": {
+   "board": "X540UV",
+   "name": "ASUS X540UV (REV 2.0) (BDV).rar"
+  },
+  "858276bec1dd8cf4416bdbc71109b2424b6a0657f41d310bb7c58d3ff013c353": {
+   "board": "MS7C04",
+   "name": "MSI_Motherboard_MS-7C04 (BDV).rar"
+  },
+  "22455905e33b329398e77032652a3d5ac797b63818e531ecaa486ed3273fc32e": {
+   "board": "MS7C01",
+   "name": "MSI_Motherboard_MS-7C01 (BDV).rar"
+  },
+  "7029cac1c7b0f6650c18a8aee524ead5dc69695a3b22600345b69b5dd063ff9e": {
+   "board": "MS7B94",
+   "name": "MSI_Motherboard_MS-7B94 (BDV).rar"
+  },
+  "a2f66212d20328022aefb3536b4d441f504ff6468521d156eff4f645ab8c17bc": {
+   "board": "MS7B80",
+   "name": "MSI_Motherboard_MS-7B80 (BDV).rar"
+  },
+  "60784064eb309aea69398cd9ed9a94d2dcb57dc1caa05deea18932e822b94faf": {
+   "board": "MS7B77",
+   "name": "MSI_Motherboard_MS-7B77 (BDV).rar"
+  },
+  "f19fd34784d63523f39a19aef0fac34802e6f227bfd88491bf88eb4266851fe5": {
+   "board": "LSJ701P",
+   "name": "Compal LS-J701P r0.1 boardview.rar"
+  },
+  "b56cfa5e34c5e28a550c3fe07e905d50d0d53f3fe22f3951a48fe89039c7100f": {
+   "board": "LAJ701P",
+   "name": "Compal LA-J701P r1.0 boardview.rar"
+  },
+  "a9efc30a7ee671fc5629d6e2b0f5e5de87e029a22dc5d8408430f6b40c1ba096": {
+   "board": "082251M",
+   "name": "Acer Ferrari 1200 _F7-GT (08225-1M 4BA01) (BDV).zip"
+  },
+  "1eb9ee61595958002360f23691054219ef1880f689c24e54fe9b5fd2ad85560b": {
+   "board": "LAC341P",
+   "name": "Compal LA-C341P r1.0 boardview.zip"
+  },
+  "158a8c3e0b35a712214dc799f701e477d6747ca2d65f2d9498778233d03897f0": {
+   "board": "LAG341P",
+   "name": "Dell XPS 15 9570 LA-G341p (CAD) (BDV).rar"
+  },
+  "ceb8a222871b6973596389dfab0a81e52a5af6b2b646449af4eb78f9abbab4ed": {
+   "board": "DAZAAMB16E0",
+   "name": "Acer Aspire E5-575 Quanta ZAA DAZAAMB16E0 BoardView(.cad).rar"
+  },
+  "f249cc237847a215688668a6cbf680a5d2f475a648d2357123cd698cdd7f5ddd": {
+   "board": "MS7C20",
+   "name": "MS-7C20_10 (BDV).rar"
+  },
+  "ed71787e878a5d181a8f18cc0a14d3a340896b3f62f81190f9f1c1683c94e2e0": {
+   "board": "MS7C20",
+   "name": "MS-7C20_0B (BDV).rar"
+  },
+  "6c9f9ea147b71db5dad64c3859a45ef448ad37085221356393ce96a9ed0aedb1": {
+   "board": "MS7C20",
+   "name": "MS-7C20_0A (BDV) .rar"
+  },
+  "d57e75f18b4fe66a3e3395650e15356de600f84ddb0d83ffa708514118ab7c5d": {
+   "board": "MS7C16",
+   "name": "MS-7C16_10 (BDV).rar"
+  },
+  "5a445bb40efe488f7c90170c8eea18f981dad777909806c7716d2ecb97e05d7a": {
+   "board": "NMC531",
+   "name": "Lenovo_Legion_Y540_17IRH_NM_C531_FY710_FY714_Rev2_Y540_N18E_G1_PDF.rar"
+  },
+  "9338c8357bbee5450ae07fb1cf97b1d4b25339b1c37876baf1711149befbf814": {
+   "board": "60NG0XMB1001",
+   "name": "ASUS K73SD (60-NG0XMB1001-A02) Rev2.3(.fz)(boardview).rar"
+  },
+  "4d6a91a7f64d1a46ba9f816e10f1e469020a5f57766eaf19dcfb4c8b00e6a884": {
+   "board": "K73SD",
+   "name": "ASUS _K73SD_2.1 (BDV).rar"
+  },
+  "f236f7e444ccecedf1233899cf31c21ae0fe2f257719121b7dcd1596319d31bf": {
+   "board": "K73SD",
+   "name": "ASUS K73SD RG PDF .rar"
+  },
+  "8d58f04824d90d54a09ef53bd5e80ce65284764c308f48ed7e8568d24e056e83": {
+   "board": "CG132P",
+   "name": "ASUS TUF-RTX3090-24G-GAMING GA102 CG132P r1.01X PDF.rar"
+  },
+  "cc5fc0b090ef95e1ba8825e11318af62670e6f48b3f08c6621db3d96a86fad84": {
+   "board": "RX6800XT",
+   "name": "Asus RX6800XT D412BS r1.00X PDF.rar"
+  },
+  "6383e7468e6bce74082d8547cc502ce3563000fc21d15cfbd725e1c15efe8460": {
+   "board": "CG411P3",
+   "name": "CG411P3_1.0 STRIX-GTX1060-O6G-GAMING (BDV).rar"
+  },
+  "3bbf6fd82c4a7a6a20e44ef63544f8a6ac72fff418f824f63d02586ac29504e0": {
+   "board": "CG411A",
+   "name": "CG411A_1.00 DUAL-GTX1070-8G (BDV).rar"
+  },
+  "ac78760aea083c0835379fff5e3097c59205ab55c6c169c9a20b5bb900799c90": {
+   "board": "GTX650",
+   "name": "ASUS_GTX650-C20C2010PIL_1.02X (BDV) .rar"
+  },
+  "1895135974748ea7f785d2f6b85e532c8932b2268e85b434cd519a291ace900a": {
+   "board": "GTX760",
+   "name": "Asus_GTX760_C20  (BDV) .rar"
+  },
+  "db879b3618b9466593970ac36fe293c77b71879f460a7b59a6b1f65e18bfa5e5": {
+   "board": "CG411P",
+   "name": "ASUS Strix 1080 CG411P 8GB GDDR5X  (BDV) .rar"
+  },
+  "00691250b734dac1e957b00a2bd8697ae5d46d509e8be20b5054d082d995f084": {
+   "board": "CG611P",
+   "name": "Asus_CG611P_1_01X_ROG_STRIX_GTX1080TI_11G60YV0AM1_VG0B01_BDV.rar"
+  },
+  "ea7588e4490e250b9f5250e8d27a437f28492c88338508e577b7cd42861e0a0e": {
+   "board": "CG611P",
+   "name": "Asus_CG611P_1_01X_ROG_STRIX_GTX1080TI_11G60YV0AM1_VG0B01_PDF_.rar"
   }
  },
  "doc_ids": {
@@ -44513,7 +44673,47 @@
   "5996707031724068415": "11d6bdbd29361baf8244b02366fa8d0dbfc9b9448138d9c31cbd4d6c3c1db971",
   "5996707031724068416": "5c05e059cac799c72f0992f9dd94e685273c524b8590a5ec322d1184f5e942d9",
   "5996707031724068417": "3c68ebbf106852d82157108dec94de01a48752da384d386f70ac7546614dd8dd",
-  "5996707031724068458": "7be9849aaad54a02670e40758b2d27bf2f1ebe42722fee9ecb21d0be9d003f09"
+  "5996707031724068458": "7be9849aaad54a02670e40758b2d27bf2f1ebe42722fee9ecb21d0be9d003f09",
+  "5996707031724068459": "88ab9752b2331c09d0aaf98d971d083217af0267d2f7e61155e935880b09df31",
+  "5996707031724068468": "c8f17898be45382444ef03f3ea8d922a2b66f29262412e5a2aa01bf1d584ab59",
+  "5996707031724068469": "47d51f128e48277d606e83a926628c13e4da1efcea3aecdb24c08d3c8a480999",
+  "5998958831537752975": "2ed53d5a0a888593fe0b5c55b5fde9a68c0f287f849ee73535669d7cfe4b093d",
+  "5998958831537752976": "5dcc4ebcca7aa6d5c9976113703e0ddd7f944ed4a3277d08ba63bd69765fd9b7",
+  "5998958831537752983": "8773c80eeffd6e2f1875e38f5b9e511fc3e6d781387d604178374340ff0f4dea",
+  "5998958831537752984": "fcfa3997688d9e3f0db40f8a2cdfbb41e6822c235228522d2061921ceadb9585",
+  "5998958831537752985": "cc1dc62c0c6f0570504616a22d1383d49cdf478f4f4d2c3ce838fdef609e74e9",
+  "5998958831537752986": "1fe91dfc6c651e39cf7ff3023cdff49c72e83df6aa99f7ceebad33670b79fb56",
+  "6001210631351438617": "4beed47976f20a201238f62a8cf97e7ac44b37ab2b13f9281f45bc4803acf375",
+  "6001210631351438619": "fb810c0d27a4ccbe1be7c3924c554b0d0d9bcc53681b4177fd586515142f9116",
+  "6001210631351438620": "f74f76c2b6833d26cb8e227f5b91ccb979f18b6068a33b4972829096fd5dd284",
+  "6001210631351438629": "858276bec1dd8cf4416bdbc71109b2424b6a0657f41d310bb7c58d3ff013c353",
+  "6001210631351438630": "22455905e33b329398e77032652a3d5ac797b63818e531ecaa486ed3273fc32e",
+  "6001210631351438631": "7029cac1c7b0f6650c18a8aee524ead5dc69695a3b22600345b69b5dd063ff9e",
+  "6001210631351438633": "a2f66212d20328022aefb3536b4d441f504ff6468521d156eff4f645ab8c17bc",
+  "6001210631351438634": "60784064eb309aea69398cd9ed9a94d2dcb57dc1caa05deea18932e822b94faf",
+  "6001155303582731962": "f19fd34784d63523f39a19aef0fac34802e6f227bfd88491bf88eb4266851fe5",
+  "6001155303582731964": "b56cfa5e34c5e28a550c3fe07e905d50d0d53f3fe22f3951a48fe89039c7100f",
+  "6001155303582731965": "a9efc30a7ee671fc5629d6e2b0f5e5de87e029a22dc5d8408430f6b40c1ba096",
+  "6001155303582731992": "1eb9ee61595958002360f23691054219ef1880f689c24e54fe9b5fd2ad85560b",
+  "6003407103396416816": "158a8c3e0b35a712214dc799f701e477d6747ca2d65f2d9498778233d03897f0",
+  "6003407103396417006": "ceb8a222871b6973596389dfab0a81e52a5af6b2b646449af4eb78f9abbab4ed",
+  "6003407103396417008": "f249cc237847a215688668a6cbf680a5d2f475a648d2357123cd698cdd7f5ddd",
+  "6003407103396417009": "ed71787e878a5d181a8f18cc0a14d3a340896b3f62f81190f9f1c1683c94e2e0",
+  "6003407103396417010": "6c9f9ea147b71db5dad64c3859a45ef448ad37085221356393ce96a9ed0aedb1",
+  "6003407103396417011": "d57e75f18b4fe66a3e3395650e15356de600f84ddb0d83ffa708514118ab7c5d",
+  "6003407103396417024": "5a445bb40efe488f7c90170c8eea18f981dad777909806c7716d2ecb97e05d7a",
+  "6003407103396417033": "9338c8357bbee5450ae07fb1cf97b1d4b25339b1c37876baf1711149befbf814",
+  "6003407103396417034": "4d6a91a7f64d1a46ba9f816e10f1e469020a5f57766eaf19dcfb4c8b00e6a884",
+  "6003407103396417035": "f236f7e444ccecedf1233899cf31c21ae0fe2f257719121b7dcd1596319d31bf",
+  "6008364363239395247": "8d58f04824d90d54a09ef53bd5e80ce65284764c308f48ed7e8568d24e056e83",
+  "6008364363239395248": "cc5fc0b090ef95e1ba8825e11318af62670e6f48b3f08c6621db3d96a86fad84",
+  "6008364363239395249": "6383e7468e6bce74082d8547cc502ce3563000fc21d15cfbd725e1c15efe8460",
+  "6008364363239395250": "3bbf6fd82c4a7a6a20e44ef63544f8a6ac72fff418f824f63d02586ac29504e0",
+  "6008364363239395251": "ac78760aea083c0835379fff5e3097c59205ab55c6c169c9a20b5bb900799c90",
+  "6008364363239395252": "1895135974748ea7f785d2f6b85e532c8932b2268e85b434cd519a291ace900a",
+  "6008364363239395253": "db879b3618b9466593970ac36fe293c77b71879f460a7b59a6b1f65e18bfa5e5",
+  "6008364363239395254": "00691250b734dac1e957b00a2bd8697ae5d46d509e8be20b5054d082d995f084",
+  "6008364363239395255": "ea7588e4490e250b9f5250e8d27a437f28492c88338508e577b7cd42861e0a0e"
  },
  "boards": {
   "NMA331": {
@@ -48062,12 +48262,23 @@
   "LAE801P": {
    "board": "LA-E801P",
    "models": [
-    "HP 15-BS"
+    "HP 15-BS",
+    "CSL50",
+    "CSL52"
    ],
    "notes": [
-    "Фото платы HP 15-BS LA-E801P"
+    "Фото платы HP 15-BS LA-E801P",
+    "Схема платы"
    ],
    "files": [
+    {
+     "name": "CSL50 CSL52 LA-E801P (REV 1.0) PDF.rar",
+     "size": 4204143,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "fb810c0d27a4ccbe1be7c3924c554b0d0d9bcc53681b4177fd586515142f9116",
+     "msg_id": 13602
+    },
     {
      "name": "HP 15-BS LA-E801P_CKL50_Rev1.0_2017.03.10_UMA photo.zip",
      "size": 33007203,
@@ -48075,11 +48286,12 @@
      "kind": "other",
      "rev": "REV 1.0",
      "sha": "chan-92-33007203",
-     "msg_id": 92
+     "msg_id": 13603
     }
    ],
    "post_ids": [
-    92
+    13602,
+    13603
    ]
   },
   "DA0P5D": {
@@ -48199,16 +48411,25 @@
    ],
    "notes": [
     "Фотографии платы Lenovo Legion Y540-17IRH",
-    "Фото платы"
+    "Фото платы",
+    "Схема платы"
    ],
    "files": [
+    {
+     "name": "Lenovo_Legion_Y540_17IRH_NM_C531_FY710_FY714_Rev2_Y540_N18E_G1_PDF.rar",
+     "size": 2822533,
+     "kind": "schematic",
+     "rev": "REV 2",
+     "sha": "5a445bb40efe488f7c90170c8eea18f981dad777909806c7716d2ecb97e05d7a",
+     "msg_id": 13631
+    },
     {
      "name": "NM-C531.jpg",
      "size": 8882007,
      "kind": "measurements",
      "rev": "",
      "sha": "84249678000504f15557265bfa37ff0439c3584fac540006e3158796ec4601a8",
-     "msg_id": 509
+     "msg_id": 13632
     },
     {
      "name": "Lenovo Legion Y540-17IRH NM-C531 FY710 FY714 Rev2.0 photo.zip",
@@ -48217,12 +48438,13 @@
      "kind": "other",
      "rev": "REV 2.0",
      "sha": "chan-98-42321815",
-     "msg_id": 510
+     "msg_id": 13633
     }
    ],
    "post_ids": [
-    509,
-    510
+    13631,
+    13632,
+    13633
    ]
   },
   "NMB461": {
@@ -58709,25 +58931,36 @@
    ]
   },
   "RX6800XT": {
-   "board": "RX 6800 XT",
+   "board": "Asus RX6800XT",
    "models": [
-    "RX 6800 XT"
+    "RX 6800 XT",
+    "Asus RX6800XT"
    ],
    "files": [
+    {
+     "name": "Asus RX6800XT D412BS r1.00X PDF.rar",
+     "size": 6281716,
+     "kind": "schematic",
+     "rev": "REV R1.00X",
+     "sha": "cc5fc0b090ef95e1ba8825e11318af62670e6f48b3f08c6621db3d96a86fad84",
+     "msg_id": 13638
+    },
     {
      "name": "RX6800XT.JPG",
      "size": 3929969,
      "kind": "measurements",
      "rev": "",
      "sha": "a28987574dfe2f557e08a9140680bf85f5d2ee1ad70aa79ea640d381fd13103d",
-     "msg_id": 531
+     "msg_id": 13639
     }
    ],
    "notes": [
-    "Замеры сопротивлений видеокарты XFX"
+    "Замеры сопротивлений видеокарты XFX",
+    "Схема и boardview видеокарты"
    ],
    "post_ids": [
-    531
+    13638,
+    13639
    ]
   },
   "LAF601P": {
@@ -70695,7 +70928,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "cd321a935f05c7d666dc1ab33d50037b3c8a7dabb93beb30f04566803e72cb85",
-     "msg_id": 10998
+     "msg_id": 13615
     },
     {
      "name": "Acer Aspire E5-473=1=LA-C341P_Rev1.0.pdf",
@@ -70703,7 +70936,7 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "48fff6d44d82ad1b5bacd8669b0ab82b1f73a9885208fd47bfaf9e1d4aa117d7",
-     "msg_id": 10999
+     "msg_id": 13616
     },
     {
      "name": "Acer_E5-473_A4WAB_LA-C341P_r10.rar",
@@ -70711,7 +70944,15 @@
      "kind": "schematic",
      "rev": "REV R10",
      "sha": "e52fff3b905beff6989a973c367a6134e5ed3ab6b66e4d17341c4d06426fc8e8",
-     "msg_id": 11000
+     "msg_id": 13617
+    },
+    {
+     "name": "Compal LA-C341P r1.0 boardview.zip",
+     "size": 401172,
+     "kind": "boardview",
+     "rev": "REV 1.0",
+     "sha": "1eb9ee61595958002360f23691054219ef1880f689c24e54fe9b5fd2ad85560b",
+     "msg_id": 13618
     },
     {
      "name": "Acer_Aspire_E5_473_E5_473G_E5_473T_E5_473TG_LA_C341P_R10_Boardview.rar",
@@ -70719,19 +70960,21 @@
      "kind": "boardview",
      "rev": "REV R1.0",
      "sha": "70c44ff498a1719a285a89623013891ae6d8dedd144a90cc1d90a2771215f38b",
-     "msg_id": 11001
+     "msg_id": 13619
     }
    ],
    "notes": [
     "Схема материнской платы",
     "Схема ноутбука Acer",
-    "Boardview file"
+    "Boardview file",
+    "Boardview платы"
    ],
    "post_ids": [
-    10998,
-    10999,
-    11000,
-    11001
+    13615,
+    13616,
+    13617,
+    13618,
+    13619
    ]
   },
   "DA0ZRTMB6D0": {
@@ -135153,7 +135396,8 @@
   "LAG341P": {
    "board": "LA-G341P",
    "models": [
-    "XPS 15 9570"
+    "XPS 15 9570",
+    "Dell XPS 15 9570"
    ],
    "files": [
     {
@@ -135162,7 +135406,15 @@
      "kind": "schematic",
      "rev": "",
      "sha": "f7c9d9190b8aa1082e3d71a2280fe41d98d582d2bedcc734c8a4a8663aa0d4a1",
-     "msg_id": 6188
+     "msg_id": 13620
+    },
+    {
+     "name": "Dell XPS 15 9570 LA-G341p (CAD) (BDV).rar",
+     "size": 400521,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "158a8c3e0b35a712214dc799f701e477d6747ca2d65f2d9498778233d03897f0",
+     "msg_id": 13621
     },
     {
      "name": "DDP00 DDB00 LA-G341P REV 1.0 A00.zip",
@@ -135170,16 +135422,18 @@
      "kind": "boardview",
      "rev": "REV 1.0",
      "sha": "f2b0ef18b216752cbb4be8f89337d2e6658d30159b0965511fa76c15cbabaf8c",
-     "msg_id": 6189
+     "msg_id": 13622
     }
    ],
    "notes": [
     "Схема Dell XPS 15 9570",
-    "Схема и boardview платы"
+    "Схема и boardview платы",
+    "Boardview платы"
    ],
    "post_ids": [
-    6188,
-    6189
+    13620,
+    13621,
+    13622
    ]
   },
   "142791": {
@@ -137583,10 +137837,11 @@
    ]
   },
   "GTX760": {
-   "board": "GTX 760",
+   "board": "Asus GTX760",
    "models": [
     "GTX 760",
-    "GTX760"
+    "GTX760",
+    "Asus GTX760"
    ],
    "files": [
     {
@@ -137595,7 +137850,15 @@
      "kind": "bios",
      "rev": "",
      "sha": "a446f1ac9bbc8d2efebe61c9c909360b8d22a08591d318542e493b4604751615",
-     "msg_id": 13334
+     "msg_id": 13646
+    },
+    {
+     "name": "Asus_GTX760_C20  (BDV) .rar",
+     "size": 138250,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "1895135974748ea7f785d2f6b85e532c8932b2268e85b434cd519a291ace900a",
+     "msg_id": 13647
     },
     {
      "name": "ASUS GTX 760 (BDV)  .rar",
@@ -137603,7 +137866,7 @@
      "kind": "boardview",
      "rev": "",
      "sha": "73fa8c0f32c21d54bef66d8707277d7b6758a83d39e66b99d70998efdca315ab",
-     "msg_id": 13335
+     "msg_id": 13648
     },
     {
      "name": "Asus GTX760 (BDV) .rar",
@@ -137611,18 +137874,20 @@
      "kind": "boardview",
      "rev": "",
      "sha": "f5d5f53e8c89a5e490590f101a787449878ee04c39103015bd6de681bb9028d6",
-     "msg_id": 13336
+     "msg_id": 13649
     }
    ],
    "notes": [
     "BIOS видеокарты",
     "Boardview видеокарты GTX760",
-    "Boardview видеокарты GTX 760"
+    "Boardview видеокарты GTX 760",
+    "Схема и boardview видеокарты"
    ],
    "post_ids": [
-    13334,
-    13335,
-    13336
+    13646,
+    13647,
+    13648,
+    13649
    ]
   },
   "C386PI": {
@@ -160762,7 +161027,8 @@
   "DAZAAMB16E0": {
    "board": "DAZAAMB16E0",
    "models": [
-    "Aspire E5-575"
+    "Aspire E5-575",
+    "Acer Aspire E5-575"
    ],
    "files": [
     {
@@ -160771,7 +161037,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "d2c5f6594f8ed351205ab238e71efbbf6debf844f5c668bb5b8da7182c329637",
-     "msg_id": 8950
+     "msg_id": 13623
     },
     {
      "name": "Acer Aspire E5-575 - DAZAAMB16E0 - ZAA Boardview (.CAD).rar",
@@ -160779,7 +161045,15 @@
      "kind": "boardview",
      "rev": "",
      "sha": "14619ea2f6daa6a6da09d9681c4ea0271a7cd286dc057ca330d1b727172dcb57",
-     "msg_id": 8951
+     "msg_id": 13624
+    },
+    {
+     "name": "Acer Aspire E5-575 Quanta ZAA DAZAAMB16E0 BoardView(.cad).rar",
+     "size": 308826,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "ceb8a222871b6973596389dfab0a81e52a5af6b2b646449af4eb78f9abbab4ed",
+     "msg_id": 13625
     },
     {
      "name": "DAZAAMB16E0 Boardview PDF.rar",
@@ -160787,18 +161061,20 @@
      "kind": "boardview",
      "rev": "",
      "sha": "384db8e14241fc3d5324090aaa63b06ce225917f78e61dfe8cf9bd92fc94b92f",
-     "msg_id": 8952
+     "msg_id": 13626
     }
    ],
    "notes": [
     "Boardview Acer Aspire E5-575",
     "Boardview DAZAAMB16E0",
-    "Схема и boardview Quanta ZAAA"
+    "Схема и boardview Quanta ZAAA",
+    "Схема и boardview"
    ],
    "post_ids": [
-    8950,
-    8951,
-    8952
+    13623,
+    13624,
+    13625,
+    13626
    ]
   },
   "X540UP": {
@@ -165995,16 +166271,33 @@
   "CG611P": {
    "board": "CG611P",
    "models": [
-    "ROG STRIX-GTX1080TI"
+    "ROG STRIX-GTX1080TI",
+    "ROG STRIX GTX1080TI"
    ],
    "files": [
+    {
+     "name": "Asus_CG611P_1_01X_ROG_STRIX_GTX1080TI_11G60YV0AM1_VG0B01_BDV.rar",
+     "size": 162269,
+     "kind": "schematic",
+     "rev": "REV 1.01X",
+     "sha": "00691250b734dac1e957b00a2bd8697ae5d46d509e8be20b5054d082d995f084",
+     "msg_id": 13653
+    },
+    {
+     "name": "Asus_CG611P_1_01X_ROG_STRIX_GTX1080TI_11G60YV0AM1_VG0B01_PDF_.rar",
+     "size": 1920243,
+     "kind": "schematic",
+     "rev": "REV 1.01X",
+     "sha": "ea7588e4490e250b9f5250e8d27a437f28492c88338508e577b7cd42861e0a0e",
+     "msg_id": 13654
+    },
     {
      "name": "Asus_STRIX-GTX1080TI-11G-GAMING_CG611P_1.01X PDF .rar",
      "size": 1920227,
      "kind": "schematic",
      "rev": "REV 1.01X",
      "sha": "508b249cf567ceac821b6c670b66ff8a4705a4b35962544d76ec0e150a2f5cb8",
-     "msg_id": 9731
+     "msg_id": 13655
     },
     {
      "name": "Asus_CG611P_1.01X_ROG_STRIX-GTX1080TI-11G BDV .rar",
@@ -166012,16 +166305,19 @@
      "kind": "boardview",
      "rev": "REV 1.01X",
      "sha": "aa7fd162d2814269201ad1a22979dac7ca7adb990fad8c98910629eacadc365d",
-     "msg_id": 9732
+     "msg_id": 13656
     }
    ],
    "notes": [
     "Boardview видеокарты",
-    "Схема видеокарты"
+    "Схема видеокарты",
+    "Схема и boardview видеокарты"
    ],
    "post_ids": [
-    9731,
-    9732
+    13653,
+    13654,
+    13655,
+    13656
    ]
   },
   "DABU3AMB8E0": {
@@ -173654,14 +173950,24 @@
      "kind": "schematic",
      "rev": "REV R10",
      "sha": "cccf829241aa2020a15ea19e09d63c21a090e4bb9d661badac763ebc6a2b5585",
-     "msg_id": 10866
+     "msg_id": 13612
+    },
+    {
+     "name": "Compal LA-J701P r1.0 boardview.rar",
+     "size": 11610548,
+     "kind": "boardview",
+     "rev": "REV R1.0",
+     "sha": "b56cfa5e34c5e28a550c3fe07e905d50d0d53f3fe22f3951a48fe89039c7100f",
+     "msg_id": 13613
     }
    ],
    "notes": [
-    "Схема платы LA-J701P"
+    "Схема платы LA-J701P",
+    "Boardview платы"
    ],
    "post_ids": [
-    10866
+    13612,
+    13613
    ]
   },
   "60MB0YT0": {
@@ -174170,23 +174476,34 @@
   "X540UV": {
    "board": "X540UV",
    "models": [
-    "X540UV"
+    "X540UV",
+    "ASUS X540UV"
    ],
    "files": [
+    {
+     "name": "ASUS X540UV (REV 2.0) (BDV).rar",
+     "size": 113928,
+     "kind": "boardview",
+     "rev": "REV 2.0",
+     "sha": "f74f76c2b6833d26cb8e227f5b91ccb979f18b6068a33b4972829096fd5dd284",
+     "msg_id": 13604
+    },
     {
      "name": "ASUS X540UV (REV 2.0) (BDV).zip",
      "size": 124915,
      "kind": "boardview",
      "rev": "REV 2.0",
      "sha": "d15e6a2ed86feb5847057551d19b43d12e8484ac955ac57a41e91171840e4a2d",
-     "msg_id": 10958
+     "msg_id": 13605
     }
    ],
    "notes": [
-    "Бордвью платы"
+    "Бордвью платы",
+    "Boardview платы"
    ],
    "post_ids": [
-    10958
+    13604,
+    13605
    ]
   },
   "112201": {
@@ -177225,23 +177542,34 @@
   "CG411A": {
    "board": "CG411A",
    "models": [
-    "GTX 1070"
+    "GTX 1070",
+    "DUAL-GTX1070-8G"
    ],
    "files": [
+    {
+     "name": "CG411A_1.00 DUAL-GTX1070-8G (BDV).rar",
+     "size": 186350,
+     "kind": "schematic",
+     "rev": "REV 1.00",
+     "sha": "3bbf6fd82c4a7a6a20e44ef63544f8a6ac72fff418f824f63d02586ac29504e0",
+     "msg_id": 13641
+    },
     {
      "name": "ASUS DUAL GTX1070 8GB CG411A_1.00_DUAL-GTX1070-8G.zip",
      "size": 139870,
      "kind": "boardview",
      "rev": "REV 1.00",
      "sha": "8c7024e36c7e0b24de87fb9d808fb1ff3bfe2dff9fd02c06a54040bc1f5bbc1e",
-     "msg_id": 11388
+     "msg_id": 13642
     }
    ],
    "notes": [
-    "Бордвью видеокарты"
+    "Бордвью видеокарты",
+    "Схема и boardview видеокарты"
    ],
    "post_ids": [
-    11388
+    13641,
+    13642
    ]
   },
   "IH11VMHS": {
@@ -177932,16 +178260,25 @@
   "CG411P": {
    "board": "CG411P",
    "models": [
-    "ASUS Strix 1070"
+    "ASUS Strix 1070",
+    "ASUS Strix 1080"
    ],
    "files": [
+    {
+     "name": "ASUS Strix 1080 CG411P 8GB GDDR5X  (BDV) .rar",
+     "size": 1005852,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "db879b3618b9466593970ac36fe293c77b71879f460a7b59a6b1f65e18bfa5e5",
+     "msg_id": 13650
+    },
     {
      "name": "ASUS Strix 1070 CG411P 8GB GDDR5X Rev1.0 PDF.rar",
      "size": 1495058,
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "36e6d6adc15caab930e917c631dbbd142bd38ac47be70405a8df3468c93de0b5",
-     "msg_id": 11493
+     "msg_id": 13651
     },
     {
      "name": "ASUS Strix 1070 CG411P 8GB GDDR5X REV 2.0 - BoardView (.CAD).rar",
@@ -177949,16 +178286,18 @@
      "kind": "boardview",
      "rev": "REV 2.0",
      "sha": "b275197d95531b1ebcd43976e76d2e348ff9843668246d17cbac9f37beb985f8",
-     "msg_id": 11494
+     "msg_id": 13652
     }
    ],
    "notes": [
     "Boardview видеокарты",
-    "Схема видеокарты"
+    "Схема видеокарты",
+    "Схема и boardview видеокарты"
    ],
    "post_ids": [
-    11493,
-    11494
+    13650,
+    13651,
+    13652
    ]
   },
   "GAX170EXTREMEECC": {
@@ -188788,18 +189127,27 @@
    ]
   },
   "GTX650": {
-   "board": "GTX 650",
+   "board": "ASUS GTX650",
    "models": [
-    "GTX 650"
+    "GTX 650",
+    "ASUS GTX650"
    ],
    "files": [
+    {
+     "name": "ASUS_GTX650-C20C2010PIL_1.02X (BDV) .rar",
+     "size": 113720,
+     "kind": "schematic",
+     "rev": "REV 1.02X",
+     "sha": "ac78760aea083c0835379fff5e3097c59205ab55c6c169c9a20b5bb900799c90",
+     "msg_id": 13643
+    },
     {
      "name": "ASUS GTX650 (BDV) (FZ).rar",
      "size": 118195,
      "kind": "boardview",
      "rev": "",
      "sha": "a818f2a15f0bcd7e91ec9c8115adb081b6eedfc742df6fea2afcec64c02ebfd0",
-     "msg_id": 13205
+     "msg_id": 13644
     },
     {
      "name": "Asus GTX650 1GD5 (BDV) (FZ).rar",
@@ -188807,15 +189155,17 @@
      "kind": "boardview",
      "rev": "",
      "sha": "d16939be16df3adb2f401b63b49e143acb788dce34eda49eb469bd9ffc02385b",
-     "msg_id": 13206
+     "msg_id": 13645
     }
    ],
    "notes": [
-    "Boardview видеокарты GTX 650"
+    "Boardview видеокарты GTX 650",
+    "Схема и boardview видеокарты"
    ],
    "post_ids": [
-    13205,
-    13206
+    13643,
+    13644,
+    13645
    ]
   },
   "GTX560": {
@@ -191520,6 +191870,470 @@
    ],
    "post_ids": [
     13591
+   ]
+  },
+  "60NB0HP0": {
+   "board": "60NB0HP0",
+   "models": [
+    "Asus X407MA"
+   ],
+   "files": [
+    {
+     "name": "Asus X407MA 60NB0HP0-MB1220 Rev 2.0 BoardView(.fz).rar",
+     "size": 144464,
+     "kind": "boardview",
+     "rev": "REV 2.0",
+     "sha": "88ab9752b2331c09d0aaf98d971d083217af0267d2f7e61155e935880b09df31",
+     "msg_id": 13592
+    }
+   ],
+   "notes": [
+    "Boardview в формате fz"
+   ],
+   "post_ids": [
+    13592
+   ]
+  },
+  "LAD131P": {
+   "board": "LA-D131P",
+   "models": [],
+   "files": [
+    {
+     "name": "Compal LA-D131P BIZY1 r1.0 PDF.rar",
+     "size": 2110892,
+     "kind": "schematic",
+     "rev": "REV R1.0",
+     "sha": "47d51f128e48277d606e83a926628c13e4da1efcea3aecdb24c08d3c8a480999",
+     "msg_id": 13593
+    },
+    {
+     "name": "Compal LA-D131P BIZY1 r1A boardview (bdv).rar",
+     "size": 247541,
+     "kind": "boardview",
+     "rev": "REV R1A",
+     "sha": "c8f17898be45382444ef03f3ea8d922a2b66f29262412e5a2aa01bf1d584ab59",
+     "msg_id": 13594
+    }
+   ],
+   "notes": [
+    "Boardview платы",
+    "Схема платы"
+   ],
+   "post_ids": [
+    13593,
+    13594
+   ]
+  },
+  "AA32AM4S": {
+   "board": "AA32A-M4S",
+   "models": [
+    "A320MH-PRO"
+   ],
+   "files": [
+    {
+     "name": "A320MH-PRO - AA32A-M4S REV6.0-PDF.rar",
+     "size": 1201615,
+     "kind": "schematic",
+     "rev": "REV 6.0",
+     "sha": "2ed53d5a0a888593fe0b5c55b5fde9a68c0f287f849ee73535669d7cfe4b093d",
+     "msg_id": 13595
+    },
+    {
+     "name": "AA32A-M4S BV-PDF .rar",
+     "size": 151680,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "5dcc4ebcca7aa6d5c9976113703e0ddd7f944ed4a3277d08ba63bd69765fd9b7",
+     "msg_id": 13596
+    }
+   ],
+   "notes": [
+    "Схема платы",
+    "Boardview платы"
+   ],
+   "post_ids": [
+    13595,
+    13596
+   ]
+  },
+  "G711GW": {
+   "board": "G711GW",
+   "models": [
+    "G531GW"
+   ],
+   "files": [
+    {
+     "name": "G711GW REV 1.1_G531GW PDF .rar",
+     "size": 11642356,
+     "kind": "schematic",
+     "rev": "REV 1",
+     "sha": "8773c80eeffd6e2f1875e38f5b9e511fc3e6d781387d604178374340ff0f4dea",
+     "msg_id": 13597
+    }
+   ],
+   "notes": [
+    "Схема платы"
+   ],
+   "post_ids": [
+    13597
+   ]
+  },
+  "Z87DELUXEDUAL": {
+   "board": "Z87-DELUXE-DUAL",
+   "models": [],
+   "files": [
+    {
+     "name": "Asus ]Z87-DELUXE DUAL Rev 1.01D BoardView.rar",
+     "size": 256520,
+     "kind": "boardview",
+     "rev": "REV 1",
+     "sha": "1fe91dfc6c651e39cf7ff3023cdff49c72e83df6aa99f7ceebad33670b79fb56",
+     "msg_id": 13598
+    },
+    {
+     "name": "Asus Z87-DELUXE DUAL Rev 1.01A BoardView.rar",
+     "size": 256874,
+     "kind": "boardview",
+     "rev": "REV 1",
+     "sha": "cc1dc62c0c6f0570504616a22d1383d49cdf478f4f4d2c3ce838fdef609e74e9",
+     "msg_id": 13599
+    },
+    {
+     "name": "Asus Z87-DELUXE DUAL Rev 1.01C BoardView.rar",
+     "size": 256853,
+     "kind": "boardview",
+     "rev": "REV 1",
+     "sha": "fcfa3997688d9e3f0db40f8a2cdfbb41e6822c235228522d2061921ceadb9585",
+     "msg_id": 13600
+    }
+   ],
+   "notes": [
+    "Boardview платы"
+   ],
+   "post_ids": [
+    13598,
+    13599,
+    13600
+   ]
+  },
+  "Z450LA": {
+   "board": "Z450LA",
+   "models": [
+    "Z450LA"
+   ],
+   "files": [
+    {
+     "name": "Z450LA_RG PDF .rar",
+     "size": 824311,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "4beed47976f20a201238f62a8cf97e7ac44b37ab2b13f9281f45bc4803acf375",
+     "msg_id": 13601
+    }
+   ],
+   "notes": [
+    "Схема платы"
+   ],
+   "post_ids": [
+    13601
+   ]
+  },
+  "MS7C04": {
+   "board": "MS-7C04",
+   "models": [],
+   "files": [
+    {
+     "name": "MSI_Motherboard_MS-7C04 (BDV).rar",
+     "size": 1861423,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "858276bec1dd8cf4416bdbc71109b2424b6a0657f41d310bb7c58d3ff013c353",
+     "msg_id": 13606
+    }
+   ],
+   "notes": [
+    "Boardview материнской платы"
+   ],
+   "post_ids": [
+    13606
+   ]
+  },
+  "MS7C01": {
+   "board": "MS-7C01",
+   "models": [],
+   "files": [
+    {
+     "name": "MSI_Motherboard_MS-7C01 (BDV).rar",
+     "size": 2151356,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "22455905e33b329398e77032652a3d5ac797b63818e531ecaa486ed3273fc32e",
+     "msg_id": 13607
+    }
+   ],
+   "notes": [
+    "Boardview материнской платы"
+   ],
+   "post_ids": [
+    13607
+   ]
+  },
+  "MS7B94": {
+   "board": "MS-7B94",
+   "models": [],
+   "files": [
+    {
+     "name": "MSI_Motherboard_MS-7B94 (BDV).rar",
+     "size": 3419377,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "7029cac1c7b0f6650c18a8aee524ead5dc69695a3b22600345b69b5dd063ff9e",
+     "msg_id": 13608
+    }
+   ],
+   "notes": [
+    "Boardview материнской платы"
+   ],
+   "post_ids": [
+    13608
+   ]
+  },
+  "MS7B80": {
+   "board": "MS-7B80",
+   "models": [],
+   "files": [
+    {
+     "name": "MSI_Motherboard_MS-7B80 (BDV).rar",
+     "size": 1192519,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "a2f66212d20328022aefb3536b4d441f504ff6468521d156eff4f645ab8c17bc",
+     "msg_id": 13609
+    }
+   ],
+   "notes": [
+    "Boardview материнской платы"
+   ],
+   "post_ids": [
+    13609
+   ]
+  },
+  "MS7B77": {
+   "board": "MS-7B77",
+   "models": [],
+   "files": [
+    {
+     "name": "MSI_Motherboard_MS-7B77 (BDV).rar",
+     "size": 2031392,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "60784064eb309aea69398cd9ed9a94d2dcb57dc1caa05deea18932e822b94faf",
+     "msg_id": 13610
+    }
+   ],
+   "notes": [
+    "Boardview материнской платы"
+   ],
+   "post_ids": [
+    13610
+   ]
+  },
+  "LSJ701P": {
+   "board": "LS-J701P",
+   "models": [],
+   "files": [
+    {
+     "name": "Compal LS-J701P r0.1 boardview.rar",
+     "size": 858338,
+     "kind": "boardview",
+     "rev": "REV R0.1",
+     "sha": "f19fd34784d63523f39a19aef0fac34802e6f227bfd88491bf88eb4266851fe5",
+     "msg_id": 13611
+    }
+   ],
+   "notes": [
+    "Boardview платы"
+   ],
+   "post_ids": [
+    13611
+   ]
+  },
+  "082251M": {
+   "board": "08225-1M",
+   "models": [
+    "Acer Ferrari 1200"
+   ],
+   "files": [
+    {
+     "name": "Acer Ferrari 1200 _F7-GT (08225-1M 4BA01) (BDV).zip",
+     "size": 127757,
+     "kind": "boardview",
+     "rev": "REV 4BA01",
+     "sha": "a9efc30a7ee671fc5629d6e2b0f5e5de87e029a22dc5d8408430f6b40c1ba096",
+     "msg_id": 13614
+    }
+   ],
+   "notes": [
+    "Boardview платы"
+   ],
+   "post_ids": [
+    13614
+   ]
+  },
+  "MS7C20": {
+   "board": "MS-7C20",
+   "models": [],
+   "files": [
+    {
+     "name": "MS-7C20_0A (BDV) .rar",
+     "size": 876845,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "6c9f9ea147b71db5dad64c3859a45ef448ad37085221356393ce96a9ed0aedb1",
+     "msg_id": 13627
+    },
+    {
+     "name": "MS-7C20_0B (BDV).rar",
+     "size": 879304,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "ed71787e878a5d181a8f18cc0a14d3a340896b3f62f81190f9f1c1683c94e2e0",
+     "msg_id": 13628
+    },
+    {
+     "name": "MS-7C20_10 (BDV).rar",
+     "size": 796973,
+     "kind": "boardview",
+     "rev": "REV 1.0",
+     "sha": "f249cc237847a215688668a6cbf680a5d2f475a648d2357123cd698cdd7f5ddd",
+     "msg_id": 13629
+    }
+   ],
+   "notes": [
+    "Схема и boardview"
+   ],
+   "post_ids": [
+    13627,
+    13628,
+    13629
+   ]
+  },
+  "MS7C16": {
+   "board": "MS-7C16",
+   "models": [],
+   "files": [
+    {
+     "name": "MS-7C16_10 (BDV).rar",
+     "size": 896125,
+     "kind": "boardview",
+     "rev": "REV 1.0",
+     "sha": "d57e75f18b4fe66a3e3395650e15356de600f84ddb0d83ffa708514118ab7c5d",
+     "msg_id": 13630
+    }
+   ],
+   "notes": [
+    "Boardview платы"
+   ],
+   "post_ids": [
+    13630
+   ]
+  },
+  "60NG0XMB1001": {
+   "board": "60-NG0XMB1001",
+   "models": [
+    "ASUS K73SD"
+   ],
+   "files": [
+    {
+     "name": "ASUS K73SD (60-NG0XMB1001-A02) Rev2.3(.fz)(boardview).rar",
+     "size": 249526,
+     "kind": "boardview",
+     "rev": "REV 2.3",
+     "sha": "9338c8357bbee5450ae07fb1cf97b1d4b25339b1c37876baf1711149befbf814",
+     "msg_id": 13634
+    }
+   ],
+   "notes": [
+    "Boardview платы"
+   ],
+   "post_ids": [
+    13634
+   ]
+  },
+  "K73SD": {
+   "board": "ASUS K73SD",
+   "models": [
+    "ASUS K73SD"
+   ],
+   "files": [
+    {
+     "name": "ASUS K73SD RG PDF .rar",
+     "size": 698717,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "f236f7e444ccecedf1233899cf31c21ae0fe2f257719121b7dcd1596319d31bf",
+     "msg_id": 13635
+    },
+    {
+     "name": "ASUS _K73SD_2.1 (BDV).rar",
+     "size": 206974,
+     "kind": "boardview",
+     "rev": "REV 2.1",
+     "sha": "4d6a91a7f64d1a46ba9f816e10f1e469020a5f57766eaf19dcfb4c8b00e6a884",
+     "msg_id": 13636
+    }
+   ],
+   "notes": [
+    "Boardview платы",
+    "Схема платы"
+   ],
+   "post_ids": [
+    13635,
+    13636
+   ]
+  },
+  "CG132P": {
+   "board": "CG132P",
+   "models": [
+    "ASUS TUF-RTX3090-24G-GAMING"
+   ],
+   "files": [
+    {
+     "name": "ASUS TUF-RTX3090-24G-GAMING GA102 CG132P r1.01X PDF.rar",
+     "size": 5117205,
+     "kind": "schematic",
+     "rev": "REV R1.01X",
+     "sha": "8d58f04824d90d54a09ef53bd5e80ce65284764c308f48ed7e8568d24e056e83",
+     "msg_id": 13637
+    }
+   ],
+   "notes": [
+    "Схема и boardview видеокарты"
+   ],
+   "post_ids": [
+    13637
+   ]
+  },
+  "CG411P3": {
+   "board": "CG411P3",
+   "models": [
+    "STRIX-GTX1060-O6G-GAMING"
+   ],
+   "files": [
+    {
+     "name": "CG411P3_1.0 STRIX-GTX1060-O6G-GAMING (BDV).rar",
+     "size": 190530,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "6383e7468e6bce74082d8547cc502ce3563000fc21d15cfbd725e1c15efe8460",
+     "msg_id": 13640
+    }
+   ],
+   "notes": [
+    "Схема и boardview видеокарты"
+   ],
+   "post_ids": [
+    13640
    ]
   }
  },
