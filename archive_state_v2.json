@@ -3,7 +3,7 @@
   "BIOSARCHIVE_PHOTOS": 582,
   "videocard_notebook_resistance": 477,
   "biosarchive": 1098,
-  "schematicslaptop": 10224
+  "schematicslaptop": 10268
  },
  "files": {
   "69c59ac25f5eb60cb9d24401ae5971bfcc6201980b10b22a0cf242a4ca9fab67": {
@@ -38021,6 +38021,154 @@
   "4569e10a8aabd3dff7f0ed84847d781a2b8900f3e7d35d877f283c8cdecb218c": {
    "board": "DA0Y0FMBAJ1",
    "name": "DA0Y0FMBAJ1 Y0F-MB-D (BDV).rar"
+  },
+  "74b340b48d8a5db29f56aa403f2a67dcbef649807200756ad18ea998312456e4": {
+   "board": "LA7912P",
+   "name": "LA-7912P (Q5WV1) REV 0.2 (.BDV) .rar"
+  },
+  "9272149bda3ad86da3cfcb078aa0402be4205956d044631a8b003c9c8c66e9b8": {
+   "board": "SCALA314CRV",
+   "name": "Samsung NP300E4x (Scala3-14CRV) PDF .rar"
+  },
+  "99f9e41fd866f49b1ce308782ed8aede1345f1c03e430e82f7ceb5dce3191d35": {
+   "board": "LAE082P",
+   "name": "Latitude 5480 5488 CDM70 LA-E082P LA-E081P Rev1.0 PDF .rar"
+  },
+  "5f8ad903c4038c51c8316433c3c397d57a590e131b3ca5dae140bc11d8013530": {
+   "board": "LAF971P",
+   "name": "LENOVO_E41_25_LA_F971P_AIZY0_LA_B921P_REV1_0_R10_2014_09_30_PDF_.rar"
+  },
+  "4960ade8b9a61669dbae627f8182353cf217ba2721a2a1839c12cd75591d4be9": {
+   "board": "PRIMEZ590A",
+   "name": "ASUS PRIME Z590-A Repair Guide.zip"
+  },
+  "6a3b7ea0e06bd61d0d260da24b46f9135069a5c4aad4050fd26864d689d363fd": {
+   "board": "C2004P3",
+   "name": "Asus GEFORCE GTX760 C2004P3 REV. 1.01 (BOARDVIEW).zip"
+  },
+  "57091a6812e10aabf1b1021d888a84f11ccd1d0a68119db7c99c069af37153cf": {
+   "board": "DIC2010ML",
+   "name": "Asus_GEFORCE_GTX750_DF_2GD5_DIC2010ML_REV_1_00_60YV05Y4_VG0A03_BOARDVIEW.zip"
+  },
+  "22ec18a153a5ac285240dc589bf3d861a1194847cd0d929f90b3e3299fad56f0": {
+   "board": "C1040P",
+   "name": "Asus_ENGTX560_DCII_TOP_2DI_1GD5_C1040P_Rev_1_00_59YV00S3_VG0A36D.zip"
+  },
+  "9cbc1c275b4035fb4b061f1b9a2fd01a8f444b30fb0b39d7f8b8f1ee84222f68": {
+   "board": "C2010ML",
+   "name": "Asus_GEFORCE_GTX750TI_PH_2GD5_C2010ML_REV_1_00_60YV05Y6_VG0A01_BOARDVIEW.rar"
+  },
+  "f7b097f9f3a56cc1cbd8d0d8cc157e8f28abdf0e85482a47e8796dc7bfd4cd9e": {
+   "board": "60PA06J0",
+   "name": "Asus_GEFORCE_GTX750_DP_2GD5_REV_1_00_60PA06J0_VG0A01_BOARDVIEW.rar"
+  },
+  "b36dfbdb4c4455d8a8a1caee65b0703932c21ffe1f45b36fa556c9bf2e0b9546": {
+   "board": "DALL3AMB8E0",
+   "name": "K46A DALL3AMB8E0 PDF .rar"
+  },
+  "347c5f6e9dcaeadb143d4ceb315bd245fafbd09e0eac76d706943150779cdf45": {
+   "board": "08271SC",
+   "name": "KENDO-1_Dis 08271-SC THINKPAD T510 W510 PDF .rar"
+  },
+  "c3270511fe208f87a9271067a0b4e12aeefb21f2de1986a784cfe12a4cfbe2fa": {
+   "board": "08271SC",
+   "name": "T510 W510 WISTRON LKN KENDO-1 INT 08271-SC DIS (BDV)(.BRD) .rar"
+  },
+  "df38c27f8cc95be99e5dae2d40c521f9077429e6bba2d30ced77c05d4f55a30b": {
+   "board": "08273SC",
+   "name": "T510 W510 WISTRON LKN KENDO-1 INT 08273-SC UMA (BDV)(.BRD).rar"
+  },
+  "e9e1bb5d3c55380c31342d3d749c120f69ce4b50dc1b6ac5831888bacee8b5ca": {
+   "board": "082701",
+   "name": "X201I 08270-1 (BDV)(.BRD) .rar"
+  },
+  "ba46cbf6a39e9b29146df515e264f660cd363999d3b247ac146185daacda8ee4": {
+   "board": "142961",
+   "name": "REDWOOD (14296-1 7M6GF)  (BDV) )(.CAD).zip"
+  },
+  "932e9b3a5bcf46d2711e8134111ced8805ada1285c4bacd17e86814efdc27db0": {
+   "board": "188251",
+   "name": "SELEK N18P (18825-1 7JP7F) (A00) (BDV)(.CAD).zip"
+  },
+  "74b02e292f877d96233571f13743ee70bb2cf16fb4dd92b2431ef7855c55f066": {
+   "board": "197531",
+   "name": "Dell G5 15 5500 - Wistron Selek CML-H - 19753-1 PDF .zip"
+  },
+  "d1f2965af0bf0d2ff267ffbeb75e924aa3a6591d4194278086b53c95f5dc78e1": {
+   "board": "182251",
+   "name": "Dell G3 3590 Wistron Selek CFL-H 18225-1 PDF .rar"
+  },
+  "da4c8791bc4bf174d0e8079463f58d7b13f480401e5b7c2f77620ff03ecdbb73": {
+   "board": "2030221",
+   "name": "Acer Spin 5 SP513-55N - Wistron Milgauss_TL - 203022-1.zip"
+  },
+  "f86bbe9c4f63e2fc88db78f588e36cb683a9102973fc0ae4ec3067a67469825f": {
+   "board": "UX21A",
+   "name": "ASUS UX21A _UX21A_RG PDF .rar"
+  },
+  "a488e0fc3369aa0b409fccca058bdc3b4d0ab8e710dc779188098ed98efd4f7f": {
+   "board": "DAGC2AMB8I0",
+   "name": "GC2A-MB-F (BDV)(.BRD) .rar"
+  },
+  "512f4e8cdd9ef3f9238ee6eda2b38d7d9099c14105ff8216a50cd156d44a3bc1": {
+   "board": "GC2A",
+   "name": "Quanta G-Note GC2A-MB-F (BDV)(.BRD).rar"
+  },
+  "02de4f722b7c78b55e851a6e29824ba3183ad033d6045f70e4c1e7afa121f74e": {
+   "board": "DAAX1JMB8C0",
+   "name": "HP G42 - DAAX1JMB8C0 - INTEL PDF .rar"
+  },
+  "4cbc1df8cfe9ab6e2f855014c07b812155f290933e7af74bf43e477f49f34219": {
+   "board": "DAAX1JMB8C0",
+   "name": "HP G42 Qanta AX1J DAAX1JMB8C0 RevC INTEL (BDV)(.BRD) .rar"
+  },
+  "f5d981c8ecd1abf5b706852921b34eb0591c30c29a5c907f799693c96bb16813": {
+   "board": "DAH98AMBAD0",
+   "name": "DAH98AMBAD0 rev D Matebook D PDF .rar"
+  },
+  "866361b165a4ff83fe059bbdc95d7dacdef37e801869db56d01f70e7d96a13f9": {
+   "board": "NMD191",
+   "name": "NM-D191 REV 1.0 PDF.rar"
+  },
+  "2d1ee810912b9628bc9f4679767757bf2d8fb4f5a83a9a66b817a92aa88dd068": {
+   "board": "IPM41D3",
+   "name": "IPM41-D3 INTEL DG41WV PDF .rar"
+  },
+  "6d55df26dbfb3daaf7907de94f341c9cb42c58e9f829fb95ec9e894841c9c2de": {
+   "board": "C2002P",
+   "name": "ASUS_GEFORCE_GTX_770_DIRECTCU_II_GTX770_DC2OC_2GD5_C2002P_REV_1.rar"
+  },
+  "dea1b84c1052ec2214361bc97bca2a7100018e840c1c066d2ce6f5d375f4cfff": {
+   "board": "C2083P",
+   "name": "ASUS_GEFORCE_GTX_780_POSEIDON_PLATINUM_ROG_Poseidon_GTX780_P_3GD5.rar"
+  },
+  "4c9b08dbf740ff63a81f70f5bd4699f604c4a706ab020e831e75e73eab538ee1": {
+   "board": "DAG34AMB6D0",
+   "name": "HP Quanta_G34A_DAG34AMB6D0 (BDV)(.BRD).rar"
+  },
+  "85ce0e78161506e13ecc5ebfbaba00e66750c5b2b474417d6a028ac9a427a248": {
+   "board": "G9793",
+   "name": "G9-793n3-mu5dc-ch7dc-BOARDVIEW PDF.rar"
+  },
+  "5ef6715c84a94e4d162ee9788704912a3d974e05a3b93ab30fcdcb9d4c436b93": {
+   "board": "MS7B48",
+   "name": "MSI Z370-A PRO  MS-7B48 Rev1.1 (BDV)(.CAD).rar"
+  },
+  "db992c13451cce6670e04d74a7e1499ca11a7657153f2710b7ad2d62a7fb1534": {
+   "board": "60PD01W0VG0B04",
+   "name": "ASUS GTX1080 8GD5X 60PD01W0-VG0B04 REV 2.0.rar"
+  },
+  "e56d45dbf8e25c742f01acbf784672aeaaef2591e31e0a2a09358f04af00565c": {
+   "board": "GTX650C20C2010PIL",
+   "name": "ASUS_GTX650-C20C2010PIL_1.02X.rar"
+  },
+  "dc20adf83cf19a6201433d7cd2675daecb8cb82b1fedda84a58101f2c131c2af": {
+   "board": "C2004PM",
+   "name": "ASUS_GEFORCE_GTX970_STRIX_OC_C2004PM_REV_1_00_60YV07F0_VG0A05.rar"
+  },
+  "2ba9f86fdecce1319a628906f3816ffa87de5d7609ea4039bcb774a6326a0164": {
+   "board": "C46MBNPB",
+   "name": "C46 MB NPB Ver E PDF .rar"
   }
  },
  "doc_ids": {
@@ -48528,7 +48676,49 @@
   "5976408419282718296": "288b03d4740fe512790a2cbe3a876c026963d7c821f7a88a425d4cedb1ee00b9",
   "5976408419282718297": "1344cf92da49f2ef250a5476cf52cd05ad798ea8bdb7ff9383d0caba3a0b8288",
   "5976408419282718318": "4569e10a8aabd3dff7f0ed84847d781a2b8900f3e7d35d877f283c8cdecb218c",
-  "5978563011101594101": "f0a39fa2ad5d19db225e69aace0ed1aa2fafec7a47505d966e5a9cdaa875552b"
+  "5978563011101594101": "f0a39fa2ad5d19db225e69aace0ed1aa2fafec7a47505d966e5a9cdaa875552b",
+  "5978563011101594100": "74b340b48d8a5db29f56aa403f2a67dcbef649807200756ad18ea998312456e4",
+  "5978563011101594102": "9272149bda3ad86da3cfcb078aa0402be4205956d044631a8b003c9c8c66e9b8",
+  "5980814810915278037": "99f9e41fd866f49b1ce308782ed8aede1345f1c03e430e82f7ceb5dce3191d35",
+  "5980814810915278038": "5f8ad903c4038c51c8316433c3c397d57a590e131b3ca5dae140bc11d8013530",
+  "5980814810915278042": "4960ade8b9a61669dbae627f8182353cf217ba2721a2a1839c12cd75591d4be9",
+  "5980814810915278043": "6a3b7ea0e06bd61d0d260da24b46f9135069a5c4aad4050fd26864d689d363fd",
+  "5980814810915278044": "57091a6812e10aabf1b1021d888a84f11ccd1d0a68119db7c99c069af37153cf",
+  "5980814810915278045": "22ec18a153a5ac285240dc589bf3d861a1194847cd0d929f90b3e3299fad56f0",
+  "5980814810915278046": "9cbc1c275b4035fb4b061f1b9a2fd01a8f444b30fb0b39d7f8b8f1ee84222f68",
+  "5980814810915278047": "f7b097f9f3a56cc1cbd8d0d8cc157e8f28abdf0e85482a47e8796dc7bfd4cd9e",
+  "5983066610728963313": "347c5f6e9dcaeadb143d4ceb315bd245fafbd09e0eac76d706943150779cdf45",
+  "5980814810915278048": "unsorted",
+  "5980814810915278102": "b36dfbdb4c4455d8a8a1caee65b0703932c21ffe1f45b36fa556c9bf2e0b9546",
+  "5983066610728963312": "347c5f6e9dcaeadb143d4ceb315bd245fafbd09e0eac76d706943150779cdf45",
+  "5983066610728963314": "c3270511fe208f87a9271067a0b4e12aeefb21f2de1986a784cfe12a4cfbe2fa",
+  "5983066610728963315": "df38c27f8cc95be99e5dae2d40c521f9077429e6bba2d30ced77c05d4f55a30b",
+  "5983066610728963316": "e9e1bb5d3c55380c31342d3d749c120f69ce4b50dc1b6ac5831888bacee8b5ca",
+  "5983066610728963333": "ba46cbf6a39e9b29146df515e264f660cd363999d3b247ac146185daacda8ee4",
+  "5983066610728963334": "932e9b3a5bcf46d2711e8134111ced8805ada1285c4bacd17e86814efdc27db0",
+  "5983066610728963336": "74b02e292f877d96233571f13743ee70bb2cf16fb4dd92b2431ef7855c55f066",
+  "5983216131425438511": "unsorted",
+  "5983066610728963337": "d1f2965af0bf0d2ff267ffbeb75e924aa3a6591d4194278086b53c95f5dc78e1",
+  "5983066610728963339": "da4c8791bc4bf174d0e8079463f58d7b13f480401e5b7c2f77620ff03ecdbb73",
+  "5983216131425438510": "f86bbe9c4f63e2fc88db78f588e36cb683a9102973fc0ae4ec3067a67469825f",
+  "5983216131425438512": "a488e0fc3369aa0b409fccca058bdc3b4d0ab8e710dc779188098ed98efd4f7f",
+  "5983216131425438513": "512f4e8cdd9ef3f9238ee6eda2b38d7d9099c14105ff8216a50cd156d44a3bc1",
+  "5983216131425438522": "02de4f722b7c78b55e851a6e29824ba3183ad033d6045f70e4c1e7afa121f74e",
+  "5983216131425438523": "4cbc1df8cfe9ab6e2f855014c07b812155f290933e7af74bf43e477f49f34219",
+  "5983216131425438613": "f5d981c8ecd1abf5b706852921b34eb0591c30c29a5c907f799693c96bb16813",
+  "5985467931239124182": "866361b165a4ff83fe059bbdc95d7dacdef37e801869db56d01f70e7d96a13f9",
+  "5985467931239124183": "2d1ee810912b9628bc9f4679767757bf2d8fb4f5a83a9a66b817a92aa88dd068",
+  "5985467931239124193": "6d55df26dbfb3daaf7907de94f341c9cb42c58e9f829fb95ec9e894841c9c2de",
+  "5985467931239124194": "dea1b84c1052ec2214361bc97bca2a7100018e840c1c066d2ce6f5d375f4cfff",
+  "5985467931239124198": "4c9b08dbf740ff63a81f70f5bd4699f604c4a706ab020e831e75e73eab538ee1",
+  "5985467931239124267": "85ce0e78161506e13ecc5ebfbaba00e66750c5b2b474417d6a028ac9a427a248",
+  "5987719731052809777": "6d55df26dbfb3daaf7907de94f341c9cb42c58e9f829fb95ec9e894841c9c2de",
+  "5987719731052809778": "dea1b84c1052ec2214361bc97bca2a7100018e840c1c066d2ce6f5d375f4cfff",
+  "5985467931239124289": "5ef6715c84a94e4d162ee9788704912a3d974e05a3b93ab30fcdcb9d4c436b93",
+  "5987719731052809775": "db992c13451cce6670e04d74a7e1499ca11a7657153f2710b7ad2d62a7fb1534",
+  "5987719731052809776": "e56d45dbf8e25c742f01acbf784672aeaaef2591e31e0a2a09358f04af00565c",
+  "5987719731052809779": "dc20adf83cf19a6201433d7cd2675daecb8cb82b1fedda84a58101f2c131c2af",
+  "5987719731052809791": "2ba9f86fdecce1319a628906f3816ffa87de5d7609ea4039bcb774a6326a0164"
  },
  "boards": {
   "NMA331": {
@@ -57707,7 +57897,8 @@
     "Boardview для LA-7912P",
     "Схема Acer Aspire E1 V1 V3",
     "Схема ноутбука",
-    "Boardview платы"
+    "Boardview платы",
+    "Boardview и схема платы"
    ],
    "files": [
     {
@@ -57717,7 +57908,7 @@
      "kind": "bios",
      "rev": "REV 1",
      "sha": "chan-301-1048576",
-     "msg_id": 12522
+     "msg_id": 15130
     },
     {
      "name": "aecer e1-[q5wph]q5wvh LA-7912P REV 1.bin",
@@ -57726,7 +57917,7 @@
      "kind": "bios",
      "rev": "REV 1",
      "sha": "chan-300-4194304",
-     "msg_id": 12523
+     "msg_id": 15131
     },
     {
      "name": "823c2_Compal_LA-7912P.pdf",
@@ -57734,7 +57925,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "dcf2f2df88561da3c4931e1beeb9f4a6d8393e08688985535f8d815234b441da",
-     "msg_id": 12524
+     "msg_id": 15132
     },
     {
      "name": "Acer=1=Compal_LA-7912P_Rev 0.2_Schematic.pdf",
@@ -57742,7 +57933,7 @@
      "kind": "schematic",
      "rev": "REV 0.2",
      "sha": "10d7030ceb8a13ca926a46384ea666710720f4aeacc078e955aac16bdccd13f5",
-     "msg_id": 12525
+     "msg_id": 15133
     },
     {
      "name": "LA-7912P Q5WV1 Q5WS1 REV 0.2.pdf",
@@ -57750,7 +57941,7 @@
      "kind": "schematic",
      "rev": "REV 0.2",
      "sha": "b494c6bbf84750f50e073c6ccfb75f9828639773e38fd45fdabe5dc62664d44b",
-     "msg_id": 12526
+     "msg_id": 15134
     },
     {
      "name": "compal_la-7912p_r0.3_schematics.pdf",
@@ -57758,7 +57949,7 @@
      "kind": "schematic",
      "rev": "REV 0.3",
      "sha": "1db9d73813e9759f65098f424031c20dcf1597517e8ff8a9328569d22b01eea0",
-     "msg_id": 12527
+     "msg_id": 15135
     },
     {
      "name": "Acer Aspire E1 V1 V3-531_571 - COMPAL LA-7912P - REV 02 PDF .rar",
@@ -57766,7 +57957,7 @@
      "kind": "schematic",
      "rev": "REV 1",
      "sha": "c4f78738b954198db23b741261e756850d2e997697415772fe32c05bd12ee2db",
-     "msg_id": 12528
+     "msg_id": 15136
     },
     {
      "name": "Acer Aspire E1 V1 V3-531_571 - COMPAL LA-7912P - REV 02.pdf",
@@ -57774,7 +57965,7 @@
      "kind": "schematic",
      "rev": "REV 1",
      "sha": "840f0fe192df902a9b4bf6c634c6c59514aa2a74ce997e127acbd56176c7a038",
-     "msg_id": 12529
+     "msg_id": 15137
     },
     {
      "name": "E1 V1 V3-531 571 Compal LA-7912P PDF.rar",
@@ -57782,7 +57973,7 @@
      "kind": "schematic",
      "rev": "REV 1",
      "sha": "d9889f74373df18444e3832fe10715b53ba03170657a14871169f8671b679364",
-     "msg_id": 12530
+     "msg_id": 15138
     },
     {
      "name": "acer-v3-la7912p-schematic.rar",
@@ -57790,7 +57981,7 @@
      "kind": "schematic",
      "rev": "REV 3",
      "sha": "6f73e418f415e74559951a1540195a8280c72cc8ec843e6ff797dd56d88e2eda",
-     "msg_id": 12531
+     "msg_id": 15139
     },
     {
      "name": "Compal LA-7912P (Q5WV1) REV 0.2 - boardview.rar",
@@ -57798,7 +57989,15 @@
      "kind": "boardview",
      "rev": "REV 0.2",
      "sha": "1df5c16b0d7f64ad60f86d3fc08d04a8a6fb91a54077f7a159517ea8fc0c164c",
-     "msg_id": 12532
+     "msg_id": 15140
+    },
+    {
+     "name": "LA-7912P (Q5WV1) REV 0.2 (.BDV) .rar",
+     "size": 369462,
+     "kind": "boardview",
+     "rev": "REV 0.2",
+     "sha": "74b340b48d8a5db29f56aa403f2a67dcbef649807200756ad18ea998312456e4",
+     "msg_id": 15141
     },
     {
      "name": "Q5WVH LA-7912P (REV 1.0) (BDV).zip",
@@ -57806,7 +58005,7 @@
      "kind": "boardview",
      "rev": "REV 1.0",
      "sha": "f0a39fa2ad5d19db225e69aace0ed1aa2fafec7a47505d966e5a9cdaa875552b",
-     "msg_id": 12533
+     "msg_id": 15142
     },
     {
      "name": "LA-7912P-R02 (BDV).rar",
@@ -57814,23 +58013,24 @@
      "kind": "boardview",
      "rev": "REV R02",
      "sha": "016db963902580cb9bc732afcb75019c8d06e803e29f88bf9ec7918c8d043678",
-     "msg_id": 12534
+     "msg_id": 15143
     }
    ],
    "post_ids": [
-    12522,
-    12523,
-    12524,
-    12525,
-    12526,
-    12527,
-    12528,
-    12529,
-    12530,
-    12531,
-    12532,
-    12533,
-    12534
+    15130,
+    15131,
+    15132,
+    15133,
+    15134,
+    15135,
+    15136,
+    15137,
+    15138,
+    15139,
+    15140,
+    15141,
+    15142,
+    15143
    ]
   },
   "LA4735P": {
@@ -59509,16 +59709,25 @@
   "DAH98AMBAD0": {
    "board": "DAH98AMBAD0",
    "models": [
-    "Huawei Matebook D15"
+    "Huawei Matebook D15",
+    "Matebook D"
    ],
    "files": [
+    {
+     "name": "DAH98AMBAD0 rev D Matebook D PDF .rar",
+     "size": 2031045,
+     "kind": "schematic",
+     "rev": "REV D",
+     "sha": "f5d981c8ecd1abf5b706852921b34eb0591c30c29a5c907f799693c96bb16813",
+     "msg_id": 15194
+    },
     {
      "name": "DAH98AMBAD0 REV D MB PHOTO.rar",
      "size": 31649473,
      "kind": "other",
      "rev": "REV D",
      "sha": "c194a744fb6911938604cf0ec8e050e215f97ecb0468592bde22e720ac1ce8e8",
-     "msg_id": 475
+     "msg_id": 15195
     },
     {
      "name": "Huawei Matebook D15 DAH98AMBAD0 rev D.jpg",
@@ -59526,7 +59735,7 @@
      "kind": "other",
      "rev": "REV D",
      "sha": "6efa66801372dad36bce740f131ea6561fbfce929bdf466d0ceeef21f34b901e",
-     "msg_id": 476
+     "msg_id": 15196
     },
     {
      "name": "QUANTA H95A REV D DAH98AMBAD0 REV D PHOTO.rar",
@@ -59534,18 +59743,20 @@
      "kind": "other",
      "rev": "REV D",
      "sha": "81ccca247f52b0668eb482a2e33eea5db4ab7b64dbf9f5340be7258f0469b437",
-     "msg_id": 477
+     "msg_id": 15197
     }
    ],
    "notes": [
     "Фото платы Quanta H95A",
     "Фото материнской платы",
-    "Фото платы ноутбука"
+    "Фото платы ноутбука",
+    "Схема и boardview Matebook D"
    ],
    "post_ids": [
-    475,
-    476,
-    477
+    15194,
+    15195,
+    15196,
+    15197
    ]
   },
   "NMD362": {
@@ -91133,16 +91344,25 @@
    "board": "SCALA3-14CRV",
    "models": [
     "Samsung NP300",
-    "Samsung Scala3"
+    "Samsung Scala3",
+    "NP300E4x"
    ],
    "files": [
+    {
+     "name": "Samsung NP300E4x (Scala3-14CRV) PDF .rar",
+     "size": 1115265,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "9272149bda3ad86da3cfcb078aa0402be4205956d044631a8b003c9c8c66e9b8",
+     "msg_id": 15144
+    },
     {
      "name": "Scala3-14CRV.pdf",
      "size": 1085517,
      "kind": "schematic",
      "rev": "",
      "sha": "7b1803a932ea60b9dc32bbd010951b48402f1fce8c1ebce0e9d61505bd3d63d8",
-     "msg_id": 10433
+     "msg_id": 15145
     },
     {
      "name": "samsung_scala3-14crv_r1.1_schematics.rar",
@@ -91150,7 +91370,7 @@
      "kind": "schematic",
      "rev": "REV 1.1",
      "sha": "3bed4311b2ea5f8669f3ca1b48141ef71be63df982e935932e7f4ea19fd8fc6a",
-     "msg_id": 10434
+     "msg_id": 15146
     },
     {
      "name": "samsung np300_scala3-14crv_r1.1_schematics.pdf",
@@ -91158,7 +91378,7 @@
      "kind": "schematic",
      "rev": "REV R1.1",
      "sha": "18a7b5e60168fdd68b313668a13f4024472a4fb9e2346eecef86a93a11904052",
-     "msg_id": 10435
+     "msg_id": 15147
     },
     {
      "name": "SAMSUNG NP300 SCALA3-14CRV BDV.rar",
@@ -91166,20 +91386,22 @@
      "kind": "boardview",
      "rev": "",
      "sha": "f3e4d17a2c3dc175d26dc466a4c2547a0bb55f198ad7f6ac43d82e8a23509ce6",
-     "msg_id": 10436
+     "msg_id": 15148
     }
    ],
    "notes": [
     "Схема платы",
     "Схема Scala3-14CRV",
     "Схема материнской платы",
-    "Boardview Samsung NP300"
+    "Boardview Samsung NP300",
+    "Схема ноутбука"
    ],
    "post_ids": [
-    10433,
-    10434,
-    10435,
-    10436
+    15144,
+    15145,
+    15146,
+    15147,
+    15148
    ]
   },
   "COMPAQNC6120": {
@@ -95700,7 +95922,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "98e2d2d107fee7f31e9baa43749c8182164727e2afd26ba698db93829a1fe0b2",
-     "msg_id": 10344
+     "msg_id": 15206
     },
     {
      "name": "G34A_SKL_U_N16S_20160105_SMT-DAG34AMB6D0 REV  D.pdf",
@@ -95708,7 +95930,7 @@
      "kind": "schematic",
      "rev": "REV D",
      "sha": "db0e0892cfa214a11e16e5d557a259a78ecdbfdd57307d18251c4f1145aa4a8f",
-     "msg_id": 10345
+     "msg_id": 15207
     },
     {
      "name": "HP PAVILION 15-AU QUANTA G34A DAG34AMB6D0 SKL (BOARDVIEW).rar",
@@ -95716,7 +95938,15 @@
      "kind": "boardview",
      "rev": "",
      "sha": "7b686600baf2ad2ca9cf538426990e9dc40135c5353b18715765f221ca82684a",
-     "msg_id": 10346
+     "msg_id": 15208
+    },
+    {
+     "name": "HP Quanta_G34A_DAG34AMB6D0 (BDV)(.BRD).rar",
+     "size": 137718,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "4c9b08dbf740ff63a81f70f5bd4699f604c4a706ab020e831e75e73eab538ee1",
+     "msg_id": 15209
     },
     {
      "name": "HP_Pavilion_15_au_Quanta_G34A_DAG34AMB6D0.rar",
@@ -95724,19 +95954,21 @@
      "kind": "other",
      "rev": "",
      "sha": "af0cdfaa74bf7bc087bc42e77433559369d38811af6c2dffbef6cb5083a397e6",
-     "msg_id": 10347
+     "msg_id": 15210
     }
    ],
    "notes": [
     "Схема платы",
     "Архив платы",
-    "Схема материнской платы"
+    "Схема материнской платы",
+    "Boardview платы Quanta G34A"
    ],
    "post_ids": [
-    10344,
-    10345,
-    10346,
-    10347
+    15206,
+    15207,
+    15208,
+    15209,
+    15210
    ]
   },
   "JV50PU": {
@@ -97188,7 +97420,7 @@
      "kind": "boardview",
      "rev": "REV 1.01",
      "sha": "ae9ddb82f14e07caf1f8f39033dd593b836db74c0083534ddbcc907a93831f80",
-     "msg_id": 6481
+     "msg_id": 15155
     },
     {
      "name": "Asus GEFORCE GTX760 C2004P3 REV. 1.01 (BOARDVIEW).zip",
@@ -97196,7 +97428,7 @@
      "kind": "boardview",
      "rev": "REV 1.01",
      "sha": "e4e352ba69024bb8c9df1724251198c280c57387f65ae381eaf16869ecadd96a",
-     "msg_id": 6482
+     "msg_id": 15156
     },
     {
      "name": "Asus GEFORCE GTX760 C2004P3 REV. 1.01 (BOARDVIEW).zip",
@@ -97204,7 +97436,15 @@
      "kind": "boardview",
      "rev": "REV 1.01",
      "sha": "3c4553f057051a1d959adc247ea05c0cd0f00f050e8b8885cd6c4baf0b0ae28a",
-     "msg_id": 6483
+     "msg_id": 15157
+    },
+    {
+     "name": "Asus GEFORCE GTX760 C2004P3 REV. 1.01 (BOARDVIEW).zip",
+     "size": 138660,
+     "kind": "boardview",
+     "rev": "REV 1.01",
+     "sha": "6a3b7ea0e06bd61d0d260da24b46f9135069a5c4aad4050fd26864d689d363fd",
+     "msg_id": 15158
     },
     {
      "name": "Asus_GTX760_C2004P3.zip",
@@ -97212,7 +97452,7 @@
      "kind": "boardview",
      "rev": "REV 1.01",
      "sha": "e6df4e48b40a63696efdd799c92cefdbad01189f62f386ae57df8009721e0006",
-     "msg_id": 6484
+     "msg_id": 15159
     },
     {
      "name": "Asus_GTX760_C2004P3_Rev_1.01_BoardView.rar",
@@ -97220,7 +97460,7 @@
      "kind": "boardview",
      "rev": "REV 1.01",
      "sha": "955802a3bf107ef95125bdfc5059a05c31bc00e24da301ae161bc411cb6d94a8",
-     "msg_id": 6485
+     "msg_id": 15160
     }
    ],
    "notes": [
@@ -97231,11 +97471,12 @@
     "Boardview платы"
    ],
    "post_ids": [
-    6481,
-    6482,
-    6483,
-    6484,
-    6485
+    15155,
+    15156,
+    15157,
+    15158,
+    15159,
+    15160
    ]
   },
   "DABY3CMB8E0": {
@@ -101379,7 +101620,8 @@
   "082701": {
    "board": "08270-1",
    "models": [
-    "Lenovo X201I"
+    "Lenovo X201I",
+    "Lenovo ThinkPad X201i"
    ],
    "files": [
     {
@@ -101388,14 +101630,24 @@
      "kind": "schematic",
      "rev": "",
      "sha": "34257dc0b9101fab63b1973fba4174dde877ed7ca2cf54c5831fd1e84c2b9b59",
-     "msg_id": 2989
+     "msg_id": 15181
+    },
+    {
+     "name": "X201I 08270-1 (BDV)(.BRD) .rar",
+     "size": 133362,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "e9e1bb5d3c55380c31342d3d749c120f69ce4b50dc1b6ac5831888bacee8b5ca",
+     "msg_id": 15182
     }
    ],
    "notes": [
-    "Схема платы 08270-1"
+    "Схема платы 08270-1",
+    "Boardview материнской платы"
    ],
    "post_ids": [
-    2989
+    15181,
+    15182
    ]
   },
   "082702": {
@@ -118307,14 +118559,24 @@
      "kind": "boardview",
      "rev": "",
      "sha": "931c14a8cb3b5e32d6fc421275de9998d8f7c41678d6120deac586cfb0382c9c",
-     "msg_id": 4062
+     "msg_id": 15183
+    },
+    {
+     "name": "REDWOOD (14296-1 7M6GF)  (BDV) )(.CAD).zip",
+     "size": 199579,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "ba46cbf6a39e9b29146df515e264f660cd363999d3b247ac146185daacda8ee4",
+     "msg_id": 15184
     }
    ],
    "notes": [
-    "Boardview платы"
+    "Boardview платы",
+    "Boardview платы Redwood"
    ],
    "post_ids": [
-    4062
+    15183,
+    15184
    ]
   },
   "DA0JW6MB6F0": {
@@ -120652,7 +120914,8 @@
    "board": "60PD01W0-VG0B04",
    "models": [
     "GTX1080",
-    "GTX 1080"
+    "GTX 1080",
+    "ASUS GTX1080"
    ],
    "files": [
     {
@@ -120661,7 +120924,7 @@
      "kind": "boardview",
      "rev": "REV 2.0",
      "sha": "088a78ccc6b038d9c09b9d3986758af4421e0ee26038bb21fc46ecc88405ea9a",
-     "msg_id": 13343
+     "msg_id": 15214
     },
     {
      "name": "ASUS GTX1080 8GD5X 60PD01W0-VG0B04 REV 2.0.fz.zip",
@@ -120669,7 +120932,7 @@
      "kind": "boardview",
      "rev": "REV 2.0",
      "sha": "0a3fe6763083e161cf660dd949bd208e1ca8ee2ac83bc8ca40a7a12a3175a3b3",
-     "msg_id": 13344
+     "msg_id": 15215
     },
     {
      "name": "Asus GTX1080 8GD5X 60PD01W0-VG0B04 REV 2.0.fz.zip",
@@ -120677,17 +120940,27 @@
      "kind": "boardview",
      "rev": "REV 2.0",
      "sha": "10db53213bfebd3a57b875ae4307557b3c887486c1c7758b270e1bc97e41985b",
-     "msg_id": 13345
+     "msg_id": 15216
+    },
+    {
+     "name": "ASUS GTX1080 8GD5X 60PD01W0-VG0B04 REV 2.0.rar",
+     "size": 137821,
+     "kind": "boardview",
+     "rev": "REV 2.0",
+     "sha": "db992c13451cce6670e04d74a7e1499ca11a7657153f2710b7ad2d62a7fb1534",
+     "msg_id": 15217
     }
    ],
    "notes": [
     "Boardview видеокарты GTX 1080",
-    "Boardview видеокарты Asus"
+    "Boardview видеокарты Asus",
+    "Boardview видеокарты GTX1080"
    ],
    "post_ids": [
-    13343,
-    13344,
-    13345
+    15214,
+    15215,
+    15216,
+    15217
    ]
   },
   "59YV05D1": {
@@ -120859,7 +121132,8 @@
     "GTX 650",
     "GeForce GTX 650",
     "Asus ENGTX560",
-    "ENGTX560"
+    "ENGTX560",
+    "GTX 560"
    ],
    "files": [
     {
@@ -120868,7 +121142,7 @@
      "kind": "boardview",
      "rev": "REV 1.00",
      "sha": "6865898aea7be2f3bdf84fa6ea870b36901ad934304417d844c5bb821e9a0504",
-     "msg_id": 6495
+     "msg_id": 15164
     },
     {
      "name": "Asus_ENGTX560_DCII_TOP_2DI_1GD5_C1040P_Rev_1_00_59YV00S3_VG0A36D.zip",
@@ -120876,7 +121150,15 @@
      "kind": "boardview",
      "rev": "REV 1.00",
      "sha": "5d002814801aae01b3393ba387f684444cfd3af9d15c57b4e24892b2a081d083",
-     "msg_id": 6496
+     "msg_id": 15165
+    },
+    {
+     "name": "Asus_ENGTX560_DCII_TOP_2DI_1GD5_C1040P_Rev_1_00_59YV00S3_VG0A36D.zip",
+     "size": 118669,
+     "kind": "boardview",
+     "rev": "REV 1.00",
+     "sha": "22ec18a153a5ac285240dc589bf3d861a1194847cd0d929f90b3e3299fad56f0",
+     "msg_id": 15166
     },
     {
      "name": "GEFORCE_GTX650_59YV00S3_VG0A36D_REV_1_00_ASUS_C1040P_BOARDVIEW.zip",
@@ -120884,7 +121166,7 @@
      "kind": "boardview",
      "rev": "REV 1.00",
      "sha": "8ab7ad1a86466a5054e6d475bc168bcc804c02fa3e618a7341497cc5a693cbcf",
-     "msg_id": 6497
+     "msg_id": 15167
     },
     {
      "name": "GEFORCE_GTX650_59YV00S3_VG0A36D_REV_1_00_ASUS_C1040P_BOARDVIEW_fz.zip",
@@ -120892,7 +121174,7 @@
      "kind": "boardview",
      "rev": "REV 1.00",
      "sha": "8acf693de5fe5c952c8d77b1ba3255b4ac81b2ffdfe3a958df1a56da0382baa8",
-     "msg_id": 6498
+     "msg_id": 15168
     },
     {
      "name": "GEFORCE_GTX650_59YV00S3_VG0A36D_REV_1_00_ASUS_C1040P_BOARDVIEW_fz.zip",
@@ -120900,7 +121182,7 @@
      "kind": "boardview",
      "rev": "REV 1.00",
      "sha": "3fad7be96182890183a375efce592c980a3b812255deaf8d370d1bd4fde33f03",
-     "msg_id": 6499
+     "msg_id": 15169
     },
     {
      "name": "Asus_ENGTX560_DCII_TOP_2DI_1GD5_C1040P_Rev_1_00_59YV00S3_VG0A36D.rar",
@@ -120908,7 +121190,7 @@
      "kind": "other",
      "rev": "REV 1.00",
      "sha": "3350341b717a3a5c47dc9261c6f42ac75aa90b77f11d7ab5755bff86351ba7ec",
-     "msg_id": 6500
+     "msg_id": 15170
     }
    ],
    "notes": [
@@ -120916,15 +121198,17 @@
     "Бордвью для видеокарты GTX 650",
     "Файлы видеокарты",
     "Boardview видеокарты Asus",
-    "Boardview видеокарты"
+    "Boardview видеокарты",
+    "Boardview видеокарты Asus GTX 560"
    ],
    "post_ids": [
-    6495,
-    6496,
-    6497,
-    6498,
-    6499,
-    6500
+    15164,
+    15165,
+    15166,
+    15167,
+    15168,
+    15169,
+    15170
    ]
   },
   "P2002": {
@@ -124252,11 +124536,19 @@
    "files": [
     {
      "name": "ASUS_GEFORCE_GTX_770_DIRECTCU_II_GTX770_DC2OC_2GD5_C2002P_REV_1.rar",
+     "size": 141915,
+     "kind": "schematic",
+     "rev": "REV 1.01",
+     "sha": "6d55df26dbfb3daaf7907de94f341c9cb42c58e9f829fb95ec9e894841c9c2de",
+     "msg_id": 15201
+    },
+    {
+     "name": "ASUS_GEFORCE_GTX_770_DIRECTCU_II_GTX770_DC2OC_2GD5_C2002P_REV_1.rar",
      "size": 142093,
      "kind": "boardview",
      "rev": "REV 1",
      "sha": "e08cb239158a362f6c395e4c6e8d2ac4916248aa0fa22bc14dc28db44ef8ce52",
-     "msg_id": 12608
+     "msg_id": 15202
     },
     {
      "name": "ASUS_GEFORCE_GTX_770_DIRECTCU_II_GTX770_DC2OC_2GD5_C2002P_REV_1.rar",
@@ -124264,7 +124556,7 @@
      "kind": "boardview",
      "rev": "REV 1.0",
      "sha": "3bd17737e3b5a33b0cc1ce4472f111322c4c4f9b776211c578c9bee92156137b",
-     "msg_id": 12609
+     "msg_id": 15203
     },
     {
      "name": "Asus_GEFORCE_GTX770_DIRECTCU_II_GTX770_DC2OC_2GD5_C2002P_REV_1_01.rar",
@@ -124272,25 +124564,28 @@
      "kind": "boardview",
      "rev": "REV 1.01",
      "sha": "609ae757e2687d0ca8717fafff67c7ddf67c104b3f6fc439c6573a1adf7f81b3",
-     "msg_id": 12610
+     "msg_id": 15204
     }
    ],
    "notes": [
     "Boardview видеокарты Asus GTX 770",
     "Boardview видеокарты Asus",
-    "Boardview видеокарты ASUS GTX 770"
+    "Boardview видеокарты ASUS GTX 770",
+    "Схема и boardview видеокарты"
    ],
    "post_ids": [
-    12608,
-    12609,
-    12610
+    15201,
+    15202,
+    15203,
+    15204
    ]
   },
   "C2004PM": {
    "board": "C2004PM",
    "models": [
     "GTX 970 Strix",
-    "GTX970"
+    "GTX970",
+    "ASUS GTX970 STRIX OC"
    ],
    "files": [
     {
@@ -124299,7 +124594,15 @@
      "kind": "boardview",
      "rev": "REV 1.00",
      "sha": "b424150821c2f789f5a7eabd5915df6061933cf70f6540465fce641f8ad1add6",
-     "msg_id": 6465
+     "msg_id": 15219
+    },
+    {
+     "name": "ASUS_GEFORCE_GTX970_STRIX_OC_C2004PM_REV_1_00_60YV07F0_VG0A05.rar",
+     "size": 135639,
+     "kind": "boardview",
+     "rev": "REV 1.00",
+     "sha": "dc20adf83cf19a6201433d7cd2675daecb8cb82b1fedda84a58101f2c131c2af",
+     "msg_id": 15220
     },
     {
      "name": "Asus_GEFORCE_GTX970_STRIX_OC_C2004PM_REV_1_00_60YV07F0_VG0A05_BOARDVIEW.rar",
@@ -124307,16 +124610,18 @@
      "kind": "boardview",
      "rev": "REV 1.00",
      "sha": "b3d54e6fd80e6921ca250c026120cbe5e98fd5676f23dd25b2ab33f34a8f1b7a",
-     "msg_id": 6466
+     "msg_id": 15221
     }
    ],
    "notes": [
     "Boardview видеокарты Asus GTX 970",
-    "Boardview видеокарты Asus"
+    "Boardview видеокарты Asus",
+    "Boardview видеокарты GTX970"
    ],
    "post_ids": [
-    6465,
-    6466
+    15219,
+    15220,
+    15221
    ]
   },
   "C2010I3": {
@@ -124834,16 +125139,25 @@
    "board": "60PA06J0",
    "models": [
     "Asus GeForce GTX750",
-    "GTX750"
+    "GTX750",
+    "GTX 750"
    ],
    "files": [
+    {
+     "name": "Asus_GEFORCE_GTX750_DP_2GD5_REV_1_00_60PA06J0_VG0A01_BOARDVIEW.rar",
+     "size": 100205,
+     "kind": "boardview",
+     "rev": "REV .1.00",
+     "sha": "f7b097f9f3a56cc1cbd8d0d8cc157e8f28abdf0e85482a47e8796dc7bfd4cd9e",
+     "msg_id": 15174
+    },
     {
      "name": "Asus_GEFORCE_GTX750_DP_2GD5_REV_1_00_60PA06J0_VG0A01_BOARDVIEW.rar",
      "size": 100175,
      "kind": "boardview",
      "rev": "REV 1.00",
      "sha": "ba15af1ce5fb89968dccdbe75b8fb5908b64da577728af1fd12359b0bb9501f2",
-     "msg_id": 6461
+     "msg_id": 15175
     },
     {
      "name": "Asus_GEFORCE_GTX750_DP_2GD5_REV_1_00_60PA06J0_VG0A01_BOARDVIEW.rar",
@@ -124851,32 +125165,43 @@
      "kind": "boardview",
      "rev": "REV 1.00",
      "sha": "07e661ca32449abf7bac93ea99ab34cc860b7f8587a1cf7e5419cefcb43e007a",
-     "msg_id": 6462
+     "msg_id": 15176
     }
    ],
    "notes": [
     "Boardview видеокарты",
-    "Boardview видеокарты Asus"
+    "Boardview видеокарты Asus",
+    "Boardview видеокарты Asus GTX 750"
    ],
    "post_ids": [
-    6461,
-    6462
+    15174,
+    15175,
+    15176
    ]
   },
   "C2010ML": {
    "board": "C2010ML",
    "models": [
     "Asus GeForce GTX750Ti",
-    "GTX750TI"
+    "GTX750TI",
+    "GTX 750 Ti"
    ],
    "files": [
+    {
+     "name": "Asus_GEFORCE_GTX750TI_PH_2GD5_C2010ML_REV_1_00_60YV05Y6_VG0A01_BOARDVIEW.rar",
+     "size": 105546,
+     "kind": "boardview",
+     "rev": "REV .1.00",
+     "sha": "9cbc1c275b4035fb4b061f1b9a2fd01a8f444b30fb0b39d7f8b8f1ee84222f68",
+     "msg_id": 15171
+    },
     {
      "name": "ASUS_GEFORCE_GTX750TI_PH_2GD5_C2010ML_REV_1_00_60YV05Y6_VG0A01.rar",
      "size": 105516,
      "kind": "boardview",
      "rev": "REV 1.00",
      "sha": "ac5bd5d72c014d71ec2d9b062ea9e76231ee83bc15b22ab889be5de9a7eaeaeb",
-     "msg_id": 6463
+     "msg_id": 15172
     },
     {
      "name": "Asus_GEFORCE_GTX750TI_PH_2GD5_C2010ML_REV_1_00_60YV05Y6_VG0A01_BOARDVIEW.rar",
@@ -124884,16 +125209,18 @@
      "kind": "boardview",
      "rev": "REV 1.00",
      "sha": "f15c8105ae01e2cbc19f6a5379a0e64ea87a18365830f818c88de54805d4fc51",
-     "msg_id": 6464
+     "msg_id": 15173
     }
    ],
    "notes": [
     "Boardview видеокарты",
-    "Boardview видеокарты Asus"
+    "Boardview видеокарты Asus",
+    "Boardview видеокарты Asus GTX 750 Ti"
    ],
    "post_ids": [
-    6463,
-    6464
+    15171,
+    15172,
+    15173
    ]
   },
   "ROGZEPHYRUSG15GA502IU": {
@@ -142974,7 +143301,15 @@
      "kind": "bios",
      "rev": "REV 1.00",
      "sha": "ec94b4e6a9e84026e11afa8e0a3d6381b297303521a26e330f73d4f7cd6ff788",
-     "msg_id": 6478
+     "msg_id": 15161
+    },
+    {
+     "name": "Asus_GEFORCE_GTX750_DF_2GD5_DIC2010ML_REV_1_00_60YV05Y4_VG0A03_BOARDVIEW.zip",
+     "size": 105637,
+     "kind": "boardview",
+     "rev": "REV .1.00",
+     "sha": "57091a6812e10aabf1b1021d888a84f11ccd1d0a68119db7c99c069af37153cf",
+     "msg_id": 15162
     },
     {
      "name": "Asus_GEFORCE_GTX750_DF_2GD5_DIC2010ML_REV_1_00_60YV05Y4_VG0A03.zip",
@@ -142982,16 +143317,18 @@
      "kind": "boardview",
      "rev": "REV 1.00",
      "sha": "79bc0a9fec1d733a978946afba224974a233e2a335defefce2618e1e9c895d3b",
-     "msg_id": 6479
+     "msg_id": 15163
     }
    ],
    "notes": [
     "Boardview видеокарты Asus",
-    "BIOS видеокарты"
+    "BIOS видеокарты",
+    "Boardview видеокарты Asus GTX 750"
    ],
    "post_ids": [
-    6478,
-    6479
+    15161,
+    15162,
+    15163
    ]
   },
   "C2002PLM": {
@@ -145337,7 +145674,9 @@
   },
   "IPM41D3": {
    "board": "IPM41-D3",
-   "models": [],
+   "models": [
+    "Intel DG41WV"
+   ],
    "files": [
     {
      "name": "IPM41-D3  (DDR3) REV 1.0.rar",
@@ -145345,14 +145684,24 @@
      "kind": "bios",
      "rev": "REV 1.0",
      "sha": "57b31ee1b8399cbdd99c6344910c349c609018e406b7f47402e23672a657ed95",
-     "msg_id": 6757
+     "msg_id": 15199
+    },
+    {
+     "name": "IPM41-D3 INTEL DG41WV PDF .rar",
+     "size": 1777179,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "2d1ee810912b9628bc9f4679767757bf2d8fb4f5a83a9a66b817a92aa88dd068",
+     "msg_id": 15200
     }
    ],
    "notes": [
-    "Дамп BIOS"
+    "Дамп BIOS",
+    "Схема и boardview платы"
    ],
    "post_ids": [
-    6757
+    15199,
+    15200
    ]
   },
   "H81H3IDVI": {
@@ -160147,7 +160496,8 @@
   "MS7B48": {
    "board": "MS-7B48",
    "models": [
-    "Z370-A PRO"
+    "Z370-A PRO",
+    "MSI Z370-A PRO"
    ],
    "files": [
     {
@@ -160156,14 +160506,24 @@
      "kind": "schematic",
      "rev": "REV 1.1",
      "sha": "314e8a2e1ff39dceeba8015b4157b2145162d4d1e6c5e843a3e31afa2e11639e",
-     "msg_id": 8187
+     "msg_id": 15212
+    },
+    {
+     "name": "MSI Z370-A PRO  MS-7B48 Rev1.1 (BDV)(.CAD).rar",
+     "size": 1170818,
+     "kind": "boardview",
+     "rev": "REV 1.1",
+     "sha": "5ef6715c84a94e4d162ee9788704912a3d974e05a3b93ab30fcdcb9d4c436b93",
+     "msg_id": 15213
     }
    ],
    "notes": [
-    "Схема материнской платы"
+    "Схема материнской платы",
+    "Boardview платы MS-7B48"
    ],
    "post_ids": [
-    8187
+    15212,
+    15213
    ]
   },
   "DA00P8MB6D1": {
@@ -165962,7 +166322,8 @@
   "LAF971P": {
    "board": "LA-F971P",
    "models": [
-    "Lenovo E41-25"
+    "Lenovo E41-25",
+    "E41-25"
    ],
    "files": [
     {
@@ -165971,14 +166332,24 @@
      "kind": "schematic",
      "rev": "",
      "sha": "77a903acd5b6f56210faf836ed99f7bbf53f7cd14b8b3bb9693581f3ae2f07c8",
-     "msg_id": 8838
+     "msg_id": 15152
+    },
+    {
+     "name": "LENOVO_E41_25_LA_F971P_AIZY0_LA_B921P_REV1_0_R10_2014_09_30_PDF_.rar",
+     "size": 1104344,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "5f8ad903c4038c51c8316433c3c397d57a590e131b3ca5dae140bc11d8013530",
+     "msg_id": 15153
     }
    ],
    "notes": [
-    "Схема платы LA-F971P"
+    "Схема платы LA-F971P",
+    "Схема и boardview"
    ],
    "post_ids": [
-    8838
+    15152,
+    15153
    ]
   },
   "DA0U92MB6D0": {
@@ -177236,7 +177607,9 @@
    "board": "LA-E082P",
    "models": [
     "Dell Latitude 5480",
-    "Dell Latitude 5488"
+    "Dell Latitude 5488",
+    "Latitude 5480",
+    "Latitude 5488"
    ],
    "files": [
     {
@@ -177245,7 +177618,7 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "5b5537e8e2e04e433ac9453b3b5a45c8a4e393eb99dc61fe9b9b8a60fd9668bf",
-     "msg_id": 13764
+     "msg_id": 15149
     },
     {
      "name": "Dell Latitude 5480 5488 LA-E082P Rev 1.0 PDF .rar",
@@ -177253,7 +177626,15 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "f6d9e20473a23b5d45ace847aae53db6128a1c7e240c034d76c10b00eb52671b",
-     "msg_id": 13765
+     "msg_id": 15150
+    },
+    {
+     "name": "Latitude 5480 5488 CDM70 LA-E082P LA-E081P Rev1.0 PDF .rar",
+     "size": 4101888,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "99f9e41fd866f49b1ce308782ed8aede1345f1c03e430e82f7ceb5dce3191d35",
+     "msg_id": 15151
     }
    ],
    "notes": [
@@ -177261,8 +177642,9 @@
     "Схема ноутбука Dell Latitude"
    ],
    "post_ids": [
-    13764,
-    13765
+    15149,
+    15150,
+    15151
    ]
   },
   "6050A2207701": {
@@ -206935,6 +207317,394 @@
    "post_ids": [
     15129
    ]
+  },
+  "PRIMEZ590A": {
+   "board": "PRIME-Z590-A",
+   "models": [
+    "PRIME Z590-A"
+   ],
+   "files": [
+    {
+     "name": "ASUS PRIME Z590-A Repair Guide.zip",
+     "size": 1526287,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "4960ade8b9a61669dbae627f8182353cf217ba2721a2a1839c12cd75591d4be9",
+     "msg_id": 15154
+    }
+   ],
+   "notes": [
+    "Руководство по ремонту"
+   ],
+   "post_ids": [
+    15154
+   ]
+  },
+  "DALL3AMB8E0": {
+   "board": "DALL3AMB8E0",
+   "models": [
+    "K46A"
+   ],
+   "files": [
+    {
+     "name": "K46A DALL3AMB8E0 PDF .rar",
+     "size": 1355618,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "b36dfbdb4c4455d8a8a1caee65b0703932c21ffe1f45b36fa556c9bf2e0b9546",
+     "msg_id": 15177
+    }
+   ],
+   "notes": [
+    "Схема платы DALL3AMB8E0"
+   ],
+   "post_ids": [
+    15177
+   ]
+  },
+  "08271SC": {
+   "board": "08271-SC",
+   "models": [
+    "THINKPAD T510",
+    "THINKPAD W510"
+   ],
+   "files": [
+    {
+     "name": "KENDO-1_Dis 08271-SC THINKPAD T510 W510 PDF .rar",
+     "size": 1719603,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "347c5f6e9dcaeadb143d4ceb315bd245fafbd09e0eac76d706943150779cdf45",
+     "msg_id": 15178
+    },
+    {
+     "name": "T510 W510 WISTRON LKN KENDO-1 INT 08271-SC DIS (BDV)(.BRD) .rar",
+     "size": 164301,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "c3270511fe208f87a9271067a0b4e12aeefb21f2de1986a784cfe12a4cfbe2fa",
+     "msg_id": 15179
+    }
+   ],
+   "notes": [
+    "Схема платы KENDO-1",
+    "Боррдвью KENDO-1 дискрет"
+   ],
+   "post_ids": [
+    15178,
+    15179
+   ]
+  },
+  "08273SC": {
+   "board": "08273-SC",
+   "models": [
+    "Lenovo ThinkPad T510",
+    "Lenovo ThinkPad W510"
+   ],
+   "files": [
+    {
+     "name": "T510 W510 WISTRON LKN KENDO-1 INT 08273-SC UMA (BDV)(.BRD).rar",
+     "size": 134914,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "df38c27f8cc95be99e5dae2d40c521f9077429e6bba2d30ced77c05d4f55a30b",
+     "msg_id": 15180
+    }
+   ],
+   "notes": [
+    "Boardview платы KENDO-1 UMA"
+   ],
+   "post_ids": [
+    15180
+   ]
+  },
+  "188251": {
+   "board": "18825-1",
+   "models": [],
+   "files": [
+    {
+     "name": "SELEK N18P (18825-1 7JP7F) (A00) (BDV)(.CAD).zip",
+     "size": 486648,
+     "kind": "boardview",
+     "rev": "REV A00",
+     "sha": "932e9b3a5bcf46d2711e8134111ced8805ada1285c4bacd17e86814efdc27db0",
+     "msg_id": 15185
+    }
+   ],
+   "notes": [
+    "Boardview платы Selek N18P"
+   ],
+   "post_ids": [
+    15185
+   ]
+  },
+  "197531": {
+   "board": "19753-1",
+   "models": [
+    "Dell G5 15 5500"
+   ],
+   "files": [
+    {
+     "name": "Dell G5 15 5500 - Wistron Selek CML-H - 19753-1 PDF .zip",
+     "size": 3389925,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "74b02e292f877d96233571f13743ee70bb2cf16fb4dd92b2431ef7855c55f066",
+     "msg_id": 15186
+    }
+   ],
+   "notes": [
+    "Схема и boardview Wistron Selek"
+   ],
+   "post_ids": [
+    15186
+   ]
+  },
+  "182251": {
+   "board": "18225-1",
+   "models": [
+    "Dell G3 3590"
+   ],
+   "files": [
+    {
+     "name": "Dell G3 3590 Wistron Selek CFL-H 18225-1 PDF .rar",
+     "size": 4558744,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "d1f2965af0bf0d2ff267ffbeb75e924aa3a6591d4194278086b53c95f5dc78e1",
+     "msg_id": 15187
+    }
+   ],
+   "notes": [
+    "Схема и boardview плат"
+   ],
+   "post_ids": [
+    15187
+   ]
+  },
+  "2030221": {
+   "board": "203022-1",
+   "models": [
+    "Acer Spin 5 SP513-55N"
+   ],
+   "files": [
+    {
+     "name": "Acer Spin 5 SP513-55N - Wistron Milgauss_TL - 203022-1.zip",
+     "size": 3671101,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "da4c8791bc4bf174d0e8079463f58d7b13f480401e5b7c2f77620ff03ecdbb73",
+     "msg_id": 15188
+    }
+   ],
+   "notes": [
+    "Схема и boardview плат"
+   ],
+   "post_ids": [
+    15188
+   ]
+  },
+  "UX21A": {
+   "board": "UX21A",
+   "models": [
+    "ASUS UX21A"
+   ],
+   "files": [
+    {
+     "name": "ASUS UX21A _UX21A_RG PDF .rar",
+     "size": 1127969,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "f86bbe9c4f63e2fc88db78f588e36cb683a9102973fc0ae4ec3067a67469825f",
+     "msg_id": 15189
+    }
+   ],
+   "notes": [
+    "Схема и boardview"
+   ],
+   "post_ids": [
+    15189
+   ]
+  },
+  "DAGC2AMB8I0": {
+   "board": "DAGC2AMB8I0",
+   "models": [],
+   "files": [
+    {
+     "name": "GC2A-MB-F (BDV)(.BRD) .rar",
+     "size": 261246,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "a488e0fc3369aa0b409fccca058bdc3b4d0ab8e710dc779188098ed98efd4f7f",
+     "msg_id": 15190
+    }
+   ],
+   "notes": [
+    "Boardview GC2A-MB-F"
+   ],
+   "post_ids": [
+    15190
+   ]
+  },
+  "GC2A": {
+   "board": "GC2A",
+   "models": [
+    "Quanta G-Note"
+   ],
+   "files": [
+    {
+     "name": "Quanta G-Note GC2A-MB-F (BDV)(.BRD).rar",
+     "size": 122317,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "512f4e8cdd9ef3f9238ee6eda2b38d7d9099c14105ff8216a50cd156d44a3bc1",
+     "msg_id": 15191
+    }
+   ],
+   "notes": [
+    "Boardview для Quanta GC2A"
+   ],
+   "post_ids": [
+    15191
+   ]
+  },
+  "DAAX1JMB8C0": {
+   "board": "DAAX1JMB8C0",
+   "models": [
+    "HP G42"
+   ],
+   "files": [
+    {
+     "name": "HP G42 - DAAX1JMB8C0 - INTEL PDF .rar",
+     "size": 976243,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "02de4f722b7c78b55e851a6e29824ba3183ad033d6045f70e4c1e7afa121f74e",
+     "msg_id": 15192
+    },
+    {
+     "name": "HP G42 Qanta AX1J DAAX1JMB8C0 RevC INTEL (BDV)(.BRD) .rar",
+     "size": 138029,
+     "kind": "boardview",
+     "rev": "REV C",
+     "sha": "4cbc1df8cfe9ab6e2f855014c07b812155f290933e7af74bf43e477f49f34219",
+     "msg_id": 15193
+    }
+   ],
+   "notes": [
+    "Схема для HP G42 Intel",
+    "Boardview HP G42 Ax1j"
+   ],
+   "post_ids": [
+    15192,
+    15193
+   ]
+  },
+  "NMD191": {
+   "board": "NM-D191",
+   "models": [],
+   "files": [
+    {
+     "name": "NM-D191 REV 1.0 PDF.rar",
+     "size": 3598113,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "866361b165a4ff83fe059bbdc95d7dacdef37e801869db56d01f70e7d96a13f9",
+     "msg_id": 15198
+    }
+   ],
+   "notes": [
+    "Схема и boardview NM-D191"
+   ],
+   "post_ids": [
+    15198
+   ]
+  },
+  "C2083P": {
+   "board": "C2083P",
+   "models": [
+    "GTX 780"
+   ],
+   "files": [
+    {
+     "name": "ASUS_GEFORCE_GTX_780_POSEIDON_PLATINUM_ROG_Poseidon_GTX780_P_3GD5.rar",
+     "size": 141421,
+     "kind": "schematic",
+     "rev": "REV 1.00",
+     "sha": "dea1b84c1052ec2214361bc97bca2a7100018e840c1c066d2ce6f5d375f4cfff",
+     "msg_id": 15205
+    }
+   ],
+   "notes": [
+    "Схема и boardview видеокарты"
+   ],
+   "post_ids": [
+    15205
+   ]
+  },
+  "G9793": {
+   "board": "G9-793",
+   "models": [
+    "G9-793"
+   ],
+   "files": [
+    {
+     "name": "G9-793n3-mu5dc-ch7dc-BOARDVIEW PDF.rar",
+     "size": 1901501,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "85ce0e78161506e13ecc5ebfbaba00e66750c5b2b474417d6a028ac9a427a248",
+     "msg_id": 15211
+    }
+   ],
+   "notes": [
+    "Boardview платы ноутбука"
+   ],
+   "post_ids": [
+    15211
+   ]
+  },
+  "GTX650C20C2010PIL": {
+   "board": "GTX650-C20C2010PIL",
+   "models": [
+    "ASUS GTX650"
+   ],
+   "files": [
+    {
+     "name": "ASUS_GTX650-C20C2010PIL_1.02X.rar",
+     "size": 113741,
+     "kind": "boardview",
+     "rev": "REV 1.02X",
+     "sha": "e56d45dbf8e25c742f01acbf784672aeaaef2591e31e0a2a09358f04af00565c",
+     "msg_id": 15218
+    }
+   ],
+   "notes": [
+    "Boardview видеокарты GTX650"
+   ],
+   "post_ids": [
+    15218
+   ]
+  },
+  "C46MBNPB": {
+   "board": "C46-MB-NPB",
+   "models": [],
+   "files": [
+    {
+     "name": "C46 MB NPB Ver E PDF .rar",
+     "size": 1742159,
+     "kind": "schematic",
+     "rev": "REV E",
+     "sha": "2ba9f86fdecce1319a628906f3816ffa87de5d7609ea4039bcb774a6326a0164",
+     "msg_id": 15222
+    }
+   ],
+   "notes": [
+    "Схема платы C46 MB NPB"
+   ],
+   "post_ids": [
+    15222
+   ]
   }
  },
  "unsorted": [
@@ -209412,6 +210182,16 @@
    "channel": "schematicslaptop",
    "msg_id": 10199,
    "name": "PEGATRON IPMIP-GS PDF.rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10236,
+   "name": "ACER PREDATOR QUANTA ZGX (BDV)(.CAD).rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 10250,
+   "name": "GC2 (BDV)(.BRD) .rar"
   }
  ],
  "fails": {},
