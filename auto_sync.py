@@ -22,7 +22,6 @@ from telethon.sessions import StringSession
 
 
 # ------------------------------------------------------------------ конфиг
-
 def require_str_env(name: str, default: str | None = None) -> str:
     raw = os.environ.get(name, "").strip()
     if raw:
@@ -59,24 +58,26 @@ TG_API_HASH = require_str_env("TG_API_HASH")
 TG_SESSION = require_str_env("TG_SESSION")
 GEMINI_API_KEY = require_str_env("GEMINI_API_KEY")
 
-_raw_models = (
-    os.environ.get("GEMINI_MODELS")
-    or os.environ.get("GEMINI_MODEL")
-    or "gemini-3.5-flash-lite"
-)
-GEMINI_MODELS = [m.strip().removeprefix("models/") for m in _raw_models.split(",") if m.strip()]
+DEFAULT_GEMINI_MODELS = [
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+    "gemini-3.8-flash",
+    "gemini-4-hydrogen",
+    "gemma-4-31b-it",
+]
 
 TARGET_CHANNEL_ID = require_int_env("TARGET_CHANNEL_ID", -1005684382147)
-
 STATE_FILE = Path(require_str_env("STATE_FILE", "archive_state_v2.json"))
 MAX_MESSAGES_PER_RUN = require_int_env("MAX_MESSAGES_PER_RUN", 300)
 MAX_RUNTIME_MIN = require_float_env("MAX_RUNTIME_MIN", 24.0)
-FULL_HASH_MB = require_int_env("FULL_HASH_MB", 64)       # до этого размера хэш по всему содержимому
-AI_TIMEOUT = require_int_env("AI_TIMEOUT", 60)           # сек на один HTTP-ответ Gemini
-MAX_AI_ATTEMPTS = require_int_env("MAX_AI_ATTEMPTS", 6)  # попыток на один запрос
+FULL_HASH_MB = require_int_env("FULL_HASH_MB", 64)  # до этого размера хэш по всему содержимому
+AI_TIMEOUT = require_int_env("AI_TIMEOUT", 60)  # сек на один HTTP-ответ Gemini
+MAX_AI_ATTEMPTS = require_int_env("MAX_AI_ATTEMPTS", 12)  # попыток на один запрос по кругу моделей
+AI_MIN_INTERVAL = require_float_env("AI_MIN_INTERVAL", 3.5)  # мин. пауза между успешными запросами (сек)
 CLEANUP_MODE = require_str_env("CLEANUP_MODE", "off").lower()  # off | dry | apply
 ORPHAN_SCAN = require_int_env("ORPHAN_SCAN", 2000)
-AI_BATCH_SIZE = require_int_env("AI_BATCH_SIZE", 10)      # постов за один запрос к Gemini
+AI_BATCH_SIZE = require_int_env("AI_BATCH_SIZE", 20)  # постов за один запрос к Gemini
+
 FLUSH_EVERY = 40
 CAPTION_LIMIT = 1024
 ALBUM_SIZE = 10
@@ -101,7 +102,6 @@ IMG_EXT = {".jpg", ".jpeg", ".png", ".webp"}
 # Границы через lookaround, а не \b: "_" считается символом слова, и "LA-1234P_rev1.bin" не находился бы.
 _B0 = r"(?<![A-Z0-9])"
 _B1 = r"(?![A-Z0-9])"
-
 # (regex, форматтер, номер группы, в которой обязана быть цифра | None). Порядок = приоритет.
 BOARD_PATTERNS: list[tuple] = [
     (re.compile(_B0 + r"6050A\d{6,8}" + _B1), lambda m: m.group(0), None),
@@ -143,11 +143,17 @@ BATCH_SYSTEM_PROMPT = (
 )
 
 DEFAULT_META = {
-    "is_junk_or_request": False, "board": "", "rev": "", "models": [], "hint": "other", "note": "",
+    "is_junk_or_request": False,
+    "board": "",
+    "rev": "",
+    "models": [],
+    "hint": "other",
+    "note": "",
 }
 
 tg = TelegramClient(
-    StringSession(TG_SESSION), TG_API_ID, TG_API_HASH, flood_sleep_threshold=300
+    StringSession(TG_SESSION), TG_API_ID, TG_API_HASH,
+    flood_sleep_threshold=300
 )
 TARGET = None
 DIALOGS_LOADED = False
@@ -161,8 +167,50 @@ def log(*a) -> None:
     print(*a, flush=True)
 
 
-# ------------------------------------------------------------------ платы / ревизии
+def discover_gemini_models() -> list[str]:
+    """Если GEMINI_MODELS не задан вручную — подтягиваем актуальные текстовые модели от Google + fallback."""
+    raw_env = (os.environ.get("GEMINI_MODELS") or os.environ.get("GEMINI_MODEL") or "").strip()
+    if raw_env:
+        return [m.strip().removeprefix("models/") for m in raw_env.split(",") if m.strip()]
 
+    discovered: list[str] = []
+    try:
+        r = requests.get(
+            "https://generativelanguage.googleapis.com/v1beta/models",
+            headers={"x-goog-api-key": GEMINI_API_KEY},
+            timeout=(10, 20),
+        )
+        if r.status_code == 200:
+            skip_words = ("image", "tts", "live", "transcribe", "embedding", "omni", "2.0", "2.5", "pro", "neon", "carbon", "argon")
+            allow_words = ("flash-lite", "flash", "hydrogen", "gemma-4")
+            for m in r.json().get("models") or []:
+                methods = m.get("supportedGenerationMethods") or []
+                if "generateContent" not in methods:
+                    continue
+                name = (m.get("name") or "").removeprefix("models/")
+                if not name or any(s in name for s in skip_words):
+                    continue
+                if any(a in name for a in allow_words):
+                    discovered.append(name)
+    except Exception as e:
+        log(f"Не удалось получить список моделей у Google ({type(e).__name__}), беру встроенный список")
+
+    # Объединяем найденные модели со встроенным резервом без дублей
+    merged: list[str] = []
+    for m in discovered + DEFAULT_GEMINI_MODELS:
+        if m not in merged:
+            merged.append(m)
+
+    merged.sort(key=lambda x: (0 if "flash-lite" in x else 1 if ("flash" in x or "hydrogen" in x) else 2))
+    return merged
+
+
+GEMINI_MODELS = discover_gemini_models()
+_MODEL_CURSOR = 0
+_LAST_GEMINI_OK = 0.0
+
+
+# ------------------------------------------------------------------ платы / ревизии
 def key_of(disp: str) -> str:
     return re.sub(r"[^A-Z0-9]+", "", disp.upper())[:60]
 
@@ -227,7 +275,6 @@ def extract_rev(blob: str) -> str:
 
 
 # ------------------------------------------------------------------ state
-
 def load_state() -> dict:
     data = {}
     if STATE_FILE.exists():
@@ -297,7 +344,6 @@ def doc_id_of(m) -> str:
 
 
 # ------------------------------------------------------------------ Telegram
-
 async def tg_call(fn, *a, timeout_sec: float = 90.0, **kw):
     """Для идемпотентных операций (чтение, скачивание, удаление): таймаут + повтор."""
     for attempt in range(3):
@@ -342,7 +388,6 @@ async def resolve_entity(target):
 
 
 # ------------------------------------------------------------------ Gemini
-
 def parse_json_array(raw_text: str) -> list[dict] | None:
     txt = re.sub(r"^```(?:json)?\s*|\s*```$", "", (raw_text or "").strip(), flags=re.DOTALL).strip()
     if not txt:
@@ -362,23 +407,27 @@ def parse_json_array(raw_text: str) -> list[dict] | None:
     return [x for x in data if isinstance(x, dict)] if isinstance(data, list) else None
 
 
-def _backoff(attempt: int, retry_after: str | None = None) -> None:
+def _backoff(round_num: int, retry_after: str | None = None) -> None:
     delay = None
     if retry_after:
         try:
-            delay = min(120.0, float(retry_after))
+            delay = min(60.0, float(retry_after))
         except ValueError:
             delay = None
     if delay is None:
-        delay = min(60.0, 2.0 ** min(attempt, 6)) + random.random()
+        delay = min(45.0, 5.0 * round_num) + random.random()
     time.sleep(delay)
 
 
 def gemini_once(payload: list[dict], deadline: float) -> dict[int, dict] | None:
-    """Один логический запрос с ретраями.
-    dict   — успех;
-    None   — ответ дважды пришёл невалидным (вызывающий делит батч);
-    raise  — TransientError (сеть/429/5xx/дедлайн) или RuntimeError (ключ/доступ)."""
+    """Один логический запрос с быстрым перебором моделей при 429/503."""
+    global _MODEL_CURSOR, _LAST_GEMINI_OK
+
+    # Выдерживаем мягкую паузу между успешными запросами, чтобы не упираться в RPM
+    since_ok = time.monotonic() - _LAST_GEMINI_OK
+    if _LAST_GEMINI_OK > 0 and since_ok < AI_MIN_INTERVAL:
+        time.sleep(AI_MIN_INTERVAL - since_ok)
+
     headers = {"Content-Type": "application/json", "x-goog-api-key": GEMINI_API_KEY}
     body = {
         "systemInstruction": {"parts": [{"text": BATCH_SYSTEM_PROMPT}]},
@@ -389,21 +438,38 @@ def gemini_once(payload: list[dict], deadline: float) -> dict[int, dict] | None:
             "responseMimeType": "application/json",
         },
     }
+
     invalid = 0
     attempt = 0
-    while attempt < MAX_AI_ATTEMPTS:
+    max_attempts = max(MAX_AI_ATTEMPTS, len(GEMINI_MODELS) * 2)
+
+    while attempt < max_attempts:
         if time.monotonic() > deadline:
             raise TransientError("Вышло время раннера при ожидании Gemini")
         if not GEMINI_MODELS:
             raise RuntimeError("Не осталось рабочих моделей Gemini")
-        model = GEMINI_MODELS[attempt % len(GEMINI_MODELS)]
+
+        idx = _MODEL_CURSOR % len(GEMINI_MODELS)
+        model = GEMINI_MODELS[idx]
+        _MODEL_CURSOR += 1
         attempt += 1
+
+        # Gemma-модели иногда не принимают systemInstruction/responseMimeType отдельно — передаём всё в user text
+        req_body = body
+        if model.startswith("gemma"):
+            req_body = {
+                "contents": [{
+                    "role": "user",
+                    "parts": [{"text": f"{BATCH_SYSTEM_PROMPT}\n\nВходные данные:\n{json.dumps(payload, ensure_ascii=False)}"}],
+                }],
+                "generationConfig": {"temperature": 0.1, "maxOutputTokens": 8192},
+            }
+
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         try:
-            r = requests.post(url, headers=headers, json=body, timeout=(10, AI_TIMEOUT))
+            r = requests.post(url, headers=headers, json=req_body, timeout=(10, AI_TIMEOUT))
         except requests.RequestException as e:
-            log(f"   Gemini ({model}) #{attempt}: {type(e).__name__}")
-            _backoff(attempt)
+            log(f"  Gemini ({model}) #{attempt}: {type(e).__name__}, переключаю модель")
             continue
 
         sc = r.status_code
@@ -422,22 +488,35 @@ def gemini_once(payload: list[dict], deadline: float) -> dict[int, dict] | None:
                 except Exception:
                     pass
             if out:
-                log(f"   Gemini ({model}): {len(out)}/{len(payload)} постов (попытка #{attempt})")
+                # Запоминаем рабочую модель, чтобы следующий запрос начал с неё же
+                _MODEL_CURSOR = idx
+                _LAST_GEMINI_OK = time.monotonic()
+                log(f"  Gemini ({model}): {len(out)}/{len(payload)} постов (попытка #{attempt})")
                 return out
             invalid += 1
-            log(f"   Gemini ({model}) #{attempt}: невалидный/пустой JSON ({raw[:60]!r})")
+            log(f"  Gemini ({model}) #{attempt}: невалидный/пустой JSON ({raw[:60]!r})")
             if invalid >= 2:
                 return None
             continue
+
         if sc in (401, 403):
             raise RuntimeError(f"Gemini HTTP {sc}: проверьте ключ/доступ: {r.text[:200]}")
+
         if sc in (400, 404):
-            log(f"   Gemini модель {model}: HTTP {sc}, убираю из списка: {r.text[:150]}")
+            log(f"  Gemini модель {model}: HTTP {sc}, убираю из списка: {r.text[:150]}")
             if model in GEMINI_MODELS:
                 GEMINI_MODELS.remove(model)
             continue
-        log(f"   Gemini ({model}) #{attempt}: HTTP {sc}, жду")
-        _backoff(attempt, r.headers.get("Retry-After") if sc == 429 else None)
+
+        # 429 / 503: сразу пробуем следующую модель БЕЗ ожидания; ждём только если прошли полный круг по всем моделям
+        if len(GEMINI_MODELS) > 1 and (attempt % len(GEMINI_MODELS) != 0):
+            log(f"  Gemini ({model}) #{attempt}: HTTP {sc}, сразу переключаю на следующую модель")
+            continue
+
+        round_num = max(1, attempt // max(1, len(GEMINI_MODELS)))
+        log(f"  Gemini ({model}) #{attempt}: HTTP {sc} (все модели заняты, круг #{round_num}), жду")
+        _backoff(round_num, r.headers.get("Retry-After") if sc == 429 else None)
+
     raise TransientError("Gemini недоступен после всех попыток")
 
 
@@ -448,7 +527,7 @@ def classify_batch(payload: list[dict], deadline: float) -> dict[int, dict]:
     res = gemini_once(payload, deadline)
     if not res:
         if len(payload) == 1:
-            log(f"   пост id={payload[0]['id']} не разобран AI, пойдёт по регуляркам")
+            log(f"  пост id={payload[0]['id']} не разобран AI, пойдёт по регуляркам")
             return {}
         mid = len(payload) // 2
         out = classify_batch(payload[:mid], deadline)
@@ -461,7 +540,6 @@ def classify_batch(payload: list[dict], deadline: float) -> dict[int, dict]:
 
 
 # ------------------------------------------------------------------ подготовка файлов
-
 def is_candidate(m) -> bool:
     if not (m.document or m.photo):
         return False
@@ -487,7 +565,7 @@ async def partial_digest(m, size: int, doc_key: str | None) -> str:
             h.update(await _read_chunk(m, last_off))
         return "part-" + h.hexdigest()
     except Exception as e:
-        log(f"   partial-hash не удался ({type(e).__name__}), беру id документа")
+        log(f"  partial-hash не удался ({type(e).__name__}), беру id документа")
         return f"tgdoc-{doc_key}-{size}"
 
 
@@ -501,8 +579,8 @@ async def prepare_item(m, state: dict, run_hashes: set):
     raw_name = m.file.name if (m.file and m.file.name) else ""
     name = safe_name(raw_name, f"photo_{m.id}.jpg" if is_photo else f"file_{m.id}")
     size = m.file.size if (m.file and m.file.size) else 0
-
     data, inner = None, []
+
     if is_photo:
         data = await tg_call(tg.download_media, m, file=bytes, timeout_sec=45.0)
         if not data:
@@ -524,8 +602,14 @@ async def prepare_item(m, state: dict, run_hashes: set):
         return None
 
     return {
-        "name": name, "size": size, "sha": digest, "doc_key": doc_key, "src": m,
-        "is_photo": is_photo, "data": data if is_photo else None, "inner": inner,
+        "name": name,
+        "size": size,
+        "sha": digest,
+        "doc_key": doc_key,
+        "src": m,
+        "is_photo": is_photo,
+        "data": data if is_photo else None,
+        "inner": inner,
     }
 
 
@@ -544,8 +628,7 @@ def build_units(msgs: list) -> list[list]:
     return units
 
 
-def apply_unit_meta(state: dict, ch_key: str, items: list[dict], caption: str,
-                    meta: dict, pending: dict) -> bool:
+def apply_unit_meta(state: dict, ch_key: str, items: list[dict], caption: str, meta: dict, pending: dict) -> bool:
     if meta.get("is_junk_or_request"):
         for it in items:
             if it["doc_key"]:
@@ -596,6 +679,7 @@ def apply_unit_meta(state: dict, ch_key: str, items: list[dict], caption: str,
                 p["models"].append(mo)
         if note and note not in p["notes"]:
             p["notes"].append(note)
+
         it["kind"] = kind_for(it["name"], hint, it["inner"])
         it["rev"] = extract_rev(it["name"]) or unit_rev
         p["items"].append(it)
@@ -607,7 +691,6 @@ def apply_unit_meta(state: dict, ch_key: str, items: list[dict], caption: str,
 
 
 # ------------------------------------------------------------------ публикация
-
 def build_caption(key: str, entry: dict, files: list[dict]) -> str:
     kinds: dict[str, int] = {}
     for f in files:
@@ -618,7 +701,8 @@ def build_caption(key: str, entry: dict, files: list[dict]) -> str:
         head.append("💻 " + " / ".join(entry["models"][:3]))
     head.append(f"🧩 Плата: {entry.get('board') or key}")
     head.append("📦 Файлов ({}): {}".format(
-        len(files), ", ".join(f"{k}×{n}" if n > 1 else k for k, n in kinds.items())
+        len(files),
+        ", ".join(f"{k}×{n}" if n > 1 else k for k, n in kinds.items())
     ))
     head.append(" ".join([f"#{key}"] + [f"#{k}" for k in kinds]))
     for n in entry["notes"][-3:]:
@@ -712,8 +796,7 @@ async def publish_board(state: dict, key: str, pend: dict, force: bool = False) 
     for it in pend["items"]:
         if it["sha"] in seen_shas or (it["doc_key"] and f"d{it['doc_key']}" in seen_docs):
             continue
-        meta = {"name": it["name"], "size": it["size"], "kind": it["kind"],
-                "rev": it["rev"], "sha": it["sha"], "msg_id": None}
+        meta = {"name": it["name"], "size": it["size"], "kind": it["kind"], "rev": it["rev"], "sha": it["sha"], "msg_id": None}
         send_list.append({"meta": meta, "src": it["src"], "data": it["data"]})
         seen_shas.add(it["sha"])
         if it["doc_key"]:
@@ -722,6 +805,7 @@ async def publish_board(state: dict, key: str, pend: dict, force: bool = False) 
 
     if not added and not removed and not force:
         return
+
     if not send_list:
         if old_ids:
             await tg_call(tg.delete_messages, TARGET, old_ids)
@@ -730,7 +814,9 @@ async def publish_board(state: dict, key: str, pend: dict, force: bool = False) 
         return
 
     send_list.sort(key=lambda s: (
-        KIND_ORDER.get(s["meta"]["kind"], 99), s["meta"].get("rev") or "", s["meta"]["name"].lower()))
+        KIND_ORDER.get(s["meta"]["kind"], 99),
+        s["meta"].get("rev") or "",
+        s["meta"]["name"].lower()))
     files_meta = [s["meta"] for s in send_list]
     caption = build_caption(key, entry, files_meta)
 
@@ -767,7 +853,6 @@ async def publish_board(state: dict, key: str, pend: dict, force: bool = False) 
 
 
 # ------------------------------------------------------------------ cleanup (ручной)
-
 async def cleanup_target(state: dict, mode: str, deadline: float) -> None:
     """Работает по state, а не по разбору канала. Удаляет только точные дубли (тот же document.id).
     off — ничего, dry — только отчёт, apply — пересобирает затронутые карточки.
@@ -777,7 +862,6 @@ async def cleanup_target(state: dict, mode: str, deadline: float) -> None:
     log(f"== Cleanup ({mode})")
     referenced: set[int] = set()
     touched = 0
-
     for key, entry in list(state["boards"].items()):
         if time.monotonic() > deadline:
             break
@@ -801,13 +885,13 @@ async def cleanup_target(state: dict, mode: str, deadline: float) -> None:
         if not (dups or missing):
             continue
         touched += 1
-        log(f"   [{key}] дублей: {dups}, пропавших: {missing}")
+        log(f"  [{key}] дублей: {dups}, пропавших: {missing}")
         if mode == "apply":
             try:
                 await publish_board(state, key, {"board": "", "models": [], "notes": [], "items": []}, force=True)
                 await asyncio.sleep(0.8)
             except Exception as e:
-                log(f"   [{key}] ошибка пересборки: {e}")
+                log(f"  [{key}] ошибка пересборки: {e}")
 
     orphans = []
     async for m in tg.iter_messages(TARGET, limit=ORPHAN_SCAN):  # новейшие первыми
@@ -819,20 +903,18 @@ async def cleanup_target(state: dict, mode: str, deadline: float) -> None:
 
 
 # ------------------------------------------------------------------ каналы
-
 async def process_channel(state: dict, ch_url: str, deadline: float) -> bool:
     """True, если в канале остались необработанные сообщения и прогресс в этом запуске был."""
     entity = await resolve_entity(ch_url)
     ch_key = getattr(entity, "username", None) or ch_url
     min_id = int(state["last_ids"].get(ch_key, 0))
     log(f"== {ch_key}, с id {min_id}")
-
     msgs = [m async for m in tg.iter_messages(
         entity, min_id=min_id, reverse=True, limit=MAX_MESSAGES_PER_RUN)]
     units = build_units(msgs)
     if len(msgs) >= MAX_MESSAGES_PER_RUN and len(units) > 1:
         units = units[:-1]  # последний альбом мог обрезаться лимитом
-    log(f"   сообщений: {len(msgs)}, единиц: {len(units)}")
+    log(f"  сообщений: {len(msgs)}, единиц: {len(units)}")
 
     pending: dict = {}
     run_hashes: set = set()
@@ -866,9 +948,9 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> bool:
 
     for idx, unit in enumerate(units, start=1):
         if idx % 10 == 0:
-            log(f"   [{ch_key}] {idx}/{len(units)} (в AI-батче: {len(ai_queue)})")
+            log(f"  [{ch_key}] {idx}/{len(units)} (в AI-батче: {len(ai_queue)})")
         if time.monotonic() > deadline:
-            log("   лимит времени, останавливаюсь")
+            log("  лимит времени, останавливаюсь")
             stop_channel = True
             time_up = True
             break
@@ -883,9 +965,9 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> bool:
                 fk = f"{ch_key}:{m.id}"
                 state["fails"][fk] = state["fails"].get(fk, 0) + 1
                 if state["fails"][fk] >= 3:
-                    log(f"   msg {m.id} падает {state['fails'][fk]} раза подряд, пропускаю: {e}")
+                    log(f"  msg {m.id} падает {state['fails'][fk]} раза подряд, пропускаю: {e}")
                     continue
-                log(f"   временный сбой Telegram (msg {m.id}): {e}")
+                log(f"  временный сбой Telegram (msg {m.id}): {e}")
                 stop_channel = True
                 break
             if it:
@@ -908,12 +990,11 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> bool:
             "names": [i["name"] for i in items],
             "inner": [n for i in items for n in i["inner"]],
         })
-
         if len(ai_queue) >= AI_BATCH_SIZE:
             try:
                 await flush_ai_and_publish(deadline)
             except Exception as e:
-                log(f"   сбой обработки/публикации: {e}")
+                log(f"  сбой обработки/публикации: {e}")
                 stop_channel = True
                 break
 
@@ -922,7 +1003,7 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> bool:
         try:
             await flush_ai_and_publish(deadline + 180)
         except Exception as e:
-            log(f"   сбой финальной публикации: {e}")
+            log(f"  сбой финальной публикации: {e}")
 
     save_state(state)
     progressed = committed_id > min_id
@@ -933,17 +1014,14 @@ async def main() -> None:
     global TARGET
     has_more = False
     state = load_state()
-    log(f"Модели Gemini: {GEMINI_MODELS}; cleanup: {CLEANUP_MODE}")
+    log(f"Модели Gemini: {GEMINI_MODELS}; batch={AI_BATCH_SIZE}; cleanup: {CLEANUP_MODE}")
     deadline = time.monotonic() + MAX_RUNTIME_MIN * 60
-
     await tg.connect()
     try:
         if not await tg.is_user_authorized():
             sys.exit("TG_SESSION невалидна: сгенерируйте её заново")
         TARGET = await resolve_entity(TARGET_CHANNEL_ID)
-
         await cleanup_target(state, CLEANUP_MODE, deadline)
-
         for ch in CHANNELS:
             if time.monotonic() > deadline:
                 has_more = True  # не дошли до этого канала
@@ -955,11 +1033,12 @@ async def main() -> None:
     finally:
         save_state(state)
         await tg.disconnect()
-        out = os.environ.get("GITHUB_OUTPUT")
-        if out:
-            with open(out, "a", encoding="utf-8") as f:
-                f.write(f"has_more={'true' if has_more else 'false'}\n")
-        log(f"has_more={has_more}")
+
+    out = os.environ.get("GITHUB_OUTPUT")
+    if out:
+        with open(out, "a", encoding="utf-8") as f:
+            f.write(f"has_more={'true' if has_more else 'false'}\n")
+    log(f"has_more={has_more}")
 
 
 if __name__ == "__main__":
