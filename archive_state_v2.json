@@ -3,7 +3,7 @@
   "BIOSARCHIVE_PHOTOS": 582,
   "videocard_notebook_resistance": 469,
   "biosarchive": 1085,
-  "schematicslaptop": 4969
+  "schematicslaptop": 5014
  },
  "files": {
   "69c59ac25f5eb60cb9d24401ae5971bfcc6201980b10b22a0cf242a4ca9fab67": {
@@ -19081,6 +19081,162 @@
   "99fa9347b2d889405f78f1a82ea740d151216280b266755430bea7fe9efff313": {
    "board": "P5BWMB",
    "name": "Asus P5BW-MB Rev 1.00.rar"
+  },
+  "6cec618697ece698bc151a299ac507ad683a5bccde37992b6f7dffbc2b4823f9": {
+   "board": "DA0ZAVMB8G0",
+   "name": "Acer Aspire3 A315-51_QUANTA_ZAV_DA0ZAVMB8G0_REV.G PDF.rar"
+  },
+  "2216adc669ecb06314519b26ddff6a86044f396b4dbcb7417160cd97b37d4f71": {
+   "board": "LA8711P",
+   "name": "COMPAL LA-8711P (QCL50) 2011-11-22 Rev 0.1 Schematic.rar"
+  },
+  "df0da8130496aa28673ac7b31d85bc9426498401992d06e538fbd6711976defb": {
+   "board": "P5GCMX",
+   "name": "ASUS P5GC-MX - REV 2.0.rar"
+  },
+  "536827dfa8117e7efadd78164c541a290ddcdb40f738df8f5e7145e223e8bf98": {
+   "board": "MS7732",
+   "name": "MSI PH61A-P35 (B3) MS-7732 VER 1.1.rar"
+  },
+  "33c6a6bccac6d5259fb9755dae7dcfd1ac919209cb1efc5dc7c70732ba57b059": {
+   "board": "A55MHVS",
+   "name": "ASRock_A55M-HVS.rar"
+  },
+  "ffa468e6a02e9e07470821cde1f248dff3d95c292fdbb152d9917f1bfd2a1fd9": {
+   "board": "A55MHVS",
+   "name": "asrock A55M-VS A55M-HVS r103.rar"
+  },
+  "791a93a80a342046489cf4ab7c2e5b3c11fbf5d9b60aac498249f182b8246bff": {
+   "board": "A55ICAFE",
+   "name": "ASRock A55ICAFE Rev 1.01.rar"
+  },
+  "5ed9848aed45b95d20b89b99d512021a4a182676a549b146b94c71753eba1133": {
+   "board": "865PEPROII",
+   "name": "Albatron 865PEPROII Rev 1.0.rar"
+  },
+  "5d1bdf6fb99a0f0c44b6dd4b528693ba4f1698292a03989ea87c51e4dfb404c2": {
+   "board": "PETRA238I",
+   "name": "Acer-Aspire-Z24-891-AiO-Wistron-Petra-238i-Schematic.rar"
+  },
+  "854452d39c198a632e55237e4553a8478195f1444b76f76cf3c948f70f65143a": {
+   "board": "COMPAQCQ57",
+   "name": "HP Compaq CQ57 foxconn CHICAGO_BR_HPC MV_MB_V2 schematics.rar"
+  },
+  "7f09be8af596420321f2155570771407f7496b45389d9e5d886f627a1ab86ddc": {
+   "board": "DA0R53MB6E1",
+   "name": "QUANTA R53 REV. 1A (DA0R53MB6E1).rar"
+  },
+  "5ffbce26f604f30b76c966692348090defc38b720ec8687680e1a6691ab10482": {
+   "board": "6050A2326601",
+   "name": "HP ProBook 6550B DD10-MB-AX1 6050A2326601.rar"
+  },
+  "7e467ca305d0d6277ba0121f9cd2a1791284fec85ed52fbf9f34b99b946b1ed5": {
+   "board": "H67MITX",
+   "name": "ASRock H67M-ITX  Rev 1.02 .rar"
+  },
+  "3f24fc34afbdf6795680bc49e11181c91f369aabff345c4ceadc64c7eb5d51ac": {
+   "board": "H61MU3S3",
+   "name": "ASRock_H61M_U3S.rar"
+  },
+  "1899ac60993cb3312ef8e7c87c40243392e232c6144a8dc44293c82b05ace1ce": {
+   "board": "MS7922",
+   "name": "MSI MS-7922 (Z97S SLI KRAIT EDITION) REV 2.0.rar"
+  },
+  "6b5da36cc11325e4d57ac1954b8cab3680ac51dd94f3a337183ec699407f8cca": {
+   "board": "GAH61MDS2",
+   "name": "Gigabyte  GA-H61M-DS2 DVI Rev 1.0 .rar"
+  },
+  "da9182f208319ccc03866fc2a7ac4a8fbbdaf8548dc426940333b55cce4d5134": {
+   "board": "GAH61MDS2",
+   "name": "Gigabyte  GA-H61M-DS2 HDMI Rev 1.0 .rar"
+  },
+  "e893b6c206936fe5e1b9fd290800f11c2074ac55d1d138bf30e9d23505e036d7": {
+   "board": "GAH61MDS2",
+   "name": "Gigabyte  GA-H61M-DS2 DVI Rev 1.01 .rar"
+  },
+  "eb66c8c1c4b5a0fcee34803dbc624ea1c94ea98d5ebc133589d385afeefc2f65": {
+   "board": "GAH61MS2PV",
+   "name": "Gigabyte  GA-H61M-S2PV-WG Rev 2.11 .rar"
+  },
+  "2ce6d463b82c4db21d4cfeb466de6f667bebd07257519ffd93a1baaac1a5260e": {
+   "board": "GAH61MS2PV",
+   "name": "Gigabyte  GA-H61M-S2PV-KR Rev 2.2 .rar"
+  },
+  "19d02ca03adc24eb7d21b5909d36586c69d7aa69d305dc59d55b35c09b04a981": {
+   "board": "GAH61MAD3V",
+   "name": "Gigabyte  GA-H61MA-D3V Rev 2.0 .rar"
+  },
+  "44ffdddecb411172c8ceeffd47a15f0a28733ef766832ea901ce35680b773315": {
+   "board": "GAH77TNSI",
+   "name": "GA-H77TN-SI Rev 1.1.rar"
+  },
+  "f7febfec45d31e680db1dda5dd9033913bcbbeedb83a59ba59ef410950f883a5": {
+   "board": "DA00P1MB6D0",
+   "name": "DA00P1MB6D0 0P1B.rar"
+  },
+  "b954006e9fb3b013a14c3310e968e89009f670be62529bd98284fa45efb0cadb": {
+   "board": "LA3511P",
+   "name": "compal_LA-3511P la-3451p_r0.1_schematics.rar"
+  },
+  "0b025bc45937d50d4970768caaf51ede71904ef6d03dca2ef2dc314c397dcf0c": {
+   "board": "DA0U52MB6E0",
+   "name": "DA0U52MB6E0 REV E.zip"
+  },
+  "693920448d56c8dfbc02c75bea72aa3b037ad04fcd0d6d5a4848fdefc7e32e90": {
+   "board": "IPHONE3G",
+   "name": "Apple_iPhone_3G.rar"
+  },
+  "9a21b242cee4661de9244ec5bb581e2a543ec3caef9f50294781617007910833": {
+   "board": "IPHONE3GS",
+   "name": "iphone-3gs-sch.rar"
+  },
+  "d35a2dc9f0fe8ebaeeae5fde08240fe1750523b4d967bbeaf7ff43e29a8db9bd": {
+   "board": "IPHONE5",
+   "name": "apple-iphone-5-.rar"
+  },
+  "b2cce0e273b7eb1fe29bd8aa4b558bce84a780d4f0962c84e4002f7c8e151925": {
+   "board": "IPHONE4",
+   "name": "apple-iphone-4-.rar"
+  },
+  "ddfec573a78703e5a83d7ba780bb4558609b86c7a613e7c661dd7d2905dd65dc": {
+   "board": "IPHONE6PLUS",
+   "name": "apple-iphon-6-p.rar"
+  },
+  "3f51ea56404f60fa33e4693f6879b3d4b44c97b6c5755c37722a2a498fb7603a": {
+   "board": "IPHONE7PLUS",
+   "name": "iPhone_7_Plus_Schematic.rar"
+  },
+  "f06b0565029a0faa59996eec4a79075fd64af2e169c164a50649b50034237cf9": {
+   "board": "8203486",
+   "name": "iPhone_6_SCH_051-9903_BRD_820-3486.pdf.rar"
+  },
+  "450201b52314102b90114494f9ad179194331d0079772ae9cbc7cba4f6df759a": {
+   "board": "PF450CL",
+   "name": "Meet PadFone X mini  (PF450CL).zip"
+  },
+  "70be85dd59cec80e12081d924cf677e9007a3491b2c4ac9f6657f6f13e840bee": {
+   "board": "ASPIREZ3770",
+   "name": "Pegatron_IPISB-AG_REV_1_04_-_Acer_Aspire_Z3770_AiO.rar"
+  },
+  "e6d7670a0c25573629bcc06ea61b125018ceeee9087a7b6da2c7f4ab2e47c161": {
+   "board": "DA0U99MB6C0",
+   "name": "HP 15 Quanta U99 r1A DA0U99MB6C0.rar"
+  },
+  "b01e372f9bb85166a355800f6d38d17cbfb374e9a83b9b256411eb7b4769d734": {
+   "board": "DABKLMB28A0",
+   "name": "Asus_FX63V_DABKLMB28A0_FX503VD_Rev_2_2_60NR0GN0_MB3020_BoardView.rar"
+  },
+  "133367f1c69e0d25ddbbd3e1fa37e2ef78175a26e29b72f625bb75309134b1e7": {
+   "board": "8202838",
+   "name": "MacBook_Air_13_820_2838,_820_2838_A.rar"
+  },
+  "93e90ef174a8689b85043a73f435ae376a728637e1bd7e80c952b9b46332d868": {
+   "board": "82000244",
+   "name": "Apple MacBook A1534 820-00244 BRD.rar"
+  },
+  "e4921db0eb3af93f3dc0d4c431b47440c87c8c5e8323ff185a4b10cde4c67182": {
+   "board": "6535S",
+   "name": "HP_6535S_6735S-WISTRON_PRINCE_PEARL-REV X02 PDF.rar"
   }
  },
  "doc_ids": {
@@ -24663,7 +24819,51 @@
   "5807876561172433811": "214c02ae42c58f82c577934dc1b21476f959bdd282b94f7133905f855bd24c56",
   "5807876561172433812": "a992d44e82c77baa3e501b93695203e058aef9b8a70449e3c71d3b84be881c87",
   "5807876561172433813": "99fa9347b2d889405f78f1a82ea740d151216280b266755430bea7fe9efff313",
-  "5807876561172433968": "7f09be8af596420321f2155570771407f7496b45389d9e5d886f627a1ab86ddc"
+  "5807876561172433968": "7f09be8af596420321f2155570771407f7496b45389d9e5d886f627a1ab86ddc",
+  "5807876561172433814": "6cec618697ece698bc151a299ac507ad683a5bccde37992b6f7dffbc2b4823f9",
+  "5807876561172433815": "2216adc669ecb06314519b26ddff6a86044f396b4dbcb7417160cd97b37d4f71",
+  "5807876561172433816": "df0da8130496aa28673ac7b31d85bc9426498401992d06e538fbd6711976defb",
+  "5807876561172433953": "536827dfa8117e7efadd78164c541a290ddcdb40f738df8f5e7145e223e8bf98",
+  "5807876561172433956": "33c6a6bccac6d5259fb9755dae7dcfd1ac919209cb1efc5dc7c70732ba57b059",
+  "5810128360986118455": "ffa468e6a02e9e07470821cde1f248dff3d95c292fdbb152d9917f1bfd2a1fd9",
+  "5807876561172433957": "791a93a80a342046489cf4ab7c2e5b3c11fbf5d9b60aac498249f182b8246bff",
+  "5807876561172433958": "5ed9848aed45b95d20b89b99d512021a4a182676a549b146b94c71753eba1133",
+  "5807876561172433959": "5d1bdf6fb99a0f0c44b6dd4b528693ba4f1698292a03989ea87c51e4dfb404c2",
+  "5807876561172433966": "854452d39c198a632e55237e4553a8478195f1444b76f76cf3c948f70f65143a",
+  "5807876561172433967": "7f09be8af596420321f2155570771407f7496b45389d9e5d886f627a1ab86ddc",
+  "5810128360986118447": "5ffbce26f604f30b76c966692348090defc38b720ec8687680e1a6691ab10482",
+  "5810128360986118454": "7e467ca305d0d6277ba0121f9cd2a1791284fec85ed52fbf9f34b99b946b1ed5",
+  "5810128360986118459": "3f24fc34afbdf6795680bc49e11181c91f369aabff345c4ceadc64c7eb5d51ac",
+  "5810128360986118496": "1899ac60993cb3312ef8e7c87c40243392e232c6144a8dc44293c82b05ace1ce",
+  "5810128360986118507": "6b5da36cc11325e4d57ac1954b8cab3680ac51dd94f3a337183ec699407f8cca",
+  "5810128360986118518": "da9182f208319ccc03866fc2a7ac4a8fbbdaf8548dc426940333b55cce4d5134",
+  "5810128360986118519": "e893b6c206936fe5e1b9fd290800f11c2074ac55d1d138bf30e9d23505e036d7",
+  "5810128360986118516": "eb66c8c1c4b5a0fcee34803dbc624ea1c94ea98d5ebc133589d385afeefc2f65",
+  "5810128360986118517": "2ce6d463b82c4db21d4cfeb466de6f667bebd07257519ffd93a1baaac1a5260e",
+  "5814637105984309727": "unsorted",
+  "5810128360986118520": "19d02ca03adc24eb7d21b5909d36586c69d7aa69d305dc59d55b35c09b04a981",
+  "5810128360986118521": "44ffdddecb411172c8ceeffd47a15f0a28733ef766832ea901ce35680b773315",
+  "5814637105984309668": "f7febfec45d31e680db1dda5dd9033913bcbbeedb83a59ba59ef410950f883a5",
+  "5814637105984309669": "b954006e9fb3b013a14c3310e968e89009f670be62529bd98284fa45efb0cadb",
+  "5814637105984309670": "0b025bc45937d50d4970768caaf51ede71904ef6d03dca2ef2dc314c397dcf0c",
+  "5814637105984309713": "693920448d56c8dfbc02c75bea72aa3b037ad04fcd0d6d5a4848fdefc7e32e90",
+  "5814637105984309715": "9a21b242cee4661de9244ec5bb581e2a543ec3caef9f50294781617007910833",
+  "5814637105984309716": "d35a2dc9f0fe8ebaeeae5fde08240fe1750523b4d967bbeaf7ff43e29a8db9bd",
+  "5814637105984309717": "b2cce0e273b7eb1fe29bd8aa4b558bce84a780d4f0962c84e4002f7c8e151925",
+  "5814637105984309718": "ddfec573a78703e5a83d7ba780bb4558609b86c7a613e7c661dd7d2905dd65dc",
+  "5814637105984309719": "3f51ea56404f60fa33e4693f6879b3d4b44c97b6c5755c37722a2a498fb7603a",
+  "5814637105984309720": "f06b0565029a0faa59996eec4a79075fd64af2e169c164a50649b50034237cf9",
+  "5814637105984309721": "450201b52314102b90114494f9ad179194331d0079772ae9cbc7cba4f6df759a",
+  "5814637105984309726": "70be85dd59cec80e12081d924cf677e9007a3491b2c4ac9f6657f6f13e840bee",
+  "5814637105984309728": "e6d7670a0c25573629bcc06ea61b125018ceeee9087a7b6da2c7f4ab2e47c161",
+  "5814637105984309729": "b01e372f9bb85166a355800f6d38d17cbfb374e9a83b9b256411eb7b4769d734",
+  "5816888905797996180": "133367f1c69e0d25ddbbd3e1fa37e2ef78175a26e29b72f625bb75309134b1e7",
+  "5816888905797996181": "93e90ef174a8689b85043a73f435ae376a728637e1bd7e80c952b9b46332d868",
+  "5816888905797996184": "e4921db0eb3af93f3dc0d4c431b47440c87c8c5e8323ff185a4b10cde4c67182",
+  "5816888905797996192": "b320c4742bc50abe1ee2f8f00bd5494938241788bff11a9073f3ef06b7813920",
+  "5816888905797996193": "d41b204ceaed1634b5b8e22b8a0db947b039c45d3a569bce107319bf15452d8b",
+  "5816888905797996198": "99640f81817a6278ab50980c73b67c5ddf1d6fd68157681a6115af8da1fbe92f",
+  "5816888905797996199": "b7dacb74d9f30f43e552936db1462faf9fd4736a91e6bee040b1b0666de2094c"
  },
  "boards": {
   "NMA331": {
@@ -46092,12 +46292,20 @@
    ],
    "files": [
     {
+     "name": "COMPAL LA-8711P (QCL50) 2011-11-22 Rev 0.1 Schematic.rar",
+     "size": 1370193,
+     "kind": "schematic",
+     "rev": "REV 0.1",
+     "sha": "2216adc669ecb06314519b26ddff6a86044f396b4dbcb7417160cd97b37d4f71",
+     "msg_id": 6876
+    },
+    {
      "name": "HP ENVY M6 Compal LA-8711P Rev 0.1 Schematic.rar",
      "size": 3562327,
      "kind": "schematic",
      "rev": "REV 0.1",
      "sha": "e38122ce8c3f7ef8e2a1eb2da36d07e15a9e8985d3ea9b6d559c4f81ffaa3065",
-     "msg_id": 4770
+     "msg_id": 6877
     },
     {
      "name": "HP ENVY M6 Compal LA-8711P Rev 0.1 Schematic.rar",
@@ -46105,7 +46313,7 @@
      "kind": "schematic",
      "rev": "REV 0.1",
      "sha": "c37c0d312bdf34072c7e5311de366deae2aae88be5045688f1d7d9f49aaf3a26",
-     "msg_id": 4771
+     "msg_id": 6878
     },
     {
      "name": "HP ENVY M6 compal_la-8711p_r0.1_schematics.pdf",
@@ -46113,17 +46321,19 @@
      "kind": "schematic",
      "rev": "REV 0.1",
      "sha": "b360370989b4f04b0f4420e73a69ed0313d7a39b1b08c638647e91890f3d6fa3",
-     "msg_id": 4772
+     "msg_id": 6879
     }
    ],
    "notes": [
     "Схема платы Compal LA-8711P",
-    "Схема платы"
+    "Схема платы",
+    "Схема платы Compal QCL50"
    ],
    "post_ids": [
-    4770,
-    4771,
-    4772
+    6876,
+    6877,
+    6878,
+    6879
    ]
   },
   "LA8714P": {
@@ -63660,7 +63870,15 @@
      "kind": "schematic",
      "rev": "",
      "sha": "3d0cf07ed4d8a0bf0f8d3c1c7efbd1d6bafa0210b26670a603d9ae83e4b930eb",
-     "msg_id": 5211
+     "msg_id": 6890
+    },
+    {
+     "name": "HP ProBook 6550B DD10-MB-AX1 6050A2326601.rar",
+     "size": 134126,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "5ffbce26f604f30b76c966692348090defc38b720ec8687680e1a6691ab10482",
+     "msg_id": 6891
     },
     {
      "name": "HP PROBOOK 6550B Diesel 10 UMA A01 6050A2326601.pdf",
@@ -63668,7 +63886,7 @@
      "kind": "schematic",
      "rev": "REV A01",
      "sha": "21e22559fa2cd097def24c01b2f461f90852d916eb1b93109e3eef4959e26e07",
-     "msg_id": 5212
+     "msg_id": 6892
     },
     {
      "name": "6050A2326601-MB-A01 (BDV).zip",
@@ -63676,7 +63894,7 @@
      "kind": "boardview",
      "rev": "REV A01",
      "sha": "d8650fc47fc5af9f3f76ed83555b0b755a18613eed7a60f24f981f827d670b94",
-     "msg_id": 5213
+     "msg_id": 6893
     },
     {
      "name": "6050A2326601-MB-A02 (BDV).zip",
@@ -63684,19 +63902,21 @@
      "kind": "boardview",
      "rev": "REV A02",
      "sha": "52702b61f910202a7f57700db99bcbdb7e5e8ebaaeec949784617dabc5dda432",
-     "msg_id": 5214
+     "msg_id": 6894
     }
    ],
    "notes": [
     "Схема платы",
     "Схема платы HP",
-    "Boardview платы"
+    "Boardview платы",
+    "Схема платы DD10-MB-AX1"
    ],
    "post_ids": [
-    5211,
-    5212,
-    5213,
-    5214
+    6890,
+    6891,
+    6892,
+    6893,
+    6894
    ]
   },
   "COMPAQCQ320": {
@@ -70063,7 +70283,7 @@
      "kind": "bios",
      "rev": "REV 3.0",
      "sha": "639b9f8e400fcbcd3c0ccf0272da5e873af23913c9518a4e9b28807aed94d624",
-     "msg_id": 6712
+     "msg_id": 6898
     },
     {
      "name": "GA-H61M-DS2.zip",
@@ -70071,7 +70291,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "e3cbd4ecca6377e3e5372ee12ccb8f75a54a82066fbf64dcf9fb01922ce3dfec",
-     "msg_id": 6713
+     "msg_id": 6899
     },
     {
      "name": "GA-H61M-DS2 (REV 1.0).zip",
@@ -70079,7 +70299,31 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "3f8164ad71ca5e3b137b9fd6ca74171751639098eb84275dccc063b1b9c780fa",
-     "msg_id": 6714
+     "msg_id": 6900
+    },
+    {
+     "name": "Gigabyte  GA-H61M-DS2 DVI Rev 1.0 .rar",
+     "size": 1102137,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "6b5da36cc11325e4d57ac1954b8cab3680ac51dd94f3a337183ec699407f8cca",
+     "msg_id": 6901
+    },
+    {
+     "name": "Gigabyte  GA-H61M-DS2 HDMI Rev 1.0 .rar",
+     "size": 662828,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "da9182f208319ccc03866fc2a7ac4a8fbbdaf8548dc426940333b55cce4d5134",
+     "msg_id": 6902
+    },
+    {
+     "name": "Gigabyte  GA-H61M-DS2 DVI Rev 1.01 .rar",
+     "size": 1102360,
+     "kind": "schematic",
+     "rev": "REV 1.01",
+     "sha": "e893b6c206936fe5e1b9fd290800f11c2074ac55d1d138bf30e9d23505e036d7",
+     "msg_id": 6903
     },
     {
      "name": "GIGABYTE GA-H61M-DS2 HDMI REV. 1.01.rar",
@@ -70087,7 +70331,7 @@
      "kind": "schematic",
      "rev": "REV 1.01",
      "sha": "b4e5862262f7ec7d76d081dd03b72fe6e24a4a9a24855e26f571480e66eba1b1",
-     "msg_id": 6715
+     "msg_id": 6904
     },
     {
      "name": "GA-H61M-DS2 (REV 1.2).zip",
@@ -70095,7 +70339,7 @@
      "kind": "schematic",
      "rev": "REV 1.2",
      "sha": "597a3ae396b15f6b981e9baab6d1b09b5825d8498184a2c451233b61f04aa711",
-     "msg_id": 6716
+     "msg_id": 6905
     },
     {
      "name": "GA-H61M-DS2 (REV 2.1).zip",
@@ -70103,7 +70347,7 @@
      "kind": "schematic",
      "rev": "REV 2.1",
      "sha": "48213fc6885906af69e17e3ee3c2b26c1f8a6d0d05ece5d3ec5da125dfd119b2",
-     "msg_id": 6717
+     "msg_id": 6906
     },
     {
      "name": "GA-H61M-DS2 (REV 2.2).zip",
@@ -70111,7 +70355,7 @@
      "kind": "schematic",
      "rev": "REV 2.2",
      "sha": "6e27b31ee72eef5544a995599030b84057a3b0ad05a8ca443aeb231eae77ddcc",
-     "msg_id": 6718
+     "msg_id": 6907
     },
     {
      "name": "GIGABYTE GA-H61M-DS2 REV. 2.1 (PDF BOARDVIEW).rar",
@@ -70119,7 +70363,7 @@
      "kind": "boardview",
      "rev": "REV 2.1",
      "sha": "a0f100f67373691041ffc7dcaec56fe878437153883232d4690f9ed8c591b64a",
-     "msg_id": 6719
+     "msg_id": 6908
     },
     {
      "name": "GIGABYTE GA-H61M-DS2 REV 3.0 (BOARDVIEW).zip",
@@ -70127,7 +70371,7 @@
      "kind": "boardview",
      "rev": "REV 3.0",
      "sha": "5fde56f06c42895d84e23b1f059c07fe72be81396b376da5d1f5147ff077f9ca",
-     "msg_id": 6720
+     "msg_id": 6909
     },
     {
      "name": "GIGABYTE GA-H61M-DS2 REV. 3.0 (PDF BOARDVIEW).rar",
@@ -70135,7 +70379,7 @@
      "kind": "boardview",
      "rev": "REV 3.0",
      "sha": "f33fa0f74b90b879878c644b2dd1019578614da2a20b30d467b849513dbe9038",
-     "msg_id": 6721
+     "msg_id": 6910
     },
     {
      "name": "GIGABYTE GA-H61M-DS2 REV. 2.01.rar",
@@ -70143,7 +70387,7 @@
      "kind": "other",
      "rev": "REV 2.01",
      "sha": "21b94ef6ee32241a4cb4590801f1c917a8c32e80b83c31569495a231ab3bbefd",
-     "msg_id": 6722
+     "msg_id": 6911
     }
    ],
    "notes": [
@@ -70155,17 +70399,20 @@
     "Файлы платы"
    ],
    "post_ids": [
-    6712,
-    6713,
-    6714,
-    6715,
-    6716,
-    6717,
-    6718,
-    6719,
-    6720,
-    6721,
-    6722
+    6898,
+    6899,
+    6900,
+    6901,
+    6902,
+    6903,
+    6904,
+    6905,
+    6906,
+    6907,
+    6908,
+    6909,
+    6910,
+    6911
    ]
   },
   "GAH61MS2": {
@@ -74862,22 +75109,44 @@
   },
   "GAH61MS2PV": {
    "board": "GA-H61M-S2PV",
-   "models": [],
+   "models": [
+    "Gigabyte GA-H61M-S2PV"
+   ],
    "files": [
+    {
+     "name": "Gigabyte  GA-H61M-S2PV-WG Rev 2.11 .rar",
+     "size": 662028,
+     "kind": "schematic",
+     "rev": "REV 2.11",
+     "sha": "eb66c8c1c4b5a0fcee34803dbc624ea1c94ea98d5ebc133589d385afeefc2f65",
+     "msg_id": 6912
+    },
+    {
+     "name": "Gigabyte  GA-H61M-S2PV-KR Rev 2.2 .rar",
+     "size": 636052,
+     "kind": "schematic",
+     "rev": "REV 2.2",
+     "sha": "2ce6d463b82c4db21d4cfeb466de6f667bebd07257519ffd93a1baaac1a5260e",
+     "msg_id": 6913
+    },
     {
      "name": "GIGABYTE GA-H61M-S2PV REV 2.2.rar",
      "size": 1364497,
      "kind": "other",
      "rev": "REV 2.2",
      "sha": "e2addfe67fe0a8fb2defa5b985fc033090cf527f0f5488f49abe0b018c7abe92",
-     "msg_id": 3211
+     "msg_id": 6914
     }
    ],
    "notes": [
-    "Документация материнской платы"
+    "Документация материнской платы",
+    "Схема и боррдвью Gigabyte",
+    "Схема материнской платы Gigabyte"
    ],
    "post_ids": [
-    3211
+    6912,
+    6913,
+    6914
    ]
   },
   "GAM51GMS2G": {
@@ -80921,7 +81190,8 @@
   "82000244": {
    "board": "820-00244",
    "models": [
-    "MacBook"
+    "MacBook",
+    "MacBook A1534"
    ],
    "files": [
     {
@@ -80930,7 +81200,15 @@
      "kind": "bios",
      "rev": "",
      "sha": "3082787d86ddde2a7e86a796104874af588d610398d261ad08de34142f0a5f46",
-     "msg_id": 3725
+     "msg_id": 6941
+    },
+    {
+     "name": "Apple MacBook A1534 820-00244 BRD.rar",
+     "size": 115269,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "93e90ef174a8689b85043a73f435ae376a728637e1bd7e80c952b9b46332d868",
+     "msg_id": 6942
     },
     {
      "name": "Apple_A1534_820-00244_08.brd.zip",
@@ -80938,16 +81216,18 @@
      "kind": "boardview",
      "rev": "REV 08",
      "sha": "98d8f09129ad11616547e9be2c294837de24e5d5b831dc56741c1d0ea4008a87",
-     "msg_id": 3726
+     "msg_id": 6943
     }
    ],
    "notes": [
     "Бордвью платы",
-    "Дамп BIOS"
+    "Дамп BIOS",
+    "Boardview для MacBook"
    ],
    "post_ids": [
-    3725,
-    3726
+    6941,
+    6942,
+    6943
    ]
   },
   "8204924": {
@@ -84983,7 +85263,8 @@
   "DABKLMB28A0": {
    "board": "DABKLMB28A0",
    "models": [
-    "FX63V"
+    "FX63V",
+    "FX503VD"
    ],
    "files": [
     {
@@ -84992,14 +85273,24 @@
      "kind": "boardview",
      "rev": "",
      "sha": "b382f342591f79d1c02bb3cc83f65715eded3cbb20f9c6b2ffc3d7d06ffbf1b4",
-     "msg_id": 4047
+     "msg_id": 6937
+    },
+    {
+     "name": "Asus_FX63V_DABKLMB28A0_FX503VD_Rev_2_2_60NR0GN0_MB3020_BoardView.rar",
+     "size": 182930,
+     "kind": "boardview",
+     "rev": "REV 2.2",
+     "sha": "b01e372f9bb85166a355800f6d38d17cbfb374e9a83b9b256411eb7b4769d734",
+     "msg_id": 6938
     }
    ],
    "notes": [
-    "Boardview платы"
+    "Boardview платы",
+    "Boardview ноутбука Asus"
    ],
    "post_ids": [
-    4047
+    6937,
+    6938
    ]
   },
   "DA0Z8ADB4E0": {
@@ -86731,7 +87022,9 @@
   },
   "8202838": {
    "board": "820-2838",
-   "models": [],
+   "models": [
+    "MacBook Air 13"
+   ],
    "files": [
     {
      "name": "820-2838 BRD.rar",
@@ -86739,14 +87032,24 @@
      "kind": "boardview",
      "rev": "",
      "sha": "412383d859a9ef20f7c5e5d800bcca2865e14bc54f17c8d2bfb6e240896df052",
-     "msg_id": 4161
+     "msg_id": 6939
+    },
+    {
+     "name": "MacBook_Air_13_820_2838,_820_2838_A.rar",
+     "size": 120436,
+     "kind": "other",
+     "rev": "",
+     "sha": "133367f1c69e0d25ddbbd3e1fa37e2ef78175a26e29b72f625bb75309134b1e7",
+     "msg_id": 6940
     }
    ],
    "notes": [
-    "Boardview платы"
+    "Boardview платы",
+    "Документация на MacBook"
    ],
    "post_ids": [
-    4161
+    6939,
+    6940
    ]
   },
   "LA4431P": {
@@ -89842,12 +90145,20 @@
    ],
    "files": [
     {
+     "name": "apple-iphone-5-.rar",
+     "size": 1540056,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "d35a2dc9f0fe8ebaeeae5fde08240fe1750523b4d967bbeaf7ff43e29a8db9bd",
+     "msg_id": 6922
+    },
+    {
      "name": "iPhone 5.rar",
      "size": 10794025,
      "kind": "schematic",
      "rev": "",
      "sha": "425a98e1ddbda93aee7415a3a654a4692aa97392d531fa0ce4352be293d2ea96",
-     "msg_id": 5710
+     "msg_id": 6923
     },
     {
      "name": "iPhone 5.rar",
@@ -89855,16 +90166,18 @@
      "kind": "other",
      "rev": "",
      "sha": "1b2fafd23c3d62d8ffb66cd263f284d4fa12d74e23a51b394e189dc201cb83d0",
-     "msg_id": 5711
+     "msg_id": 6924
     }
    ],
    "notes": [
     "Схема телефона",
-    "Файл схемы или дамп iPhone 5"
+    "Файл схемы или дамп iPhone 5",
+    "Схема iPhone 5"
    ],
    "post_ids": [
-    5710,
-    5711
+    6922,
+    6923,
+    6924
    ]
   },
   "IPHONE5C": {
@@ -89938,12 +90251,20 @@
    ],
    "files": [
     {
+     "name": "apple-iphon-6-p.rar",
+     "size": 1384827,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "ddfec573a78703e5a83d7ba780bb4558609b86c7a613e7c661dd7d2905dd65dc",
+     "msg_id": 6927
+    },
+    {
      "name": "iPhone 6 Plus.rar",
      "size": 7387661,
      "kind": "other",
      "rev": "",
      "sha": "eb9ce11d361ce6cad6cbcf73ead6b26f8ec95fbb7bd8e68210d3e6d51008af58",
-     "msg_id": 5702
+     "msg_id": 6928
     },
     {
      "name": "iPhone 6 Plus.rar",
@@ -89951,16 +90272,18 @@
      "kind": "other",
      "rev": "",
      "sha": "fd11e4e65c8337d1ef22add24c91cd24435cac3738d9b43754db5eab988877f7",
-     "msg_id": 5703
+     "msg_id": 6929
     }
    ],
    "notes": [
     "Схема или документация iPhone 6 Plus",
-    "Файл схемы или дамп iPhone 6 Plus"
+    "Файл схемы или дамп iPhone 6 Plus",
+    "Схема iPhone 6 Plus"
    ],
    "post_ids": [
-    5702,
-    5703
+    6927,
+    6928,
+    6929
    ]
   },
   "IPHONE6": {
@@ -90034,12 +90357,20 @@
    ],
    "files": [
     {
+     "name": "iPhone_7_Plus_Schematic.rar",
+     "size": 2670146,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "3f51ea56404f60fa33e4693f6879b3d4b44c97b6c5755c37722a2a498fb7603a",
+     "msg_id": 6930
+    },
+    {
      "name": "iPhone 7 Plus.rar",
      "size": 114708306,
      "kind": "other",
      "rev": "",
      "sha": "part-b942e8237559738447b3c18fc43256b48600bd2cf69263dff3874bc769032f58",
-     "msg_id": 5695
+     "msg_id": 6931
     },
     {
      "name": "iPhone 7 Plus.rar",
@@ -90047,16 +90378,18 @@
      "kind": "other",
      "rev": "",
      "sha": "ec8f049e9a663b7c5a920fe11159979cde29c1af50750130faa870c809a6828c",
-     "msg_id": 5696
+     "msg_id": 6932
     }
    ],
    "notes": [
     "Схема или документация iPhone 7 Plus",
-    "Документация iPhone 7 Plus"
+    "Документация iPhone 7 Plus",
+    "Схема iPhone 7 Plus"
    ],
    "post_ids": [
-    5695,
-    5696
+    6930,
+    6931,
+    6932
    ]
   },
   "IPHONE7": {
@@ -99754,19 +100087,29 @@
    ],
    "files": [
     {
+     "name": "apple-iphone-4-.rar",
+     "size": 848355,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "b2cce0e273b7eb1fe29bd8aa4b558bce84a780d4f0962c84e4002f7c8e151925",
+     "msg_id": 6925
+    },
+    {
      "name": "iPhone 4.rar",
      "size": 4390363,
      "kind": "other",
      "rev": "",
      "sha": "671d19c2b199a7d01909ea628fa6a68162173a1c5b5eecf67899322d16ed67f3",
-     "msg_id": 5713
+     "msg_id": 6926
     }
    ],
    "notes": [
-    "Файл схемы или дамп iPhone 4"
+    "Файл схемы или дамп iPhone 4",
+    "Схема iPhone 4"
    ],
    "post_ids": [
-    5713
+    6925,
+    6926
    ]
   },
   "LA5272P": {
@@ -108920,19 +109263,29 @@
    ],
    "files": [
     {
+     "name": "ASUS P5GC-MX - REV 2.0.rar",
+     "size": 1479601,
+     "kind": "schematic",
+     "rev": "REV 2.0",
+     "sha": "df0da8130496aa28673ac7b31d85bc9426498401992d06e538fbd6711976defb",
+     "msg_id": 6880
+    },
+    {
      "name": "ASUS P5GC-MX (60-MBB60L-A01).zip",
      "size": 216143,
      "kind": "boardview",
      "rev": "REV A01",
      "sha": "8ca5e84bb8cfc8c9726a53c3c6155f50a3133fa193d9878257b205f2aff54d69",
-     "msg_id": 6802
+     "msg_id": 6881
     }
    ],
    "notes": [
-    "Boardview и файлы платы"
+    "Boardview и файлы платы",
+    "Схема материнской платы ASUS"
    ],
    "post_ids": [
-    6802
+    6880,
+    6881
    ]
   },
   "ZYXELOMNI56KPLUS": {
@@ -109877,6 +110230,515 @@
    ],
    "post_ids": [
     6874
+   ]
+  },
+  "DA0ZAVMB8G0": {
+   "board": "DA0ZAVMB8G0",
+   "models": [
+    "Acer Aspire 3 A315-51"
+   ],
+   "files": [
+    {
+     "name": "Acer Aspire3 A315-51_QUANTA_ZAV_DA0ZAVMB8G0_REV.G PDF.rar",
+     "size": 1249722,
+     "kind": "schematic",
+     "rev": "REV .G",
+     "sha": "6cec618697ece698bc151a299ac507ad683a5bccde37992b6f7dffbc2b4823f9",
+     "msg_id": 6875
+    }
+   ],
+   "notes": [
+    "Схема платы Quanta ZAV"
+   ],
+   "post_ids": [
+    6875
+   ]
+  },
+  "MS7732": {
+   "board": "MS-7732",
+   "models": [
+    "MSI PH61A-P35"
+   ],
+   "files": [
+    {
+     "name": "MSI PH61A-P35 (B3) MS-7732 VER 1.1.rar",
+     "size": 880860,
+     "kind": "schematic",
+     "rev": "REV 1.1",
+     "sha": "536827dfa8117e7efadd78164c541a290ddcdb40f738df8f5e7145e223e8bf98",
+     "msg_id": 6882
+    }
+   ],
+   "notes": [
+    "Схема материнской платы MSI"
+   ],
+   "post_ids": [
+    6882
+   ]
+  },
+  "A55MHVS": {
+   "board": "A55M-HVS",
+   "models": [
+    "ASRock A55M-HVS",
+    "ASRock A55M-VS"
+   ],
+   "files": [
+    {
+     "name": "ASRock_A55M-HVS.rar",
+     "size": 913187,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "33c6a6bccac6d5259fb9755dae7dcfd1ac919209cb1efc5dc7c70732ba57b059",
+     "msg_id": 6883
+    },
+    {
+     "name": "asrock A55M-VS A55M-HVS r103.rar",
+     "size": 1970841,
+     "kind": "schematic",
+     "rev": "REV R103",
+     "sha": "ffa468e6a02e9e07470821cde1f248dff3d95c292fdbb152d9917f1bfd2a1fd9",
+     "msg_id": 6884
+    }
+   ],
+   "notes": [
+    "Схема материнской платы ASRock"
+   ],
+   "post_ids": [
+    6883,
+    6884
+   ]
+  },
+  "A55ICAFE": {
+   "board": "A55ICAFE",
+   "models": [
+    "ASRock A55iCafe"
+   ],
+   "files": [
+    {
+     "name": "ASRock A55ICAFE Rev 1.01.rar",
+     "size": 1175083,
+     "kind": "schematic",
+     "rev": "REV 1.01",
+     "sha": "791a93a80a342046489cf4ab7c2e5b3c11fbf5d9b60aac498249f182b8246bff",
+     "msg_id": 6885
+    }
+   ],
+   "notes": [
+    "Схема материнской платы ASRock"
+   ],
+   "post_ids": [
+    6885
+   ]
+  },
+  "865PEPROII": {
+   "board": "865PEPROII",
+   "models": [
+    "Albatron 865PE Pro II"
+   ],
+   "files": [
+    {
+     "name": "Albatron 865PEPROII Rev 1.0.rar",
+     "size": 917633,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "5ed9848aed45b95d20b89b99d512021a4a182676a549b146b94c71753eba1133",
+     "msg_id": 6886
+    }
+   ],
+   "notes": [
+    "Схема материнской платы Albatron"
+   ],
+   "post_ids": [
+    6886
+   ]
+  },
+  "PETRA238I": {
+   "board": "PETRA-238I",
+   "models": [
+    "Acer Aspire Z24-891"
+   ],
+   "files": [
+    {
+     "name": "Acer-Aspire-Z24-891-AiO-Wistron-Petra-238i-Schematic.rar",
+     "size": 4857853,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "5d1bdf6fb99a0f0c44b6dd4b528693ba4f1698292a03989ea87c51e4dfb404c2",
+     "msg_id": 6887
+    }
+   ],
+   "notes": [
+    "Схема моноблока Wistron Petra"
+   ],
+   "post_ids": [
+    6887
+   ]
+  },
+  "COMPAQCQ57": {
+   "board": "HP Compaq CQ57",
+   "models": [
+    "HP Compaq CQ57"
+   ],
+   "files": [
+    {
+     "name": "HP Compaq CQ57 foxconn CHICAGO_BR_HPC MV_MB_V2 schematics.rar",
+     "size": 943751,
+     "kind": "schematic",
+     "rev": "REV MVMBV2",
+     "sha": "854452d39c198a632e55237e4553a8478195f1444b76f76cf3c948f70f65143a",
+     "msg_id": 6888
+    }
+   ],
+   "notes": [
+    "Схема платы Foxconn Chicago"
+   ],
+   "post_ids": [
+    6888
+   ]
+  },
+  "DA0R53MB6E1": {
+   "board": "DA0R53MB6E1",
+   "models": [],
+   "files": [
+    {
+     "name": "QUANTA R53 REV. 1A (DA0R53MB6E1).rar",
+     "size": 1535297,
+     "kind": "schematic",
+     "rev": "REV .1A",
+     "sha": "7f09be8af596420321f2155570771407f7496b45389d9e5d886f627a1ab86ddc",
+     "msg_id": 6889
+    }
+   ],
+   "notes": [
+    "Схема платы Quanta R53"
+   ],
+   "post_ids": [
+    6889
+   ]
+  },
+  "H67MITX": {
+   "board": "H67M-ITX",
+   "models": [
+    "ASRock H67M-ITX"
+   ],
+   "files": [
+    {
+     "name": "ASRock H67M-ITX  Rev 1.02 .rar",
+     "size": 1596431,
+     "kind": "schematic",
+     "rev": "REV 1.02",
+     "sha": "7e467ca305d0d6277ba0121f9cd2a1791284fec85ed52fbf9f34b99b946b1ed5",
+     "msg_id": 6895
+    }
+   ],
+   "notes": [
+    "Схема материнской платы ASRock"
+   ],
+   "post_ids": [
+    6895
+   ]
+  },
+  "H61MU3S3": {
+   "board": "H61M-U3S3",
+   "models": [
+    "ASRock H61M-U3S3"
+   ],
+   "files": [
+    {
+     "name": "ASRock_H61M_U3S.rar",
+     "size": 461334,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "3f24fc34afbdf6795680bc49e11181c91f369aabff345c4ceadc64c7eb5d51ac",
+     "msg_id": 6896
+    }
+   ],
+   "notes": [
+    "Схема материнской платы ASRock"
+   ],
+   "post_ids": [
+    6896
+   ]
+  },
+  "MS7922": {
+   "board": "MS-7922",
+   "models": [
+    "MSI Z97S SLI Krait"
+   ],
+   "files": [
+    {
+     "name": "MSI MS-7922 (Z97S SLI KRAIT EDITION) REV 2.0.rar",
+     "size": 1134626,
+     "kind": "schematic",
+     "rev": "REV 2.0",
+     "sha": "1899ac60993cb3312ef8e7c87c40243392e232c6144a8dc44293c82b05ace1ce",
+     "msg_id": 6897
+    }
+   ],
+   "notes": [
+    "Схема материнской платы MSI"
+   ],
+   "post_ids": [
+    6897
+   ]
+  },
+  "GAH61MAD3V": {
+   "board": "GA-H61MA-D3V",
+   "models": [
+    "GA-H61MA-D3V"
+   ],
+   "files": [
+    {
+     "name": "Gigabyte  GA-H61MA-D3V Rev 2.0 .rar",
+     "size": 1044742,
+     "kind": "other",
+     "rev": "REV 2.0",
+     "sha": "19d02ca03adc24eb7d21b5909d36586c69d7aa69d305dc59d55b35c09b04a981",
+     "msg_id": 6915
+    }
+   ],
+   "notes": [
+    "Дамп или схема платы"
+   ],
+   "post_ids": [
+    6915
+   ]
+  },
+  "GAH77TNSI": {
+   "board": "GA-H77TN-SI",
+   "models": [
+    "GA-H77TN-SI"
+   ],
+   "files": [
+    {
+     "name": "GA-H77TN-SI Rev 1.1.rar",
+     "size": 774805,
+     "kind": "other",
+     "rev": "REV 1.1",
+     "sha": "44ffdddecb411172c8ceeffd47a15f0a28733ef766832ea901ce35680b773315",
+     "msg_id": 6916
+    }
+   ],
+   "notes": [
+    "Документация на плату"
+   ],
+   "post_ids": [
+    6916
+   ]
+  },
+  "DA00P1MB6D0": {
+   "board": "DA00P1MB6D0",
+   "models": [],
+   "files": [
+    {
+     "name": "DA00P1MB6D0 0P1B.rar",
+     "size": 1650866,
+     "kind": "other",
+     "rev": "",
+     "sha": "f7febfec45d31e680db1dda5dd9033913bcbbeedb83a59ba59ef410950f883a5",
+     "msg_id": 6917
+    }
+   ],
+   "notes": [
+    "Документация на плату"
+   ],
+   "post_ids": [
+    6917
+   ]
+  },
+  "LA3511P": {
+   "board": "LA-3511P",
+   "models": [],
+   "files": [
+    {
+     "name": "compal_LA-3511P la-3451p_r0.1_schematics.rar",
+     "size": 1196411,
+     "kind": "schematic",
+     "rev": "REV R0.1",
+     "sha": "b954006e9fb3b013a14c3310e968e89009f670be62529bd98284fa45efb0cadb",
+     "msg_id": 6918
+    }
+   ],
+   "notes": [
+    "Схема платы Compal"
+   ],
+   "post_ids": [
+    6918
+   ]
+  },
+  "DA0U52MB6E0": {
+   "board": "DA0U52MB6E0",
+   "models": [],
+   "files": [
+    {
+     "name": "DA0U52MB6E0 REV E.zip",
+     "size": 1039059,
+     "kind": "schematic",
+     "rev": "REV E",
+     "sha": "0b025bc45937d50d4970768caaf51ede71904ef6d03dca2ef2dc314c397dcf0c",
+     "msg_id": 6919
+    }
+   ],
+   "notes": [
+    "Схема платы"
+   ],
+   "post_ids": [
+    6919
+   ]
+  },
+  "IPHONE3G": {
+   "board": "iPhone 3G",
+   "models": [
+    "iPhone 3G"
+   ],
+   "files": [
+    {
+     "name": "Apple_iPhone_3G.rar",
+     "size": 3145858,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "693920448d56c8dfbc02c75bea72aa3b037ad04fcd0d6d5a4848fdefc7e32e90",
+     "msg_id": 6920
+    }
+   ],
+   "notes": [
+    "Схема iPhone 3G"
+   ],
+   "post_ids": [
+    6920
+   ]
+  },
+  "IPHONE3GS": {
+   "board": "iPhone 3GS",
+   "models": [
+    "iPhone 3GS"
+   ],
+   "files": [
+    {
+     "name": "iphone-3gs-sch.rar",
+     "size": 6857401,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "9a21b242cee4661de9244ec5bb581e2a543ec3caef9f50294781617007910833",
+     "msg_id": 6921
+    }
+   ],
+   "notes": [
+    "Схема iPhone 3GS"
+   ],
+   "post_ids": [
+    6921
+   ]
+  },
+  "8203486": {
+   "board": "820-3486",
+   "models": [
+    "iPhone 6"
+   ],
+   "files": [
+    {
+     "name": "iPhone_6_SCH_051-9903_BRD_820-3486.pdf.rar",
+     "size": 4314664,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "f06b0565029a0faa59996eec4a79075fd64af2e169c164a50649b50034237cf9",
+     "msg_id": 6933
+    }
+   ],
+   "notes": [
+    "Схема и boardview iPhone 6"
+   ],
+   "post_ids": [
+    6933
+   ]
+  },
+  "PF450CL": {
+   "board": "PF450CL",
+   "models": [
+    "PadFone X mini"
+   ],
+   "files": [
+    {
+     "name": "Meet PadFone X mini  (PF450CL).zip",
+     "size": 360664,
+     "kind": "boardview",
+     "rev": "REV 1.0",
+     "sha": "450201b52314102b90114494f9ad179194331d0079772ae9cbc7cba4f6df759a",
+     "msg_id": 6934
+    }
+   ],
+   "notes": [
+    "Boardview планшета Asus"
+   ],
+   "post_ids": [
+    6934
+   ]
+  },
+  "ASPIREZ3770": {
+   "board": "Aspire Z3770",
+   "models": [
+    "Aspire Z3770"
+   ],
+   "files": [
+    {
+     "name": "Pegatron_IPISB-AG_REV_1_04_-_Acer_Aspire_Z3770_AiO.rar",
+     "size": 1189340,
+     "kind": "other",
+     "rev": "REV 1.04",
+     "sha": "70be85dd59cec80e12081d924cf677e9007a3491b2c4ac9f6657f6f13e840bee",
+     "msg_id": 6935
+    }
+   ],
+   "notes": [
+    "Дамп или схема моноблока Acer"
+   ],
+   "post_ids": [
+    6935
+   ]
+  },
+  "DA0U99MB6C0": {
+   "board": "DA0U99MB6C0",
+   "models": [
+    "HP 15"
+   ],
+   "files": [
+    {
+     "name": "HP 15 Quanta U99 r1A DA0U99MB6C0.rar",
+     "size": 2399248,
+     "kind": "other",
+     "rev": "REV R1A",
+     "sha": "e6d7670a0c25573629bcc06ea61b125018ceeee9087a7b6da2c7f4ab2e47c161",
+     "msg_id": 6936
+    }
+   ],
+   "notes": [
+    "Документация на плату Quanta"
+   ],
+   "post_ids": [
+    6936
+   ]
+  },
+  "6535S": {
+   "board": "6535S",
+   "models": [
+    "6535S",
+    "6735S"
+   ],
+   "files": [
+    {
+     "name": "HP_6535S_6735S-WISTRON_PRINCE_PEARL-REV X02 PDF.rar",
+     "size": 603147,
+     "kind": "schematic",
+     "rev": "REV X02",
+     "sha": "e4921db0eb3af93f3dc0d4c431b47440c87c8c5e8323ff185a4b10cde4c67182",
+     "msg_id": 6944
+    }
+   ],
+   "notes": [
+    "Схема ноутбука HP Wistron"
+   ],
+   "post_ids": [
+    6944
    ]
   }
  },
@@ -111730,6 +112592,11 @@
    "channel": "schematicslaptop",
    "msg_id": 4963,
    "name": "Asus_Asus_4X703.rar"
+  },
+  {
+   "channel": "schematicslaptop",
+   "msg_id": 5007,
+   "name": "Pegatron IPISB-AG, r1.06.brd.zip"
   }
  ],
  "fails": {},
