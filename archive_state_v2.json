@@ -3,7 +3,7 @@
   "BIOSARCHIVE_PHOTOS": 582,
   "videocard_notebook_resistance": 477,
   "biosarchive": 3922,
-  "schematicslaptop": 18609
+  "schematicslaptop": 18688
  },
  "files": {
   "69c59ac25f5eb60cb9d24401ae5971bfcc6201980b10b22a0cf242a4ca9fab67": {
@@ -69341,6 +69341,146 @@
   "21e1e1b3841892d56d1e069e2d7a9dd475818f197e90f4276da848db687be134": {
    "board": "ET2311I",
    "name": "ASUS ET2311I REV 1.3 BOARDVIEW(BDV)(.FZ) .rar"
+  },
+  "e6ef3a4e2c04a5da783cb4422a88c4c23958a9bc1d54290872c6e10761101a56": {
+   "board": "GAZ170XGAMINGG1",
+   "name": "GIGABYTE GA-Z170X-Gaming G1 REV1.0 BOARDVIEW(BDV)(.TVW) .rar"
+  },
+  "60b5b2189775763bef61770b205e3fc633ead60aba6b357e6cefad66836fea2c": {
+   "board": "LAE082P",
+   "name": "photo_18618.jpg"
+  },
+  "70d46e0923ca83a406c511f4f067d9c618127d387045b7b98f5cc3023606f860": {
+   "board": "LAE082P",
+   "name": "photo_18619.jpg"
+  },
+  "1f89059ec8000bfd1968848bba98094782fdbb9ba062f3e49ede3302c6b4bfa1": {
+   "board": "PG180",
+   "name": "RTX 3060 Ti BOARDVIEW(BDV)(.CAD) .rar"
+  },
+  "9c559d04af5f5ce3818f392c50f8e225202dd5c7d85851c2ba98648cc6a1f3ae": {
+   "board": "PG180",
+   "name": "photo_18637.jpg"
+  },
+  "2a313518758654a6b3377ac42242d8787cb0ceb59dc5bf7772f96075b152a08a": {
+   "board": "PG180",
+   "name": "photo_18638.jpg"
+  },
+  "a72d35e99fdfc97df56a2c44865565f40ad994bbd1b41de089077ba5ca147666": {
+   "board": "PG180",
+   "name": "photo_18639.jpg"
+  },
+  "c04d53a3fff2e4a8aba3cd60ab34897f41062be85ba1ad203e882a274d18206c": {
+   "board": "JT4C0",
+   "name": "LENOVO_ThinkPad_T14_Gen_3_T16_Gen_1_LCFC_JT4C0_JT6C0_JP4C0_JP6C0.rar"
+  },
+  "77ff3d312791f39a9c533fb6d281b1f09afdeb2cfe58dcf81a4a8f239c53ff34": {
+   "board": "MS16R81",
+   "name": "MS-16R81 VER2.0 BOARDVIEW(BDV)(.CAD) .rar"
+  },
+  "92c60d4d81f5f66e15458189017bdcf33cb44db1afd74cffe3524e669761dd01": {
+   "board": "82003286",
+   "name": "Apple X2819_MLB 820-03286 051-09344 r4.0.1 PDF .pdf"
+  },
+  "a22154dc9a6c702a0a32fce0cf836703ab876697f57a36d7a935f6649dc749b3": {
+   "board": "82003286",
+   "name": "Apple X2819_MLB 820-03286 051-09344 BOARDVIEW (.BVR) .bvr.rar"
+  },
+  "82c582fcc30dfed26d729aecc5b994591736157a02713b56c321708efb26f1bc": {
+   "board": "GAP61USB3P",
+   "name": "GIGABYTE GA -P61-USB3P-R10 pdf.rar"
+  },
+  "210c604ae501d5e9fee2ed4edab7651cae98cd97f2a7994221a8e5524708f86b": {
+   "board": "NMF701",
+   "name": "Lenovo_Legion_Pro_5_16IRX9_LCFC_LY590_LY591_LY592_NM_F701_Rev_1.rar"
+  },
+  "2dae61a0793eff7e03c3ecd843e137ed8e5c4bb7f94db52bb567607ae1374241": {
+   "board": "X870AGAMINGWIFI",
+   "name": "photo_18634.jpg"
+  },
+  "d9cf77156e25b3e25e6d0f81a22505e4a458704085dd5748a97325755d385959": {
+   "board": "X299WU8",
+   "name": "Gigabyte X299-WU8 Rev 1.0 PDF .rar"
+  },
+  "0b9aae6a6ddae0141cae4cb62d609abc3ac407f4bf4fb9c568a5a04bf553c6c6": {
+   "board": "IC55HA",
+   "name": "ECS IC55H-A_v1.0.pdf"
+  },
+  "74bfda228670b9bb4d43ad803dcfacaf4018d4e060bf4ef962df6785e077afdc": {
+   "board": "LAN591P",
+   "name": "photo_18646.jpg"
+  },
+  "e314d95fa64383933103d4021dbd2b98a589451fd34e4a2c9e100d456ca91057": {
+   "board": "LAN591P",
+   "name": "photo_18647.jpg"
+  },
+  "8c28ff6dec923dd4183f9fd8dda607a97f8cb1ee7cabda3a8272ec22a60cd917": {
+   "board": "MXB5C0",
+   "name": "Asrock_X299_TAICHI_REV1_06_70_MXB5C0_C02_BOARDVIEWBDV_FZ_.fz"
+  },
+  "eaf28a85413a1ad3f1e53109fb712b0c3bacab1c4846ef79cd3ae4c1a4aa7f56": {
+   "board": "BM5070",
+   "name": "BM5070 BoardView (BDV)(.TVW) .rar"
+  },
+  "34d07baf777889307e42adaf5046ba780e4f5f39e4cf99d66081b6c8f365ff4f": {
+   "board": "RX5600XT",
+   "name": "photo_18653.jpg"
+  },
+  "23289c68421d4142035d74a7e7493b1887317e09c9b818edd55ce36f46a8074f": {
+   "board": "RX5600XT",
+   "name": "photo_18654.jpg"
+  },
+  "a4f6e075627c5707c8cb5d9d313bb39df02252f15a3344800d931100232739dc": {
+   "board": "MS7670",
+   "name": "MSI MS-7670 REV1.0 PDF .rar"
+  },
+  "4d16f6ffd88db4f58f7b167e86cb674b09bc3e065e6a8f11404f564291710df4": {
+   "board": "175381",
+   "name": "Dell Optiplex 5070 17538-1 D9_ELK_SCH_A00.pdf"
+  },
+  "c2dcb0df2a15371c6ef5dadee08b9750910fc3029d926e33b8ba0eb244479666": {
+   "board": "175381",
+   "name": "Dell 5070 17538-1 BOARDVIEW(BFV)(.CAD).cad"
+  },
+  "1e5bb293938d775a0acc33914d2d84e536a8b6a6cb258c53030a07c9698fed0c": {
+   "board": "UX8402ZE",
+   "name": "photo_18670.jpg"
+  },
+  "3d63965940eb187c9cbe7f37017b11ccf98c652c71ccc5c04d387b57d99c9190": {
+   "board": "UX8402ZE",
+   "name": "photo_18671.jpg"
+  },
+  "18a2537661d615afc4388923cd9ec0bbfbb98333d98bbe8bb6ac523db09b667a": {
+   "board": "NMC421",
+   "name": "photo_18675.jpg"
+  },
+  "c160f704a6583fb3d79a517f3f3103fe9b5fb89a552e0c5daf7afa9b519715cf": {
+   "board": "NMC421",
+   "name": "photo_18676.jpg"
+  },
+  "c4e871a53b461ca3a8d0a899f8763671d0748b9a458f9639b8f596a39213f977": {
+   "board": "NMC421",
+   "name": "photo_18677.jpg"
+  },
+  "06ae05836330084c1f8fd0b2bd4427eb2907d0f198ce2dabe20d323074d853ab": {
+   "board": "LAN381P",
+   "name": "JDB41 LA-N381P  r1.0.pdf"
+  },
+  "f703eab0837d269458aed576d22b531fb15e245bf4a74c349ecf956157660580": {
+   "board": "LAN381P",
+   "name": "JDB41 LA-N381P  r1.0.cad"
+  },
+  "5a5c027a948db4adf75fd7a2da60c5f41bc61961597569ee51351102e51da8a3": {
+   "board": "NH5B0",
+   "name": "NH77DBQ NH77DEQ 6 71 NH5B0 D02 NH77DEQ0.PDF.rar"
+  },
+  "996d3dae9ee5dedf8ea8ee34e1d1668ba54144376202ba807640c61ddcea502e": {
+   "board": "NMD281",
+   "name": "LENOVO Legion 5-15ARH05H LCFC NM-D281 Rev 0.1 PDF.rar"
+  },
+  "8fca54d0c1491418ccce62951f763e7c3ccf233ea908013f55d9f16a9d4cc0e7": {
+   "board": "2231011",
+   "name": "WISTRON 223101-1. 0618WPH0442 BOARDVIEW (BDV)(.CAD) .rar"
   }
  },
  "doc_ids": {
@@ -88344,7 +88484,33 @@
   "5904232219722917125": "45eda2208ee9d16fade528fa37ffb118c8b9d1915a9b4c8df552205ea8d323ef",
   "5904232219722917138": "37391094a516a83b41ee00e2f4ad71acd49a2faa51e1fcabc2e597032b9c4b2e",
   "5911166388587733001": "e440a207d0824c65ed5998e2a85afaa927c77d44d88751f4abf8f67c1c358011",
-  "5917760009495653630": "21e1e1b3841892d56d1e069e2d7a9dd475818f197e90f4276da848db687be134"
+  "5917760009495653630": "21e1e1b3841892d56d1e069e2d7a9dd475818f197e90f4276da848db687be134",
+  "5794411894534046423": "7d96507ed58198910deef28f565fd369df35f59e0c4ab8dac0a5363445bd041c",
+  "5794411894534046425": "1b8a8f0250bc18829410aea0dd4795807f2870f634e64444b8ddd116f450968c",
+  "5796665283485631406": "b4dad2b1a826060324b0f762d0a675a5667d8ddb28f10564b55e95b0e7484707",
+  "5803341827327132253": "26468e7fe13485901deba4e7abdbd3e4e27c02ea06e31548df74c3571c753978",
+  "5803341827327132365": "572919c67d2f36c1410947bce6e72c5d7068706b4dc7b6e22ed9950e1e7ac5aa",
+  "5807734797186892635": "490f874d84e0c49961f7df09067c4c333b7e6a75ee0b36479b6dd7fcb5c05628",
+  "5924697816197767025": "e6ef3a4e2c04a5da783cb4422a88c4c23958a9bc1d54290872c6e10761101a56",
+  "5954129504795370146": "1f89059ec8000bfd1968848bba98094782fdbb9ba062f3e49ede3302c6b4bfa1",
+  "5954129504795370147": "c04d53a3fff2e4a8aba3cd60ab34897f41062be85ba1ad203e882a274d18206c",
+  "5960738965542673772": "77ff3d312791f39a9c533fb6d281b1f09afdeb2cfe58dcf81a4a8f239c53ff34",
+  "5967281699678068644": "92c60d4d81f5f66e15458189017bdcf33cb44db1afd74cffe3524e669761dd01",
+  "5967281699678068645": "a22154dc9a6c702a0a32fce0cf836703ab876697f57a36d7a935f6649dc749b3",
+  "5972181467088822552": "82c582fcc30dfed26d729aecc5b994591736157a02713b56c321708efb26f1bc",
+  "5974433266902506877": "210c604ae501d5e9fee2ed4edab7651cae98cd97f2a7994221a8e5524708f86b",
+  "5996737337013313685": "d9cf77156e25b3e25e6d0f81a22505e4a458704085dd5748a97325755d385959",
+  "5996737337013313704": "0b9aae6a6ddae0141cae4cb62d609abc3ac407f4bf4fb9c568a5a04bf553c6c6",
+  "6001240936640683698": "8c28ff6dec923dd4183f9fd8dda607a97f8cb1ee7cabda3a8272ec22a60cd917",
+  "6001240936640683705": "eaf28a85413a1ad3f1e53109fb712b0c3bacab1c4846ef79cd3ae4c1a4aa7f56",
+  "6003596756267310328": "a4f6e075627c5707c8cb5d9d313bb39df02252f15a3344800d931100232739dc",
+  "6012512275150159160": "4d16f6ffd88db4f58f7b167e86cb674b09bc3e065e6a8f11404f564291710df4",
+  "6012512275150159163": "c2dcb0df2a15371c6ef5dadee08b9750910fc3029d926e33b8ba0eb244479666",
+  "6023866970384899901": "06ae05836330084c1f8fd0b2bd4427eb2907d0f198ce2dabe20d323074d853ab",
+  "6023866970384899904": "f703eab0837d269458aed576d22b531fb15e245bf4a74c349ecf956157660580",
+  "6030774742380715789": "5a5c027a948db4adf75fd7a2da60c5f41bc61961597569ee51351102e51da8a3",
+  "6035138841470313892": "996d3dae9ee5dedf8ea8ee34e1d1668ba54144376202ba807640c61ddcea502e",
+  "6035138841470313902": "8fca54d0c1491418ccce62951f763e7c3ccf233ea908013f55d9f16a9d4cc0e7"
  },
  "boards": {
   "NMA331": {
@@ -100487,9 +100653,10 @@
    ]
   },
   "RX5600XT": {
-   "board": "RX 5600 XT",
+   "board": "Radeon RX 5600 XT",
    "models": [
-    "RX 5600 XT"
+    "RX 5600 XT",
+    "Radeon RX 5600 XT"
    ],
    "files": [
     {
@@ -100498,14 +100665,33 @@
      "kind": "schematic",
      "rev": "",
      "sha": "9d857fbbff551675815f1fce209543e07873f75160ea9bfda8936c7db81c5b22",
-     "msg_id": 441
+     "msg_id": 32715
+    },
+    {
+     "name": "photo_18653.jpg",
+     "size": 48483,
+     "kind": "boardview",
+     "rev": "REV R1.01",
+     "sha": "34d07baf777889307e42adaf5046ba780e4f5f39e4cf99d66081b6c8f365ff4f",
+     "msg_id": 32716
+    },
+    {
+     "name": "photo_18654.jpg",
+     "size": 92188,
+     "kind": "boardview",
+     "rev": "REV R1.01",
+     "sha": "23289c68421d4142035d74a7e7493b1887317e09c9b818edd55ce36f46a8074f",
+     "msg_id": 32717
     }
    ],
    "notes": [
-    "Руководство по ремонту видеокарты"
+    "Руководство по ремонту видеокарты",
+    "Boardview file"
    ],
    "post_ids": [
-    441
+    32715,
+    32716,
+    32717
    ]
   },
   "TU116300": {
@@ -188208,16 +188394,42 @@
    "board": "PG180",
    "models": [
     "RTX 2080",
-    "GeForce RTX 2080"
+    "GeForce RTX 2080",
+    "RTX 3060 Ti",
+    "RTX 2070 Super"
    ],
    "files": [
+    {
+     "name": "photo_18637.jpg",
+     "size": 272500,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "9c559d04af5f5ce3818f392c50f8e225202dd5c7d85851c2ba98648cc6a1f3ae",
+     "msg_id": 32691
+    },
+    {
+     "name": "photo_18638.jpg",
+     "size": 267555,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "2a313518758654a6b3377ac42242d8787cb0ceb59dc5bf7772f96075b152a08a",
+     "msg_id": 32692
+    },
+    {
+     "name": "photo_18639.jpg",
+     "size": 75771,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "a72d35e99fdfc97df56a2c44865565f40ad994bbd1b41de089077ba5ca147666",
+     "msg_id": 32693
+    },
     {
      "name": "NVIDIA GeForce RTX 2080 PG180-A02 Rev A PDF .rar",
      "size": 1740682,
      "kind": "schematic",
      "rev": "REV A",
      "sha": "9ad8ca230d739cce9f422b5e4a637237fa0ff748049d54bf97bccf5d060ee031",
-     "msg_id": 10842
+     "msg_id": 32694
     },
     {
      "name": "NVIDIA GeForce RTX 2080 PG180-A02 Rev A.rar",
@@ -188225,7 +188437,7 @@
      "kind": "schematic",
      "rev": "REV A",
      "sha": "d0b65b2fe5a6f5c0d947b8853559f7047779385e8059969f308774454427f48f",
-     "msg_id": 10843
+     "msg_id": 32695
     },
     {
      "name": "NVIDIA-GeForce-RTX-2080-PG180-A02-Rev-A.rar",
@@ -188233,17 +188445,31 @@
      "kind": "schematic",
      "rev": "REV A",
      "sha": "84c6509c9794790158e0a1dfd0a0fea592dd5bbaad29f45d6fabd1dd82d8f3ef",
-     "msg_id": 10844
+     "msg_id": 32696
+    },
+    {
+     "name": "RTX 3060 Ti BOARDVIEW(BDV)(.CAD) .rar",
+     "size": 1185511,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "1f89059ec8000bfd1968848bba98094782fdbb9ba062f3e49ede3302c6b4bfa1",
+     "msg_id": 32697
     }
    ],
    "notes": [
     "Схема платы видеокарты RTX 2080",
-    "Схема видеокарты"
+    "Схема видеокарты",
+    "Boardview file",
+    "Schematic and boardview"
    ],
    "post_ids": [
-    10842,
-    10843,
-    10844
+    32691,
+    32692,
+    32693,
+    32694,
+    32695,
+    32696,
+    32697
    ]
   },
   "PG611": {
@@ -214248,12 +214474,36 @@
    ],
    "files": [
     {
+     "name": "photo_18675.jpg",
+     "size": 306314,
+     "kind": "bios",
+     "rev": "REV 10",
+     "sha": "18a2537661d615afc4388923cd9ec0bbfbb98333d98bbe8bb6ac523db09b667a",
+     "msg_id": 32723
+    },
+    {
+     "name": "photo_18676.jpg",
+     "size": 135536,
+     "kind": "bios",
+     "rev": "REV 10",
+     "sha": "c160f704a6583fb3d79a517f3f3103fe9b5fb89a552e0c5daf7afa9b519715cf",
+     "msg_id": 32724
+    },
+    {
+     "name": "photo_18677.jpg",
+     "size": 146218,
+     "kind": "bios",
+     "rev": "REV 10",
+     "sha": "c4e871a53b461ca3a8d0a899f8763671d0748b9a458f9639b8f596a39213f977",
+     "msg_id": 32725
+    },
+    {
      "name": "LENOVO E15 THINKPAD NM-C421 REV 1.0 FE4A0 FE5A0 PDF.rar",
      "size": 6695078,
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "53ce2de4f161f4f3b5d5c2762ab3551ec4c569d50bcd5e4079e91d652dde7138",
-     "msg_id": 22084
+     "msg_id": 32726
     },
     {
      "name": "NM-C421 Rev1.0 E14 R14 E15 R15 AMD R19M-P25 5070 Schematic.rar",
@@ -214261,7 +214511,7 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "acf72bc1786de1c081a4486e636fadc2c5c32b73e99ee4130e4bf5aa72980548",
-     "msg_id": 22085
+     "msg_id": 32727
     },
     {
      "name": "FE4A0 FE5A0 NM-C421 REV 1.0 BOARDVIEW (BDV)(.TVW) .zip",
@@ -214269,18 +214519,22 @@
      "kind": "boardview",
      "rev": "REV 1.0",
      "sha": "38be7c94a79da73e51958923e9c2862f73437ccfc3d0307c9509eb135c8106ac",
-     "msg_id": 22086
+     "msg_id": 32728
     }
    ],
    "notes": [
     "Схема Lenovo ThinkPad E15",
     "Схема платы ноутбука",
-    "Boardview материнской платы"
+    "Boardview материнской платы",
+    "BIOS dump"
    ],
    "post_ids": [
-    22084,
-    22085,
-    22086
+    32723,
+    32724,
+    32725,
+    32726,
+    32727,
+    32728
    ]
   },
   "LAH441P": {
@@ -226124,7 +226378,7 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "5b5537e8e2e04e433ac9453b3b5a45c8a4e393eb99dc61fe9b9b8a60fd9668bf",
-     "msg_id": 15149
+     "msg_id": 32686
     },
     {
      "name": "Dell Latitude 5480 5488 LA-E082P Rev 1.0 PDF .rar",
@@ -226132,7 +226386,7 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "f6d9e20473a23b5d45ace847aae53db6128a1c7e240c034d76c10b00eb52671b",
-     "msg_id": 15150
+     "msg_id": 32687
     },
     {
      "name": "Latitude 5480 5488 CDM70 LA-E082P LA-E081P Rev1.0 PDF .rar",
@@ -226140,17 +226394,36 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "99f9e41fd866f49b1ce308782ed8aede1345f1c03e430e82f7ceb5dce3191d35",
-     "msg_id": 15151
+     "msg_id": 32688
+    },
+    {
+     "name": "photo_18618.jpg",
+     "size": 44302,
+     "kind": "boardview",
+     "rev": "REV 1.0",
+     "sha": "60b5b2189775763bef61770b205e3fc633ead60aba6b357e6cefad66836fea2c",
+     "msg_id": 32689
+    },
+    {
+     "name": "photo_18619.jpg",
+     "size": 42305,
+     "kind": "boardview",
+     "rev": "REV 1.0",
+     "sha": "70d46e0923ca83a406c511f4f067d9c618127d387045b7b98f5cc3023606f860",
+     "msg_id": 32690
     }
    ],
    "notes": [
     "Схема и boardview",
-    "Схема ноутбука Dell Latitude"
+    "Схема ноутбука Dell Latitude",
+    "Boardview file"
    ],
    "post_ids": [
-    15149,
-    15150,
-    15151
+    32686,
+    32687,
+    32688,
+    32689,
+    32690
    ]
   },
   "6050A2207701": {
@@ -278632,22 +278905,34 @@
   },
   "NMD281": {
    "board": "NM-D281",
-   "models": [],
+   "models": [
+    "Legion 5-15ARH05H"
+   ],
    "files": [
+    {
+     "name": "LENOVO Legion 5-15ARH05H LCFC NM-D281 Rev 0.1 PDF.rar",
+     "size": 2688418,
+     "kind": "schematic",
+     "rev": "REV 0.1",
+     "sha": "996d3dae9ee5dedf8ea8ee34e1d1668ba54144376202ba807640c61ddcea502e",
+     "msg_id": 32732
+    },
     {
      "name": "NM-D281 (BDV)(.TVW) .zip",
      "size": 7431831,
      "kind": "boardview",
      "rev": "",
      "sha": "d230cd7f42012b8e6c8c0d43822aa10e84492436bd6303da348b817b96b11c9c",
-     "msg_id": 17937
+     "msg_id": 32733
     }
    ],
    "notes": [
-    "Бордвью"
+    "Бордвью",
+    "Schematic file"
    ],
    "post_ids": [
-    17937
+    32732,
+    32733
    ]
   },
   "60NXIMB1100B11": {
@@ -295484,7 +295769,15 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "3c4f51d479ffb22241c189810b8b37f600730e606d8cab9df30000cdeb69bbd3",
-     "msg_id": 20171
+     "msg_id": 32712
+    },
+    {
+     "name": "BM5070 BoardView (BDV)(.TVW) .rar",
+     "size": 2751674,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "eaf28a85413a1ad3f1e53109fb712b0c3bacab1c4846ef79cd3ae4c1a4aa7f56",
+     "msg_id": 32713
     },
     {
      "name": "BM5070 BoardView (BDV)(.tvw) .zip",
@@ -295492,16 +295785,18 @@
      "kind": "boardview",
      "rev": "",
      "sha": "b833849a20527eae8b8097ab1d9627279f2b89203a55e8497fcfc8d493cf9051",
-     "msg_id": 20172
+     "msg_id": 32714
     }
    ],
    "notes": [
     "Boardview для платы",
-    "Схема для платы"
+    "Схема для платы",
+    "Boardview file"
    ],
    "post_ids": [
-    20171,
-    20172
+    32712,
+    32713,
+    32714
    ]
   },
   "BM5012": {
@@ -343699,7 +343994,8 @@
   "82003286": {
    "board": "820-03286",
    "models": [
-    "Apple MacBook"
+    "Apple MacBook",
+    "MacBook"
    ],
    "files": [
     {
@@ -343708,7 +344004,15 @@
      "kind": "schematic",
      "rev": "",
      "sha": "253d0864c130070888853733420ca01d2bc9da83ef0aa68dea9eca5c77e5544d",
-     "msg_id": 31817
+     "msg_id": 32700
+    },
+    {
+     "name": "Apple X2819_MLB 820-03286 051-09344 r4.0.1 PDF .pdf",
+     "size": 4651502,
+     "kind": "schematic",
+     "rev": "REV R4.0.1",
+     "sha": "92c60d4d81f5f66e15458189017bdcf33cb44db1afd74cffe3524e669761dd01",
+     "msg_id": 32701
     },
     {
      "name": "820-03286-A3114 .BRD.rar",
@@ -343716,16 +344020,28 @@
      "kind": "boardview",
      "rev": "",
      "sha": "43b948caf15a427680cfc35e530643535803bc1f91d7e66b913f44f4b728ead0",
-     "msg_id": 31818
+     "msg_id": 32702
+    },
+    {
+     "name": "Apple X2819_MLB 820-03286 051-09344 BOARDVIEW (.BVR) .bvr.rar",
+     "size": 250059,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "a22154dc9a6c702a0a32fce0cf836703ab876697f57a36d7a935f6649dc749b3",
+     "msg_id": 32703
     }
    ],
    "notes": [
     "Boardview archive",
-    "Schematic archive"
+    "Schematic archive",
+    "Schematic file",
+    "Boardview file"
    ],
    "post_ids": [
-    31817,
-    31818
+    32700,
+    32701,
+    32702,
+    32703
    ]
   },
   "NMF251": {
@@ -348002,7 +348318,8 @@
   "GAZ170XGAMINGG1": {
    "board": "Gigabyte GA-Z170X-Gaming G1",
    "models": [
-    "Gigabyte GA-Z170X-Gaming G1"
+    "Gigabyte GA-Z170X-Gaming G1",
+    "GA-Z170X-Gaming G1"
    ],
    "files": [
     {
@@ -348011,7 +348328,7 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "522926d007889ad8f27d32279067f28f20f2ce1cf02354684431e1139e827ffd",
-     "msg_id": 32607
+     "msg_id": 32682
     },
     {
      "name": "GIGABYTE GA-Z170X-Gaming G1-1.0 PDF .pdf",
@@ -348019,7 +348336,15 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "9cc941db5fee55819263f275d4a0df826c1f297b601cb9a557094fd76e9a1765",
-     "msg_id": 32608
+     "msg_id": 32683
+    },
+    {
+     "name": "GIGABYTE GA-Z170X-Gaming G1 REV1.0 BOARDVIEW(BDV)(.TVW) .rar",
+     "size": 1444518,
+     "kind": "boardview",
+     "rev": "REV 1.0",
+     "sha": "e6ef3a4e2c04a5da783cb4422a88c4c23958a9bc1d54290872c6e10761101a56",
+     "msg_id": 32684
     },
     {
      "name": "GIGABYTE GA-Z170X-Gaming G1 REV1.0 BOARDVUEW(BDV)(TVW).tvw",
@@ -348027,7 +348352,7 @@
      "kind": "boardview",
      "rev": "REV 1.0",
      "sha": "88d10a4491550bb002a128ba720daf040eeb92ac690144eacaa891eb88c33dcd",
-     "msg_id": 32609
+     "msg_id": 32685
     }
    ],
    "notes": [
@@ -348035,9 +348360,10 @@
     "Boardview file"
    ],
    "post_ids": [
-    32607,
-    32608,
-    32609
+    32682,
+    32683,
+    32684,
+    32685
    ]
   },
   "NMF091": {
@@ -348672,6 +348998,366 @@
    ],
    "post_ids": [
     32681
+   ]
+  },
+  "JT4C0": {
+   "board": "JT4C0",
+   "models": [
+    "ThinkPad T14 Gen 3",
+    "ThinkPad T16 Gen 1"
+   ],
+   "files": [
+    {
+     "name": "LENOVO_ThinkPad_T14_Gen_3_T16_Gen_1_LCFC_JT4C0_JT6C0_JP4C0_JP6C0.rar",
+     "size": 2308008,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "c04d53a3fff2e4a8aba3cd60ab34897f41062be85ba1ad203e882a274d18206c",
+     "msg_id": 32698
+    }
+   ],
+   "notes": [
+    "Boardview file"
+   ],
+   "post_ids": [
+    32698
+   ]
+  },
+  "MS16R81": {
+   "board": "MS-16R81",
+   "models": [],
+   "files": [
+    {
+     "name": "MS-16R81 VER2.0 BOARDVIEW(BDV)(.CAD) .rar",
+     "size": 178934,
+     "kind": "boardview",
+     "rev": "REV 2.0",
+     "sha": "77ff3d312791f39a9c533fb6d281b1f09afdeb2cfe58dcf81a4a8f239c53ff34",
+     "msg_id": 32699
+    }
+   ],
+   "notes": [
+    "Boardview file"
+   ],
+   "post_ids": [
+    32699
+   ]
+  },
+  "GAP61USB3P": {
+   "board": "GA-P61-USB3P",
+   "models": [
+    "GA-P61-USB3P"
+   ],
+   "files": [
+    {
+     "name": "GIGABYTE GA -P61-USB3P-R10 pdf.rar",
+     "size": 715611,
+     "kind": "schematic",
+     "rev": "REV R10",
+     "sha": "82c582fcc30dfed26d729aecc5b994591736157a02713b56c321708efb26f1bc",
+     "msg_id": 32704
+    }
+   ],
+   "notes": [
+    "Schematic file"
+   ],
+   "post_ids": [
+    32704
+   ]
+  },
+  "NMF701": {
+   "board": "NM-F701",
+   "models": [
+    "Legion Pro 5 16IRX9"
+   ],
+   "files": [
+    {
+     "name": "Lenovo_Legion_Pro_5_16IRX9_LCFC_LY590_LY591_LY592_NM_F701_Rev_1.rar",
+     "size": 409493,
+     "kind": "boardview",
+     "rev": "REV 1.0",
+     "sha": "210c604ae501d5e9fee2ed4edab7651cae98cd97f2a7994221a8e5524708f86b",
+     "msg_id": 32705
+    }
+   ],
+   "notes": [
+    "Boardview file"
+   ],
+   "post_ids": [
+    32705
+   ]
+  },
+  "X870AGAMINGWIFI": {
+   "board": "X870-A-GAMING-WIFI",
+   "models": [
+    "STRIX X870-A GAMING WIFI"
+   ],
+   "files": [
+    {
+     "name": "photo_18634.jpg",
+     "size": 117363,
+     "kind": "boardview",
+     "rev": "REV R1.01",
+     "sha": "2dae61a0793eff7e03c3ecd843e137ed8e5c4bb7f94db52bb567607ae1374241",
+     "msg_id": 32706
+    }
+   ],
+   "notes": [
+    "Boardview file"
+   ],
+   "post_ids": [
+    32706
+   ]
+  },
+  "X299WU8": {
+   "board": "X299-WU8",
+   "models": [
+    "X299-WU8"
+   ],
+   "files": [
+    {
+     "name": "Gigabyte X299-WU8 Rev 1.0 PDF .rar",
+     "size": 1830676,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "d9cf77156e25b3e25e6d0f81a22505e4a458704085dd5748a97325755d385959",
+     "msg_id": 32707
+    }
+   ],
+   "notes": [
+    "Schematic file"
+   ],
+   "post_ids": [
+    32707
+   ]
+  },
+  "IC55HA": {
+   "board": "IC55H-A",
+   "models": [],
+   "files": [
+    {
+     "name": "ECS IC55H-A_v1.0.pdf",
+     "size": 1961032,
+     "kind": "schematic",
+     "rev": "REV V1.0",
+     "sha": "0b9aae6a6ddae0141cae4cb62d609abc3ac407f4bf4fb9c568a5a04bf553c6c6",
+     "msg_id": 32708
+    }
+   ],
+   "notes": [
+    "Schematic file"
+   ],
+   "post_ids": [
+    32708
+   ]
+  },
+  "LAN591P": {
+   "board": "LA-N591P",
+   "models": [
+    "LOQ"
+   ],
+   "files": [
+    {
+     "name": "photo_18646.jpg",
+     "size": 72831,
+     "kind": "boardview",
+     "rev": "REV R1.0",
+     "sha": "74bfda228670b9bb4d43ad803dcfacaf4018d4e060bf4ef962df6785e077afdc",
+     "msg_id": 32709
+    },
+    {
+     "name": "photo_18647.jpg",
+     "size": 50673,
+     "kind": "boardview",
+     "rev": "REV R1.0",
+     "sha": "e314d95fa64383933103d4021dbd2b98a589451fd34e4a2c9e100d456ca91057",
+     "msg_id": 32710
+    }
+   ],
+   "notes": [
+    "Boardview file"
+   ],
+   "post_ids": [
+    32709,
+    32710
+   ]
+  },
+  "MXB5C0": {
+   "board": "MXB5C0",
+   "models": [
+    "X299 TAICHI"
+   ],
+   "files": [
+    {
+     "name": "Asrock_X299_TAICHI_REV1_06_70_MXB5C0_C02_BOARDVIEWBDV_FZ_.fz",
+     "size": 787496,
+     "kind": "boardview",
+     "rev": "REV 1.06",
+     "sha": "8c28ff6dec923dd4183f9fd8dda607a97f8cb1ee7cabda3a8272ec22a60cd917",
+     "msg_id": 32711
+    }
+   ],
+   "notes": [
+    "Boardview file"
+   ],
+   "post_ids": [
+    32711
+   ]
+  },
+  "MS7670": {
+   "board": "MS-7670",
+   "models": [],
+   "files": [
+    {
+     "name": "MSI MS-7670 REV1.0 PDF .rar",
+     "size": 1788338,
+     "kind": "schematic",
+     "rev": "REV 1.0",
+     "sha": "a4f6e075627c5707c8cb5d9d313bb39df02252f15a3344800d931100232739dc",
+     "msg_id": 32718
+    }
+   ],
+   "notes": [
+    "Schematic file"
+   ],
+   "post_ids": [
+    32718
+   ]
+  },
+  "175381": {
+   "board": "17538-1",
+   "models": [
+    "Optiplex 5070"
+   ],
+   "files": [
+    {
+     "name": "Dell Optiplex 5070 17538-1 D9_ELK_SCH_A00.pdf",
+     "size": 4859043,
+     "kind": "schematic",
+     "rev": "REV A00",
+     "sha": "4d16f6ffd88db4f58f7b167e86cb674b09bc3e065e6a8f11404f564291710df4",
+     "msg_id": 32719
+    },
+    {
+     "name": "Dell 5070 17538-1 BOARDVIEW(BFV)(.CAD).cad",
+     "size": 716782,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "c2dcb0df2a15371c6ef5dadee08b9750910fc3029d926e33b8ba0eb244479666",
+     "msg_id": 32720
+    }
+   ],
+   "notes": [
+    "Schematic file",
+    "Boardview file"
+   ],
+   "post_ids": [
+    32719,
+    32720
+   ]
+  },
+  "UX8402ZE": {
+   "board": "UX8402ZE",
+   "models": [
+    "UX8402ZE"
+   ],
+   "files": [
+    {
+     "name": "photo_18670.jpg",
+     "size": 35926,
+     "kind": "boardview",
+     "rev": "REV 2.0",
+     "sha": "1e5bb293938d775a0acc33914d2d84e536a8b6a6cb258c53030a07c9698fed0c",
+     "msg_id": 32721
+    },
+    {
+     "name": "photo_18671.jpg",
+     "size": 22409,
+     "kind": "boardview",
+     "rev": "REV 2.0",
+     "sha": "3d63965940eb187c9cbe7f37017b11ccf98c652c71ccc5c04d387b57d99c9190",
+     "msg_id": 32722
+    }
+   ],
+   "notes": [
+    "Boardview file"
+   ],
+   "post_ids": [
+    32721,
+    32722
+   ]
+  },
+  "LAN381P": {
+   "board": "LA-N381P",
+   "models": [],
+   "files": [
+    {
+     "name": "JDB41 LA-N381P  r1.0.pdf",
+     "size": 3976384,
+     "kind": "schematic",
+     "rev": "REV R1.0",
+     "sha": "06ae05836330084c1f8fd0b2bd4427eb2907d0f198ce2dabe20d323074d853ab",
+     "msg_id": 32729
+    },
+    {
+     "name": "JDB41 LA-N381P  r1.0.cad",
+     "size": 1071389,
+     "kind": "boardview",
+     "rev": "REV R1.0",
+     "sha": "f703eab0837d269458aed576d22b531fb15e245bf4a74c349ecf956157660580",
+     "msg_id": 32730
+    }
+   ],
+   "notes": [
+    "Schematic file",
+    "Boardview file"
+   ],
+   "post_ids": [
+    32729,
+    32730
+   ]
+  },
+  "NH5B0": {
+   "board": "NH5B0",
+   "models": [
+    "NH77DBQ",
+    "NH77DEQ"
+   ],
+   "files": [
+    {
+     "name": "NH77DBQ NH77DEQ 6 71 NH5B0 D02 NH77DEQ0.PDF.rar",
+     "size": 3963036,
+     "kind": "schematic",
+     "rev": "",
+     "sha": "5a5c027a948db4adf75fd7a2da60c5f41bc61961597569ee51351102e51da8a3",
+     "msg_id": 32731
+    }
+   ],
+   "notes": [
+    "Schematic and boardview"
+   ],
+   "post_ids": [
+    32731
+   ]
+  },
+  "2231011": {
+   "board": "223101-1",
+   "models": [],
+   "files": [
+    {
+     "name": "WISTRON 223101-1. 0618WPH0442 BOARDVIEW (BDV)(.CAD) .rar",
+     "size": 134197,
+     "kind": "boardview",
+     "rev": "",
+     "sha": "8fca54d0c1491418ccce62951f763e7c3ccf233ea908013f55d9f16a9d4cc0e7",
+     "msg_id": 32734
+    }
+   ],
+   "notes": [
+    "Boardview file"
+   ],
+   "post_ids": [
+    32734
    ]
   }
  },
