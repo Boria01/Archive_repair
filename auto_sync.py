@@ -20,7 +20,6 @@ from telethon import TelegramClient
 from telethon.errors import FloodWaitError
 from telethon.sessions import StringSession
 
-
 # ------------------------------------------------------------------ конфиг
 def require_str_env(name: str, default: str | None = None) -> str:
     raw = os.environ.get(name, "").strip()
@@ -61,22 +60,22 @@ GEMINI_API_KEY = require_str_env("GEMINI_API_KEY")
 DEFAULT_GEMINI_MODELS = [
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite",
-    "gemini-3.8-flash",
-    "gemini-4-hydrogen",
-    "gemma-4-31b-it",
+    "gemini-3.6-flash",
+    "gemini-3.7-flash",
 ]
 
 TARGET_CHANNEL_ID = require_int_env("TARGET_CHANNEL_ID", -1005684382147)
 STATE_FILE = Path(require_str_env("STATE_FILE", "archive_state_v2.json"))
 MAX_MESSAGES_PER_RUN = require_int_env("MAX_MESSAGES_PER_RUN", 300)
 MAX_RUNTIME_MIN = require_float_env("MAX_RUNTIME_MIN", 24.0)
-FULL_HASH_MB = require_int_env("FULL_HASH_MB", 64)          # до этого размера хэш по всему содержимому
-AI_TIMEOUT = require_int_env("AI_TIMEOUT", 60)              # сек на один HTTP-ответ Gemini
-MAX_AI_ATTEMPTS = require_int_env("MAX_AI_ATTEMPTS", 12)    # попыток на один запрос по кругу моделей
-AI_MIN_INTERVAL = require_float_env("AI_MIN_INTERVAL", 3.5) # мин. пауза между успешными запросами (сек)
-CLEANUP_MODE = require_str_env("CLEANUP_MODE", "off").lower()  # off | dry | apply
+FULL_HASH_MB = require_int_env("FULL_HASH_MB", 64)            # до этого размера хэш по всему содержимому
+AI_TIMEOUT = require_int_env("AI_TIMEOUT", 60)                # сек на один HTTP-ответ Gemini
+MAX_AI_ATTEMPTS = require_int_env("MAX_AI_ATTEMPTS", 12)      # попыток на один запрос по кругу моделей
+AI_MIN_INTERVAL = require_float_env("AI_MIN_INTERVAL", 3.5)   # мин. пауза между успешными запросами (сек)
+CLEANUP_MODE = require_str_env("CLEANUP_MODE", "off").lower() # off | dry | apply
 ORPHAN_SCAN = require_int_env("ORPHAN_SCAN", 2000)
-AI_BATCH_SIZE = require_int_env("AI_BATCH_SIZE", 50)        # постов за один запрос к Gemini
+AI_BATCH_SIZE = require_int_env("AI_BATCH_SIZE", 50)          # постов за один запрос к Gemini
+
 FLUSH_EVERY = 40
 CAPTION_LIMIT = 1024
 ALBUM_SIZE = 10
@@ -99,7 +98,6 @@ IMG_EXT = {".jpg", ".jpeg", ".png", ".webp"}
 
 _B0 = r"(?<![A-Z0-9])"
 _B1 = r"(?![A-Z0-9])"
-
 BOARD_PATTERNS: list[tuple] = [
     (re.compile(_B0 + r"6050A\d{6,8}" + _B1), lambda m: m.group(0), None),
     (re.compile(_B0 + r"LA[-_]?([A-Z0-9]{4,6})" + _B1), lambda m: f"LA-{m.group(1)}", 1),
@@ -184,7 +182,7 @@ def discover_gemini_models() -> list[str]:
         )
         if r.status_code == 200:
             skip_words = ("image", "tts", "live", "transcribe", "embedding", "omni", "2.0", "2.5", "pro", "neon", "carbon", "argon")
-            allow_words = ("flash-lite", "flash", "hydrogen", "gemma-4")
+            allow_words = ("flash-lite", "flash")
             for m in r.json().get("models") or []:
                 methods = m.get("supportedGenerationMethods") or []
                 if "generateContent" not in methods:
@@ -201,14 +199,13 @@ def discover_gemini_models() -> list[str]:
     for m in discovered + DEFAULT_GEMINI_MODELS:
         if m not in merged:
             merged.append(m)
-    merged.sort(key=lambda x: (0 if "flash-lite" in x else 1 if ("flash" in x or "hydrogen" in x) else 2))
+    merged.sort(key=lambda x: (0 if "flash-lite" in x else 1))
     return merged
 
 
 GEMINI_MODELS = discover_gemini_models()
 _MODEL_CURSOR = 0
 _LAST_GEMINI_OK = 0.0
-
 
 # ------------------------------------------------------------------ платы / ревизии
 def key_of(disp: str) -> str:
@@ -418,7 +415,6 @@ def _backoff(round_num: int, retry_after: str | None = None) -> None:
 def gemini_once(payload: list[dict], deadline: float) -> dict[int, dict] | None:
     """Один логический запрос с быстрым перебором моделей при 429/503."""
     global _MODEL_CURSOR, _LAST_GEMINI_OK
-
     since_ok = time.monotonic() - _LAST_GEMINI_OK
     if _LAST_GEMINI_OK > 0 and since_ok < AI_MIN_INTERVAL:
         time.sleep(AI_MIN_INTERVAL - since_ok)
@@ -542,7 +538,6 @@ async def _read_chunk(m, offset: int) -> bytes:
         async for c in tg.iter_download(m.document, offset=offset, limit=1, request_size=PART_BYTES):
             buf += c
         return buf
-
     return await tg_call(go, timeout_sec=35.0)
 
 
@@ -570,8 +565,8 @@ async def prepare_item(m, state: dict, run_hashes: set):
     raw_name = m.file.name if (m.file and m.file.name) else ""
     name = safe_name(raw_name, f"photo_{m.id}.jpg" if is_photo else f"file_{m.id}")
     size = m.file.size if (m.file and m.file.size) else 0
-    data, inner = None, []
 
+    data, inner = None, []
     if is_photo:
         data = await tg_call(tg.download_media, m, file=bytes, timeout_sec=30.0)
         if not data:
@@ -684,6 +679,7 @@ def build_caption(key: str, entry: dict, files: list[dict]) -> str:
     kinds: dict[str, int] = {}
     for f in files:
         kinds[f["kind"]] = kinds.get(f["kind"], 0) + 1
+
     head = []
     if entry["models"]:
         head.append("💻 " + " / ".join(entry["models"][:3]))
@@ -727,7 +723,6 @@ async def refresh_chunk_refs(chunk: list[dict]) -> None:
         peer_id = getattr(s["src"], "chat_id", None)
         if peer_id:
             by_peer.setdefault(peer_id, []).append(s)
-
     for peer_id, items in by_peer.items():
         ids = [s["src"].id for s in items]
         try:
@@ -793,7 +788,6 @@ async def publish_board(state: dict, key: str, pend: dict, force: bool = False) 
     seen_shas: set[str] = set()
     send_list: list[dict] = []
     removed = 0
-
     for f in entry["files"]:
         om = old_by_id.get(f.get("msg_id"))
         if not (om and om.media):
@@ -832,7 +826,9 @@ async def publish_board(state: dict, key: str, pend: dict, force: bool = False) 
         return
 
     send_list.sort(key=lambda s: (
-        KIND_ORDER.get(s["meta"]["kind"], 99), s["meta"].get("rev") or "", s["meta"]["name"].lower()
+        KIND_ORDER.get(s["meta"]["kind"], 99),
+        s["meta"].get("rev") or "",
+        s["meta"]["name"].lower()
     ))
     files_meta = [s["meta"] for s in send_list]
     caption = build_caption(key, entry, files_meta)
@@ -987,7 +983,6 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> bool:
             if it:
                 items.append(it)
                 run_hashes.add(it["sha"])
-
         if stop_channel:
             break
 
@@ -1019,8 +1014,8 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> bool:
             await flush_ai_and_publish(deadline + 180)
         except Exception as e:
             log(f"  сбой финальной публикации: {e}")
-        save_state(state)
 
+    save_state(state)
     progressed = committed_id > min_id
     return progressed and (len(msgs) >= MAX_MESSAGES_PER_RUN or time_up)
 
