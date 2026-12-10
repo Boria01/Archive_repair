@@ -2,7 +2,7 @@
  "last_ids": {
   "BIOSARCHIVE_PHOTOS": 582,
   "videocard_notebook_resistance": 477,
-  "biosarchive": 3922,
+  "biosarchive": 3983,
   "schematicslaptop": 18688
  },
  "files": {
@@ -69481,6 +69481,198 @@
   "8fca54d0c1491418ccce62951f763e7c3ccf233ea908013f55d9f16a9d4cc0e7": {
    "board": "2231011",
    "name": "WISTRON 223101-1. 0618WPH0442 BOARDVIEW (BDV)(.CAD) .rar"
+  },
+  "141e35816a80306ee6a299872cb978a879199431757e078f497dd903148577dd": {
+   "board": "ELITEBOOK2760P",
+   "name": "HP_Elitebook_2760p_f63_REVA_ok.rar"
+  },
+  "aaf15af878004582b9d24f9c239a5816b55d6ade05ebe2aa0f9e52ff33005766": {
+   "board": "6050A2268301",
+   "name": "ProBook 4515s AMD Inventec 6050A2268301-MB-A03.rar"
+  },
+  "cf0a43cc142574e03c44ab383f7c7c99b0fa777c1f46be18040d0132daff7a52": {
+   "board": "6050A2252301",
+   "name": "4515s_6050A2252301_mb_A03.rar"
+  },
+  "130df2378b52830efcd4bd1d0ca176d14ab9a423e892ea6e90f5b132b4bbd458": {
+   "board": "PROBOOK4545S",
+   "name": "Probook 4545s.rar"
+  },
+  "9d1f0cdca75a4f2862cb59a03d1fab0a1db4958d11e11a01c1bcf937734d60c8": {
+   "board": "01015FY00388G",
+   "name": "HP -630 01015FY00-388-G CHICAGO_HR_HPC MV_MB_V1.rar"
+  },
+  "c7768201efcada6b2b54e81e267356249f4618ae82f3ea7aa1a766c61f5f8cdf": {
+   "board": "P8P67LE",
+   "name": "P8P67-LE-ASUS-3801.ROM"
+  },
+  "af3b2c3854ff588745e13fec75cce2deb9509037574daf5aeca88af46ce96074": {
+   "board": "DAX63CMB6C0",
+   "name": "probook 450 g3 DAX63CMB6C0.rar"
+  },
+  "c84679fd492d194c2d7f40fa1effe1d6464a84769af969a912299a86a94e75d0": {
+   "board": "DA0X63MB6H1",
+   "name": "HP Probook G3 DA0X63MB6H1 REVH (i5).rar"
+  },
+  "2f26d68ed71fbc863ac8b9a381a0e0556a5d6a872c7bea557440bca42b3bd1f6": {
+   "board": "DA0AX1MB6F0",
+   "name": "HP_COMPAQ_G42_CQ42_G62_I3_I5_Intel.rar"
+  },
+  "678ee538246aacc6c2e8d00df7cc397af9588b90d8aec1b3b72e813541eb19c7": {
+   "board": "PH61AP35",
+   "name": "msi PH61A-P35(B3) .bin"
+  },
+  "a2749fbf2b7c9884c12ec48d7d8f7c5cf34eda676d8a60700bfc26f3da8bbcf1": {
+   "board": "H61MP25",
+   "name": "msi h61m-p25(b3)  cpu core i3  -3245(ok).bin"
+  },
+  "85f82023d03c7117c8079a78046924f3605e84d24efbd10c78877c33c0fe41b9": {
+   "board": "MS7680",
+   "name": "msi h61m-p25(b3) ms-7680 ver 5.1(cpu i5 support).bin"
+  },
+  "6aafc135c0f1d0152a7438f27d2498991b6f7a040cd910e6e4ca37b1f0c586cc": {
+   "board": "EXTENSA4120",
+   "name": "Extensa-4120.rar"
+  },
+  "958f47b798a7467f589bd406ff991df7ecc2ab67193d6cc88fc1704869f90688": {
+   "board": "DAQT6AMB8F0",
+   "name": "DV5-1040ee_F21 DAQT6AMB8F0.zip"
+  },
+  "c602b8ae3cdcee0968fba178499051afd3697287e95c8d8a5011f92bd3aeaade": {
+   "board": "DA0ZRJMB8C0",
+   "name": "ACER TRAVELMATE 5760 5760G QUANTA ZRJ DA0ZRJMB8C0    m  .rar"
+  },
+  "10083be1993b635f0d025ef91da05843615c5d53639ac5ca0c26041c23fcc440": {
+   "board": "LI946F",
+   "name": "l-i946f rev1.rar"
+  },
+  "676dbe8bb4c6556b52564102913b2185f9f3d6ab6592ea5d717223d816aed378": {
+   "board": "LA8862P",
+   "name": "Samsung NP350v5c-a05ae TESTED OK.rar"
+  },
+  "98fc9c84b48bdeaac04ae76b75d94f98036b65aeb5c5a9c9b3c6fae857ce2297": {
+   "board": "LA8862P",
+   "name": "Samsung NP350V5C-A01RU - Compal LA-8862P.zip"
+  },
+  "c681cb2110efbe4aa4e4098c4dd4fcb4ad274f44b495f63a9a126920f167de9c": {
+   "board": "LA8861",
+   "name": "samsung np350v-la-8861-8862 qcla4.zip"
+  },
+  "877318e92d0a6a191cb0083a3b66d397561d79fe372836a0f1c02ffc484dde4c": {
+   "board": "DABLQMB16B0",
+   "name": "toshiba c55-c2052 board pn dablqmb16b0 rev b.rar"
+  },
+  "25447f2def7133eaf76b6a8f35cc70124c06d0c60badddbba6f0a310f2e05941": {
+   "board": "01015FY00600G",
+   "name": "hp 431 BIOS 01015FY00-600-G BIOS.zip"
+  },
+  "c38a72ec4eff5f7a2b4693e65c2a75598b2ee8dbff5a85e3f161856d2adc75f0": {
+   "board": "LAB912P",
+   "name": "Dell 5451_5551 _ LA-B912P Rev 1.0 _A03.zip"
+  },
+  "fda7d45197f3a646d059495f27f0eb35b25f49ad7949b79e49ed642eb99e2122": {
+   "board": "DA0ZR7MB8D0",
+   "name": "Acer aspire 5745 DA0ZR7MB8D0 (ZR7).rar"
+  },
+  "63c25d03ac7c040fe1b7ceebf64402ba1c53defb070bc48fd8d3a039ed2e149d": {
+   "board": "PRESARIOCQ61",
+   "name": "QUANTA OP8 CQ61-304SW VER 363FF15.zip"
+  },
+  "58fd4f814fde6b6c017d2616cb6754329d247020d481b79e4098e6832366b121": {
+   "board": "DOH50A13",
+   "name": "DELL 7537-DOH50A13-12311-2.zip"
+  },
+  "be8e26be51f6528020125fabdf589a98bae8e0f76a5ac460ccf336e84f341ecc": {
+   "board": "LAD102P",
+   "name": "Lenovo B41-80 LA-D102P Rev 1.0.zip"
+  },
+  "2cfa49c45700ca3eaa0658fec960d3b720c0501953202d09bcdc0f0622f89ec8": {
+   "board": "LAB102P",
+   "name": "B50-30-ZIWBO-B1-E0 LA-B102P.zip"
+  },
+  "5c12b88959a9ac3e2da7a0c61b49ee4ed68956e1fedb1aa7fe4f40ece1fe40fe": {
+   "board": "DA0R53MB6E1",
+   "name": "R53 DA0R53MB6E1 REV E U19 OK.bin"
+  },
+  "77679cb1254bacf5f2d6550b07d84eb558f9e8ebd0ec597dd6c7bcab30af396e": {
+   "board": "P5GCVM",
+   "name": "P5GC-VM-ASUS-0408.zip"
+  },
+  "a43e7ec7ebed9133d7dd30f62f3436ab25bb78a2f931d77f6ab2f6021f1b9e4a": {
+   "board": "6565B",
+   "name": "hp 6565b-mx25l1605d.bin"
+  },
+  "6b928a90fb21176bee9a913bbcbc06ea758b514e7dea9fc48f5765666e811205": {
+   "board": "PROBOOK6560B",
+   "name": "HP ProBook 6560b W25Q64_20161210_33951.BIN"
+  },
+  "8542acecf7a2922163ff571f60cd7d6c07c81f736d984656afa1c98ed7a953cf": {
+   "board": "DA0V02MB6E0",
+   "name": "DELL N4110 DA0V02MB6E0 bios&ec.rar"
+  },
+  "c8a330341a4ffd34362254766f78d0774b74df22ef519ad350fec4014377846e": {
+   "board": "MS2264",
+   "name": "5338_SERIES_MODEL_MS2264_PARTNO.rar"
+  },
+  "572919c67d2f36c1410947bce6e72c5d7068706b4dc7b6e22ed9950e1e7ac5aa": {
+   "board": "U56E",
+   "name": "asus_U56E i5 HM65 8572E.rar"
+  },
+  "f509cac3f45dc48b534d7e5646b74805787c413d68dbf70d2f5bc145cb39abdd": {
+   "board": "MBX241",
+   "name": "MBX-241.zip"
+  },
+  "333343033cec898034a152fdc53cd4553894ee30838a2117209b145ba5918e5f": {
+   "board": "MBX240",
+   "name": "MBX-240.rar"
+  },
+  "71a85f0cf81d0be33ac7c9697995d108096309fdd79cb8d9be727d7d23818025": {
+   "board": "ASPIRE6930G",
+   "name": "aecr aspire 6930g ZK2_3236(SLIC2.1).BIN.rar"
+  },
+  "8314eff01805f11f974341e2d06a6d9820c0e61845774f5faf59cad08f4fca28": {
+   "board": "N148PLUS",
+   "name": "samsung N148 plus bloomington-ddr3.bin"
+  },
+  "e2935fa1c78fdb7caad23f2aecfe84eb61c311f6f92fdd47b66eb11506f3d57d": {
+   "board": "MBX223",
+   "name": "MBX-223 Clear ME.rar"
+  },
+  "4e25a766b7b10b6e61dbb457ebfb98850d17c368d38bc281a21c617d28bb4e5a": {
+   "board": "INSPIRON5030",
+   "name": "DELL INSPIRON 5030 PM.rar"
+  },
+  "096138b930dbdb2fd08d4e600b06da62ec87c9ae644e5911e8187e499f1578fc": {
+   "board": "132691",
+   "name": "DELL 3542 4TH GEN 13269-1 UMA.bin ok.rar"
+  },
+  "934e76ebb0ff152fe9e0438f1f2df6da6b6870c954e8a2cdad59507f03af1dae": {
+   "board": "DH57M02",
+   "name": "Dell_DH57M02-Inspiron 580.BIN"
+  },
+  "e5356c19e9899894aef6710bb23f4c9b28c8fb49e21967814aa734e304e393ba": {
+   "board": "6050A2623101",
+   "name": "Toshiba C50-A628 PSCJGV DB10BM-6050A2623101-MB-A02 4.rar"
+  },
+  "c51510cea778466fa798328f6c15b5a74691b43b2dc6fa97a93be904f0f9e913": {
+   "board": "6050A2623101",
+   "name": "Toshiba C50-A628 PSCJGV DB10BM-6050A2623101-MB-A02 4.rar"
+  },
+  "0684149806045280ec462f6602b6f007475f0c9ecaac999b39524f3aeee022a0": {
+   "board": "MS16811",
+   "name": "BIOS_and_EC_of_MSI_A6200_066R_pn.rar"
+  },
+  "6c63a9617017add30ed1bccc3e93b6c21e9130cfbc61c8007791eb54db88b487": {
+   "board": "LAA993P",
+   "name": "zs040 la-a993p (240-g3 Intel).rar"
+  },
+  "44d8338f2d2b8f24dd13658b8b31b733df2f406c65f0ea2ef17a724714f899a9": {
+   "board": "LAA993P",
+   "name": "ZS040 LA-A993P rev.2.0 original.rar"
+  },
+  "ca5016b321025392d7af76cf7f724caf5abfe50fcde30b12d041e1f373c5df31": {
+   "board": "DAVM8GMB8G0",
+   "name": "dell 1088-DAVM8GMB8G0_a03.rar"
   }
  },
  "doc_ids": {
@@ -88510,7 +88702,57 @@
   "6023866970384899904": "f703eab0837d269458aed576d22b531fb15e245bf4a74c349ecf956157660580",
   "6030774742380715789": "5a5c027a948db4adf75fd7a2da60c5f41bc61961597569ee51351102e51da8a3",
   "6035138841470313892": "996d3dae9ee5dedf8ea8ee34e1d1668ba54144376202ba807640c61ddcea502e",
-  "6035138841470313902": "8fca54d0c1491418ccce62951f763e7c3ccf233ea908013f55d9f16a9d4cc0e7"
+  "6035138841470313902": "8fca54d0c1491418ccce62951f763e7c3ccf233ea908013f55d9f16a9d4cc0e7",
+  "5794411894534046182": "unsorted",
+  "5794411894534046391": "unsorted",
+  "5794411894534046173": "141e35816a80306ee6a299872cb978a879199431757e078f497dd903148577dd",
+  "5794411894534046178": "aaf15af878004582b9d24f9c239a5816b55d6ade05ebe2aa0f9e52ff33005766",
+  "5794411894534046180": "cf0a43cc142574e03c44ab383f7c7c99b0fa777c1f46be18040d0132daff7a52",
+  "5794411894534046181": "130df2378b52830efcd4bd1d0ca176d14ab9a423e892ea6e90f5b132b4bbd458",
+  "5794411894534046185": "9d1f0cdca75a4f2862cb59a03d1fab0a1db4958d11e11a01c1bcf937734d60c8",
+  "5796577966800503671": "c7768201efcada6b2b54e81e267356249f4618ae82f3ea7aa1a766c61f5f8cdf",
+  "5794411894534046350": "af3b2c3854ff588745e13fec75cce2deb9509037574daf5aeca88af46ce96074",
+  "5794411894534046355": "c84679fd492d194c2d7f40fa1effe1d6464a84769af969a912299a86a94e75d0",
+  "5794411894534046390": "2f26d68ed71fbc863ac8b9a381a0e0556a5d6a872c7bea557440bca42b3bd1f6",
+  "5794411894534046424": "678ee538246aacc6c2e8d00df7cc397af9588b90d8aec1b3b72e813541eb19c7",
+  "5794411894534046426": "a2749fbf2b7c9884c12ec48d7d8f7c5cf34eda676d8a60700bfc26f3da8bbcf1",
+  "5794411894534046427": "85f82023d03c7117c8079a78046924f3605e84d24efbd10c78877c33c0fe41b9",
+  "5794411894534046428": "6aafc135c0f1d0152a7438f27d2498991b6f7a040cd910e6e4ca37b1f0c586cc",
+  "5794411894534046464": "958f47b798a7467f589bd406ff991df7ecc2ab67193d6cc88fc1704869f90688",
+  "5794411894534046473": "c602b8ae3cdcee0968fba178499051afd3697287e95c8d8a5011f92bd3aeaade",
+  "5796665283485631391": "10083be1993b635f0d025ef91da05843615c5d53639ac5ca0c26041c23fcc440",
+  "5796665283485631395": "676dbe8bb4c6556b52564102913b2185f9f3d6ab6592ea5d717223d816aed378",
+  "5796665283485631404": "98fc9c84b48bdeaac04ae76b75d94f98036b65aeb5c5a9c9b3c6fae857ce2297",
+  "5796665283485631396": "c681cb2110efbe4aa4e4098c4dd4fcb4ad274f44b495f63a9a126920f167de9c",
+  "5796665283485631398": "877318e92d0a6a191cb0083a3b66d397561d79fe372836a0f1c02ffc484dde4c",
+  "5796665283485631403": "25447f2def7133eaf76b6a8f35cc70124c06d0c60badddbba6f0a310f2e05941",
+  "5796665283485631414": "c38a72ec4eff5f7a2b4693e65c2a75598b2ee8dbff5a85e3f161856d2adc75f0",
+  "5798917083299316468": "fda7d45197f3a646d059495f27f0eb35b25f49ad7949b79e49ed642eb99e2122",
+  "5798917083299316474": "63c25d03ac7c040fe1b7ceebf64402ba1c53defb070bc48fd8d3a039ed2e149d",
+  "5798917083299316475": "58fd4f814fde6b6c017d2616cb6754329d247020d481b79e4098e6832366b121",
+  "5798917083299316484": "be8e26be51f6528020125fabdf589a98bae8e0f76a5ac460ccf336e84f341ecc",
+  "5798917083299316487": "2cfa49c45700ca3eaa0658fec960d3b720c0501953202d09bcdc0f0622f89ec8",
+  "5803341827327132245": "5c12b88959a9ac3e2da7a0c61b49ee4ed68956e1fedb1aa7fe4f40ece1fe40fe",
+  "5803341827327132248": "77679cb1254bacf5f2d6550b07d84eb558f9e8ebd0ec597dd6c7bcab30af396e",
+  "5803341827327132252": "a43e7ec7ebed9133d7dd30f62f3436ab25bb78a2f931d77f6ab2f6021f1b9e4a",
+  "5803341827327132254": "6b928a90fb21176bee9a913bbcbc06ea758b514e7dea9fc48f5765666e811205",
+  "5803341827327132263": "8542acecf7a2922163ff571f60cd7d6c07c81f736d984656afa1c98ed7a953cf",
+  "5803341827327132264": "c8a330341a4ffd34362254766f78d0774b74df22ef519ad350fec4014377846e",
+  "5803341827327132340": "572919c67d2f36c1410947bce6e72c5d7068706b4dc7b6e22ed9950e1e7ac5aa",
+  "5803341827327132343": "f509cac3f45dc48b534d7e5646b74805787c413d68dbf70d2f5bc145cb39abdd",
+  "5803341827327132363": "333343033cec898034a152fdc53cd4553894ee30838a2117209b145ba5918e5f",
+  "5803341827327132371": "71a85f0cf81d0be33ac7c9697995d108096309fdd79cb8d9be727d7d23818025",
+  "5803341827327132403": "8314eff01805f11f974341e2d06a6d9820c0e61845774f5faf59cad08f4fca28",
+  "5805482997373207203": "e2935fa1c78fdb7caad23f2aecfe84eb61c311f6f92fdd47b66eb11506f3d57d",
+  "5805482997373207216": "4e25a766b7b10b6e61dbb457ebfb98850d17c368d38bc281a21c617d28bb4e5a",
+  "5805482997373207219": "096138b930dbdb2fd08d4e600b06da62ec87c9ae644e5911e8187e499f1578fc",
+  "5805482997373207220": "934e76ebb0ff152fe9e0438f1f2df6da6b6870c954e8a2cdad59507f03af1dae",
+  "5805482997373207225": "e5356c19e9899894aef6710bb23f4c9b28c8fb49e21967814aa734e304e393ba",
+  "5807734797186892633": "c51510cea778466fa798328f6c15b5a74691b43b2dc6fa97a93be904f0f9e913",
+  "5805482997373207263": "0684149806045280ec462f6602b6f007475f0c9ecaac999b39524f3aeee022a0",
+  "5807734797186892669": "6c63a9617017add30ed1bccc3e93b6c21e9130cfbc61c8007791eb54db88b487",
+  "5807734797186892672": "44d8338f2d2b8f24dd13658b8b31b733df2f406c65f0ea2ef17a724714f899a9",
+  "5807734797186892675": "ca5016b321025392d7af76cf7f724caf5abfe50fcde30b12d041e1f373c5df31"
  },
  "boards": {
   "NMA331": {
@@ -90071,11 +90313,14 @@
    "models": [
     "AAL11",
     "Dell Inspiron 14 5451",
-    "Dell Inspiron 15 5551"
+    "Dell Inspiron 15 5551",
+    "Dell 5451",
+    "Dell 5551"
    ],
    "notes": [
     "Дамп BIOS и фото платы",
-    "Дампы Main BIOS и EC A03"
+    "Дампы Main BIOS и EC A03",
+    "BIOS and EC dump"
    ],
    "files": [
     {
@@ -90084,11 +90329,20 @@
      "kind": "bios",
      "rev": "REV 1.0",
      "sha": "307cac94da733c8c83468f01ea695a5946dd98be36e412d8323a2dc8ddbb43e6",
-     "msg_id": 28659
+     "msg_id": 32793
+    },
+    {
+     "name": "Dell 5451_5551 _ LA-B912P Rev 1.0 _A03.zip",
+     "size": 3165561,
+     "kind": "bios",
+     "rev": "REV 1.0",
+     "sha": "c38a72ec4eff5f7a2b4693e65c2a75598b2ee8dbff5a85e3f161856d2adc75f0",
+     "msg_id": 32794
     }
    ],
    "post_ids": [
-    28659
+    32793,
+    32794
    ]
   },
   "LAC451P": {
@@ -108612,14 +108866,24 @@
      "kind": "bios",
      "rev": "",
      "sha": "35948b37bcc9fd17460073a9c77120e47541f1c2093fe0c492edfc24c78522b2",
-     "msg_id": 784
+     "msg_id": 32817
+    },
+    {
+     "name": "MBX-240.rar",
+     "size": 2913308,
+     "kind": "bios",
+     "rev": "",
+     "sha": "333343033cec898034a152fdc53cd4553894ee30838a2117209b145ba5918e5f",
+     "msg_id": 32818
     }
    ],
    "notes": [
-    "Дамп BIOS HM65 AMD"
+    "Дамп BIOS HM65 AMD",
+    "Sony motherboard BIOS dump"
    ],
    "post_ids": [
-    784
+    32817,
+    32818
    ]
   },
   "V3571G": {
@@ -111100,16 +111364,27 @@
   "DA0AX1MB6F0": {
    "board": "DA0AX1MB6F0",
    "models": [
-    "HP G62t-250"
+    "HP G62t-250",
+    "HP G42",
+    "HP CQ42",
+    "HP G62"
    ],
    "files": [
+    {
+     "name": "HP_COMPAQ_G42_CQ42_G62_I3_I5_Intel.rar",
+     "size": 1737911,
+     "kind": "bios",
+     "rev": "",
+     "sha": "2f26d68ed71fbc863ac8b9a381a0e0556a5d6a872c7bea557440bca42b3bd1f6",
+     "msg_id": 32750
+    },
     {
      "name": "hp G62t-250(DA0AX1MB6F0)REV F 100%ok.bin",
      "size": 4194304,
      "kind": "bios",
      "rev": "REV F",
      "sha": "2c1809c3dcc8e14f50e16867a80a564af2eaa5c605de3591a2fb451554f5c27c",
-     "msg_id": 2809
+     "msg_id": 32751
     },
     {
      "name": "hp G62t-250(DA0AX1MB6F0)REV F eprom 100%ok.bin",
@@ -111117,7 +111392,7 @@
      "kind": "bios",
      "rev": "REV F",
      "sha": "1fc5c155da55c1655d8212518065ce1d633f868fbdcc6eea28d64bf1ad78b450",
-     "msg_id": 2810
+     "msg_id": 32752
     },
     {
      "name": "schematic Quanta_AX1_DA0AX1MB6F0 _ DA0AX1MB6H0 free download.pdf",
@@ -111125,18 +111400,20 @@
      "kind": "schematic",
      "rev": "",
      "sha": "876a8c44d6b0b4f6dfd4cc86540b4ae1cb5cc3758ee966cb180c9cd892ba5593",
-     "msg_id": 2811
+     "msg_id": 32753
     }
    ],
    "notes": [
     "Рабочий дамп EEPROM",
     "Рабочий дамп BIOS",
-    "Схема и boardview"
+    "Схема и boardview",
+    "BIOS Intel HM55"
    ],
    "post_ids": [
-    2809,
-    2810,
-    2811
+    32750,
+    32751,
+    32752,
+    32753
    ]
   },
   "K43L": {
@@ -112220,7 +112497,15 @@
      "kind": "bios",
      "rev": "",
      "sha": "ee18f75b23bf06d5f022b494b3db7ceb1a1fb2f0160a6fb85cf91a00bb291d41",
-     "msg_id": 31226
+     "msg_id": 32827
+    },
+    {
+     "name": "DELL 3542 4TH GEN 13269-1 UMA.bin ok.rar",
+     "size": 17667628,
+     "kind": "bios",
+     "rev": "",
+     "sha": "096138b930dbdb2fd08d4e600b06da62ec87c9ae644e5911e8187e499f1578fc",
+     "msg_id": 32828
     },
     {
      "name": "DELL 3542 4TH GEN 13269-1 UMA.rar",
@@ -112228,7 +112513,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "287873be48db13f26662bdab1180dafc9f4841e0ef23cde11f3fac5a9cedcb62",
-     "msg_id": 31227
+     "msg_id": 32829
     },
     {
      "name": "Dell inspiron 15-3542 - FX3MC - 13269 Clear ME.rar",
@@ -112236,7 +112521,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "2d3c46aa7ea0be3390ad05f5b2c634b6487ea54fbe146fcb5cbce11c54f607b0",
-     "msg_id": 31228
+     "msg_id": 32830
     },
     {
      "name": "inspiron 15 -13269-1-MX25L6405_20170204_214842.zip",
@@ -112244,7 +112529,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "68df81ff7c2fecf63ad246cdd3856321921ac99242277b5ce23a37d3d6bca563",
-     "msg_id": 31229
+     "msg_id": 32831
     },
     {
      "name": "DELL 3542_13269-1_FX3MC_A00.rar",
@@ -112252,7 +112537,7 @@
      "kind": "bios",
      "rev": "REV A00",
      "sha": "f4c90fc2080a55bfdd6b4208537377515a46768eef1f4e6da23798aa03711dce",
-     "msg_id": 31230
+     "msg_id": 32832
     },
     {
      "name": "DELL 3542_CEDAR_INTEL_13269-1_FX3MC_A00.rar",
@@ -112260,7 +112545,7 @@
      "kind": "bios",
      "rev": "REV A00",
      "sha": "e9155f4dc5421414e61168af854e03c34330616f94833a4e93a7fed4c1887781",
-     "msg_id": 31231
+     "msg_id": 32833
     }
    ],
    "notes": [
@@ -112271,15 +112556,17 @@
     "Схема платформы Wistron Cedar",
     "Дамп BIOS FX3MC с чистым ME",
     "BIOS dump",
-    "FX3MC дамп BIOS"
+    "FX3MC дамп BIOS",
+    "BIOS dump UMA tested"
    ],
    "post_ids": [
-    31226,
-    31227,
-    31228,
-    31229,
-    31230,
-    31231
+    32827,
+    32828,
+    32829,
+    32830,
+    32831,
+    32832,
+    32833
    ]
   },
   "DA0R13MB6E0": {
@@ -120277,12 +120564,20 @@
    ],
    "files": [
     {
+     "name": "MBX-223 Clear ME.rar",
+     "size": 1610128,
+     "kind": "bios",
+     "rev": "",
+     "sha": "e2935fa1c78fdb7caad23f2aecfe84eb61c311f6f92fdd47b66eb11506f3d57d",
+     "msg_id": 32821
+    },
+    {
      "name": "mbx-223 zin.bios&ec.rar",
      "size": 1693674,
      "kind": "bios",
      "rev": "",
      "sha": "04aa789f6edbf020cd90e11c5d179b88b79e834824ab46518f7697ac74cb9983",
-     "msg_id": 32517
+     "msg_id": 32822
     },
     {
      "name": "MBX-223-M960.BIN",
@@ -120290,7 +120585,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "d54c3e9ab74be0889b771129780a2a877e0555fa3893769d4b074085131c09b4",
-     "msg_id": 32518
+     "msg_id": 32823
     },
     {
      "name": "VPCEA3M1E  M971, r1.1 (MBX-223).rar",
@@ -120298,7 +120593,7 @@
      "kind": "bios",
      "rev": "REV 1.1",
      "sha": "583c668205b2b6428638d287164c28a8f9ba8bb89d53c07830440f19446e4d0f",
-     "msg_id": 32519
+     "msg_id": 32824
     }
    ],
    "notes": [
@@ -120307,12 +120602,14 @@
     "Схема ноутбука Sony",
     "BIOS and EC dump",
     "Bios dump",
-    "Working bios dump"
+    "Working bios dump",
+    "BIOS dump with clean ME"
    ],
    "post_ids": [
-    32517,
-    32518,
-    32519
+    32821,
+    32822,
+    32823,
+    32824
    ]
   },
   "SATELLITEA200": {
@@ -131678,25 +131975,36 @@
    ]
   },
   "U56E": {
-   "board": "U56E",
+   "board": "ASUS U56E",
    "models": [
-    "U56E"
+    "U56E",
+    "ASUS U56E"
    ],
    "files": [
+    {
+     "name": "asus_U56E i5 HM65 8572E.rar",
+     "size": 1546937,
+     "kind": "bios",
+     "rev": "",
+     "sha": "572919c67d2f36c1410947bce6e72c5d7068706b4dc7b6e22ed9950e1e7ac5aa",
+     "msg_id": 32814
+    },
     {
      "name": "U56E_RG.pdf",
      "size": 530336,
      "kind": "schematic",
      "rev": "",
      "sha": "b0adcb86408dbaa0b20bfbcdb02dc23f7ebf5b38be9cd85aed67a05df20c7724",
-     "msg_id": 2270
+     "msg_id": 32815
     }
    ],
    "notes": [
-    "Схема ноутбука"
+    "Схема ноутбука",
+    "BIOS dump HM65"
    ],
    "post_ids": [
-    2270
+    32814,
+    32815
    ]
   },
   "N150": {
@@ -131726,16 +132034,25 @@
   "MS16811": {
    "board": "MS-16811",
    "models": [
-    "MSI MS-1681"
+    "MSI MS-1681",
+    "MSI A6200"
    ],
    "files": [
+    {
+     "name": "BIOS_and_EC_of_MSI_A6200_066R_pn.rar",
+     "size": 1540038,
+     "kind": "bios",
+     "rev": "REV 1.1",
+     "sha": "0684149806045280ec462f6602b6f007475f0c9ecaac999b39524f3aeee022a0",
+     "msg_id": 32838
+    },
     {
      "name": "MSI MS16811 scematic.pdf",
      "size": 2023547,
      "kind": "schematic",
      "rev": "",
      "sha": "079bae0d066c925a764b3946a4ca421303278785da6ff2b3d762f895505c2133",
-     "msg_id": 16159
+     "msg_id": 32839
     },
     {
      "name": "MS-16811 REV 0A PDF .rar",
@@ -131743,7 +132060,7 @@
      "kind": "schematic",
      "rev": "REV 0A",
      "sha": "9907ad8b19b6365da44395335719d6ffa36ffb61a06204d89b9d56733769f984",
-     "msg_id": 16160
+     "msg_id": 32840
     },
     {
      "name": "MS-16811 REV 0B PDF .rar",
@@ -131751,7 +132068,7 @@
      "kind": "schematic",
      "rev": "REV 0B",
      "sha": "4e2f1f4170c8a8288f80c46a9b5b6354fa7e840d2353f577d57a73cd48b7400c",
-     "msg_id": 16161
+     "msg_id": 32841
     },
     {
      "name": "MS-16811 REV 1.0 PDF.rar",
@@ -131759,7 +132076,7 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "f8d731263d312f475d9201a2de8503a9babb334ab697e250140bdc74ff6f8e4e",
-     "msg_id": 16162
+     "msg_id": 32842
     },
     {
      "name": "MS-16811 REV 1.1 PDF .rar",
@@ -131767,7 +132084,7 @@
      "kind": "schematic",
      "rev": "REV 1.1",
      "sha": "352f02b63d581073e08b3cf85b14c033134e3f3c17f1baf4c02e5fdb483d8f73",
-     "msg_id": 16163
+     "msg_id": 32843
     },
     {
      "name": "MS-16811 REV 1.1.rar",
@@ -131775,7 +132092,7 @@
      "kind": "schematic",
      "rev": "REV 1.1",
      "sha": "72b3c22dc70244245ca1c7ac0bf9bc806fb5b368d48280786c6941189c3fc616",
-     "msg_id": 16164
+     "msg_id": 32844
     },
     {
      "name": "MS-16811 REV 2.0 PDF .rar",
@@ -131783,7 +132100,7 @@
      "kind": "schematic",
      "rev": "REV 2.0",
      "sha": "9ce9c405c0f4d062e0764b12d936178ddfe1f9dff9f883e326fb0378a8c420fe",
-     "msg_id": 16165
+     "msg_id": 32845
     },
     {
      "name": "MSI MS-16811- R0A.rar",
@@ -131791,23 +132108,25 @@
      "kind": "schematic",
      "rev": "REV R0A",
      "sha": "f8e3d0f8cf8386c09d1c82b0b69f6af1e64d6c8bbe076200c3338fe67cdcd363",
-     "msg_id": 16166
+     "msg_id": 32846
     }
    ],
    "notes": [
     "Схема материнской платы",
     "Схема платы ноутбука",
-    "Схема для MS-16811"
+    "Схема для MS-16811",
+    "BIOS and EC dump"
    ],
    "post_ids": [
-    16159,
-    16160,
-    16161,
-    16162,
-    16163,
-    16164,
-    16165,
-    16166
+    32838,
+    32839,
+    32840,
+    32841,
+    32842,
+    32843,
+    32844,
+    32845,
+    32846
    ]
   },
   "DAY11AMB6E0": {
@@ -135735,7 +136054,8 @@
    "models": [
     "HP Probook 450 G3",
     "ProBook 450 G3",
-    "HP Quanta X63"
+    "HP Quanta X63",
+    "HP ProBook G3"
    ],
    "files": [
     {
@@ -135744,7 +136064,15 @@
      "kind": "bios",
      "rev": "REV H",
      "sha": "11e37988eb5b805fc64ac67353a947b732c7d5b18a9ed8633ddd4908ae0ecd4d",
-     "msg_id": 31861
+     "msg_id": 32745
+    },
+    {
+     "name": "HP Probook G3 DA0X63MB6H1 REVH (i5).rar",
+     "size": 4628213,
+     "kind": "bios",
+     "rev": "REV H",
+     "sha": "c84679fd492d194c2d7f40fa1effe1d6464a84769af969a912299a86a94e75d0",
+     "msg_id": 32746
     },
     {
      "name": "HP Probook 450 G3 DA0X63MB6H1 RevH Quanta X63 r1A.rar",
@@ -135752,7 +136080,7 @@
      "kind": "schematic",
      "rev": "REV H",
      "sha": "232d6ffaffdddad46341917de0ca55dd24705ce5dc1c0271e40aa899e57be89e",
-     "msg_id": 31862
+     "msg_id": 32747
     },
     {
      "name": "HP Probook 450 Quanta X63 boardview.rar",
@@ -135760,7 +136088,7 @@
      "kind": "boardview",
      "rev": "REV 1A",
      "sha": "70280ec4a38c19ef422734c6285be7745e53d7a948705e1e2d54bc5c671a3cf9",
-     "msg_id": 31863
+     "msg_id": 32748
     },
     {
      "name": "HP DA0X63MB6H1 REV H Quanta X63 BOARDVIEW(BDV)(.BRD) .rar",
@@ -135768,20 +136096,22 @@
      "kind": "boardview",
      "rev": "REV H",
      "sha": "ada7d58f76e89ac9befc851f07e258869266a462e31aa106b2a4c2d30f94287a",
-     "msg_id": 31864
+     "msg_id": 32749
     }
    ],
    "notes": [
     "Boardview Quanta X63",
     "Схема платы Quanta X63",
     "Дамп BIOS ноутбука",
-    "Boardview file"
+    "Boardview file",
+    "BIOS dump"
    ],
    "post_ids": [
-    31861,
-    31862,
-    31863,
-    31864
+    32745,
+    32746,
+    32747,
+    32748,
+    32749
    ]
   },
   "4720": {
@@ -142905,12 +143235,28 @@
    ],
    "files": [
     {
+     "name": "Samsung NP350V5C-A01RU - Compal LA-8862P.zip",
+     "size": 3580662,
+     "kind": "bios",
+     "rev": "",
+     "sha": "98fc9c84b48bdeaac04ae76b75d94f98036b65aeb5c5a9c9b3c6fae857ce2297",
+     "msg_id": 32783
+    },
+    {
+     "name": "Samsung NP350v5c-a05ae TESTED OK.rar",
+     "size": 3607411,
+     "kind": "bios",
+     "rev": "",
+     "sha": "676dbe8bb4c6556b52564102913b2185f9f3d6ab6592ea5d717223d816aed378",
+     "msg_id": 32784
+    },
+    {
      "name": "Compal_LA-8862P_QCLA4,5_rev.pdf",
      "size": 1262420,
      "kind": "schematic",
      "rev": "",
      "sha": "4dc1fbcb74731b8fa83edc7efae329d88c8975c501e45e244e944b0491899f1f",
-     "msg_id": 6667
+     "msg_id": 32785
     },
     {
      "name": "Samsung NP350V5X QCLA4QCLA5 LA-8862P schematic.rar",
@@ -142918,7 +143264,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "bfbec95d45c5dc788d3128c01f97e4fef8f9d3ba8b6cbc580090e701b51c6b50",
-     "msg_id": 6668
+     "msg_id": 32786
     },
     {
      "name": "samsung_np350v5c_compal_la_8862p_qcla4_5_eureka_14_15_rev_sch.rar",
@@ -142926,17 +143272,20 @@
      "kind": "schematic",
      "rev": "",
      "sha": "60cce5bedf4bf100b7a10dd05683bec0d172c6db422de6575d755009dd9defb3",
-     "msg_id": 6669
+     "msg_id": 32787
     }
    ],
    "notes": [
     "Принципиальная схема платы",
-    "Схема материнской платы"
+    "Схема материнской платы",
+    "BIOS and EC dump"
    ],
    "post_ids": [
-    6667,
-    6668,
-    6669
+    32783,
+    32784,
+    32785,
+    32786,
+    32787
    ]
   },
   "LA9984P": {
@@ -145895,12 +146244,20 @@
    ],
    "files": [
     {
+     "name": "hp 431 BIOS 01015FY00-600-G BIOS.zip",
+     "size": 1922862,
+     "kind": "bios",
+     "rev": "",
+     "sha": "25447f2def7133eaf76b6a8f35cc70124c06d0c60badddbba6f0a310f2e05941",
+     "msg_id": 32790
+    },
+    {
      "name": "HP 431 01015fy00-600-g CHICAGO HR HPC .rar",
      "size": 558889,
      "kind": "schematic",
      "rev": "",
      "sha": "df7a799af2366c8f046ecd73dbbf15cbcb09006d2c2b5ea21949f836cd3a795a",
-     "msg_id": 3123
+     "msg_id": 32791
     },
     {
      "name": "HP 431 CHICAGO HR HPC 01015FY00-600-G.rar",
@@ -145908,15 +146265,17 @@
      "kind": "schematic",
      "rev": "",
      "sha": "af23aecf3d55a7ae58d41b69cdb96489fc8d1c217ddc9214aaa0642f6aa8fcfd",
-     "msg_id": 3124
+     "msg_id": 32792
     }
    ],
    "notes": [
-    "Схема материнской платы"
+    "Схема материнской платы",
+    "BIOS dump"
    ],
    "post_ids": [
-    3123,
-    3124
+    32790,
+    32791,
+    32792
    ]
   },
   "484CG01011": {
@@ -157974,12 +158333,20 @@
    ],
    "files": [
     {
+     "name": "B50-30-ZIWBO-B1-E0 LA-B102P.zip",
+     "size": 2592306,
+     "kind": "bios",
+     "rev": "",
+     "sha": "2cfa49c45700ca3eaa0658fec960d3b720c0501953202d09bcdc0f0622f89ec8",
+     "msg_id": 32799
+    },
+    {
      "name": "Lenovo B40-30 ZIWB0-B1-E0 LA-B102P REV-1.0 W25Q64F.rar",
      "size": 2577684,
      "kind": "bios",
      "rev": "REV 1.0",
      "sha": "1212fa7886c7955b4ebf0ba7adc3459e2f56cab7e37a4f3209838aec52d2a7c0",
-     "msg_id": 30678
+     "msg_id": 32800
     },
     {
      "name": "Lenovo B50-30=8=LA-B102P_Rev 1.0.zip",
@@ -157987,7 +158354,7 @@
      "kind": "bios",
      "rev": "REV 1.0",
      "sha": "745cad63993e917ec327d254d2972fb6c9d68acd7399da5c12ab0257b5ec3b0a",
-     "msg_id": 30679
+     "msg_id": 32801
     }
    ],
    "notes": [
@@ -157997,8 +158364,9 @@
     "дамп bios ZIWB0-B1-E0 W25Q64"
    ],
    "post_ids": [
-    30678,
-    30679
+    32799,
+    32800,
+    32801
    ]
   },
   "70MXGJX0A03": {
@@ -180358,7 +180726,8 @@
    "board": "LA-A993P",
    "models": [
     "HP 14",
-    "HP 14-r206nx"
+    "HP 14-r206nx",
+    "HP 240 G3"
    ],
    "files": [
     {
@@ -180367,7 +180736,23 @@
      "kind": "bios",
      "rev": "",
      "sha": "6d9282d13e9ce784a9abc6aa60c897c91faf00ed7896adcfca089063dc3048d2",
-     "msg_id": 30776
+     "msg_id": 32847
+    },
+    {
+     "name": "zs040 la-a993p (240-g3 Intel).rar",
+     "size": 4146931,
+     "kind": "bios",
+     "rev": "",
+     "sha": "6c63a9617017add30ed1bccc3e93b6c21e9130cfbc61c8007791eb54db88b487",
+     "msg_id": 32848
+    },
+    {
+     "name": "ZS040 LA-A993P rev.2.0 original.rar",
+     "size": 4154410,
+     "kind": "bios",
+     "rev": "REV 2.0",
+     "sha": "44d8338f2d2b8f24dd13658b8b31b733df2f406c65f0ea2ef17a724714f899a9",
+     "msg_id": 32849
     },
     {
      "name": "HP14 compal_LA-A993P -schematics.rar",
@@ -180375,16 +180760,20 @@
      "kind": "schematic",
      "rev": "",
      "sha": "140c3a922033180edcf7793ceba1fc1891f085ea26387948995cf8a820cd5da0",
-     "msg_id": 30777
+     "msg_id": 32850
     }
    ],
    "notes": [
     "Схема платы Compal",
-    "Дамп BIOS ZS040"
+    "Дамп BIOS ZS040",
+    "BIOS dump",
+    "Original BIOS dump"
    ],
    "post_ids": [
-    30776,
-    30777
+    32847,
+    32848,
+    32849,
+    32850
    ]
   },
   "60NB0DE0": {
@@ -193272,7 +193661,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "5ee1948ab14b3f8566ef12225ce31f59c12d77adb08e13a70dd1c6925d0e6822",
-     "msg_id": 30822
+     "msg_id": 32802
     },
     {
      "name": "g7-2302sf DA0R53MB6E1 REV E.zip",
@@ -193280,7 +193669,15 @@
      "kind": "bios",
      "rev": "REV E",
      "sha": "a7645434d211865fbb20d5b299998f88a54b9dbf72a93c7bc5c1bb7b89b714bf",
-     "msg_id": 30823
+     "msg_id": 32803
+    },
+    {
+     "name": "R53 DA0R53MB6E1 REV E U19 OK.bin",
+     "size": 4194304,
+     "kind": "bios",
+     "rev": "REV E",
+     "sha": "5c12b88959a9ac3e2da7a0c61b49ee4ed68956e1fedb1aa7fe4f40ece1fe40fe",
+     "msg_id": 32804
     },
     {
      "name": "QUANTA R53 REV. 1A (DA0R53MB6E1).rar",
@@ -193288,17 +193685,19 @@
      "kind": "schematic",
      "rev": "REV .1A",
      "sha": "7f09be8af596420321f2155570771407f7496b45389d9e5d886f627a1ab86ddc",
-     "msg_id": 30824
+     "msg_id": 32805
     }
    ],
    "notes": [
     "Схема платы Quanta R53",
-    "Дамп BIOS"
+    "Дамп BIOS",
+    "BIOS dump U19 tested"
    ],
    "post_ids": [
-    30822,
-    30823,
-    30824
+    32802,
+    32803,
+    32804,
+    32805
    ]
   },
   "H67MITX": {
@@ -210083,16 +210482,25 @@
   "P8P67LE": {
    "board": "P8P67-LE",
    "models": [
-    "P8P67 LE"
+    "P8P67 LE",
+    "ASUS P8P67-LE"
    ],
    "files": [
+    {
+     "name": "P8P67-LE-ASUS-3801.ROM",
+     "size": 4194304,
+     "kind": "bios",
+     "rev": "",
+     "sha": "c7768201efcada6b2b54e81e267356249f4618ae82f3ea7aa1a766c61f5f8cdf",
+     "msg_id": 32740
+    },
     {
      "name": "ASUS P8P67 LE REV 1.03W (BOARDVIEW).zip",
      "size": 127605,
      "kind": "boardview",
      "rev": "REV 1",
      "sha": "6936e6e71299f65efae4c32b91731f4329b2e50139bb843fd6268a30478cfbf7",
-     "msg_id": 8472
+     "msg_id": 32741
     },
     {
      "name": "ASUS P8P67 LE REV 3.00 (BOARDVIEW).zip",
@@ -210100,15 +210508,17 @@
      "kind": "boardview",
      "rev": "REV 3.00",
      "sha": "56141c6dfb7d2d00f3c4d6380c9ccf6e38ba3b4e04ee2de24d2751732ed3aa74",
-     "msg_id": 8473
+     "msg_id": 32742
     }
    ],
    "notes": [
-    "Бордвью платы"
+    "Бордвью платы",
+    "BIOS dump"
    ],
    "post_ids": [
-    8472,
-    8473
+    32740,
+    32741,
+    32742
    ]
   },
   "DA0R05MB8D0": {
@@ -213967,19 +214377,29 @@
    ],
    "files": [
     {
+     "name": "Dell_DH57M02-Inspiron 580.BIN",
+     "size": 8388608,
+     "kind": "bios",
+     "rev": "",
+     "sha": "934e76ebb0ff152fe9e0438f1f2df6da6b6870c954e8a2cdad59507f03af1dae",
+     "msg_id": 32834
+    },
+    {
      "name": "Dell Inspiron 580 - Skywalker (DH57M02) rA00 PDF.rar",
      "size": 1228139,
      "kind": "schematic",
      "rev": "REV A00",
      "sha": "f05a360ad194d222982df63348ea8ff3ce786d1e7909213da5f64bb6c2482b37",
-     "msg_id": 8909
+     "msg_id": 32835
     }
    ],
    "notes": [
-    "Схема материнской платы"
+    "Схема материнской платы",
+    "BIOS dump"
    ],
    "post_ids": [
-    8909
+    32834,
+    32835
    ]
   },
   "LAE152P": {
@@ -218510,20 +218930,30 @@
    ],
    "files": [
     {
+     "name": "probook 450 g3 DAX63CMB6C0.rar",
+     "size": 4766700,
+     "kind": "bios",
+     "rev": "",
+     "sha": "af3b2c3854ff588745e13fec75cce2deb9509037574daf5aeca88af46ce96074",
+     "msg_id": 32743
+    },
+    {
      "name": "hp 450 g3 clear me (dax63cmb6c0 rev c) th 6.rar",
      "size": 4583239,
      "kind": "bios",
      "rev": "REV C",
      "sha": "b1b69f3b983a24435f02935e7ce6f8262e6c1c7b90bcb5114f8ca2bdd46f6615",
-     "msg_id": 28973
+     "msg_id": 32744
     }
    ],
    "notes": [
     "Схема",
-    "BIOS dump with clear ME"
+    "BIOS dump with clear ME",
+    "BIOS dump"
    ],
    "post_ids": [
-    28973
+    32743,
+    32744
    ]
   },
   "82001949": {
@@ -219610,16 +220040,25 @@
    "models": [
     "MSI H61M-P21",
     "MSI MS-7680",
-    "MS-7680"
+    "MS-7680",
+    "MSI H61M-P25"
    ],
    "files": [
+    {
+     "name": "msi h61m-p25(b3) ms-7680 ver 5.1(cpu i5 support).bin",
+     "size": 4194304,
+     "kind": "bios",
+     "rev": "REV 5.1",
+     "sha": "85f82023d03c7117c8079a78046924f3605e84d24efbd10c78877c33c0fe41b9",
+     "msg_id": 32756
+    },
     {
      "name": "MSI MS-7680 Rev 2.3 PDF .rar",
      "size": 752052,
      "kind": "schematic",
      "rev": "REV 2.3",
      "sha": "168b572698fbbd6560bd05d30d753bb54f649a9b1bfa0e65f6ebeffe4501f801",
-     "msg_id": 21898
+     "msg_id": 32757
     },
     {
      "name": "MSI MS-7680 LGA1155 Ver 20 PDF .rar",
@@ -219627,7 +220066,7 @@
      "kind": "schematic",
      "rev": "REV 20",
      "sha": "61be86ef9251802c41693b31e647a65946913d3d2f395d095008808349a3976c",
-     "msg_id": 21899
+     "msg_id": 32758
     },
     {
      "name": "MSI MS-7680 Rev 3.1 PDF .rar",
@@ -219635,7 +220074,7 @@
      "kind": "schematic",
      "rev": "REV 3.1",
      "sha": "5dee1567279eac98e8eee004ad2df5319eee4ce70d86b8008cb76807b6654fa1",
-     "msg_id": 21900
+     "msg_id": 32759
     },
     {
      "name": "MSI H61M-P21 (B3) (MS-7680) (REV 3.2) PDF.rar",
@@ -219643,7 +220082,7 @@
      "kind": "schematic",
      "rev": "REV 3.2",
      "sha": "b8ace69e91b61374504dd7d809c7a7dd4bf90997b2aeca387088a627f39de238",
-     "msg_id": 21901
+     "msg_id": 32760
     },
     {
      "name": "MSI H61M-P21 (B3) (MS-7680) (REV 3.2) PDF.rar",
@@ -219651,7 +220090,7 @@
      "kind": "schematic",
      "rev": "REV 3.2",
      "sha": "3c1232d744a58ae351882fdaee3c83495a37b0b1457e31358e6c49b6b48109f7",
-     "msg_id": 21902
+     "msg_id": 32761
     },
     {
      "name": "MSI MS-7680 Rev 4.1 PDF .rar",
@@ -219659,7 +220098,7 @@
      "kind": "schematic",
      "rev": "REV 4.1",
      "sha": "e3311ee528a797460e73138d5f1352f6d74bf46016614347539d3f6502c61ead",
-     "msg_id": 21903
+     "msg_id": 32762
     },
     {
      "name": "MSI MS-7680 Rev 5.2 PDF .rar",
@@ -219667,7 +220106,7 @@
      "kind": "schematic",
      "rev": "REV 5.2",
      "sha": "94f8399a26367aa543c8f6418d56fc34148ce4f403833a25cf1742363cb956d5",
-     "msg_id": 21904
+     "msg_id": 32763
     },
     {
      "name": "MSI MS-7680 Rev6.0.rar",
@@ -219675,7 +220114,7 @@
      "kind": "schematic",
      "rev": "REV 6.0",
      "sha": "86c580230c93225901c63021254f93084b63afc7daaf60dcc41b713dd2a0b459",
-     "msg_id": 21905
+     "msg_id": 32764
     },
     {
      "name": "MSI MS-7680 Rev 7.1 PDF .rar",
@@ -219683,7 +220122,7 @@
      "kind": "schematic",
      "rev": "REV 7.1",
      "sha": "17d7da82b6432b6546c5c782b880af9788c920b55723212c89b478587e1eaa9b",
-     "msg_id": 21906
+     "msg_id": 32765
     },
     {
      "name": "MSI MS-7680 REV 1.0 - (BDV) (.CAD).zip",
@@ -219691,7 +220130,7 @@
      "kind": "boardview",
      "rev": "REV 1.0",
      "sha": "861a9b284f00591b7b5724b03974d9cb5436f7212c497e8a41500342de3834f8",
-     "msg_id": 21907
+     "msg_id": 32766
     },
     {
      "name": "MSI MS-7680 Rev 2.0 (BDV) (.asc).rar",
@@ -219699,7 +220138,7 @@
      "kind": "boardview",
      "rev": "REV 2.0",
      "sha": "4bc1d9d9995185476db60909af93c7f0a7756d304584c4c4b67b69e03289a558",
-     "msg_id": 21908
+     "msg_id": 32767
     },
     {
      "name": "MSI MS-7680 REV 2.0 - BoardView (.ASC).zip",
@@ -219707,7 +220146,7 @@
      "kind": "boardview",
      "rev": "REV 2.0",
      "sha": "0894e1e44e11c546702bd45627cc55fe9a2c6ca909bd3ac95baadd4a9ea45958",
-     "msg_id": 21909
+     "msg_id": 32768
     },
     {
      "name": "MSI MS-7680 REV 2.1 (BDV) (.CAD).zip",
@@ -219715,7 +220154,7 @@
      "kind": "boardview",
      "rev": "REV 2.1",
      "sha": "76b7a4d4cb47dc9a27ce799f52c6bdbc4c259f2fe7bdd063480ba92dc2d1e014",
-     "msg_id": 21910
+     "msg_id": 32769
     },
     {
      "name": "MSI MS-7680 REV 2.11 (BOARDVIEW).zip",
@@ -219723,7 +220162,7 @@
      "kind": "boardview",
      "rev": "REV 2.11",
      "sha": "76c6bd13a5d887beec08593a96f1ec8e3611c2140af657affc2c5053e046cc24",
-     "msg_id": 21911
+     "msg_id": 32770
     },
     {
      "name": "MSI MS-7680 REV 2.2 (BDV) (.CAD).zip",
@@ -219731,7 +220170,7 @@
      "kind": "boardview",
      "rev": "REV 2.2",
      "sha": "8471f259979d10ef7bc9389ade152e2913bfb640d584904de448f053e196fbd9",
-     "msg_id": 21912
+     "msg_id": 32771
     },
     {
      "name": "MSI MS-7680 REV 2.21 (BDV) (.CAD).zip",
@@ -219739,7 +220178,7 @@
      "kind": "boardview",
      "rev": "REV 2.21",
      "sha": "26ba8e1bd3ddc79a9773e8274af0f73b234e58941a76ecd4ec0b300d940c75e2",
-     "msg_id": 21913
+     "msg_id": 32772
     },
     {
      "name": "MSI MS-7680 REV 3.2 (BDV) (.CAD).rar",
@@ -219747,7 +220186,7 @@
      "kind": "boardview",
      "rev": "REV 3.2",
      "sha": "f112b926cacd8f8e5c3fce92650fc30ed028d03e9d051a8bcee5499f8c718c89",
-     "msg_id": 21914
+     "msg_id": 32773
     },
     {
      "name": "MSI MS-7680 Rev 5.1 BOARDVIEW (BDV.)(CAD).zip",
@@ -219755,7 +220194,7 @@
      "kind": "boardview",
      "rev": "REV 5.1",
      "sha": "8e26c5d98ee2f917883435dbc3fb2767716bfb920a9d640c05219d6b21c7f1c3",
-     "msg_id": 21915
+     "msg_id": 32774
     },
     {
      "name": "MS-7680-7.1.cad BDV .zip",
@@ -219763,7 +220202,7 @@
      "kind": "boardview",
      "rev": "REV 7.1",
      "sha": "37cba94a3930d28307422381eefd5ba4e834cf2fdc9e8886ed5cdcd11ddee0e0",
-     "msg_id": 21916
+     "msg_id": 32775
     },
     {
      "name": "MSI MS-7680 Rev 7.1 (BDV) (.CAD).rar",
@@ -219771,7 +220210,7 @@
      "kind": "boardview",
      "rev": "REV 7.1",
      "sha": "f0746f7e96f93207a80ab3a1621f61a19d3a4f9a691c0755c5ae2978a798d66b",
-     "msg_id": 21917
+     "msg_id": 32776
     }
    ],
    "notes": [
@@ -219782,29 +220221,31 @@
     "Boardview для материнской платы",
     "Схема и бордвью",
     "Boardview в формате CAD",
-    "MSI motherboard boardview"
+    "MSI motherboard boardview",
+    "BIOS dump"
    ],
    "post_ids": [
-    21898,
-    21899,
-    21900,
-    21901,
-    21902,
-    21903,
-    21904,
-    21905,
-    21906,
-    21907,
-    21908,
-    21909,
-    21910,
-    21911,
-    21912,
-    21913,
-    21914,
-    21915,
-    21916,
-    21917
+    32756,
+    32757,
+    32758,
+    32759,
+    32760,
+    32761,
+    32762,
+    32763,
+    32764,
+    32765,
+    32766,
+    32767,
+    32768,
+    32769,
+    32770,
+    32771,
+    32772,
+    32773,
+    32774,
+    32775,
+    32776
    ]
   },
   "484KH21011": {
@@ -257718,16 +258159,25 @@
    "board": "DA0V02MB6E0",
    "models": [
     "Dell Vostro 3450",
-    "DELL Inspiron N4110"
+    "DELL Inspiron N4110",
+    "Dell N4110"
    ],
    "files": [
+    {
+     "name": "DELL N4110 DA0V02MB6E0 bios&ec.rar",
+     "size": 2479711,
+     "kind": "bios",
+     "rev": "",
+     "sha": "8542acecf7a2922163ff571f60cd7d6c07c81f736d984656afa1c98ed7a953cf",
+     "msg_id": 32810
+    },
     {
      "name": "DELL_DA0V02MB6E0_DAV02AMB8F0_V02A_V02A_BOARDVIEWBDV_CAD.rar",
      "size": 684245,
      "kind": "boardview",
      "rev": "REV V02A",
      "sha": "206a11464f1d3d204ab06a97dd93511f1199c2c8f621bda8dd3080bb016579cb",
-     "msg_id": 29894
+     "msg_id": 32811
     },
     {
      "name": "DELL_INSPIRON_N4110_DA0V02MB6E0_DAV02AMB8F0_V02A_V02A_BOARDVIEW.rar",
@@ -257735,17 +258185,19 @@
      "kind": "boardview",
      "rev": "REV V02A",
      "sha": "c6fa7ff05c9daee674471cdaeb4e2aed1d7cdc02c3b528b6097f9ef102d97cc6",
-     "msg_id": 29895
+     "msg_id": 32812
     }
    ],
    "notes": [
     "Схема и boardview",
     "Boardview платы Dell DA0V02MB6E0",
-    "Boardview платы DA0V02MB6E0"
+    "Boardview платы DA0V02MB6E0",
+    "BIOS and EC dump"
    ],
    "post_ids": [
-    29894,
-    29895
+    32810,
+    32811,
+    32812
    ]
   },
   "DA0Z8IMBAC0": {
@@ -295390,20 +295842,30 @@
    ],
    "files": [
     {
+     "name": "HP ProBook 6560b W25Q64_20161210_33951.BIN",
+     "size": 8388608,
+     "kind": "bios",
+     "rev": "",
+     "sha": "6b928a90fb21176bee9a913bbcbc06ea758b514e7dea9fc48f5765666e811205",
+     "msg_id": 32808
+    },
+    {
      "name": "ProBook_6560b_Cure_UMA.rar",
      "size": 2488560,
      "kind": "bios",
      "rev": "",
      "sha": "afd6bc667b326e50d1d1bf0466d92c426c372b7ecb5fd7a9782cdf8dc9ea5186",
-     "msg_id": 29115
+     "msg_id": 32809
     }
    ],
    "notes": [
     "Схема материнской платы",
-    "Дамп BIOS UMA"
+    "Дамп BIOS UMA",
+    "BIOS dump W25Q64"
    ],
    "post_ids": [
-    29115
+    32808,
+    32809
    ]
   },
   "H110MADP": {
@@ -310545,14 +311007,23 @@
      "kind": "bios",
      "rev": "",
      "sha": "dacb4154276657cbab36e3aa459d7b7c6cc79e638b7d5977be1d92ff8304b7f7",
-     "msg_id": 27511
+     "msg_id": 32825
+    },
+    {
+     "name": "DELL INSPIRON 5030 PM.rar",
+     "size": 640602,
+     "kind": "bios",
+     "rev": "",
+     "sha": "4e25a766b7b10b6e61dbb457ebfb98850d17c368d38bc281a21c617d28bb4e5a",
+     "msg_id": 32826
     }
    ],
    "notes": [
     "BIOS dump"
    ],
    "post_ids": [
-    27511
+    32825,
+    32826
    ]
   },
   "INSPIRONN5030": {
@@ -318166,7 +318637,15 @@
      "kind": "bios",
      "rev": "",
      "sha": "aff2101e352048379f8f2fe5878eeb2a088c237fdffe64ad51f6bb1eb03c768b",
-     "msg_id": 32571
+     "msg_id": 32779
+    },
+    {
+     "name": "ACER TRAVELMATE 5760 5760G QUANTA ZRJ DA0ZRJMB8C0    m  .rar",
+     "size": 1950913,
+     "kind": "bios",
+     "rev": "",
+     "sha": "c602b8ae3cdcee0968fba178499051afd3697287e95c8d8a5011f92bd3aeaade",
+     "msg_id": 32780
     },
     {
      "name": "QUANTA ZRJ DA0ZRJMB8C0 ACER TRAVELMATE 5760 5760G.rar",
@@ -318174,16 +318653,18 @@
      "kind": "bios",
      "rev": "",
      "sha": "459cea1924827b6844d5c1697d3f1b1a5f83a28184adf46e608884279898df28",
-     "msg_id": 32572
+     "msg_id": 32781
     }
    ],
    "notes": [
     "VGA BIOS dump",
-    "Working bios dump"
+    "Working bios dump",
+    "BIOS dump"
    ],
    "post_ids": [
-    32571,
-    32572
+    32779,
+    32780,
+    32781
    ]
   },
   "CX61": {
@@ -325270,16 +325751,25 @@
    "board": "DAVM8GMB8G0",
    "models": [
     "1088",
-    "Dell Vostro 1088"
+    "Dell Vostro 1088",
+    "Dell 1088"
    ],
    "files": [
+    {
+     "name": "dell 1088-DAVM8GMB8G0_a03.rar",
+     "size": 627564,
+     "kind": "bios",
+     "rev": "REV A03",
+     "sha": "ca5016b321025392d7af76cf7f724caf5abfe50fcde30b12d041e1f373c5df31",
+     "msg_id": 32851
+    },
     {
      "name": "dell-1088_a03-DAVM8GMB8G0.rar",
      "size": 627511,
      "kind": "bios",
      "rev": "REV A03",
      "sha": "f7c7b1ef7f7b8aad7d7941f37408b3f929cb0b1665643a983c3d46c79e4a3988",
-     "msg_id": 30953
+     "msg_id": 32852
     },
     {
      "name": "Dell 1088 DAVM8GMB8G0 VM8G PDF  .rar",
@@ -325287,16 +325777,18 @@
      "kind": "schematic",
      "rev": "",
      "sha": "629f11991802f9e302d72f5373a5ce94cc7bd842a3442004b99c725042b6d2e3",
-     "msg_id": 30954
+     "msg_id": 32853
     }
    ],
    "notes": [
     "Schematic file",
-    "Дамп BIOS"
+    "Дамп BIOS",
+    "BIOS dump"
    ],
    "post_ids": [
-    30953,
-    30954
+    32851,
+    32852,
+    32853
    ]
   },
   "X412DA": {
@@ -349359,6 +349851,520 @@
    "post_ids": [
     32734
    ]
+  },
+  "ELITEBOOK2760P": {
+   "board": "HP EliteBook 2760p",
+   "models": [
+    "HP EliteBook 2760p"
+   ],
+   "files": [
+    {
+     "name": "HP_Elitebook_2760p_f63_REVA_ok.rar",
+     "size": 4960282,
+     "kind": "bios",
+     "rev": "REV A",
+     "sha": "141e35816a80306ee6a299872cb978a879199431757e078f497dd903148577dd",
+     "msg_id": 32735
+    }
+   ],
+   "notes": [
+    "Working BIOS dump"
+   ],
+   "post_ids": [
+    32735
+   ]
+  },
+  "6050A2268301": {
+   "board": "6050A2268301",
+   "models": [
+    "ProBook 4515s"
+   ],
+   "files": [
+    {
+     "name": "ProBook 4515s AMD Inventec 6050A2268301-MB-A03.rar",
+     "size": 1362255,
+     "kind": "bios",
+     "rev": "REV A03",
+     "sha": "aaf15af878004582b9d24f9c239a5816b55d6ade05ebe2aa0f9e52ff33005766",
+     "msg_id": 32736
+    }
+   ],
+   "notes": [
+    "BIOS dump"
+   ],
+   "post_ids": [
+    32736
+   ]
+  },
+  "6050A2252301": {
+   "board": "6050A2252301",
+   "models": [
+    "ProBook 4515s"
+   ],
+   "files": [
+    {
+     "name": "4515s_6050A2252301_mb_A03.rar",
+     "size": 1359069,
+     "kind": "bios",
+     "rev": "REV A03",
+     "sha": "cf0a43cc142574e03c44ab383f7c7c99b0fa777c1f46be18040d0132daff7a52",
+     "msg_id": 32737
+    }
+   ],
+   "notes": [
+    "BIOS dump"
+   ],
+   "post_ids": [
+    32737
+   ]
+  },
+  "PROBOOK4545S": {
+   "board": "ProBook 4545s",
+   "models": [
+    "ProBook 4545s"
+   ],
+   "files": [
+    {
+     "name": "Probook 4545s.rar",
+     "size": 2390778,
+     "kind": "bios",
+     "rev": "",
+     "sha": "130df2378b52830efcd4bd1d0ca176d14ab9a423e892ea6e90f5b132b4bbd458",
+     "msg_id": 32738
+    }
+   ],
+   "notes": [
+    "BIOS dump"
+   ],
+   "post_ids": [
+    32738
+   ]
+  },
+  "01015FY00388G": {
+   "board": "01015FY00-388-G",
+   "models": [
+    "HP 630"
+   ],
+   "files": [
+    {
+     "name": "HP -630 01015FY00-388-G CHICAGO_HR_HPC MV_MB_V1.rar",
+     "size": 2035969,
+     "kind": "bios",
+     "rev": "REV V1",
+     "sha": "9d1f0cdca75a4f2862cb59a03d1fab0a1db4958d11e11a01c1bcf937734d60c8",
+     "msg_id": 32739
+    }
+   ],
+   "notes": [
+    "BIOS dump Chicago HR HPC"
+   ],
+   "post_ids": [
+    32739
+   ]
+  },
+  "PH61AP35": {
+   "board": "PH61A-P35",
+   "models": [
+    "MSI PH61A-P35"
+   ],
+   "files": [
+    {
+     "name": "msi PH61A-P35(B3) .bin",
+     "size": 4194304,
+     "kind": "bios",
+     "rev": "REV B3",
+     "sha": "678ee538246aacc6c2e8d00df7cc397af9588b90d8aec1b3b72e813541eb19c7",
+     "msg_id": 32754
+    }
+   ],
+   "notes": [
+    "BIOS dump"
+   ],
+   "post_ids": [
+    32754
+   ]
+  },
+  "H61MP25": {
+   "board": "H61M-P25",
+   "models": [
+    "MSI H61M-P25"
+   ],
+   "files": [
+    {
+     "name": "msi h61m-p25(b3)  cpu core i3  -3245(ok).bin",
+     "size": 4194304,
+     "kind": "bios",
+     "rev": "REV B3",
+     "sha": "a2749fbf2b7c9884c12ec48d7d8f7c5cf34eda676d8a60700bfc26f3da8bbcf1",
+     "msg_id": 32755
+    }
+   ],
+   "notes": [
+    "BIOS dump tested"
+   ],
+   "post_ids": [
+    32755
+   ]
+  },
+  "EXTENSA4120": {
+   "board": "Acer Extensa 4120",
+   "models": [
+    "Acer Extensa 4120"
+   ],
+   "files": [
+    {
+     "name": "Extensa-4120.rar",
+     "size": 577828,
+     "kind": "bios",
+     "rev": "",
+     "sha": "6aafc135c0f1d0152a7438f27d2498991b6f7a040cd910e6e4ca37b1f0c586cc",
+     "msg_id": 32777
+    }
+   ],
+   "notes": [
+    "BIOS dump"
+   ],
+   "post_ids": [
+    32777
+   ]
+  },
+  "DAQT6AMB8F0": {
+   "board": "DAQT6AMB8F0",
+   "models": [
+    "Pavilion DV5-1040ee"
+   ],
+   "files": [
+    {
+     "name": "DV5-1040ee_F21 DAQT6AMB8F0.zip",
+     "size": 1736663,
+     "kind": "bios",
+     "rev": "",
+     "sha": "958f47b798a7467f589bd406ff991df7ecc2ab67193d6cc88fc1704869f90688",
+     "msg_id": 32778
+    }
+   ],
+   "notes": [
+    "BIOS dump F21"
+   ],
+   "post_ids": [
+    32778
+   ]
+  },
+  "LI946F": {
+   "board": "L-I946F",
+   "models": [],
+   "files": [
+    {
+     "name": "l-i946f rev1.rar",
+     "size": 450781,
+     "kind": "bios",
+     "rev": "REV 1",
+     "sha": "10083be1993b635f0d025ef91da05843615c5d53639ac5ca0c26041c23fcc440",
+     "msg_id": 32782
+    }
+   ],
+   "notes": [
+    "Motherboard BIOS dump"
+   ],
+   "post_ids": [
+    32782
+   ]
+  },
+  "LA8861": {
+   "board": "LA-8861",
+   "models": [
+    "Samsung NP350V5C"
+   ],
+   "files": [
+    {
+     "name": "samsung np350v-la-8861-8862 qcla4.zip",
+     "size": 3612016,
+     "kind": "bios",
+     "rev": "",
+     "sha": "c681cb2110efbe4aa4e4098c4dd4fcb4ad274f44b495f63a9a126920f167de9c",
+     "msg_id": 32788
+    }
+   ],
+   "notes": [
+    "BIOS and EC dump"
+   ],
+   "post_ids": [
+    32788
+   ]
+  },
+  "DABLQMB16B0": {
+   "board": "DABLQMB16B0",
+   "models": [
+    "Toshiba C55-C2052"
+   ],
+   "files": [
+    {
+     "name": "toshiba c55-c2052 board pn dablqmb16b0 rev b.rar",
+     "size": 4381342,
+     "kind": "bios",
+     "rev": "REV B",
+     "sha": "877318e92d0a6a191cb0083a3b66d397561d79fe372836a0f1c02ffc484dde4c",
+     "msg_id": 32789
+    }
+   ],
+   "notes": [
+    "BIOS dump"
+   ],
+   "post_ids": [
+    32789
+   ]
+  },
+  "DA0ZR7MB8D0": {
+   "board": "DA0ZR7MB8D0",
+   "models": [
+    "Acer Aspire 5745"
+   ],
+   "files": [
+    {
+     "name": "Acer aspire 5745 DA0ZR7MB8D0 (ZR7).rar",
+     "size": 1742821,
+     "kind": "bios",
+     "rev": "",
+     "sha": "fda7d45197f3a646d059495f27f0eb35b25f49ad7949b79e49ed642eb99e2122",
+     "msg_id": 32795
+    }
+   ],
+   "notes": [
+    "BIOS dump"
+   ],
+   "post_ids": [
+    32795
+   ]
+  },
+  "PRESARIOCQ61": {
+   "board": "Presario CQ61",
+   "models": [
+    "Presario CQ61"
+   ],
+   "files": [
+    {
+     "name": "QUANTA OP8 CQ61-304SW VER 363FF15.zip",
+     "size": 942181,
+     "kind": "bios",
+     "rev": "",
+     "sha": "63c25d03ac7c040fe1b7ceebf64402ba1c53defb070bc48fd8d3a039ed2e149d",
+     "msg_id": 32796
+    }
+   ],
+   "notes": [
+    "BIOS dump"
+   ],
+   "post_ids": [
+    32796
+   ]
+  },
+  "DOH50A13": {
+   "board": "DOH50A13",
+   "models": [
+    "Dell 7537"
+   ],
+   "files": [
+    {
+     "name": "DELL 7537-DOH50A13-12311-2.zip",
+     "size": 3657497,
+     "kind": "bios",
+     "rev": "",
+     "sha": "58fd4f814fde6b6c017d2616cb6754329d247020d481b79e4098e6832366b121",
+     "msg_id": 32797
+    }
+   ],
+   "notes": [
+    "BIOS dump"
+   ],
+   "post_ids": [
+    32797
+   ]
+  },
+  "LAD102P": {
+   "board": "LA-D102P",
+   "models": [
+    "Lenovo B41-80",
+    "B51-80",
+    "E41-80"
+   ],
+   "files": [
+    {
+     "name": "Lenovo B41-80 LA-D102P Rev 1.0.zip",
+     "size": 4488721,
+     "kind": "bios",
+     "rev": "REV 1.0",
+     "sha": "be8e26be51f6528020125fabdf589a98bae8e0f76a5ac460ccf336e84f341ecc",
+     "msg_id": 32798
+    }
+   ],
+   "notes": [
+    "BIOS and EC dump"
+   ],
+   "post_ids": [
+    32798
+   ]
+  },
+  "P5GCVM": {
+   "board": "P5GC-VM",
+   "models": [
+    "ASUS P5GC-VM"
+   ],
+   "files": [
+    {
+     "name": "P5GC-VM-ASUS-0408.zip",
+     "size": 420909,
+     "kind": "bios",
+     "rev": "",
+     "sha": "77679cb1254bacf5f2d6550b07d84eb558f9e8ebd0ec597dd6c7bcab30af396e",
+     "msg_id": 32806
+    }
+   ],
+   "notes": [
+    "BIOS dump"
+   ],
+   "post_ids": [
+    32806
+   ]
+  },
+  "6565B": {
+   "board": "HP 6565b",
+   "models": [
+    "HP 6565b"
+   ],
+   "files": [
+    {
+     "name": "hp 6565b-mx25l1605d.bin",
+     "size": 2097152,
+     "kind": "bios",
+     "rev": "",
+     "sha": "a43e7ec7ebed9133d7dd30f62f3436ab25bb78a2f931d77f6ab2f6021f1b9e4a",
+     "msg_id": 32807
+    }
+   ],
+   "notes": [
+    "BIOS dump MX25L1605D"
+   ],
+   "post_ids": [
+    32807
+   ]
+  },
+  "MS2264": {
+   "board": "MS2264",
+   "models": [
+    "Acer Aspire 5738",
+    "5338"
+   ],
+   "files": [
+    {
+     "name": "5338_SERIES_MODEL_MS2264_PARTNO.rar",
+     "size": 1146813,
+     "kind": "bios",
+     "rev": "",
+     "sha": "c8a330341a4ffd34362254766f78d0774b74df22ef519ad350fec4014377846e",
+     "msg_id": 32813
+    }
+   ],
+   "notes": [
+    "BIOS dump"
+   ],
+   "post_ids": [
+    32813
+   ]
+  },
+  "MBX241": {
+   "board": "MBX-241",
+   "models": [],
+   "files": [
+    {
+     "name": "MBX-241.zip",
+     "size": 1602084,
+     "kind": "bios",
+     "rev": "",
+     "sha": "f509cac3f45dc48b534d7e5646b74805787c413d68dbf70d2f5bc145cb39abdd",
+     "msg_id": 32816
+    }
+   ],
+   "notes": [
+    "Sony motherboard BIOS dump"
+   ],
+   "post_ids": [
+    32816
+   ]
+  },
+  "ASPIRE6930G": {
+   "board": "Acer Aspire 6930G",
+   "models": [
+    "Acer Aspire 6930G"
+   ],
+   "files": [
+    {
+     "name": "aecr aspire 6930g ZK2_3236(SLIC2.1).BIN.rar",
+     "size": 995434,
+     "kind": "bios",
+     "rev": "",
+     "sha": "71a85f0cf81d0be33ac7c9697995d108096309fdd79cb8d9be727d7d23818025",
+     "msg_id": 32819
+    }
+   ],
+   "notes": [
+    "BIOS dump SLIC 2.1"
+   ],
+   "post_ids": [
+    32819
+   ]
+  },
+  "N148PLUS": {
+   "board": "Samsung N148 Plus",
+   "models": [
+    "Samsung N148 Plus"
+   ],
+   "files": [
+    {
+     "name": "samsung N148 plus bloomington-ddr3.bin",
+     "size": 2097152,
+     "kind": "bios",
+     "rev": "",
+     "sha": "8314eff01805f11f974341e2d06a6d9820c0e61845774f5faf59cad08f4fca28",
+     "msg_id": 32820
+    }
+   ],
+   "notes": [
+    "BIOS dump"
+   ],
+   "post_ids": [
+    32820
+   ]
+  },
+  "6050A2623101": {
+   "board": "6050A2623101",
+   "models": [
+    "Toshiba C50-A628"
+   ],
+   "files": [
+    {
+     "name": "Toshiba C50-A628 PSCJGV DB10BM-6050A2623101-MB-A02 4.rar",
+     "size": 2841401,
+     "kind": "bios",
+     "rev": "REV A02",
+     "sha": "e5356c19e9899894aef6710bb23f4c9b28c8fb49e21967814aa734e304e393ba",
+     "msg_id": 32836
+    },
+    {
+     "name": "Toshiba C50-A628 PSCJGV DB10BM-6050A2623101-MB-A02 4.rar",
+     "size": 2841330,
+     "kind": "bios",
+     "rev": "REV A02",
+     "sha": "c51510cea778466fa798328f6c15b5a74691b43b2dc6fa97a93be904f0f9e913",
+     "msg_id": 32837
+    }
+   ],
+   "notes": [
+    "BIOS dump"
+   ],
+   "post_ids": [
+    32836,
+    32837
+   ]
   }
  },
  "unsorted": [
@@ -356346,6 +357352,16 @@
    "channel": "schematicslaptop",
    "msg_id": 18523,
    "name": "photo_18523.jpg"
+  },
+  {
+   "channel": "biosarchive",
+   "msg_id": 3928,
+   "name": "HP 630 Clear ME.rar"
+  },
+  {
+   "channel": "biosarchive",
+   "msg_id": 3936,
+   "name": "g62-a10se.rar"
   }
  ],
  "fails": {
