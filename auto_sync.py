@@ -60,8 +60,12 @@ GEMINI_API_KEY = require_str_env("GEMINI_API_KEY")
 DEFAULT_GEMINI_MODELS = [
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite",
-    "gemini-3.6-flash",
+    "gemini-3.8-flash",
     "gemini-3.7-flash",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash",
+    "gemini-2.5-flash-lite",
+    "gemini-2.5-flash",
 ]
 
 TARGET_CHANNEL_ID = require_int_env("TARGET_CHANNEL_ID", -1005684382147)
@@ -70,7 +74,7 @@ MAX_MESSAGES_PER_RUN = require_int_env("MAX_MESSAGES_PER_RUN", 300)
 MAX_RUNTIME_MIN = require_float_env("MAX_RUNTIME_MIN", 24.0)
 FULL_HASH_MB = require_int_env("FULL_HASH_MB", 64)            # до этого размера хэш по всему содержимому
 AI_TIMEOUT = require_int_env("AI_TIMEOUT", 60)                # сек на один HTTP-ответ Gemini
-MAX_AI_ATTEMPTS = require_int_env("MAX_AI_ATTEMPTS", 12)      # попыток на один запрос по кругу моделей
+MAX_AI_ATTEMPTS = require_int_env("MAX_AI_ATTEMPTS", 16)      # попыток на один запрос по кругу моделей
 AI_MIN_INTERVAL = require_float_env("AI_MIN_INTERVAL", 3.5)   # мин. пауза между успешными запросами (сек)
 CLEANUP_MODE = require_str_env("CLEANUP_MODE", "off").lower() # off | dry | apply
 ORPHAN_SCAN = require_int_env("ORPHAN_SCAN", 2000)
@@ -181,7 +185,7 @@ def discover_gemini_models() -> list[str]:
             timeout=(10, 20),
         )
         if r.status_code == 200:
-            skip_words = ("image", "tts", "live", "transcribe", "embedding", "omni", "2.0", "2.5", "pro", "neon", "carbon", "argon")
+            skip_words = ("image", "tts", "live", "transcribe", "embedding", "omni", "2.0", "pro", "neon", "carbon", "argon")
             allow_words = ("flash-lite", "flash")
             for m in r.json().get("models") or []:
                 methods = m.get("supportedGenerationMethods") or []
@@ -196,7 +200,7 @@ def discover_gemini_models() -> list[str]:
         log(f"Не удалось получить список моделей у Google ({type(e).__name__}), беру встроенный список")
 
     merged: list[str] = []
-    for m in discovered + DEFAULT_GEMINI_MODELS:
+    for m in DEFAULT_GEMINI_MODELS + discovered:
         if m not in merged:
             merged.append(m)
     merged.sort(key=lambda x: (0 if "flash-lite" in x else 1))
