@@ -2,7 +2,7 @@
  "last_ids": {
   "BIOSARCHIVE_PHOTOS": 582,
   "videocard_notebook_resistance": 477,
-  "biosarchive": 11821,
+  "biosarchive": 11880,
   "schematicslaptop": 18755
  },
  "files": {
@@ -95489,6 +95489,206 @@
   "3081a0d6e898864cffe898a162769f6d912068c35a789615905f566ffd3f4613": {
    "board": "PCG71211W",
    "name": "SONGY MODEL PCG-71211W i3 N50.rar"
+  },
+  "099f07ddc0a23cd3bb7e5d38ce1381c1ed119ec8c7b21207b45f712e4463e23f": {
+   "board": "MBX250",
+   "name": "sony i5 MBX-250(Z40HR MB).rar"
+  },
+  "cb3a265d7129cd66680e4bae68157e66a7fb3d661591ade3c5bea988c90a5074": {
+   "board": "MBX177",
+   "name": "SONY CR MBX-177.rar"
+  },
+  "bb7d36d72bf0411ab9c1e45f55181a71eca1bd98909f5b3d6187e8300076f7b6": {
+   "board": "MBX177",
+   "name": "Sony Vaio VGN-CR MBX-177.rar"
+  },
+  "f8a4532c5ab12470529384e2dec9dd4b3ce07f3fd69cb08dac3cd3049b50a0fe": {
+   "board": "H61ME",
+   "name": "H61M-E-ASUS-1303 8MB .zip"
+  },
+  "d95a67b1f99ff8095e9f7f20d59ef2903aeeb992a7923fca2710fd8acc6f3d41": {
+   "board": "H61H2A2",
+   "name": "ecs-h61h2-a2-deluxe-v10-bios 2MB.rar"
+  },
+  "a71231fcb762331c3721ce5a00ca36a9128aeca752b85f3952359ecfecece84c": {
+   "board": "H61H2A2",
+   "name": "ECS H61H2-A2 Deluxe_W_A7B6h 8MB.zip"
+  },
+  "4d67459a8101294f1b4447a0c98806df94487abdf76d0436a1896ae3433c957f": {
+   "board": "H61H2M2",
+   "name": "H61H2-M2 VER_1_0 4MB .rar"
+  },
+  "da8f959e736d7dcee730869b8f37125f8ebeb9ba6e725b97cb5ccf871eb77926": {
+   "board": "H61H2A1",
+   "name": "h61h2-a1.0. 4MB.zip"
+  },
+  "358010edfd9ed04f2f48e3dfa0806092b54d29483e072c77b591c916966199a5": {
+   "board": "TPLINKTLWA7210N",
+   "name": "dmp TP-link 7210n v2.rar"
+  },
+  "5e745a798ae05074b25a71e9c9cbf66c41dde293d59cf625ecbe10698b75c548": {
+   "board": "6050A3156701",
+   "name": "HP_x360_14m_dw0023dx_laika_6050a3156701_mb_a01_a1_08774_LAIKA_6050A3156701.rar"
+  },
+  "55431d871aa333d6cd9da626c846ec275f2311c7bf9a8af8705d486ed63f7a6a": {
+   "board": "K550JK",
+   "name": "Asus K550JK Bios-Ver 303.zip"
+  },
+  "7fb8990cd05b80fc920f1aa0ad79259fa0cfea8c21db7ceee2c80c1c160e4da1": {
+   "board": "ROGSTRIXG531GT",
+   "name": "Asus Rog Strix G531GT.rar"
+  },
+  "b809d1eae1f8a83f667f9842ea17978aa0c22c7b2f8c33e47021a8fd30fc3967": {
+   "board": "LAD312P",
+   "name": "Dell Latitude 7370 (LA-D312P Rev. 3.0) w25q128bv.rar"
+  },
+  "5df08c616c9b0480429cf0631370b3737116b10b281c4d9abd950e83d70ec8d1": {
+   "board": "DAN91AMB6D0",
+   "name": "HP All-in-One 20 DAN91AMB6D0 .rar"
+  },
+  "71c3e2c331c6adb9f124e3bd0320afeef05aae626b1c769606aea9cf1845c1e6": {
+   "board": "LAD871P",
+   "name": "DELL inspiron 14-5468 BAL60 LA-D871P Rev 1.0(A00) BIOS.rar"
+  },
+  "6f65206af13ea6cabb2e6e54bb14f7cb4c75993b523640ccf6fb60d935834f91": {
+   "board": "6050A2371701",
+   "name": "HP DM4I3PM-4 6050A2371701-MB-A01.zip"
+  },
+  "ec527d86ba43ede87c4cd659dede36392f0429b509a27dcd865682b9dca7aeb8": {
+   "board": "11282SB",
+   "name": "Dell inprision 3420 DV14 MLK DIS MB  11282-SB WINBOND 25Q64.rar"
+  },
+  "664dd27c8dcf93e3ff019f44ff6c6ae0cfb3b2972336d4c4adef113d82e33706": {
+   "board": "NMB191",
+   "name": "Lenovo Y520-15IKBN Model 80WK DY512 NM-B191 Rev.1.0.rar"
+  },
+  "0012826a9bf43c025db76288394d840c067a64fd143990095ec6279d00a9b101": {
+   "board": "NMB191",
+   "name": "Lenovo_Legion_Y520_15IKBN_Model_80WK_DY512_NM_B191_Rev_1_0.rar"
+  },
+  "f7e959157a3bd6a530831c378828a875d3a8c15b96d12c8e3193b5b814d2b6ea": {
+   "board": "H57D01",
+   "name": "H57D01, H57D01-1.0-8EKS3H 978A1014.ROM.zip"
+  },
+  "256e346c17e26c4ed9e6372b10e13d8a96fb13c57a7eaa184e70facf4c844ba1": {
+   "board": "H57D01",
+   "name": "AX3900 H57D01 1.0.zip"
+  },
+  "669389ace18efbd2cc39ba13f8deda5e8cff4eb120f5013b7d0988aa445c8318": {
+   "board": "A960MM3",
+   "name": "ECS A960M-M3 V1.0 .rar"
+  },
+  "407782616e138a0b6c25c984f516b29d30f658300c68492182ec1e8b77f2bf46": {
+   "board": "A960MMV",
+   "name": "A960M-MV.rar"
+  },
+  "e31f7051212c1567f283525e9ddd98257288c9a6f9d5a846384e8d547050787f": {
+   "board": "SATELLITEC850",
+   "name": "toshiba_satellite_c850_b3k_plf_plr_csf_csr_dsc_rev_2_1_read_ok.rar"
+  },
+  "b16fef6340ba88ac659a2c669b996e5fd508dda7593d86e0e923d2807184c6c8": {
+   "board": "LA7912P",
+   "name": "ACER E1-531 Q5WV1 LA-7912P ( Intel HM70).rar"
+  },
+  "65476d9766154a038ce475ea2eb1dc44195b6b66f66db53db80cf05921dca536": {
+   "board": "B85MEDASH",
+   "name": "ASUS B85M-E-DASH.zip"
+  },
+  "41cceb2eb3d3dcd84d32fe6dd7fd15bf1ee827276467854526b686880b7ec2f5": {
+   "board": "LA8241P",
+   "name": "QCL00 la-8241p rev 1.0(A00) BIOS & EC.rar"
+  },
+  "00b63e7010d19ca03fe8de0fac89c5eb133ab7da692cf5952a31493ae3528412": {
+   "board": "LA8241P",
+   "name": "dell 7520 la-8241p bios(I5 kb9012qf a3 amd 216-0834065).rar"
+  },
+  "6f9a2bdb0f5a4c3968f9d16f68a5561a2ac62979dccbd85f75f8f9cc0c6083fd": {
+   "board": "X550VX",
+   "name": "ASUS X550VX ME_CLEAN.zip"
+  },
+  "41e98f08ee07878d9a70f777f3641a44b15c7492c721ce594f540604ebe14f97": {
+   "board": "LAG07DP",
+   "name": "HP EPK50 LA-G07DP .rar"
+  },
+  "adf0637c20ab0ec219df8715f67cba39dfe097a8a9c2e71a090735f1e5902d37": {
+   "board": "GAH81MDS2V",
+   "name": "GA-H81M-DS2V (rev. 2.0).rar"
+  },
+  "108f71bccbf0dcc68b77ab620459d1831acbb0ef7bef5d971c13daf5e404bdd7": {
+   "board": "GAH81MDS2V",
+   "name": "GA-H81M-DS2V (rev. 1.0).rar"
+  },
+  "7328c86d959e15969999800045bf587eabb4117e31e120f53c779107c099f9cd": {
+   "board": "G700",
+   "name": "Lenovo G700 -G700 SJTNV IT8528E Pegatron Bambi - Rev 2.1.rar"
+  },
+  "5d1749d09be8acd1c1bf7868710d0a70b49807bdb85bacfb1d4847a859a59819": {
+   "board": "PCG4121L",
+   "name": "PCG-4121L CORE I3 ATI GRAPHICS ONBOARD CPU.rar"
+  },
+  "fa64b9968a660de2b8a2875b3e9f48344bcbe827c10c46eb460226e6427d2b45": {
+   "board": "POG61212W",
+   "name": "SONY VPCEA23EN MODEL POG-61212W INTEL CORE I3.rar"
+  },
+  "ce4f981aa1909e502b9e3fe1b0d7213510b09ec682aa32ed62642295e27e43a1": {
+   "board": "MBX266",
+   "name": "SONY SVE15 MBX-266.rar"
+  },
+  "da7a70592f69cd1ec65a2038bd1e0e397a0db0803ae26fef3b50e4e70903e688": {
+   "board": "MBX236",
+   "name": "sony mbx-236 I7 2_U_2.rar"
+  },
+  "790edf0765d1de6ce08b91542800aaca125f77c7194ff20e95b8c11e4bfecb35": {
+   "board": "MBX218",
+   "name": "SONY MBX-218.rar"
+  },
+  "86e474fe92905ec53f0d6b4c36888a2948cba5cad18171aa5bdc29207e1b6a57": {
+   "board": "SVF142C29L",
+   "name": "MODEL SVF142C29L INTEL CORE I3 CONE CPU.rar"
+  },
+  "0176ea03bb92d4455709d354eaf33489936a89af6fc33c443254bb7eb28be8ef": {
+   "board": "PCG21313M",
+   "name": "sony mini PCG_21313M.rar"
+  },
+  "7d950fc6e9afe68618a95261786e36451647b519a973421f930d4beb02a15e64": {
+   "board": "MBX226",
+   "name": "MBX_226_SONY_VAIO_VPCCW2S1E_1P_009B501_8011_M9A0_Main_Board_MBX.rar"
+  },
+  "70930221afd3017a597425b13cbcfdf9e11e6ea09011cf2d9998e2fa664e871f": {
+   "board": "MS13911",
+   "name": "NEC PC-LZ750MSS MS-13911 ver：1.1​.rar"
+  },
+  "1a38f313cbb2a8cc4783a73509e69659827abcca9f9c6b0551442ca89d911518": {
+   "board": "5800A6M62N0P00",
+   "name": "DUMP IRISsat led 39e36  5800-a6m62n-0p00 (BL OFF).zip"
+  },
+  "05d31b4a7e1e29b80079cca9a795f795930114927879c492d0ba4257f55512fc": {
+   "board": "5800A6M62N0P00",
+   "name": "DUMP IRISsat led 39e36  5800-a6m62n-0p00.zip"
+  },
+  "82bfeedbab95c34c9e82fb24001391e734752aa365f966aff261e8b8861bb965": {
+   "board": "5800A6M88GOP10",
+   "name": "DUMP irissat led 40e510s 5800-a6m88g-op10   v00.00 (24C64).zip"
+  },
+  "4ff775bab35711fe7a478ca7ac1b1da9c1cda4c3091bc45aac72ffdb199a8ca1": {
+   "board": "5800A6M6300P10",
+   "name": "DUMP IRISsat led 42E68 5800-A6M630-0P10ver00.01_T420HVNO4.5.zip"
+  },
+  "a1750e512ac37d541493f25401f0bebb2aff5f29b03020aa9bf16653ab15777c": {
+   "board": "5800A6M70EOP30",
+   "name": "DUMP IRISSAT LED 43E4600 5800-A6M70E-OP30.zip"
+  },
+  "afc3e24f106b4f81e0410024fe93a3203f3d0a797bb60e832617da139c614d0d": {
+   "board": "CV9202HU",
+   "name": "DUMP IRISsat led les32z58 cv9202h-u reboot.zip"
+  },
+  "047f5d7e714b5e5df6e834eba7a2121ea38e257d8bc016d63895ec94e059ad49": {
+   "board": "IRISSAT29E80",
+   "name": "Dump led iris sat 29e80.rar"
+  },
+  "ece0901a612fac90c1cac444fe4f8924072bc6e08ad8cc15832f9e2ee48ab2b4": {
+   "board": "IRIS32K08",
+   "name": "Dump TV  Lcd iris 32k08 EN25Q64.rar"
   }
  },
  "doc_ids": {
@@ -121982,7 +122182,58 @@
   "5972284992980519100": "a3221ed17922e72add47bb5fda7a2a9b0d0cfe7d8abe3af0ccdaebea53fc09b3",
   "5972284992980519101": "09b730c333b8545dac0ba90ce0e87f4d6f821920ab6f7407966f972dbc9fc2e2",
   "5972284992980519102": "526b4b8eb604880ee95f0d4d45498f4b26469410ba90e92772b50628ef38c5e0",
-  "5972284992980519103": "3081a0d6e898864cffe898a162769f6d912068c35a789615905f566ffd3f4613"
+  "5972284992980519103": "3081a0d6e898864cffe898a162769f6d912068c35a789615905f566ffd3f4613",
+  "5972284992980519114": "d95a67b1f99ff8095e9f7f20d59ef2903aeeb992a7923fca2710fd8acc6f3d41",
+  "5972284992980519104": "099f07ddc0a23cd3bb7e5d38ce1381c1ed119ec8c7b21207b45f712e4463e23f",
+  "5972284992980519105": "cb3a265d7129cd66680e4bae68157e66a7fb3d661591ade3c5bea988c90a5074",
+  "5981211657303492583": "bb7d36d72bf0411ab9c1e45f55181a71eca1bd98909f5b3d6187e8300076f7b6",
+  "5972284992980519109": "f8a4532c5ab12470529384e2dec9dd4b3ce07f3fd69cb08dac3cd3049b50a0fe",
+  "5972284992980519110": "d95a67b1f99ff8095e9f7f20d59ef2903aeeb992a7923fca2710fd8acc6f3d41",
+  "5972284992980519115": "a71231fcb762331c3721ce5a00ca36a9128aeca752b85f3952359ecfecece84c",
+  "5972284992980519111": "4d67459a8101294f1b4447a0c98806df94487abdf76d0436a1896ae3433c957f",
+  "5972284992980519116": "da8f959e736d7dcee730869b8f37125f8ebeb9ba6e725b97cb5ccf871eb77926",
+  "5972284992980519118": "358010edfd9ed04f2f48e3dfa0806092b54d29483e072c77b591c916966199a5",
+  "5972284992980519120": "5e745a798ae05074b25a71e9c9cbf66c41dde293d59cf625ecbe10698b75c548",
+  "5972284992980519121": "55431d871aa333d6cd9da626c846ec275f2311c7bf9a8af8705d486ed63f7a6a",
+  "5978796932200400964": "7fb8990cd05b80fc920f1aa0ad79259fa0cfea8c21db7ceee2c80c1c160e4da1",
+  "5978796932200400966": "b809d1eae1f8a83f667f9842ea17978aa0c22c7b2f8c33e47021a8fd30fc3967",
+  "5978796932200400967": "5df08c616c9b0480429cf0631370b3737116b10b281c4d9abd950e83d70ec8d1",
+  "5978796932200400968": "71c3e2c331c6adb9f124e3bd0320afeef05aae626b1c769606aea9cf1845c1e6",
+  "5978796932200400969": "6f65206af13ea6cabb2e6e54bb14f7cb4c75993b523640ccf6fb60d935834f91",
+  "5978796932200400970": "ec527d86ba43ede87c4cd659dede36392f0429b509a27dcd865682b9dca7aeb8",
+  "5978796932200400974": "664dd27c8dcf93e3ff019f44ff6c6ae0cfb3b2972336d4c4adef113d82e33706",
+  "5978796932200400975": "0012826a9bf43c025db76288394d840c067a64fd143990095ec6279d00a9b101",
+  "5978796932200401040": "f7e959157a3bd6a530831c378828a875d3a8c15b96d12c8e3193b5b814d2b6ea",
+  "5978796932200401041": "256e346c17e26c4ed9e6372b10e13d8a96fb13c57a7eaa184e70facf4c844ba1",
+  "5978796932200401043": "669389ace18efbd2cc39ba13f8deda5e8cff4eb120f5013b7d0988aa445c8318",
+  "5978796932200401044": "407782616e138a0b6c25c984f516b29d30f658300c68492182ec1e8b77f2bf46",
+  "5978796932200401091": "e31f7051212c1567f283525e9ddd98257288c9a6f9d5a846384e8d547050787f",
+  "5978796932200401092": "b16fef6340ba88ac659a2c669b996e5fd508dda7593d86e0e923d2807184c6c8",
+  "5978796932200401094": "65476d9766154a038ce475ea2eb1dc44195b6b66f66db53db80cf05921dca536",
+  "5981211657303492537": "41cceb2eb3d3dcd84d32fe6dd7fd15bf1ee827276467854526b686880b7ec2f5",
+  "5981211657303492538": "00b63e7010d19ca03fe8de0fac89c5eb133ab7da692cf5952a31493ae3528412",
+  "5981211657303492539": "6f9a2bdb0f5a4c3968f9d16f68a5561a2ac62979dccbd85f75f8f9cc0c6083fd",
+  "5981211657303492542": "41e98f08ee07878d9a70f777f3641a44b15c7492c721ce594f540604ebe14f97",
+  "5981211657303492546": "adf0637c20ab0ec219df8715f67cba39dfe097a8a9c2e71a090735f1e5902d37",
+  "5981211657303492547": "108f71bccbf0dcc68b77ab620459d1831acbb0ef7bef5d971c13daf5e404bdd7",
+  "5981211657303492553": "7328c86d959e15969999800045bf587eabb4117e31e120f53c779107c099f9cd",
+  "5981211657303492582": "5d1749d09be8acd1c1bf7868710d0a70b49807bdb85bacfb1d4847a859a59819",
+  "5981211657303492584": "fa64b9968a660de2b8a2875b3e9f48344bcbe827c10c46eb460226e6427d2b45",
+  "5981211657303492585": "ce4f981aa1909e502b9e3fe1b0d7213510b09ec682aa32ed62642295e27e43a1",
+  "5981211657303492586": "da7a70592f69cd1ec65a2038bd1e0e397a0db0803ae26fef3b50e4e70903e688",
+  "5981211657303492587": "790edf0765d1de6ce08b91542800aaca125f77c7194ff20e95b8c11e4bfecb35",
+  "5981211657303492588": "86e474fe92905ec53f0d6b4c36888a2948cba5cad18171aa5bdc29207e1b6a57",
+  "5981211657303492589": "0176ea03bb92d4455709d354eaf33489936a89af6fc33c443254bb7eb28be8ef",
+  "5981211657303492590": "7d950fc6e9afe68618a95261786e36451647b519a973421f930d4beb02a15e64",
+  "5981211657303492619": "70930221afd3017a597425b13cbcfdf9e11e6ea09011cf2d9998e2fa664e871f",
+  "5981211657303492638": "1a38f313cbb2a8cc4783a73509e69659827abcca9f9c6b0551442ca89d911518",
+  "5981211657303492640": "05d31b4a7e1e29b80079cca9a795f795930114927879c492d0ba4257f55512fc",
+  "5981211657303492641": "82bfeedbab95c34c9e82fb24001391e734752aa365f966aff261e8b8861bb965",
+  "5981211657303492642": "4ff775bab35711fe7a478ca7ac1b1da9c1cda4c3091bc45aac72ffdb199a8ca1",
+  "5981211657303492643": "a1750e512ac37d541493f25401f0bebb2aff5f29b03020aa9bf16653ab15777c",
+  "5981211657303492646": "afc3e24f106b4f81e0410024fe93a3203f3d0a797bb60e832617da139c614d0d",
+  "5981211657303492647": "047f5d7e714b5e5df6e834eba7a2121ea38e257d8bc016d63895ec94e059ad49",
+  "5981211657303492650": "ece0901a612fac90c1cac444fe4f8924072bc6e08ad8cc15832f9e2ee48ab2b4"
  },
  "boards": {
   "NMA331": {
@@ -123259,7 +123510,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "4942c220296b48cfe8e117b6f5cc554f76e7b5eb02157ef95a43fbffc40e49d7",
-     "msg_id": 47223
+     "msg_id": 52337
     },
     {
      "name": "HP Pavilion DM4-1160us 6050A2371701.rar",
@@ -123267,7 +123518,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "237674e20e77683ae99053649db43c859af9be0244e38463d2a54e85d4941edc",
-     "msg_id": 47224
+     "msg_id": 52338
     },
     {
      "name": "NT HP DM4 6050a2371701.zip",
@@ -123275,7 +123526,15 @@
      "kind": "bios",
      "rev": "",
      "sha": "27bd6dbffc6f9259cb444a209d862ec9a0c9d8f9f72cdc6cd767b7f34bdeb927",
-     "msg_id": 47225
+     "msg_id": 52339
+    },
+    {
+     "name": "HP DM4I3PM-4 6050A2371701-MB-A01.zip",
+     "size": 2681315,
+     "kind": "bios",
+     "rev": "REV A01",
+     "sha": "6f65206af13ea6cabb2e6e54bb14f7cb4c75993b523640ccf6fb60d935834f91",
+     "msg_id": 52340
     },
     {
      "name": "NT HP DM4 6050a2371701-mb-a01.zip",
@@ -123283,14 +123542,15 @@
      "kind": "bios",
      "rev": "REV A01",
      "sha": "92992e453b7ec97e2b2354929fbb12931209e3224c6ec36de78baa3b0c91f9d7",
-     "msg_id": 47226
+     "msg_id": 52341
     }
    ],
    "post_ids": [
-    47223,
-    47224,
-    47225,
-    47226
+    52337,
+    52338,
+    52339,
+    52340,
+    52341
    ]
   },
   "6050A2466401": {
@@ -124691,7 +124951,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "31442ce73e94ba99af0b0615412e7c98f865227b8ba57d5e37c290ae4eb49f92",
-     "msg_id": 35912
+     "msg_id": 52424
     },
     {
      "name": "MBX-266 CLear ME region-HM76.bin.rar",
@@ -124699,7 +124959,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "01955a2668b4192665265ee21079b937f11890be2d90cf877c2ea21ef060c75e",
-     "msg_id": 35913
+     "msg_id": 52425
     },
     {
      "name": "mbx-266 z50cr_npce 885paodx_slj8e.rar",
@@ -124707,7 +124967,15 @@
      "kind": "bios",
      "rev": "",
      "sha": "b619da1c7ad1d6a4970afe63417080c9edd24744d6635fdcf556679eab8f80fd",
-     "msg_id": 35914
+     "msg_id": 52426
+    },
+    {
+     "name": "SONY SVE15 MBX-266.rar",
+     "size": 4329000,
+     "kind": "bios",
+     "rev": "",
+     "sha": "ce4f981aa1909e502b9e3fe1b0d7213510b09ec682aa32ed62642295e27e43a1",
+     "msg_id": 52427
     },
     {
      "name": "Sony Vaio SVE115a11w=8=MBX-266 GPU 216-0833002.zip",
@@ -124715,7 +124983,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "d5ac32e96d769704179b5473902fe93f19d84fb74bb105d48c28d55073258d58",
-     "msg_id": 35915
+     "msg_id": 52428
     },
     {
      "name": "Sony Vaio SVE115a11w=8=MBX-266 GPU 216-0833002.zip",
@@ -124723,15 +124991,16 @@
      "kind": "bios",
      "rev": "",
      "sha": "32aa07b0244e5cf590e8230b434b24269f5c9d218a6bba5ab5bd28e19a7cfd82",
-     "msg_id": 35916
+     "msg_id": 52429
     }
    ],
    "post_ids": [
-    35912,
-    35913,
-    35914,
-    35915,
-    35916
+    52424,
+    52425,
+    52426,
+    52427,
+    52428,
+    52429
    ]
   },
   "NMC221": {
@@ -132799,7 +133068,15 @@
      "kind": "bios",
      "rev": "",
      "sha": "070f4c145f9ddc769fc2b21b947b2c1b8cb95a5fdec13a140e111c331b6af662",
-     "msg_id": 51771
+     "msg_id": 52432
+    },
+    {
+     "name": "SONY MBX-218.rar",
+     "size": 903991,
+     "kind": "bios",
+     "rev": "",
+     "sha": "790edf0765d1de6ce08b91542800aaca125f77c7194ff20e95b8c11e4bfecb35",
+     "msg_id": 52433
     },
     {
      "name": "sony_vaio_vgn-nw20ef_mbx-218_m851_bios.bin",
@@ -132808,7 +133085,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "chan-267-2097152",
-     "msg_id": 51772
+     "msg_id": 52434
     },
     {
      "name": "sony_vaio_vgn-nw20ef_mbx-218_m851_bios.rar",
@@ -132816,7 +133093,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "2b022a4dfa946f4449d50a7aa091aef10d478e23c16a660db96a3d00c1d268a3",
-     "msg_id": 51773
+     "msg_id": 52435
     },
     {
      "name": "SONY VGN-NW35E MBX-218 MBX-205 M851-1-01 INTEL DIS PDF .rar",
@@ -132824,14 +133101,15 @@
      "kind": "schematic",
      "rev": "",
      "sha": "c930f531d2ec6e4583322e5edbc90377b8b43fb486a4ad9fd4391170885170cd",
-     "msg_id": 51774
+     "msg_id": 52436
     }
    ],
    "post_ids": [
-    51771,
-    51772,
-    51773,
-    51774
+    52432,
+    52433,
+    52434,
+    52435,
+    52436
    ]
   },
   "N550JV": {
@@ -133642,7 +133920,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "a193f707cd5e4d954e4db5c637226a157a9d9d8494a5d618b6bb879ced83a27d",
-     "msg_id": 41728
+     "msg_id": 52359
     },
     {
      "name": "Acer Aspire E1-531 LA-7912P-takhti-me region.rar",
@@ -133650,7 +133928,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "a8c0d48504d8c0b555c68fefb87fc317b41c18d388ad7841dd555255de57dc4a",
-     "msg_id": 41729
+     "msg_id": 52360
     },
     {
      "name": "Acer Aspire E1-531 LA-7912P.bin",
@@ -133658,7 +133936,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "15f43fac7b00e50f4a8e7f12f9fc41dc8bfee4c81012399c2ce081003fe37011",
-     "msg_id": 41730
+     "msg_id": 52361
     },
     {
      "name": "Acer Aspire E1-571 LA-7912P.BIN",
@@ -133666,7 +133944,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "fdebff54266636dd75477f6878c784406e1ff1881ce8a7a0b94a1895e82d9fb3",
-     "msg_id": 41731
+     "msg_id": 52362
     },
     {
      "name": "ACER E1-531  LA-7912P pch_Clear me.bin.rar",
@@ -133674,7 +133952,15 @@
      "kind": "bios",
      "rev": "",
      "sha": "ea4bcf6d16421b7196f48d2c95b761dc4e8fec2f824676a8551c6e895c731421",
-     "msg_id": 41732
+     "msg_id": 52363
+    },
+    {
+     "name": "ACER E1-531 Q5WV1 LA-7912P ( Intel HM70).rar",
+     "size": 3078803,
+     "kind": "bios",
+     "rev": "",
+     "sha": "b16fef6340ba88ac659a2c669b996e5fd508dda7593d86e0e923d2807184c6c8",
+     "msg_id": 52364
     },
     {
      "name": "Acer_Aspire_E1_571_Q5WVH_LA_7912P.rar",
@@ -133682,7 +133968,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "55526769e6bf35b47934cd58af81c274fcbbd1628822a452dca98dd2c6a95cc7",
-     "msg_id": 41733
+     "msg_id": 52365
     },
     {
      "name": "Acer_Aspire_E1_571g_Compal_Q5WVH.rar",
@@ -133690,7 +133976,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "8306dc3f31129226ffd667b8a99f45f4ccba6d63cdc1d8dede535d58349ef9ac",
-     "msg_id": 41734
+     "msg_id": 52366
     },
     {
      "name": "BIOS _ E1_531G _ 571G_  LA-7912P.rar",
@@ -133698,7 +133984,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "7ec10195343adbdc95aeffe1e0112188fe0e39e16983012982fde43311d19120",
-     "msg_id": 41735
+     "msg_id": 52367
     },
     {
      "name": "BIOS_E1_531G_571G_LA7912P.rar",
@@ -133706,7 +133992,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "2151f4cc21c3d646c45b50c9ba525958487234998c62bb5ea03c2a39695efbd4",
-     "msg_id": 41736
+     "msg_id": 52368
     },
     {
      "name": "BIOS_E1_531G_571G_LA7912P.rar",
@@ -133714,7 +134000,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "13737c9a897343d02c4644edcae55b01d3ff8eb6104081c717db7ea5ff3c4472",
-     "msg_id": 41737
+     "msg_id": 52369
     },
     {
      "name": "E1-571 la-7912p  bios Ec kbc.rar",
@@ -133722,7 +134008,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "c8e3ddc7c80acb37a0b731cac1e653d8b865cd5d425f97f480c1cfbd28df25a4",
-     "msg_id": 41738
+     "msg_id": 52370
     },
     {
      "name": "gateway ne56r LA-7912P ecmain EC&ROM.rar",
@@ -133730,7 +134016,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "11b8e53682adc34abf11b1f17d762af294272d5d6cb06fbd8ddd505ca97e41c5",
-     "msg_id": 41739
+     "msg_id": 52371
     },
     {
      "name": "ACER e1 q5wph-q5wvh-LA-7912P-REV 1.rar",
@@ -133738,7 +134024,7 @@
      "kind": "bios",
      "rev": "REV 1",
      "sha": "892f107be788565eef35f9d0fb13df017377c297b5a5ba22d5484ab20b1f1e1b",
-     "msg_id": 41740
+     "msg_id": 52372
     },
     {
      "name": "Q5WVH LA-7912P - REV1-0.rar",
@@ -133746,7 +134032,7 @@
      "kind": "bios",
      "rev": "REV 1",
      "sha": "0852151644f32c3be660537351826a27ae7bad1a32d98d14cfa848e423a306da",
-     "msg_id": 41741
+     "msg_id": 52373
     },
     {
      "name": "e1-531-Q5WVH LA-7912P(R1.0).rar",
@@ -133754,7 +134040,7 @@
      "kind": "bios",
      "rev": "REV 1.0",
      "sha": "27e8724f91cf39f586706844f24c4082278b31e8592b12150991fb7f043bff8b",
-     "msg_id": 41742
+     "msg_id": 52374
     },
     {
      "name": "Q5WVL LA-7912P REV 1.0 EC  BIOS.rar",
@@ -133762,7 +134048,7 @@
      "kind": "bios",
      "rev": "REV 1.0",
      "sha": "424157d4a55dd0ff35e522c920012ae67d7b656f8635f983bfeb20d5c9b4d924",
-     "msg_id": 41743
+     "msg_id": 52375
     },
     {
      "name": "acer  E1-571(Q5WV1   LA-7912P)Rev  .2.bin",
@@ -133770,7 +134056,7 @@
      "kind": "bios",
      "rev": "REV 2",
      "sha": "848d27570cd586989ef64e4783e4dc7498b69960f5c6f428f818b4b2a707ce7c",
-     "msg_id": 41744
+     "msg_id": 52376
     },
     {
      "name": "Acer_Aspire_E1_531_B9602G50Maks=4=Q5WV1.zip",
@@ -133778,7 +134064,7 @@
      "kind": "bios",
      "rev": "REV 2.0",
      "sha": "e0536630acda8266d80edba0a9146988bc8c483618e970bd46541bf5cf28099d",
-     "msg_id": 41745
+     "msg_id": 52377
     },
     {
      "name": "Aspire E1-571 Q5WV1 LA-7912P Rev 2.0 bios &EC&KBC.zip",
@@ -133786,7 +134072,7 @@
      "kind": "bios",
      "rev": "REV 2.0",
      "sha": "59c61fddf34ef4e4188f1f055be9d20e6454d031d96f612c301a44647482e4d7",
-     "msg_id": 41746
+     "msg_id": 52378
     },
     {
      "name": "e1-571g-512-la-7912p-rev.2.0.rar",
@@ -133794,7 +134080,7 @@
      "kind": "bios",
      "rev": "REV 2.0",
      "sha": "be9dffa74cad2d16db5fa69430533092231646b8a5c38b8f2cad16bf92bb8fd8",
-     "msg_id": 41747
+     "msg_id": 52379
     },
     {
      "name": "GATEWAY NE56R Q5WV1 LA-7912P Rev 2.0 HM70 BIOS+EC.rar",
@@ -133802,7 +134088,7 @@
      "kind": "bios",
      "rev": "REV 2.0",
      "sha": "c46bb6a4e0eece78b78be2c771c194d67f7a4e6c048af954763b202f239c229d",
-     "msg_id": 41748
+     "msg_id": 52380
     },
     {
      "name": "Q5WV1 e1-571g LA-7912p Rev 2.0 -vga n41m bios & ec.rar",
@@ -133810,7 +134096,7 @@
      "kind": "bios",
      "rev": "REV 2.0",
      "sha": "05520d4c308e57bc4d00814358218474b0b302fac090003b58793732c62fd782",
-     "msg_id": 41749
+     "msg_id": 52381
     },
     {
      "name": "Q5WV1 LA-7912P REV.2.0.rar",
@@ -133818,7 +134104,7 @@
      "kind": "bios",
      "rev": "REV 2.0",
      "sha": "69ac3bef35fb3301ad3ae05c88391f584b51d75e7fb6d9d9ac9605a4cf6a4b49",
-     "msg_id": 41750
+     "msg_id": 52382
     },
     {
      "name": "v3-571(la-791)(la-7912p).zip",
@@ -133826,7 +134112,7 @@
      "kind": "bios",
      "rev": "REV 3",
      "sha": "d00cba2e7c303e1a00c2a8ca9a530397b8a26c95e9de4e2fedf9db85034c5ed5",
-     "msg_id": 41751
+     "msg_id": 52383
     },
     {
      "name": "COMPAL LA-7912P REV 0.2 PDF.rar",
@@ -133834,7 +134120,7 @@
      "kind": "schematic",
      "rev": "REV 0.2",
      "sha": "dda786a686d9bb070fba11e25cc00cfa54fae5e1b359fdfb22530ec8c801fb53",
-     "msg_id": 41752
+     "msg_id": 52384
     },
     {
      "name": "COMPAL LA-7912P PDF.rar",
@@ -133842,36 +134128,37 @@
      "kind": "schematic",
      "rev": "REV 0.3",
      "sha": "a7315aee0c87dd7793c96dfc468aa285a86ba90c4caba9b123c7d9c5e209857e",
-     "msg_id": 41753
+     "msg_id": 52385
     }
    ],
    "post_ids": [
-    41728,
-    41729,
-    41730,
-    41731,
-    41732,
-    41733,
-    41734,
-    41735,
-    41736,
-    41737,
-    41738,
-    41739,
-    41740,
-    41741,
-    41742,
-    41743,
-    41744,
-    41745,
-    41746,
-    41747,
-    41748,
-    41749,
-    41750,
-    41751,
-    41752,
-    41753
+    52359,
+    52360,
+    52361,
+    52362,
+    52363,
+    52364,
+    52365,
+    52366,
+    52367,
+    52368,
+    52369,
+    52370,
+    52371,
+    52372,
+    52373,
+    52374,
+    52375,
+    52376,
+    52377,
+    52378,
+    52379,
+    52380,
+    52381,
+    52382,
+    52383,
+    52384,
+    52385
    ]
   },
   "LA4735P": {
@@ -138806,7 +139093,7 @@
      "kind": "bios",
      "rev": "REV 1",
      "sha": "e41287ab164915fc65970b39cf621ec0c9e858c342577c26e8c8da94a9cb34af",
-     "msg_id": 44732
+     "msg_id": 52343
     },
     {
      "name": "Lenovo Legion Y520-15IKBN Model 80WK DY512 NM-B191 Rev.1.0.rar",
@@ -138814,7 +139101,15 @@
      "kind": "bios",
      "rev": "REV 1.0",
      "sha": "8c7945f200be87fa7aef131ef02a0923f71fffeda05a77f0865991d5241b57d9",
-     "msg_id": 44733
+     "msg_id": 52344
+    },
+    {
+     "name": "Lenovo Y520-15IKBN Model 80WK DY512 NM-B191 Rev.1.0.rar",
+     "size": 5490474,
+     "kind": "bios",
+     "rev": "REV 1.0",
+     "sha": "664dd27c8dcf93e3ff019f44ff6c6ae0cfb3b2972336d4c4adef113d82e33706",
+     "msg_id": 52345
     },
     {
      "name": "lenovo Y520-15lKBN DY512 nm-b191 rev 1.0.rar",
@@ -138822,7 +139117,15 @@
      "kind": "bios",
      "rev": "REV 1.0",
      "sha": "e21428e5864ada0075c4a47fc74985f04980230ed73440faf7c97e5998cf7115",
-     "msg_id": 44734
+     "msg_id": 52346
+    },
+    {
+     "name": "Lenovo_Legion_Y520_15IKBN_Model_80WK_DY512_NM_B191_Rev_1_0.rar",
+     "size": 5433080,
+     "kind": "bios",
+     "rev": "REV 1.0",
+     "sha": "0012826a9bf43c025db76288394d840c067a64fd143990095ec6279d00a9b101",
+     "msg_id": 52347
     }
    ],
    "notes": [
@@ -138834,9 +139137,11 @@
     "BIOS dump"
    ],
    "post_ids": [
-    44732,
-    44733,
-    44734
+    52343,
+    52344,
+    52345,
+    52346,
+    52347
    ]
   },
   "MS16J31": {
@@ -148315,88 +148620,25 @@
     "VGN-CR13",
     "VGN-CR",
     "Sony VGN-CR",
-    "Sony VGN-CR13"
+    "Sony VGN-CR13",
+    "Sony CR"
    ],
    "files": [
     {
-     "name": "Sony vaio PCG-5KFP GD1 (MBX-177) BIOS.rar",
-     "size": 875242,
+     "name": "SONY CR MBX-177.rar",
+     "size": 621743,
      "kind": "bios",
      "rev": "",
-     "sha": "471f9c304f9bbd1a50988fc80812f46b88948b20995a04e8af4ac3fdc2a7ea1e",
-     "msg_id": 15559
+     "sha": "cb3a265d7129cd66680e4bae68157e66a7fb3d661591ade3c5bea988c90a5074",
+     "msg_id": 52287
     },
     {
-     "name": "SONY VGN-CR MBX-177 - QUANTA GD1 (BDV)(BRD) .rar",
-     "size": 436619,
-     "kind": "schematic",
+     "name": "Sony Vaio VGN-CR MBX-177.rar",
+     "size": 608972,
+     "kind": "bios",
      "rev": "",
-     "sha": "ab0e1b021e3ce8a37f1271ef2ac4ce4c76d093c8a0a8f314b6c8d1b8ede1d2bd",
-     "msg_id": 15560
-    },
-    {
-     "name": "SONY VGN-CR MBX-177 - QUANTA GD1 GD1A GD1B PDF.rar",
-     "size": 4743115,
-     "kind": "schematic",
-     "rev": "",
-     "sha": "3ddc4bed6d290d9dad0dd96634bdff7479f7576b4c132265e70bbf0eafc79bea",
-     "msg_id": 15561
-    },
-    {
-     "name": "SONY_PCG_5G2T_VGN-CR13_GD1_MBX-177 PDF .rar",
-     "size": 1465722,
-     "kind": "schematic",
-     "rev": "",
-     "sha": "e24a00f703674ea3889e9f0547984f3c2fee8e474db5fc124311ad32c32d7c97",
-     "msg_id": 15562
-    },
-    {
-     "name": "PCG-5G2T VGN-CR13 - QUANTA GD1 MBX-177 - REV 1A.pdf",
-     "size": 1630238,
-     "kind": "schematic",
-     "rev": "REV 1A",
-     "sha": "84ff41387f0cf1c65431d62dca8b88625315db6ed51084aea0c9403dd0653505",
-     "msg_id": 15563
-    },
-    {
-     "name": "SONY VGN-CR MBX- 177 - QUANTA GD1 - REV 1A.pdf",
-     "size": 1456726,
-     "kind": "schematic",
-     "rev": "REV 1A",
-     "sha": "1e8b1f697f88795289b73831d242d8c1158362c75f0ba49667cba58fa691eb73",
-     "msg_id": 15564
-    },
-    {
-     "name": "SONY VGN-CR SERIES - MBX-177 - QUANTA GD1 - REV 1A PDF .rar",
-     "size": 1523133,
-     "kind": "schematic",
-     "rev": "REV 1A",
-     "sha": "58c37c913c41ace94b2833fd6d4cdf73aee79f4777c1af06e2548714122bfb09",
-     "msg_id": 15565
-    },
-    {
-     "name": "SONY VGN-CR SERIES - MBX-177 - QUANTA GD1 - REV 1A.pdf",
-     "size": 1542512,
-     "kind": "schematic",
-     "rev": "REV 1A",
-     "sha": "5774b7404c83538b69b70cd81a518e9651d4364317ff37e29ec0fcd4df7bca93",
-     "msg_id": 15566
-    },
-    {
-     "name": "SONY VGN-CR MBX-177 - QUANTA GD1 - BOARDVIEW.RAR",
-     "size": 391271,
-     "kind": "boardview",
-     "rev": "",
-     "sha": "71cdea344644f3752af2525e2ab507790782bd4d271a09466dd5f08e7922f989",
-     "msg_id": 15567
-    },
-    {
-     "name": "SONY VGN-CR MBX-177 - QUANTA GD1 - BOARDVIEW.RAR",
-     "size": 437878,
-     "kind": "boardview",
-     "rev": "",
-     "sha": "f4c286b9a4aa8e7546c81eb267f78a0e2728493d1237cffd2d638aeced3caee7",
-     "msg_id": 15568
+     "sha": "bb7d36d72bf0411ab9c1e45f55181a71eca1bd98909f5b3d6187e8300076f7b6",
+     "msg_id": 52288
     }
    ],
    "notes": [
@@ -148405,19 +148647,12 @@
     "Схема ноутбука",
     "Boardview для Quanta GD1",
     "Boardview платформы Quanta GD1",
-    "Схема и бордвью"
+    "Схема и бордвью",
+    "BIOS dump"
    ],
    "post_ids": [
-    15559,
-    15560,
-    15561,
-    15562,
-    15563,
-    15564,
-    15565,
-    15566,
-    15567,
-    15568
+    52287,
+    52288
    ]
   },
   "LA5251P": {
@@ -151471,16 +151706,25 @@
     "Vostro 3560",
     "Dell Inspiron 5520",
     "Dell Inspiron 7520",
-    "Inspiron 15-5520"
+    "Inspiron 15-5520",
+    "Dell Latitude 7520"
    ],
    "files": [
+    {
+     "name": "dell 7520 la-8241p bios(I5 kb9012qf a3 amd 216-0834065).rar",
+     "size": 3307006,
+     "kind": "bios",
+     "rev": "",
+     "sha": "00b63e7010d19ca03fe8de0fac89c5eb133ab7da692cf5952a31493ae3528412",
+     "msg_id": 52388
+    },
     {
      "name": "dell inpr  7520 Compal LA-8241P (main+EC).rar",
      "size": 3256314,
      "kind": "bios",
      "rev": "",
      "sha": "09a17335f20f7edaee30b03ff8516f0dcc2203f72912e0d25c19a01ee7eb8f50",
-     "msg_id": 47752
+     "msg_id": 52389
     },
     {
      "name": "Dell Insprion 15-5520 QCL00 LA-8241P.rar",
@@ -151488,7 +151732,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "5cc28401c5992c3d38c1d24edbe7fe5c50afb82096602c22e6424cafe4c09250",
-     "msg_id": 47753
+     "msg_id": 52390
     },
     {
      "name": "KB9012 LA-8241P_EC.bin",
@@ -151496,7 +151740,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "066df2a6c7f1c1d970c286a9f693064ac20035ebc486470478cc6266b7d9bdbd",
-     "msg_id": 47754
+     "msg_id": 52391
     },
     {
      "name": "QCL00 5520 la 8241p hm slj8c 216-3300 TESTED OK .rar",
@@ -151504,7 +151748,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "db0d4b063b838063d37a002c2d169f074034df38a450492241fa00101167cc5c",
-     "msg_id": 47755
+     "msg_id": 52392
     },
     {
      "name": "Dell inspiron 5520 QCL00 LA-8241P Rev 1.0 (A00).rar",
@@ -151512,7 +151756,7 @@
      "kind": "bios",
      "rev": "REV 1.0",
      "sha": "952cbcc641b9c1029c1f681ac0ca7d64c7a798ac295f2a2642a939bf19af3f07",
-     "msg_id": 47756
+     "msg_id": 52393
     },
     {
      "name": "Dell inspiron 5520=4=QCL00 LA-8241P Rev 1.0 (A00).zip",
@@ -151520,7 +151764,15 @@
      "kind": "bios",
      "rev": "REV 1.0",
      "sha": "3612dbc789aec20088aa66015bd665577ef33db3c9c22428ae17de6316c79da7",
-     "msg_id": 47757
+     "msg_id": 52394
+    },
+    {
+     "name": "QCL00 la-8241p rev 1.0(A00) BIOS & EC.rar",
+     "size": 3251744,
+     "kind": "bios",
+     "rev": "REV 1.0",
+     "sha": "41cceb2eb3d3dcd84d32fe6dd7fd15bf1ee827276467854526b686880b7ec2f5",
+     "msg_id": 52395
     }
    ],
    "notes": [
@@ -151533,15 +151785,19 @@
     "BIOS dump",
     "Дамп EC",
     "Main and EC BIOS",
-    "Tested working bios dump"
+    "Tested working bios dump",
+    "BIOS and EC dump",
+    "BIOS dump ME clean"
    ],
    "post_ids": [
-    47752,
-    47753,
-    47754,
-    47755,
-    47756,
-    47757
+    52388,
+    52389,
+    52390,
+    52391,
+    52392,
+    52393,
+    52394,
+    52395
    ]
   },
   "6050A2256501": {
@@ -152093,7 +152349,15 @@
      "kind": "bios",
      "rev": "",
      "sha": "87e216f98608bbf5e7e7f93e32966a3f4fdca0ef0d1b4686eb2390aa0fbb44f6",
-     "msg_id": 52060
+     "msg_id": 52439
+    },
+    {
+     "name": "MBX_226_SONY_VAIO_VPCCW2S1E_1P_009B501_8011_M9A0_Main_Board_MBX.rar",
+     "size": 1077648,
+     "kind": "bios",
+     "rev": "",
+     "sha": "7d950fc6e9afe68618a95261786e36451647b519a973421f930d4beb02a15e64",
+     "msg_id": 52440
     },
     {
      "name": "Sony Vaio VPC-CW290X=4=MBX-226 Cpu Corei3 HM55.zip",
@@ -152101,7 +152365,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "a05075b0ea86c73417d4c243a6edc6501c9a6ac3fa956002acdef0daa80166ac",
-     "msg_id": 52061
+     "msg_id": 52441
     },
     {
      "name": "SONY VPCCW MBX-226.rar",
@@ -152109,7 +152373,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "7a380ea5ee63fd61840fb63c13950839b8f4622b5a75bcac36ab6df2508e4702",
-     "msg_id": 52062
+     "msg_id": 52442
     },
     {
      "name": "SONY VPCCW2S1E MBX-226.rar",
@@ -152117,7 +152381,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "3913af3dde2ccb53dd481e510769ddacde0a9f19236eabeab55f03a3facebdd3",
-     "msg_id": 52063
+     "msg_id": 52443
     },
     {
      "name": "SONY_VAIO_VPCCW2S1E_1P_009B501_8011_M9A0_Main_Board_MBX_226_REV1.rar",
@@ -152125,7 +152389,7 @@
      "kind": "bios",
      "rev": "REV 1",
      "sha": "641f529769921b483087be149eb788fea064d002d5731356cafd6e3d830e9d7c",
-     "msg_id": 52064
+     "msg_id": 52444
     },
     {
      "name": "backup_bios_sony_vpccw21fx_1p_009bj02_8011_m9ao_main_mbx_226_rev1.zip",
@@ -152133,7 +152397,7 @@
      "kind": "bios",
      "rev": "REV 1.1",
      "sha": "a22f63718cd895c779bcf9200cf5a54705176c01d5b3c3c77bf8694f832b0458",
-     "msg_id": 52065
+     "msg_id": 52445
     },
     {
      "name": "backup_bios_sony_vpccw21fx_1p_009bj02_8011_m9ao_main_mbx_226_rev1.zip",
@@ -152141,7 +152405,7 @@
      "kind": "bios",
      "rev": "REV 1.1",
      "sha": "13551eb7ff0695df4ff33260ff96a3515b7e854a2ff6630aacbd6c65b41a1342",
-     "msg_id": 52066
+     "msg_id": 52446
     },
     {
      "name": "BIOS Sony VAIO PCG61411l  M90AO MBX-226 Rev. 1.1.rar",
@@ -152149,7 +152413,7 @@
      "kind": "bios",
      "rev": "REV 1.1",
      "sha": "6d90e873071c3fd5c816d9a6c736150b9b44d418002a96ba394fddfba88f75a5",
-     "msg_id": 52067
+     "msg_id": 52447
     },
     {
      "name": "bios sony vpccw21fx 1p-009bj02-8011 m9ao main-mbx-226 rev1.1.rar",
@@ -152157,7 +152421,7 @@
      "kind": "bios",
      "rev": "REV 1.1",
      "sha": "5dc1409953eaf639d210a1041572675108e733b420e6736f9bbc4ae3b4f3d20f",
-     "msg_id": 52068
+     "msg_id": 52448
     },
     {
      "name": "SONY VAIO VPCCW21FX MBX-226 Rev 1.1 _ M9A0.zip",
@@ -152165,7 +152429,7 @@
      "kind": "bios",
      "rev": "REV 1.1",
      "sha": "8ebf4c7850e49c0b535a9b0d7b219922ea4adc3c4176e775c2ee19b9ca9bff98",
-     "msg_id": 52069
+     "msg_id": 52449
     },
     {
      "name": "SONY VAIO VPCCW2S1E.rar",
@@ -152173,7 +152437,7 @@
      "kind": "bios",
      "rev": "REV 1.1",
      "sha": "3214d123c1028a35cd7e47ed5d5aa520d7672b6cad3433bb02c9064ec00df3bf",
-     "msg_id": 52070
+     "msg_id": 52450
     },
     {
      "name": "SONY_VAIO_MBX_226_VPCCW2S1E_1P_009B501_8011_MBX_226_REV1_1_BIOS.rar",
@@ -152181,7 +152445,7 @@
      "kind": "bios",
      "rev": "REV 1.1",
      "sha": "54a83bb1fc0f457b284034d3b80e34a554db3c22c2d0ee33fd3fac144ffc8d16",
-     "msg_id": 52071
+     "msg_id": 52451
     }
    ],
    "notes": [
@@ -152197,18 +152461,19 @@
     "BIOS and EC dumps"
    ],
    "post_ids": [
-    52060,
-    52061,
-    52062,
-    52063,
-    52064,
-    52065,
-    52066,
-    52067,
-    52068,
-    52069,
-    52070,
-    52071
+    52439,
+    52440,
+    52441,
+    52442,
+    52443,
+    52444,
+    52445,
+    52446,
+    52447,
+    52448,
+    52449,
+    52450,
+    52451
    ]
   },
   "LA1691": {
@@ -171648,16 +171913,25 @@
    "models": [
     "Z50",
     "Sony VAIO VPCEG",
-    "Sony Vaio"
+    "Sony Vaio",
+    "Sony MBX-250"
    ],
    "files": [
+    {
+     "name": "sony i5 MBX-250(Z40HR MB).rar",
+     "size": 1952694,
+     "kind": "bios",
+     "rev": "",
+     "sha": "099f07ddc0a23cd3bb7e5d38ce1381c1ed119ec8c7b21207b45f712e4463e23f",
+     "msg_id": 52279
+    },
     {
      "name": "SONY_MBX_250_Z40HR_CS=2E79AD29_MX25L3206EM2.rar",
      "size": 1827366,
      "kind": "bios",
      "rev": "",
      "sha": "2a6af715cc26218847beca2432435c2cadb38d984abfdd6500d5621549df7638",
-     "msg_id": 41135
+     "msg_id": 52280
     },
     {
      "name": "VPCEG MBX-250_CLear me.BIN.zip",
@@ -171665,7 +171939,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "715a6858a0477e377b312db35614818cc1c80cc27e67562a5d32c602093c4074",
-     "msg_id": 41136
+     "msg_id": 52281
     },
     {
      "name": "MBX-250 Z50 HR_-1m_0302.pdf",
@@ -171673,7 +171947,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "ab647f03d8cfcba0131f14dc720c900ab60251cae177e7a1df8fc549cfe5b973",
-     "msg_id": 41137
+     "msg_id": 52282
     },
     {
      "name": "MBX-250 Z50 HR_-1m_0302.rar",
@@ -171681,7 +171955,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "aa42743937d09e5152b47bf7abc9ff71de03099799e9e6a301fcce50fe711d90",
-     "msg_id": 41138
+     "msg_id": 52283
     },
     {
      "name": "Sony MBX-250 VGA RT8208BGQW  PDF .rar",
@@ -171689,7 +171963,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "55deb06ebeec77fa76a679953def9ad72e762fb25996b2bb1d592377e826e5f4",
-     "msg_id": 41139
+     "msg_id": 52284
     },
     {
      "name": "SONY_MBX-250.pdf",
@@ -171697,7 +171971,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "942315ce2e66d5c50c3dbca9f36eddc2eb799e0eeb044b53c58b2d79682b6775",
-     "msg_id": 41140
+     "msg_id": 52285
     },
     {
      "name": "Wistron_Z40HR_MBX-250.PDF",
@@ -171705,7 +171979,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "c07383dde0053d0aae4fff795e2b716f8f15556fe0acb9ef25a70b24e8eb748d",
-     "msg_id": 41141
+     "msg_id": 52286
     }
    ],
    "notes": [
@@ -171718,13 +171992,14 @@
     "BIOS dump"
    ],
    "post_ids": [
-    41135,
-    41136,
-    41137,
-    41138,
-    41139,
-    41140,
-    41141
+    52279,
+    52280,
+    52281,
+    52282,
+    52283,
+    52284,
+    52285,
+    52286
    ]
   },
   "6050A2412801": {
@@ -172062,12 +172337,20 @@
    ],
    "files": [
     {
+     "name": "ASUS X550VX ME_CLEAN.zip",
+     "size": 3973857,
+     "kind": "bios",
+     "rev": "",
+     "sha": "6f9a2bdb0f5a4c3968f9d16f68a5561a2ac62979dccbd85f75f8f9cc0c6083fd",
+     "msg_id": 52396
+    },
+    {
      "name": "Asus_X550VX.rar",
      "size": 3971236,
      "kind": "bios",
      "rev": "",
      "sha": "d8c9a84b8616ee3f98c678306f46de0bb05f097a731b5b0373b6d9d59548b976",
-     "msg_id": 50064
+     "msg_id": 52397
     },
     {
      "name": "ASUS X550VX rev.2 8MB.rar",
@@ -172075,7 +172358,7 @@
      "kind": "bios",
      "rev": "REV 2",
      "sha": "709a1a14f38ae43774395615da28cabf8cb33dce2ffa818157fd0ff6a397c6db",
-     "msg_id": 50065
+     "msg_id": 52398
     },
     {
      "name": "Asus X550VX Rev 2.0.rar",
@@ -172083,7 +172366,7 @@
      "kind": "bios",
      "rev": "REV 2.0",
      "sha": "cc49018fe7d47a46ca2da3240931a775c16fc5760b093d896b67d272b38aa97e",
-     "msg_id": 50066
+     "msg_id": 52399
     },
     {
      "name": "ASUS X550VX.asc.rar",
@@ -172091,7 +172374,7 @@
      "kind": "boardview",
      "rev": "",
      "sha": "292147817a30e237b1e51257bd2e311ad9154073088b0ac1f47febfec417ba11",
-     "msg_id": 50067
+     "msg_id": 52400
     },
     {
      "name": "ASUS X550VX.asc.rar",
@@ -172099,7 +172382,7 @@
      "kind": "boardview",
      "rev": "",
      "sha": "bf865fea6651d9e02bcb668e2941304af24c7a236b6b93eee4da379c08281fcb",
-     "msg_id": 50068
+     "msg_id": 52401
     },
     {
      "name": "ASUS_X550VX (BDV).rar",
@@ -172107,7 +172390,7 @@
      "kind": "boardview",
      "rev": "",
      "sha": "3a3b2cdc03b44f47b6d91998b69b3ff63d9ca9a6fd096ff398cd11602bedbe66",
-     "msg_id": 50069
+     "msg_id": 52402
     },
     {
      "name": "ASUS X550VX (REV 2.0).zip",
@@ -172115,7 +172398,7 @@
      "kind": "boardview",
      "rev": "REV 2.0",
      "sha": "afc34f86951d07e076092bcf56a3fe3ca1a32f923875c56fae8642b724819fa9",
-     "msg_id": 50070
+     "msg_id": 52403
     }
    ],
    "notes": [
@@ -172123,16 +172406,18 @@
     "Boardview ASUS X550VX",
     "Asus X550VX BIOS dump",
     "BIOS dump",
-    "BIOS dump 8MB"
+    "BIOS dump 8MB",
+    "BIOS ME clean"
    ],
    "post_ids": [
-    50064,
-    50065,
-    50066,
-    50067,
-    50068,
-    50069,
-    50070
+    52396,
+    52397,
+    52398,
+    52399,
+    52400,
+    52401,
+    52402,
+    52403
    ]
   },
   "X453MA": {
@@ -173972,7 +174257,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "978a72180c16fe0174f78c145ba576e3c79469ba098f760514d22911bd2a8c84",
-     "msg_id": 48958
+     "msg_id": 52353
     },
     {
      "name": "toshiba_satellit_c850_a986main_PLF.bin",
@@ -173980,7 +174265,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "4a55b2a41ea561b7b989e7a61042c9834470e7438dfe682772aea41644aac9a9",
-     "msg_id": 48959
+     "msg_id": 52354
     },
     {
      "name": "Toshiba_Satellite_C850_D1R_Pegatron.rar",
@@ -173988,7 +174273,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "1562fc88e87bfe4e1a14eec920f8f09bbc987e200c5ad9abb6b5aa856ad16109",
-     "msg_id": 48960
+     "msg_id": 52355
     },
     {
      "name": "Toshiba_Satellite_C850_D1R_Pegatron.rar",
@@ -173996,7 +174281,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "3bf62359d1330d9cd98c780131e57e6b7f11928ac273ffac9da7160c018fa0fe",
-     "msg_id": 48961
+     "msg_id": 52356
     },
     {
      "name": "Toshiba Setlite C850-A989 plf plr csf csr uma mb rev 2.1.rar",
@@ -174004,7 +174289,15 @@
      "kind": "bios",
      "rev": "REV 2.1",
      "sha": "5189a4ab76b870d1b77b5e32bff6f32487c6ac3ff5bc2800596a2a39268d624f",
-     "msg_id": 48962
+     "msg_id": 52357
+    },
+    {
+     "name": "toshiba_satellite_c850_b3k_plf_plr_csf_csr_dsc_rev_2_1_read_ok.rar",
+     "size": 2802863,
+     "kind": "bios",
+     "rev": "REV 2.1",
+     "sha": "e31f7051212c1567f283525e9ddd98257288c9a6f9d5a846384e8d547050787f",
+     "msg_id": 52358
     }
    ],
    "notes": [
@@ -174012,14 +174305,16 @@
     "Boardview Toshiba Satellite C850",
     "Boardview платформы Pegatron Toshiba",
     "BIOS dump",
-    "Working BIOS dump"
+    "Working BIOS dump",
+    "Tested BIOS dump"
    ],
    "post_ids": [
-    48958,
-    48959,
-    48960,
-    48961,
-    48962
+    52353,
+    52354,
+    52355,
+    52356,
+    52357,
+    52358
    ]
   },
   "LAA972P": {
@@ -174587,7 +174882,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "143dca2988233b4a85ba4d714c4a0e728e808b369b6760770c0bf8967a17ba18",
-     "msg_id": 52108
+     "msg_id": 52295
     },
     {
      "name": "hcl h61h2-m2(o)ecs.rar",
@@ -174595,7 +174890,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "8a21334fa7e91664c6aaa1379b5b7b43f7d5518dc585db92441374921cdeb008",
-     "msg_id": 52109
+     "msg_id": 52296
     },
     {
      "name": "ACER _LOGO_ h61h2-m2 VER-1.0 TESTED OK.rar",
@@ -174603,7 +174898,7 @@
      "kind": "bios",
      "rev": "REV 1.0",
      "sha": "3597a95f9d9de2821233305dd5b187b7d6c421f38de7d92750d6b2929ef69a9a",
-     "msg_id": 52110
+     "msg_id": 52297
     },
     {
      "name": "ECS H61H2-M2 (REV 1.0).rar",
@@ -174611,7 +174906,7 @@
      "kind": "bios",
      "rev": "REV 1.0",
      "sha": "3914b5b205d49d664218f254c8d9e45cf052cf47320c4c644eb3c44c8aaca11e",
-     "msg_id": 52111
+     "msg_id": 52298
     },
     {
      "name": "ECS H61H2-M2 REV 1.0.rar",
@@ -174619,7 +174914,7 @@
      "kind": "bios",
      "rev": "REV 1.0",
      "sha": "8455fc8936abef5c70f86387452f8f42646c1157f75cd5d0160aa40a1c5966bd",
-     "msg_id": 52112
+     "msg_id": 52299
     },
     {
      "name": "ECS H61H2-M2 VER_1_0 (tested ok).rar",
@@ -174627,7 +174922,7 @@
      "kind": "bios",
      "rev": "REV 1.0",
      "sha": "25a710689412b7ee4e9c83c00e1ef80cbfaf981eefb2baab3193b293d617242f",
-     "msg_id": 52113
+     "msg_id": 52300
     },
     {
      "name": "ECS-15-Y90-011003_H61H2-M2 _REV 1.0 TESTED OK .rar",
@@ -174635,7 +174930,7 @@
      "kind": "bios",
      "rev": "REV 1.0",
      "sha": "023c831078f67caf339b4181f458e9a4026bdc5144d52422ca36f57e9b2f7073",
-     "msg_id": 52114
+     "msg_id": 52301
     },
     {
      "name": "H61H2-M2 V1.0 (10-17-2012).BIN.zip",
@@ -174643,7 +174938,7 @@
      "kind": "bios",
      "rev": "REV 1.0",
      "sha": "3e30192dbfb1bfd9ad1910629bf2a6b3b79a2c356a0ebabaa43b4c7d6e93a260",
-     "msg_id": 52115
+     "msg_id": 52302
     },
     {
      "name": "H61H2-M2 V1.0 (12-23-2013).BIN.zip",
@@ -174651,7 +174946,7 @@
      "kind": "bios",
      "rev": "REV 1.0",
      "sha": "52b387536652be9b8822e0c8d25a3fc7071249db6ecc5f65e5a5604331b06a6d",
-     "msg_id": 52116
+     "msg_id": 52303
     },
     {
      "name": "H61H2-M2 V1.0 (12-23-2013).BIN.zip",
@@ -174659,7 +174954,15 @@
      "kind": "bios",
      "rev": "REV 1.0",
      "sha": "ba1faa4e34393a9afc5bcf9f68dd10053fc6a427dd55492284d506349766e68d",
-     "msg_id": 52117
+     "msg_id": 52304
+    },
+    {
+     "name": "H61H2-M2 VER_1_0 4MB .rar",
+     "size": 1878363,
+     "kind": "bios",
+     "rev": "REV 1.0",
+     "sha": "4d67459a8101294f1b4447a0c98806df94487abdf76d0436a1896ae3433c957f",
+     "msg_id": 52305
     },
     {
      "name": "ecs h61h2 m2 ver2.0 fixed.zip",
@@ -174667,7 +174970,7 @@
      "kind": "bios",
      "rev": "REV 2.0",
      "sha": "a997bd2054eb018a8c2a1669d883d230abd8f33b4ce30dac66b0ade93f80216e",
-     "msg_id": 52118
+     "msg_id": 52306
     },
     {
      "name": "ecs h61h2 m2 ver2.0 fixed.zip",
@@ -174675,7 +174978,7 @@
      "kind": "bios",
      "rev": "REV 2.0",
      "sha": "7f630c357b0b1b382e043dcb77a33a2be441414551dfc846cf12070dce9a1b1d",
-     "msg_id": 52119
+     "msg_id": 52307
     },
     {
      "name": "ecs h61h2 m2 ver2.0 fixed.zip",
@@ -174683,7 +174986,7 @@
      "kind": "bios",
      "rev": "REV 2.0",
      "sha": "f6fd40782857e8ffc70817ab5786bc83f253efbd3c0f8879f4b6221829f25179",
-     "msg_id": 52120
+     "msg_id": 52308
     },
     {
      "name": "ecs h61h2 m2 ver2.0.zip",
@@ -174691,7 +174994,7 @@
      "kind": "bios",
      "rev": "REV 2.0",
      "sha": "8590af5c73a84dcf3ade6e339f9ef1782589c35763ad453bc95703f0ff005084",
-     "msg_id": 52121
+     "msg_id": 52309
     },
     {
      "name": "ECS H61H2-M2 r1.0.pdf",
@@ -174699,7 +175002,7 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "ba75070e20f156785e18aa156115b93ac32c634158e5259762a636b336851bfa",
-     "msg_id": 52122
+     "msg_id": 52310
     },
     {
      "name": "ECS H61H2-M2 Rev 1.0.rar",
@@ -174707,7 +175010,7 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "2f3db0b74438fd6864d4406c7a11a2edf1222b047bfa9d70248e3735ee321149",
-     "msg_id": 52123
+     "msg_id": 52311
     },
     {
      "name": "ECS H61H2-M2 REV 1.0.rar",
@@ -174715,7 +175018,7 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "869f83a2b699a3e57d5b6152b1dfde3650cc94f1b7453ea79f5c5dcdd80c4a31",
-     "msg_id": 52124
+     "msg_id": 52312
     },
     {
      "name": "ECS H61H2-M2 REV 1.0.rar",
@@ -174723,7 +175026,7 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "1b0a27f72189e68115c457ba29284d31791c318710ce933a094e8b27fd395f92",
-     "msg_id": 52125
+     "msg_id": 52313
     },
     {
      "name": "SCHEMATIC ECS H61H2-M2 REV 1.0.rar",
@@ -174731,7 +175034,7 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "9d314892ee0a7e226d1d76a82ce0d8b96d0bd8f7a32025fbeafb4b9a792d01bd",
-     "msg_id": 52126
+     "msg_id": 52314
     },
     {
      "name": "ECS H61H2-M2 r1.0 schematic.rar",
@@ -174739,7 +175042,7 @@
      "kind": "schematic",
      "rev": "REV R1.0",
      "sha": "b82aa75967b36154130fadbfcfca1404528f5fa09ff2cc9ff58969f0de94b112",
-     "msg_id": 52127
+     "msg_id": 52315
     },
     {
      "name": "ECS H61H2-M2 V 1.0 - Boardview.rar",
@@ -174747,7 +175050,7 @@
      "kind": "boardview",
      "rev": "REV 1.0",
      "sha": "10ddc170138404066f0058edf70235bc925c1bd0e03976a6444cf59baaa14dd0",
-     "msg_id": 52128
+     "msg_id": 52316
     }
    ],
    "notes": [
@@ -174765,27 +175068,28 @@
     "дамп bios"
    ],
    "post_ids": [
-    52108,
-    52109,
-    52110,
-    52111,
-    52112,
-    52113,
-    52114,
-    52115,
-    52116,
-    52117,
-    52118,
-    52119,
-    52120,
-    52121,
-    52122,
-    52123,
-    52124,
-    52125,
-    52126,
-    52127,
-    52128
+    52295,
+    52296,
+    52297,
+    52298,
+    52299,
+    52300,
+    52301,
+    52302,
+    52303,
+    52304,
+    52305,
+    52306,
+    52307,
+    52308,
+    52309,
+    52310,
+    52311,
+    52312,
+    52313,
+    52314,
+    52315,
+    52316
    ]
   },
   "DA0BL1MB6E0": {
@@ -177592,15 +177896,25 @@
   },
   "DAN91AMB6D0": {
    "board": "DAN91AMB6D0",
-   "models": [],
+   "models": [
+    "HP All-in-One 20"
+   ],
    "files": [
+    {
+     "name": "HP All-in-One 20 DAN91AMB6D0 .rar",
+     "size": 4489769,
+     "kind": "bios",
+     "rev": "",
+     "sha": "5df08c616c9b0480429cf0631370b3737116b10b281c4d9abd950e83d70ec8d1",
+     "msg_id": 52327
+    },
     {
      "name": "Quanta N91A rEV 1a-DAN91AMB6D0.pdf",
      "size": 1495098,
      "kind": "schematic",
      "rev": "REV 1A",
      "sha": "9158344b42bba8c44a642aca003ffda614995c9e352aa68ee403341997557962",
-     "msg_id": 18035
+     "msg_id": 52328
     },
     {
      "name": "N91A DAN91AMB6D0 (BDV).rar",
@@ -177608,7 +177922,7 @@
      "kind": "boardview",
      "rev": "",
      "sha": "04c1f85e4683de0e8cee2c2381abc82ee1872b6aa735753496a1c14a0f3eade6",
-     "msg_id": 18036
+     "msg_id": 52329
     },
     {
      "name": "Quanta  DAN91AMB6D0 N91A (BDV) .rar",
@@ -177616,18 +177930,20 @@
      "kind": "boardview",
      "rev": "",
      "sha": "89ae1d71750eb83f11378a00ee9a03aca110b3a4290f2b65d73442caec0572c3",
-     "msg_id": 18037
+     "msg_id": 52330
     }
    ],
    "notes": [
     "Схема Quanta N91A",
     "Boardview DAN91AMB6D0",
-    "Boardview платы Quanta N91A"
+    "Boardview платы Quanta N91A",
+    "BIOS dump"
    ],
    "post_ids": [
-    18035,
-    18036,
-    18037
+    52327,
+    52328,
+    52329,
+    52330
    ]
   },
   "BA4101212A": {
@@ -221182,7 +221498,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "869e4c5e7fb84ec915d1b7c15a9d1d00317e845e266f69f30c33f7ef656c4be6",
-     "msg_id": 50143
+     "msg_id": 52331
     },
     {
      "name": "DELL inspiron 14-5468 BAL60 LA-D871P Rev 1.0(A00) BIOS.rar",
@@ -221190,7 +221506,15 @@
      "kind": "bios",
      "rev": "REV 1.0",
      "sha": "9dcd98f4243f767ab8345951acd2c8cbf0cf27c86cbe944e04a41374b3481ab1",
-     "msg_id": 50144
+     "msg_id": 52332
+    },
+    {
+     "name": "DELL inspiron 14-5468 BAL60 LA-D871P Rev 1.0(A00) BIOS.rar",
+     "size": 5805781,
+     "kind": "bios",
+     "rev": "REV 1.0",
+     "sha": "71c3e2c331c6adb9f124e3bd0320afeef05aae626b1c769606aea9cf1845c1e6",
+     "msg_id": 52333
     },
     {
      "name": "BAL60 LA-D871P Rev 1.0  PDF.rar",
@@ -221198,7 +221522,7 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "3670206914c5417f21dd3a01394d9b448ae6b4e5aa2f9fa3bd3743b5e01debf8",
-     "msg_id": 50145
+     "msg_id": 52334
     },
     {
      "name": "BAL60 LA-D871P (REV 1.0) (A00)( CAD) (BDV).zip",
@@ -221206,7 +221530,7 @@
      "kind": "boardview",
      "rev": "REV 1.0",
      "sha": "cf611b1df9974db848167ba0af9a542a21f3dee14c31f29ed58464d28d60cd4a",
-     "msg_id": 50146
+     "msg_id": 52335
     },
     {
      "name": "BAL60 LA-D871P Rev 1.0 .zip",
@@ -221214,7 +221538,7 @@
      "kind": "boardview",
      "rev": "REV 1.0",
      "sha": "89eabcc6cec3959d072b5fc3f7f8f49a2d93d6c606bf94562e0de602ecc2a06e",
-     "msg_id": 50147
+     "msg_id": 52336
     }
    ],
    "notes": [
@@ -221222,14 +221546,16 @@
     "Схема платы",
     "Схема и боррдвью платы",
     "BIOS 25Q128FV",
-    "Dell BIOS dump"
+    "Dell BIOS dump",
+    "BIOS and EC dump"
    ],
    "post_ids": [
-    50143,
-    50144,
-    50145,
-    50146,
-    50147
+    52331,
+    52332,
+    52333,
+    52334,
+    52335,
+    52336
    ]
   },
   "INSPIRON6400": {
@@ -233057,22 +233383,34 @@
   },
   "A960MMV": {
    "board": "A960M-MV",
-   "models": [],
+   "models": [
+    "ECS A960M-MV"
+   ],
    "files": [
+    {
+     "name": "A960M-MV.rar",
+     "size": 1402547,
+     "kind": "bios",
+     "rev": "",
+     "sha": "407782616e138a0b6c25c984f516b29d30f658300c68492182ec1e8b77f2bf46",
+     "msg_id": 52351
+    },
     {
      "name": "ECS A960M-MV REV. 1.0A.zip",
      "size": 1178269,
      "kind": "schematic",
      "rev": "REV 1",
      "sha": "7132e3e9b8d5d4fd36321e525aec27556f5daa8de12a70e400eeff9f0410a673",
-     "msg_id": 5880
+     "msg_id": 52352
     }
    ],
    "notes": [
-    "Схема платы"
+    "Схема платы",
+    "BIOS dump"
    ],
    "post_ids": [
-    5880
+    52351,
+    52352
    ]
   },
   "H77H2M3": {
@@ -247458,12 +247796,20 @@
    ],
    "files": [
     {
+     "name": "H61M-E-ASUS-1303 8MB .zip",
+     "size": 8587006,
+     "kind": "bios",
+     "rev": "",
+     "sha": "f8a4532c5ab12470529384e2dec9dd4b3ce07f3fd69cb08dac3cd3049b50a0fe",
+     "msg_id": 52289
+    },
+    {
      "name": "H61M-E-ASUS-1303.CAP",
      "size": 8390656,
      "kind": "bios",
      "rev": "",
      "sha": "b43e842a2f901b052fab35b7671555abf6400a74e151bd1b2af1a5ae65e0d552",
-     "msg_id": 30480
+     "msg_id": 52290
     },
     {
      "name": "H61M-E-ASUS-1303.zip",
@@ -247471,7 +247817,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "db18cba695c39d1754723993bee9625611fd45162f5f739248a21b560aa1c5be",
-     "msg_id": 30481
+     "msg_id": 52291
     }
    ],
    "notes": [
@@ -247480,8 +247826,9 @@
     "BIOS dump"
    ],
    "post_ids": [
-    30480,
-    30481
+    52289,
+    52290,
+    52291
    ]
   },
   "Z87WS": {
@@ -259510,7 +259857,8 @@
    "models": [
     "HP 15-DA",
     "EPK50",
-    "HP 15t-da0000"
+    "HP 15t-da0000",
+    "HP EPK50"
    ],
    "files": [
     {
@@ -259519,7 +259867,7 @@
      "kind": "bios",
      "rev": "",
      "sha": "b8f840562141cdd615ab7592a7aab788aa955e16c13e94e798db3ad22ae23c0e",
-     "msg_id": 49347
+     "msg_id": 52404
     },
     {
      "name": "HP 15t-da0000 EPK50 LA-G07DP BID 084A6 Bios + EC.rar",
@@ -259527,7 +259875,15 @@
      "kind": "bios",
      "rev": "",
      "sha": "cffc286ef906afbd45eae128d7bb57f3b2b65d7eac9bcc84dbd9f53b6fdc23dd",
-     "msg_id": 49348
+     "msg_id": 52405
+    },
+    {
+     "name": "HP EPK50 LA-G07DP .rar",
+     "size": 5811883,
+     "kind": "bios",
+     "rev": "",
+     "sha": "41e98f08ee07878d9a70f777f3641a44b15c7492c721ce594f540604ebe14f97",
+     "msg_id": 52406
     },
     {
      "name": "EPK50 LA-G07DP (REV 3.0).zip",
@@ -259535,7 +259891,7 @@
      "kind": "bios",
      "rev": "REV 3.0",
      "sha": "e548320c33532f0aeac35bc2cde0dfb1aa9c850cca05064aa820dfaa64db610b",
-     "msg_id": 49349
+     "msg_id": 52407
     },
     {
      "name": "HP 15-DA Series- Compal EPK50 LA-G07DP LA-G07EP Schematic.rar",
@@ -259543,7 +259899,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "2e0945024db5f4c14e7fcba43f352eb98483b775e21a2569c4f0d9a39d903a73",
-     "msg_id": 49350
+     "msg_id": 52408
     },
     {
      "name": "SCHEMATIC LA-G07DP LA-G07EP.rar",
@@ -259551,7 +259907,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "9c03d7a78f7a8ad071af63e4b764c7ceeb7aa8dedd9e4b36d58b64c030fac848",
-     "msg_id": 49351
+     "msg_id": 52409
     },
     {
      "name": "SCHEMATIC LA-G07DP LA-G07EP.rar",
@@ -259559,7 +259915,7 @@
      "kind": "schematic",
      "rev": "",
      "sha": "0d8353f81ef5d3ff935f8eebca6a87976cd5d8155f1c3fd7bb0053c9db7590c7",
-     "msg_id": 49352
+     "msg_id": 52410
     },
     {
      "name": "EPK50 LA-G07DP (REV 1.0)pdf.rar",
@@ -259567,7 +259923,7 @@
      "kind": "schematic",
      "rev": "REV 1.0",
      "sha": "a09ffa966cd1c5a5448c63b559156adbc83b371433dbb3e2d24257fe37d2e077",
-     "msg_id": 49353
+     "msg_id": 52411
     },
     {
      "name": "EPK50 LA-G07DP (REV 1.0) (BDV)(.cad).rar",
@@ -259575,7 +259931,7 @@
      "kind": "boardview",
      "rev": "REV 1.0",
      "sha": "6e1a66dc757dba0ece29aa53953285239e5f77c75d362631c3717437404356e9",
-     "msg_id": 49354
+     "msg_id": 52412
     },
     {
      "name": "EPK50 LA-G07DP (REV 1.0) (BDV).zip",
@@ -259583,7 +259939,7 @@
      "kind": "boardview",
      "rev": "REV 1.0",
      "sha": "4eecad0e27c35531b2068829c8192661dd240da9f5fd1dada6933929aeb60237",
-     "msg_id": 49355
+     "msg_id": 52413
     }
    ],
    "notes": [
@@ -259595,18 +259951,20 @@
     "Boardview платы",
     "BIOS and EC dump",
     "Working bios dump",
-    "Tested BIOS and EC dump"
+    "Tested BIOS and EC dump",
+    "BIOS dump"
    ],
    "post_ids": [
-    49347,
-    49348,
-    49349,
-    49350,
-    49351,
-    49352,
-    49353,
-    49354,
-    49355
+    52404,
+    52405,
+    52406,
+    52407,
+    52408,
+    52409,
+    52410,
+    52411,
+    52412,
+    52413
    ]
   },
   "LA480": {
@@ -285560,19 +285918,29 @@
    ],
    "files": [
     {
+     "name": "ASUS B85M-E-DASH.zip",
+     "size": 6857167,
+     "kind": "bios",
+     "rev": "",
+     "sha": "65476d9766154a038ce475ea2eb1dc44195b6b66f66db53db80cf05921dca536",
+     "msg_id": 52386
+    },
+    {
      "name": "ASUS B85M-E-DASH RG .rar",
      "size": 811333,
      "kind": "schematic",
      "rev": "",
      "sha": "93f7608ad4dd534b68b75aa38344c4bd160ad7f5b63f5c65c26856477fd8d8b3",
-     "msg_id": 10767
+     "msg_id": 52387
     }
    ],
    "notes": [
-    "Схема материнской платы ASUS"
+    "Схема материнской платы ASUS",
+    "BIOS dump"
    ],
    "post_ids": [
-    10767
+    52386,
+    52387
    ]
   },
   "140871": {
@@ -303927,20 +304295,30 @@
    ],
    "files": [
     {
+     "name": "Dell Latitude 7370 (LA-D312P Rev. 3.0) w25q128bv.rar",
+     "size": 8373995,
+     "kind": "bios",
+     "rev": "REV 3.0",
+     "sha": "b809d1eae1f8a83f667f9842ea17978aa0c22c7b2f8c33e47021a8fd30fc3967",
+     "msg_id": 52325
+    },
+    {
      "name": "COMPLA LA-D312P PDF .rar",
      "size": 3602492,
      "kind": "schematic",
      "rev": "",
      "sha": "59c47ac2593678e14afa994209c47a2f3746d5fe1dcfa91f762875668c358ce8",
-     "msg_id": 29357
+     "msg_id": 52326
     }
    ],
    "notes": [
     "Схема и boardview платы",
-    "Схема Compal LA-D312P"
+    "Схема Compal LA-D312P",
+    "BIOS dump"
    ],
    "post_ids": [
-    29357
+    52325,
+    52326
    ]
   },
   "G31MM7S": {
@@ -334975,16 +335353,33 @@
   "GAH81MDS2V": {
    "board": "GA-H81M-DS2V",
    "models": [
-    "GA-H81M-DS2V"
+    "GA-H81M-DS2V",
+    "Gigabyte GA-H81M-DS2V"
    ],
    "files": [
+    {
+     "name": "GA-H81M-DS2V (rev. 1.0).rar",
+     "size": 5867757,
+     "kind": "bios",
+     "rev": "REV 1.0",
+     "sha": "108f71bccbf0dcc68b77ab620459d1831acbb0ef7bef5d971c13daf5e404bdd7",
+     "msg_id": 52414
+    },
+    {
+     "name": "GA-H81M-DS2V (rev. 2.0).rar",
+     "size": 2876971,
+     "kind": "bios",
+     "rev": "REV 2.0",
+     "sha": "adf0637c20ab0ec219df8715f67cba39dfe097a8a9c2e71a090735f1e5902d37",
+     "msg_id": 52415
+    },
     {
      "name": "GIGABYTE GA-H81M-DS2V_R10 PDF .rar",
      "size": 561033,
      "kind": "schematic",
      "rev": "REV R10",
      "sha": "3b5e5c5e4c9b3d7376f57315b28fe1affbc7b3a75bb716a32c5c5ef877f5ec66",
-     "msg_id": 17400
+     "msg_id": 52416
     },
     {
      "name": "GIGABYTE GA-H81M-DS2V_R102 PDF .rar",
@@ -334992,7 +335387,7 @@
      "kind": "schematic",
      "rev": "REV R102",
      "sha": "cfca4c186ccbfb01fc37c8131288e8174bcedc847282f6047fd007ecf342d84c",
-     "msg_id": 17401
+     "msg_id": 52417
     },
     {
      "name": "GIGABYTE GA-H81M-DS2V_R103 PDF .rar",
@@ -335000,7 +335395,7 @@
      "kind": "schematic",
      "rev": "REV R103",
      "sha": "a3aab2ab3892f18e2ef52b109c91169c9d0f78c46024bc553f037be3b5840bba",
-     "msg_id": 17402
+     "msg_id": 52418
     },
     {
      "name": "GIGABYTE GA-H81M-DS2V WP_R20 PDF .rar",
@@ -335008,17 +335403,20 @@
      "kind": "schematic",
      "rev": "REV R20",
      "sha": "31665b4307a7c1a3f6510a60a65bbd8809e78c05d60c73ca48864a49bdfedfa1",
-     "msg_id": 17403
+     "msg_id": 52419
     }
    ],
    "notes": [
-    "Схема и бордвью"
+    "Схема и бордвью",
+    "BIOS dump"
    ],
    "post_ids": [
-    17400,
-    17401,
-    17402,
-    17403
+    52414,
+    52415,
+    52416,
+    52417,
+    52418,
+    52419
    ]
   },
   "GAH81MHD3": {
@@ -343720,7 +344118,15 @@
      "kind": "bios",
      "rev": "REV A01",
      "sha": "24dced35e567a5a6dcf17f91c0b50fac68bc9be64667382836f4ba3f0d4126c2",
-     "msg_id": 50427
+     "msg_id": 52319
+    },
+    {
+     "name": "HP_x360_14m_dw0023dx_laika_6050a3156701_mb_a01_a1_08774_LAIKA_6050A3156701.rar",
+     "size": 7190695,
+     "kind": "bios",
+     "rev": "REV A01",
+     "sha": "5e745a798ae05074b25a71e9c9cbf66c41dde293d59cf625ecbe10698b75c548",
+     "msg_id": 52320
     },
     {
      "name": "LAIKA 6050A3156701-MB-A01 pdf .rar",
@@ -343728,7 +344134,7 @@
      "kind": "schematic",
      "rev": "REV A01",
      "sha": "d0675beedf64c9a0f82480cb81e4e474b0a1929c580ecbcf0c393ef68bfa236f",
-     "msg_id": 50428
+     "msg_id": 52321
     }
    ],
    "notes": [
@@ -343736,8 +344142,9 @@
     "BIOS dump"
    ],
    "post_ids": [
-    50427,
-    50428
+    52319,
+    52320,
+    52321
    ]
   },
   "60NB0TT0": {
@@ -380905,14 +381312,24 @@
      "kind": "bios",
      "rev": "",
      "sha": "aa7627e1e488bae58b1570cb5883bc35928b4fd36bcb71bd996fed8e1d892b88",
-     "msg_id": 28370
+     "msg_id": 52322
+    },
+    {
+     "name": "Asus K550JK Bios-Ver 303.zip",
+     "size": 3434546,
+     "kind": "bios",
+     "rev": "REV 303",
+     "sha": "55431d871aa333d6cd9da626c846ec275f2311c7bf9a8af8705d486ed63f7a6a",
+     "msg_id": 52323
     }
    ],
    "notes": [
-    "BIOS dump"
+    "BIOS dump",
+    "BIOS update"
    ],
    "post_ids": [
-    28370
+    52322,
+    52323
    ]
   },
   "K53U": {
@@ -431173,23 +431590,34 @@
   "MBX236": {
    "board": "MBX-236",
    "models": [
-    "Sony VPCZ21V9E"
+    "Sony VPCZ21V9E",
+    "Sony Vaio"
    ],
    "files": [
+    {
+     "name": "sony mbx-236 I7 2_U_2.rar",
+     "size": 1816886,
+     "kind": "bios",
+     "rev": "",
+     "sha": "da7a70592f69cd1ec65a2038bd1e0e397a0db0803ae26fef3b50e4e70903e688",
+     "msg_id": 52430
+    },
     {
      "name": "SONY PCG-41311M (VPCZ21V9E) MBX-236 25Q32BV original.rar",
      "size": 1907753,
      "kind": "bios",
      "rev": "",
      "sha": "5d0a2e2c3fb8c331430f37cf171f5906920a517f0b331581671dee2ab59d87e8",
-     "msg_id": 40165
+     "msg_id": 52431
     }
    ],
    "notes": [
-    "BIOS dump original"
+    "BIOS dump original",
+    "BIOS dump"
    ],
    "post_ids": [
-    40165
+    52430,
+    52431
    ]
   },
   "122401": {
@@ -445655,19 +446083,28 @@
    ],
    "files": [
     {
+     "name": "Lenovo G700 -G700 SJTNV IT8528E Pegatron Bambi - Rev 2.1.rar",
+     "size": 3157357,
+     "kind": "bios",
+     "rev": "REV 2.1",
+     "sha": "7328c86d959e15969999800045bf587eabb4117e31e120f53c779107c099f9cd",
+     "msg_id": 52420
+    },
+    {
      "name": "Lenovo g700 Pegatron bambi rev 2.1.rar",
      "size": 3107213,
      "kind": "bios",
      "rev": "REV 2.1",
      "sha": "468938d1db0bd65247c117cd4585f7a649f9fca6d9a384fee64ed66ff390d41f",
-     "msg_id": 44115
+     "msg_id": 52421
     }
    ],
    "notes": [
     "BIOS dump"
    ],
    "post_ids": [
-    44115
+    52420,
+    52421
    ]
   },
   "BA4102651A": {
@@ -450396,23 +450833,42 @@
   "H61H2A2": {
    "board": "H61H2-A2",
    "models": [
-    "H61H2-A2 Deluxe"
+    "H61H2-A2 Deluxe",
+    "ECS H61H2-A2 Deluxe"
    ],
    "files": [
+    {
+     "name": "ECS H61H2-A2 Deluxe_W_A7B6h 8MB.zip",
+     "size": 3564005,
+     "kind": "bios",
+     "rev": "",
+     "sha": "a71231fcb762331c3721ce5a00ca36a9128aeca752b85f3952359ecfecece84c",
+     "msg_id": 52292
+    },
+    {
+     "name": "ecs-h61h2-a2-deluxe-v10-bios 2MB.rar",
+     "size": 2572231,
+     "kind": "bios",
+     "rev": "REV 10",
+     "sha": "d95a67b1f99ff8095e9f7f20d59ef2903aeeb992a7923fca2710fd8acc6f3d41",
+     "msg_id": 52293
+    },
     {
      "name": "BIOS H61H2-A2 Deluxe ver2.zip",
      "size": 3349042,
      "kind": "bios",
      "rev": "REV 2",
      "sha": "8f0d89c0b227ec9e3581ca669f004bcd99361d834a9fb01a0daf0bbabca61f57",
-     "msg_id": 45260
+     "msg_id": 52294
     }
    ],
    "notes": [
     "BIOS dump"
    ],
    "post_ids": [
-    45260
+    52292,
+    52293,
+    52294
    ]
   },
   "6050A2566301": {
@@ -462349,7 +462805,8 @@
   "CV9202HU": {
    "board": "CV9202H-U",
    "models": [
-    "IRIS SAT 32G650"
+    "IRIS SAT 32G650",
+    "IRISsat LES32Z58"
    ],
    "files": [
     {
@@ -462358,14 +462815,24 @@
      "kind": "bios",
      "rev": "",
      "sha": "af95c85419ef0858487fbaed6e29fd0318291f88922820ac327b0ba99c31d0cd",
-     "msg_id": 48696
+     "msg_id": 52458
+    },
+    {
+     "name": "DUMP IRISsat led les32z58 cv9202h-u reboot.zip",
+     "size": 3956694,
+     "kind": "bios",
+     "rev": "",
+     "sha": "afc3e24f106b4f81e0410024fe93a3203f3d0a797bb60e832617da139c614d0d",
+     "msg_id": 52459
     }
    ],
    "notes": [
-    "дамп bios"
+    "дамп bios",
+    "TV flash dump"
    ],
    "post_ids": [
-    48696
+    52458,
+    52459
    ]
   },
   "DA0QL4MB8E0": {
@@ -470342,6 +470809,399 @@
    ],
    "post_ids": [
     52276
+   ]
+  },
+  "H61H2A1": {
+   "board": "H61H2-A1",
+   "models": [
+    "ECS H61H2-A1"
+   ],
+   "files": [
+    {
+     "name": "h61h2-a1.0. 4MB.zip",
+     "size": 2480131,
+     "kind": "bios",
+     "rev": "REV 1.0",
+     "sha": "da8f959e736d7dcee730869b8f37125f8ebeb9ba6e725b97cb5ccf871eb77926",
+     "msg_id": 52317
+    }
+   ],
+   "notes": [
+    "Tested BIOS dump"
+   ],
+   "post_ids": [
+    52317
+   ]
+  },
+  "TPLINKTLWA7210N": {
+   "board": "TP-Link TL-WA7210N",
+   "models": [
+    "TP-Link TL-WA7210N"
+   ],
+   "files": [
+    {
+     "name": "dmp TP-link 7210n v2.rar",
+     "size": 3702755,
+     "kind": "bios",
+     "rev": "REV 2",
+     "sha": "358010edfd9ed04f2f48e3dfa0806092b54d29483e072c77b591c916966199a5",
+     "msg_id": 52318
+    }
+   ],
+   "notes": [
+    "Router flash dump"
+   ],
+   "post_ids": [
+    52318
+   ]
+  },
+  "ROGSTRIXG531GT": {
+   "board": "Asus ROG Strix G531GT",
+   "models": [
+    "Asus ROG Strix G531GT"
+   ],
+   "files": [
+    {
+     "name": "Asus Rog Strix G531GT.rar",
+     "size": 8732587,
+     "kind": "bios",
+     "rev": "",
+     "sha": "7fb8990cd05b80fc920f1aa0ad79259fa0cfea8c21db7ceee2c80c1c160e4da1",
+     "msg_id": 52324
+    }
+   ],
+   "notes": [
+    "BIOS dump"
+   ],
+   "post_ids": [
+    52324
+   ]
+  },
+  "11282SB": {
+   "board": "11282-SB",
+   "models": [
+    "Dell Inspiron 3420"
+   ],
+   "files": [
+    {
+     "name": "Dell inprision 3420 DV14 MLK DIS MB  11282-SB WINBOND 25Q64.rar",
+     "size": 2950157,
+     "kind": "bios",
+     "rev": "REV 11282",
+     "sha": "ec527d86ba43ede87c4cd659dede36392f0429b509a27dcd865682b9dca7aeb8",
+     "msg_id": 52342
+    }
+   ],
+   "notes": [
+    "BIOS dump"
+   ],
+   "post_ids": [
+    52342
+   ]
+  },
+  "H57D01": {
+   "board": "H57D01",
+   "models": [
+    "AX3900"
+   ],
+   "files": [
+    {
+     "name": "AX3900 H57D01 1.0.zip",
+     "size": 737112,
+     "kind": "bios",
+     "rev": "REV 1.0",
+     "sha": "256e346c17e26c4ed9e6372b10e13d8a96fb13c57a7eaa184e70facf4c844ba1",
+     "msg_id": 52348
+    },
+    {
+     "name": "H57D01, H57D01-1.0-8EKS3H 978A1014.ROM.zip",
+     "size": 737130,
+     "kind": "bios",
+     "rev": "REV 1.0",
+     "sha": "f7e959157a3bd6a530831c378828a875d3a8c15b96d12c8e3193b5b814d2b6ea",
+     "msg_id": 52349
+    }
+   ],
+   "notes": [
+    "Motherboard BIOS dump",
+    "BIOS dump"
+   ],
+   "post_ids": [
+    52348,
+    52349
+   ]
+  },
+  "A960MM3": {
+   "board": "A960M-M3",
+   "models": [
+    "ECS A960M-M3"
+   ],
+   "files": [
+    {
+     "name": "ECS A960M-M3 V1.0 .rar",
+     "size": 1404836,
+     "kind": "bios",
+     "rev": "REV 1.0",
+     "sha": "669389ace18efbd2cc39ba13f8deda5e8cff4eb120f5013b7d0988aa445c8318",
+     "msg_id": 52350
+    }
+   ],
+   "notes": [
+    "BIOS dump"
+   ],
+   "post_ids": [
+    52350
+   ]
+  },
+  "PCG4121L": {
+   "board": "PCG-4121L",
+   "models": [
+    "Sony Vaio"
+   ],
+   "files": [
+    {
+     "name": "PCG-4121L CORE I3 ATI GRAPHICS ONBOARD CPU.rar",
+     "size": 1647089,
+     "kind": "bios",
+     "rev": "",
+     "sha": "5d1749d09be8acd1c1bf7868710d0a70b49807bdb85bacfb1d4847a859a59819",
+     "msg_id": 52422
+    }
+   ],
+   "notes": [
+    "BIOS dump"
+   ],
+   "post_ids": [
+    52422
+   ]
+  },
+  "POG61212W": {
+   "board": "POG-61212W",
+   "models": [
+    "Sony VPCEA23EN"
+   ],
+   "files": [
+    {
+     "name": "SONY VPCEA23EN MODEL POG-61212W INTEL CORE I3.rar",
+     "size": 1696270,
+     "kind": "bios",
+     "rev": "",
+     "sha": "fa64b9968a660de2b8a2875b3e9f48344bcbe827c10c46eb460226e6427d2b45",
+     "msg_id": 52423
+    }
+   ],
+   "notes": [
+    "BIOS dump"
+   ],
+   "post_ids": [
+    52423
+   ]
+  },
+  "SVF142C29L": {
+   "board": "Sony SVF142C29L",
+   "models": [
+    "Sony SVF142C29L"
+   ],
+   "files": [
+    {
+     "name": "MODEL SVF142C29L INTEL CORE I3 CONE CPU.rar",
+     "size": 3266778,
+     "kind": "bios",
+     "rev": "",
+     "sha": "86e474fe92905ec53f0d6b4c36888a2948cba5cad18171aa5bdc29207e1b6a57",
+     "msg_id": 52437
+    }
+   ],
+   "notes": [
+    "BIOS dump"
+   ],
+   "post_ids": [
+    52437
+   ]
+  },
+  "PCG21313M": {
+   "board": "PCG-21313M",
+   "models": [
+    "Sony Vaio"
+   ],
+   "files": [
+    {
+     "name": "sony mini PCG_21313M.rar",
+     "size": 929980,
+     "kind": "bios",
+     "rev": "",
+     "sha": "0176ea03bb92d4455709d354eaf33489936a89af6fc33c443254bb7eb28be8ef",
+     "msg_id": 52438
+    }
+   ],
+   "notes": [
+    "BIOS dump"
+   ],
+   "post_ids": [
+    52438
+   ]
+  },
+  "MS13911": {
+   "board": "MS-13911",
+   "models": [
+    "NEC PC-LZ750MSS"
+   ],
+   "files": [
+    {
+     "name": "NEC PC-LZ750MSS MS-13911 ver：1.1​.rar",
+     "size": 2693833,
+     "kind": "bios",
+     "rev": "REV 1.1",
+     "sha": "70930221afd3017a597425b13cbcfdf9e11e6ea09011cf2d9998e2fa664e871f",
+     "msg_id": 52452
+    }
+   ],
+   "notes": [
+    "BIOS dump"
+   ],
+   "post_ids": [
+    52452
+   ]
+  },
+  "5800A6M62N0P00": {
+   "board": "5800-A6M62N-0P00",
+   "models": [
+    "IRISsat 39E36"
+   ],
+   "files": [
+    {
+     "name": "DUMP IRISsat led 39e36  5800-a6m62n-0p00 (BL OFF).zip",
+     "size": 3043003,
+     "kind": "bios",
+     "rev": "",
+     "sha": "1a38f313cbb2a8cc4783a73509e69659827abcca9f9c6b0551442ca89d911518",
+     "msg_id": 52453
+    },
+    {
+     "name": "DUMP IRISsat led 39e36  5800-a6m62n-0p00.zip",
+     "size": 3042794,
+     "kind": "bios",
+     "rev": "",
+     "sha": "05d31b4a7e1e29b80079cca9a795f795930114927879c492d0ba4257f55512fc",
+     "msg_id": 52454
+    }
+   ],
+   "notes": [
+    "TV flash dump"
+   ],
+   "post_ids": [
+    52453,
+    52454
+   ]
+  },
+  "5800A6M88GOP10": {
+   "board": "5800-A6M88G-OP10",
+   "models": [
+    "IRISsat 40E510S"
+   ],
+   "files": [
+    {
+     "name": "DUMP irissat led 40e510s 5800-a6m88g-op10   v00.00 (24C64).zip",
+     "size": 54425,
+     "kind": "bios",
+     "rev": "REV 00.00",
+     "sha": "82bfeedbab95c34c9e82fb24001391e734752aa365f966aff261e8b8861bb965",
+     "msg_id": 52455
+    }
+   ],
+   "notes": [
+    "TV flash dump"
+   ],
+   "post_ids": [
+    52455
+   ]
+  },
+  "5800A6M6300P10": {
+   "board": "5800-A6M630-0P10",
+   "models": [
+    "IRISsat 42E68"
+   ],
+   "files": [
+    {
+     "name": "DUMP IRISsat led 42E68 5800-A6M630-0P10ver00.01_T420HVNO4.5.zip",
+     "size": 3037820,
+     "kind": "bios",
+     "rev": "REV 00.01",
+     "sha": "4ff775bab35711fe7a478ca7ac1b1da9c1cda4c3091bc45aac72ffdb199a8ca1",
+     "msg_id": 52456
+    }
+   ],
+   "notes": [
+    "TV flash dump"
+   ],
+   "post_ids": [
+    52456
+   ]
+  },
+  "5800A6M70EOP30": {
+   "board": "5800-A6M70E-OP30",
+   "models": [
+    "IRISsat 43E4600"
+   ],
+   "files": [
+    {
+     "name": "DUMP IRISSAT LED 43E4600 5800-A6M70E-OP30.zip",
+     "size": 3082302,
+     "kind": "bios",
+     "rev": "",
+     "sha": "a1750e512ac37d541493f25401f0bebb2aff5f29b03020aa9bf16653ab15777c",
+     "msg_id": 52457
+    }
+   ],
+   "notes": [
+    "TV flash dump"
+   ],
+   "post_ids": [
+    52457
+   ]
+  },
+  "IRISSAT29E80": {
+   "board": "Iris Sat 29E80",
+   "models": [
+    "Iris Sat 29E80"
+   ],
+   "files": [
+    {
+     "name": "Dump led iris sat 29e80.rar",
+     "size": 2431431,
+     "kind": "bios",
+     "rev": "",
+     "sha": "047f5d7e714b5e5df6e834eba7a2121ea38e257d8bc016d63895ec94e059ad49",
+     "msg_id": 52460
+    }
+   ],
+   "notes": [
+    "TV flash dump"
+   ],
+   "post_ids": [
+    52460
+   ]
+  },
+  "IRIS32K08": {
+   "board": "Iris 32K08",
+   "models": [
+    "Iris 32K08"
+   ],
+   "files": [
+    {
+     "name": "Dump TV  Lcd iris 32k08 EN25Q64.rar",
+     "size": 3457969,
+     "kind": "bios",
+     "rev": "",
+     "sha": "ece0901a612fac90c1cac444fe4f8924072bc6e08ad8cc15832f9e2ee48ab2b4",
+     "msg_id": 52461
+    }
+   ],
+   "notes": [
+    "TV flash dump"
+   ],
+   "post_ids": [
+    52461
    ]
   }
  },
