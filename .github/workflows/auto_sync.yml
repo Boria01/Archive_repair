@@ -2,16 +2,6 @@ name: Automatic archive sync
 
 on:
   workflow_dispatch:
-    inputs:
-      cleanup_mode:
-        description: "Проверка дублей в целевом канале (off / dry / apply)"
-        required: false
-        default: "off"
-        type: choice
-        options:
-          - "off"
-          - "dry"
-          - "apply"
   schedule:
     - cron: "0 */6 * * *"
 
@@ -21,8 +11,8 @@ concurrency:
   cancel-in-progress: false
 
 permissions:
-  contents: write   # коммит archive_state_v2.json
-  actions: write    # перезапуск самого себя через gh workflow run
+  contents: write  # коммит archive_state_v2.json
+  actions: write   # перезапуск самого себя через gh workflow run
 
 jobs:
   sync:
@@ -36,7 +26,7 @@ jobs:
           python-version: "3.11"
 
       - name: Install dependencies
-        run: pip install requests telethon cryptg
+        run: pip install telethon cryptg
 
       - name: Run automatic archive sync
         id: sync_step
@@ -45,19 +35,11 @@ jobs:
           TG_API_ID: ${{ secrets.TG_API_ID }}
           TG_API_HASH: ${{ secrets.TG_API_HASH }}
           TG_SESSION: ${{ secrets.TG_SESSION }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODELS: "gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-3.8-flash,gemini-3.7-flash,gemini-3.6-flash,gemini-3.5-flash,gemini-2.5-flash-lite,gemini-2.5-flash"
           TARGET_CHANNEL_ID: ${{ secrets.TARGET_CHANNEL_ID }}
           STATE_FILE: "archive_state_v2.json"
-          MAX_RUNTIME_MIN: "300"        # запас ~55 мин до timeout-minutes на финальный flush и коммит
+          MAX_RUNTIME_MIN: "300"
           MAX_MESSAGES_PER_RUN: "2000"
-          AI_BATCH_SIZE: "50"
-          AI_MIN_INTERVAL: "3.5"
-          FULL_HASH_MB: "64"
-          AI_TIMEOUT: "60"
-          MAX_AI_ATTEMPTS: "16"
-          CLEANUP_MODE: ${{ inputs.cleanup_mode || 'off' }}
-          ORPHAN_SCAN: "2000"
+          SEND_DELAY: "0.6"
         run: python auto_sync.py
 
       - name: Commit state
@@ -72,8 +54,7 @@ jobs:
             git push
           fi
 
-      # Скрипт пишет has_more=true в $GITHUB_OUTPUT, если остались необработанные сообщения
-      # и в этом запуске был прогресс (защита от бесконечной цепочки при постоянной ошибке).
+      # Перезапускается автоматически, пока активный канал не выкачается до конца
       - name: Trigger next run if archive not finished
         if: always() && steps.sync_step.outputs.has_more == 'true'
         env:
