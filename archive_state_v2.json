@@ -1,11 +1,13 @@
 {
   "last_ids": {
     "BIOSARCHIVE_PHOTOS": 582,
-    "videocard_notebook_resistance": 477
+    "videocard_notebook_resistance": 477,
+    "schematicslaptop": 1080
   },
   "fails": {
     "BIOSARCHIVE_PHOTOS:572": 3,
     "videocard_notebook_resistance:112": 3,
-    "videocard_notebook_resistance:148": 2
+    "videocard_notebook_resistance:148": 2,
+    "schematicslaptop:1081": 1
   }
 }
