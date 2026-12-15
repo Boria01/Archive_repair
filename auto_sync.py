@@ -55,7 +55,8 @@ TARGET_CHANNEL_ID = require_int_env("TARGET_CHANNEL_ID", -1005684382147)
 STATE_FILE = Path(require_str_env("STATE_FILE", "archive_state_v2.json"))
 MAX_MESSAGES_PER_RUN = require_int_env("MAX_MESSAGES_PER_RUN", 1000)
 MAX_RUNTIME_MIN = require_float_env("MAX_RUNTIME_MIN", 24.0)
-SEND_DELAY = require_float_env("SEND_DELAY", 2.5)  # безопасная пауза между постами (сек)
+SEND_DELAY = require_float_env("SEND_DELAY", 2.5)
+MAX_WAIT_FLOOD_SEC = require_int_env("MAX_WAIT_FLOOD_SEC", 7200)  # ждём FloodWait до 2 часов внутри рана
 SAVE_EVERY = 25
 
 # Очередь каналов: держи активным ТОЛЬКО ОДИН канал за раз.
@@ -73,15 +74,16 @@ tg = TelegramClient(
     timeout=30,
     request_retries=2,
     retry_delay=1,
-    flood_sleep_threshold=900,  # короткие FloodWait до 15 мин Telethon переждёт сам
+    flood_sleep_threshold=0,  # сами контролируем сон и проверяем дедлайн раннера
 )
 
 TARGET = None
 DIALOGS_LOADED = False
+RUN_DEADLINE = 0.0
 
 
 class LongFloodWait(Exception):
-    """Длинный FloodWait (>15 мин): останавливаем цепочку до следующего запуска по cron."""
+    """FloodWait слишком долгий или не влезает в остаток времени раннера."""
 
 
 class TransientError(Exception):
@@ -112,32 +114,43 @@ def save_state(state: dict) -> None:
 
 
 # ------------------------------------------------------------------ Telegram
+async def wait_flood(seconds: int, context: str = "") -> None:
+    """Пережидает FloodWait с запасом +30с, если он в пределах лимита и влезает в время раннера."""
+    wait_sec = seconds + 30
+    remaining = RUN_DEADLINE - time.monotonic() - 120  # 2 мин запас на сохранение стейта
+    if seconds > MAX_WAIT_FLOOD_SEC or wait_sec > remaining:
+        raise LongFloodWait(
+            f"FloodWait {seconds}s (~{seconds // 60} мин) {context} не влезает в окно раннера"
+        )
+    resume_at = (
+        datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(seconds=wait_sec)
+    ).strftime("%H:%M:%S UTC")
+    log(f" FloodWait {seconds}s {context}: жду {wait_sec}s (до ~{resume_at}) и продолжаю...")
+    await asyncio.sleep(wait_sec)
+
+
 async def tg_call(fn, *a, timeout_sec: float = 45.0, **kw):
-    for attempt in range(2):
+    for attempt in range(3):
         try:
             return await asyncio.wait_for(fn(*a, **kw), timeout=timeout_sec)
         except FloodWaitError as e:
-            if e.seconds > 900:
-                raise LongFloodWait(f"FloodWait {e.seconds}s (~{e.seconds // 60} мин)")
-            log(f"FloodWait {e.seconds}s, жду...")
-            await asyncio.sleep(e.seconds + 2)
+            await wait_flood(e.seconds, "при чтении")
         except (asyncio.TimeoutError, TimeoutError, ValueError, ConnectionError, OSError) as e:
-            if attempt == 1:
+            if attempt == 2:
                 raise TransientError(f"Telegram timeout/error: {type(e).__name__}")
             await asyncio.sleep(2.0)
     raise TransientError("Telegram недоступен после попыток")
 
 
 async def tg_send(fn, *a, **kw):
-    for _ in range(3):
+    for _ in range(4):
         try:
             return await fn(*a, **kw)
         except FloodWaitError as e:
-            if e.seconds > 900:
-                raise LongFloodWait(f"FloodWait {e.seconds}s (~{e.seconds // 60} мин)")
-            log(f"FloodWait {e.seconds}s при отправке, жду...")
-            await asyncio.sleep(e.seconds + 2)
-    raise TransientError("FloodWait при отправке")
+            await wait_flood(e.seconds, "при отправке")
+            # После длинного флуда даём дополнительную паузу перед повторной попыткой
+            await asyncio.sleep(max(5.0, SEND_DELAY * 2))
+    raise TransientError("FloodWait при отправке после нескольких попыток")
 
 
 async def resolve_entity(target):
@@ -303,7 +316,7 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> bool:
                     await asyncio.sleep(SEND_DELAY)
 
         except LongFloodWait as e:
-            log(f" Поймали длинный {e} на msg_id={unit_max_id}. Останавливаю цепочку до следующего запуска по cron.")
+            log(f" {e} на msg_id={unit_max_id}. Останавливаю цепочку до следующего запуска по cron.")
             save_state(state)
             flood_paused = True
             break
@@ -334,13 +347,13 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> bool:
 
 
 async def main() -> None:
-    global TARGET
+    global TARGET, RUN_DEADLINE
     if not CHANNELS:
         sys.exit("Список CHANNELS пуст — раскомментируй один канал для выкачки.")
 
     has_more = False
     state = load_state()
-    deadline = time.monotonic() + MAX_RUNTIME_MIN * 60
+    RUN_DEADLINE = time.monotonic() + MAX_RUNTIME_MIN * 60
 
     await tg.connect()
     try:
@@ -350,11 +363,11 @@ async def main() -> None:
         TARGET = await resolve_entity(TARGET_CHANNEL_ID)
 
         for ch in CHANNELS:
-            if time.monotonic() > deadline:
+            if time.monotonic() > RUN_DEADLINE:
                 has_more = True
                 break
             try:
-                has_more |= bool(await process_channel(state, ch, deadline))
+                has_more |= bool(await process_channel(state, ch, RUN_DEADLINE))
             except Exception:
                 log(f"Критическая ошибка в канале {ch}:\n{traceback.format_exc()}")
     finally:
