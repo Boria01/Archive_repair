@@ -61,8 +61,8 @@ SAVE_EVERY = 25
 # Очередь каналов: держи активным ТОЛЬКО ОДИН канал за раз.
 CHANNELS = [
     # "https://t.me/BIOSARCHIVE_PHOTOS",  # <-- готово
-    "https://t.me/videocard_notebook_resistance",
-    # "https://t.me/schematicslaptop",
+    # "https://t.me/videocard_notebook_resistance",  # <-- готово
+    "https://t.me/schematicslaptop",
     # "https://t.me/biosarchive",  # <-- самый большой, оставляем последним
 ]
 
