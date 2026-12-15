@@ -55,7 +55,7 @@ TARGET_CHANNEL_ID = require_int_env("TARGET_CHANNEL_ID", -1005684382147)
 STATE_FILE = Path(require_str_env("STATE_FILE", "archive_state_v2.json"))
 MAX_MESSAGES_PER_RUN = require_int_env("MAX_MESSAGES_PER_RUN", 1000)
 MAX_RUNTIME_MIN = require_float_env("MAX_RUNTIME_MIN", 24.0)
-SEND_DELAY = require_float_env("SEND_DELAY", 0.6)
+SEND_DELAY = require_float_env("SEND_DELAY", 2.5)  # безопасная пауза между постами (сек)
 SAVE_EVERY = 25
 
 # Очередь каналов: держи активным ТОЛЬКО ОДИН канал за раз.
@@ -73,11 +73,15 @@ tg = TelegramClient(
     timeout=30,
     request_retries=2,
     retry_delay=1,
-    flood_sleep_threshold=300,
+    flood_sleep_threshold=900,  # короткие FloodWait до 15 мин Telethon переждёт сам
 )
 
 TARGET = None
 DIALOGS_LOADED = False
+
+
+class LongFloodWait(Exception):
+    """Длинный FloodWait (>15 мин): останавливаем цепочку до следующего запуска по cron."""
 
 
 class TransientError(Exception):
@@ -114,9 +118,9 @@ async def tg_call(fn, *a, timeout_sec: float = 45.0, **kw):
             return await asyncio.wait_for(fn(*a, **kw), timeout=timeout_sec)
         except FloodWaitError as e:
             if e.seconds > 900:
-                raise TransientError(f"FloodWait {e.seconds}s")
+                raise LongFloodWait(f"FloodWait {e.seconds}s (~{e.seconds // 60} мин)")
             log(f"FloodWait {e.seconds}s, жду...")
-            await asyncio.sleep(e.seconds + 1)
+            await asyncio.sleep(e.seconds + 2)
         except (asyncio.TimeoutError, TimeoutError, ValueError, ConnectionError, OSError) as e:
             if attempt == 1:
                 raise TransientError(f"Telegram timeout/error: {type(e).__name__}")
@@ -130,9 +134,9 @@ async def tg_send(fn, *a, **kw):
             return await fn(*a, **kw)
         except FloodWaitError as e:
             if e.seconds > 900:
-                raise TransientError(f"FloodWait {e.seconds}s")
+                raise LongFloodWait(f"FloodWait {e.seconds}s (~{e.seconds // 60} мин)")
             log(f"FloodWait {e.seconds}s при отправке, жду...")
-            await asyncio.sleep(e.seconds + 1)
+            await asyncio.sleep(e.seconds + 2)
     raise TransientError("FloodWait при отправке")
 
 
@@ -215,7 +219,7 @@ async def copy_unit(unit: list) -> bool:
         try:
             await tg_send(tg.send_file, TARGET, m.media, caption=caption or None)
             return True
-        except TransientError:
+        except (LongFloodWait, TransientError):
             raise
         except Exception as e:
             log(f" Прямое копирование msg {m.id} не удалось ({e}), качаю байтами...")
@@ -230,7 +234,7 @@ async def copy_unit(unit: list) -> bool:
     try:
         await tg_send(tg.send_file, TARGET, media_list, caption=captions)
         return True
-    except TransientError:
+    except (LongFloodWait, TransientError):
         raise
     except Exception as e:
         log(f" Прямое копирование альбома (msg {media_msgs[0].id}) не удалось ({e}), качаю байтами...")
@@ -272,6 +276,7 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> bool:
     copied = 0
     committed_id = min_id
     time_up = False
+    flood_paused = False
 
     for idx, unit in enumerate(units, start=1):
         if time.monotonic() > deadline:
@@ -291,7 +296,17 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> bool:
                     log(f" [{ch_key}] скопировано {copied} постов (текущий msg_id={committed_id})")
                 if copied % SAVE_EVERY == 0:
                     save_state(state)
-                await asyncio.sleep(SEND_DELAY)
+                if copied % 100 == 0:
+                    log(" Пауза 15 сек после 100 постов для охлаждения лимитов...")
+                    await asyncio.sleep(15.0)
+                else:
+                    await asyncio.sleep(SEND_DELAY)
+
+        except LongFloodWait as e:
+            log(f" Поймали длинный {e} на msg_id={unit_max_id}. Останавливаю цепочку до следующего запуска по cron.")
+            save_state(state)
+            flood_paused = True
+            break
 
         except Exception as e:
             fk = f"{ch_key}:{unit_max_id}"
@@ -310,6 +325,9 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> bool:
 
     save_state(state)
     log(f"== Итог по {ch_key}: скопировано {copied} постов, последний msg_id={committed_id}")
+
+    if flood_paused:
+        return False
 
     progressed = committed_id > min_id
     return progressed and (len(msgs) >= MAX_MESSAGES_PER_RUN or time_up)
