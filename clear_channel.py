@@ -5,10 +5,9 @@ from telethon.sessions import StringSession
 
 API_ID = int(os.environ["API_ID"])
 API_HASH = os.environ["API_HASH"]
-SESSION_STR = os.environ["SESSION_STRING"]  # имя секрета со строкой сессии
-CHANNEL = os.environ["TARGET_CHANNEL"]      # @username или -100...
+SESSION_STR = os.environ["SESSION_STRING"]
+CHANNEL = os.environ["TARGET_CHANNEL"]
 
-# Если CHANNEL передаётся числовым ID вроде "-1001234567890", приводим к int:
 if CHANNEL.lstrip("-").isdigit():
     CHANNEL = int(CHANNEL)
 
