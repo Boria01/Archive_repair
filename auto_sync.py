@@ -59,10 +59,9 @@ SEND_DELAY = require_float_env("SEND_DELAY", 0.6)  # пауза между по�
 SAVE_EVERY = 25  # сохранять прогресс каждые N постов
 
 # Очередь каналов: держи активным ТОЛЬКО ОДИН канал за раз.
-# Когда первый выкачается до конца (has_more=false), закомментируй его и раскомментируй следующий.
 CHANNELS = [
-    "https://t.me/BIOSARCHIVE_PHOTOS",
-    # "https://t.me/videocard_notebook_resistance",
+    # "https://t.me/BIOSARCHIVE_PHOTOS",  # <-- готово
+    "https://t.me/videocard_notebook_resistance",
     # "https://t.me/schematicslaptop",
     # "https://t.me/biosarchive",  # <-- самый большой, оставляем последним
 ]
@@ -193,23 +192,19 @@ async def download_fallback_files(unit: list) -> list[io.BytesIO]:
 
 async def copy_unit(unit: list) -> bool:
     """Копирует одиночный пост или альбом 1-в-1 в TARGET. False = сервисное пустое сообщение."""
-    # Пропускаем сервисные сообщения (смена названия/аватарки канала, закрепы без текста/медиа)
     if all(getattr(m, "action", None) is not None for m in unit):
         return False
 
     media_msgs = [m for m in unit if m.media and not getattr(m, "web_preview", None)]
-    # В Telegram текст альбома обычно лежит в первом сообщении, но на всякий случай собираем непустые
     texts = [m.text for m in unit if m.text]
     caption = "\n".join(texts).strip() if texts else ""
 
-    # 1. Чисто текстовый пост (включая посты со ссылкой/превью)
     if not media_msgs:
         if not caption:
             return False
         await tg_send(tg.send_message, TARGET, caption)
         return True
 
-    # 2. Пост с одним или несколькими медиа (фото, файлы, видео, альбомы)
     if len(media_msgs) == 1:
         m = media_msgs[0]
         try:
@@ -225,7 +220,6 @@ async def copy_unit(unit: list) -> bool:
             await tg_send(tg.send_file, TARGET, files[0], caption=caption or None)
             return True
 
-    # Альбом (несколько медиа в grouped_id)
     media_list = [m.media for m in media_msgs]
     captions = [caption] + [""] * (len(media_list) - 1) if caption else None
     try:
@@ -265,7 +259,6 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> bool:
         return False
 
     units = build_units(msgs)
-    # Если упёрлись в limit, отбрасываем последний юнит, чтобы не разорвать альбом на границе пачки
     if len(msgs) >= MAX_MESSAGES_PER_RUN and len(units) > 1:
         units = units[:-1]
 
@@ -301,14 +294,12 @@ async def process_channel(state: dict, ch_url: str, deadline: float) -> bool:
             state["fails"][fk] = fails
             log(f" Ошибка на msg_id={unit_max_id} (попытка {fails}): {e}")
             save_state(state)
-            # Если один и тот же пост падает 3 раза подряд — пропускаем его, чтобы не заклинить весь канал
             if fails >= 3:
                 log(f" Пропускаю проблемный msg_id={unit_max_id} после 3 неудачных попыток")
                 committed_id = unit_max_id
                 state["last_ids"][ch_key] = committed_id
                 save_state(state)
             else:
-                # Останавливаемся до следующего запуска, чтобы не перескочить через пост при временном сбое сети
                 time_up = True
                 break
 
