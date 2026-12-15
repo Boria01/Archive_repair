@@ -6,6 +6,7 @@ on:
 jobs:
   clear:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
 
@@ -21,5 +22,5 @@ jobs:
           API_ID: ${{ secrets.TG_API_ID }}
           API_HASH: ${{ secrets.TG_API_HASH }}
           SESSION_STRING: ${{ secrets.TG_SESSION }}
-          TARGET_CHANNEL: ${{ secrets.TARGET_CHANNEL }}
-        run: python clear_channel.py
+          TARGET_CHANNEL_ID: ${{ secrets.TARGET_CHANNEL_ID }}
+        run: python -u clear_channel.py
