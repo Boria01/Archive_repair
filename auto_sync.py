@@ -55,8 +55,8 @@ TARGET_CHANNEL_ID = require_int_env("TARGET_CHANNEL_ID", -1005684382147)
 STATE_FILE = Path(require_str_env("STATE_FILE", "archive_state_v2.json"))
 MAX_MESSAGES_PER_RUN = require_int_env("MAX_MESSAGES_PER_RUN", 1000)
 MAX_RUNTIME_MIN = require_float_env("MAX_RUNTIME_MIN", 24.0)
-SEND_DELAY = require_float_env("SEND_DELAY", 0.6)  # пауза между постами (сек), защита от FloodWait
-SAVE_EVERY = 25  # сохранять прогресс каждые N постов
+SEND_DELAY = require_float_env("SEND_DELAY", 0.6)
+SAVE_EVERY = 25
 
 # Очередь каналов: держи активным ТОЛЬКО ОДИН канал за раз.
 CHANNELS = [
@@ -166,11 +166,16 @@ def build_units(msgs: list) -> list[list]:
     return units
 
 
+def is_real_media(m) -> bool:
+    """Отбирает только фото и документы (файлы, видео, архивы), отсекая превью ссылок (MessageMediaWebPage)."""
+    return bool(getattr(m, "photo", None) or getattr(m, "document", None))
+
+
 async def download_fallback_files(unit: list) -> list[io.BytesIO]:
     """Запасной вариант: скачиваем вложения в память, если прямая серверная копия не сработала."""
     files = []
     for m in unit:
-        if not m.media:
+        if not is_real_media(m):
             continue
         data = await tg_call(
             tg.download_media,
@@ -195,7 +200,7 @@ async def copy_unit(unit: list) -> bool:
     if all(getattr(m, "action", None) is not None for m in unit):
         return False
 
-    media_msgs = [m for m in unit if m.media and not getattr(m, "web_preview", None)]
+    media_msgs = [m for m in unit if is_real_media(m)]
     texts = [m.text for m in unit if m.text]
     caption = "\n".join(texts).strip() if texts else ""
 
