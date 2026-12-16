@@ -3,7 +3,7 @@
     "BIOSARCHIVE_PHOTOS": 582,
     "videocard_notebook_resistance": 477,
     "schematicslaptop": 18792,
-    "biosarchive": 21998
+    "biosarchive": 24038
   },
   "fails": {
     "BIOSARCHIVE_PHOTOS:572": 3,
@@ -12,6 +12,7 @@
     "schematicslaptop:1081": 2,
     "schematicslaptop:3295": 3,
     "schematicslaptop:3296": 2,
-    "schematicslaptop:15164": 1
+    "schematicslaptop:15164": 1,
+    "biosarchive:24039": 1
   }
 }
