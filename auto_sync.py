@@ -55,7 +55,7 @@ TARGET_CHANNEL_ID = require_int_env("TARGET_CHANNEL_ID", -1005684382147)
 STATE_FILE = Path(require_str_env("STATE_FILE", "archive_state_v2.json"))
 MAX_MESSAGES_PER_RUN = require_int_env("MAX_MESSAGES_PER_RUN", 1000)
 MAX_RUNTIME_MIN = require_float_env("MAX_RUNTIME_MIN", 24.0)
-SEND_DELAY = require_float_env("SEND_DELAY", 2.5)
+SEND_DELAY = require_float_env("SEND_DELAY", 3.5)  # повышенная пауза для большого канала biosarchive
 MAX_WAIT_FLOOD_SEC = require_int_env("MAX_WAIT_FLOOD_SEC", 7200)  # ждём FloodWait до 2 часов внутри рана
 SAVE_EVERY = 25
 
@@ -63,8 +63,8 @@ SAVE_EVERY = 25
 CHANNELS = [
     # "https://t.me/BIOSARCHIVE_PHOTOS",  # <-- готово
     # "https://t.me/videocard_notebook_resistance",  # <-- готово
-    "https://t.me/schematicslaptop",
-    # "https://t.me/biosarchive",  # <-- самый большой, оставляем последним
+    # "https://t.me/schematicslaptop",  # <-- готово
+    "https://t.me/biosarchive",  # <-- последний, самый большой
 ]
 
 tg = TelegramClient(
