@@ -18,6 +18,9 @@ SESSION_STRING = os.environ.get("TG_SESSION_STRING", "")
 CHANNEL = os.environ["TG_CHANNEL"]
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
 
+if not SESSION_STRING:
+    raise RuntimeError("TG_SESSION_STRING пуст! Проверь секрет TG_SESSION в GitHub Actions.")
+
 # Порядок перебора моделей Gemini (от самой быстрой/дешёвой к запасным)
 GEMINI_MODELS = [
     "gemini-3.5-flash-lite",
@@ -290,7 +293,7 @@ async def main():
     posts = fetch_all_posts()
     print(f"Всего постов в ленте: {len(posts)} | Уже загружено: {len(done)}")
 
-    session = StringSession(SESSION_STRING) if SESSION_STRING else "indiafix_uploader"
+    session = StringSession(SESSION_STRING)
     processed = 0
 
     async with TelegramClient(session, API_ID, API_HASH) as client:
@@ -312,8 +315,7 @@ async def main():
                 os.makedirs(tmp_dir, exist_ok=True)
                 try:
                     if kind == "file":
-                        url = f"https://drive.google.com/uc?id={gid}"
-                        path = gdown.download(url, output=tmp_dir + "/", quiet=False, fuzzy=True)
+                        path = gdown.download(id=gid, output=tmp_dir + "/", quiet=False)
                         if path and os.path.exists(path):
                             caption = format_caption_with_gemini(title, path, snippet, labels)
                             await send_to_tg(client, path, caption)
