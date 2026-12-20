@@ -3,6 +3,7 @@ import json
 import os
 import re
 import shutil
+import time
 
 import gdown
 import requests
@@ -37,7 +38,8 @@ GEMINI_MODELS = [
 
 STATE_FILE = "indiafix_uploaded.json"
 FEED_URL = "https://www.indiafix.in/feeds/posts/default"
-MAX_ITEMS_PER_RUN = int(os.environ.get("MAX_ITEMS_PER_RUN", "40"))
+MAX_ITEMS_PER_RUN = int(os.environ.get("MAX_ITEMS_PER_RUN", "10000"))
+MAX_RUNTIME_SECONDS = int(os.environ.get("MAX_RUNTIME_MINUTES", "300")) * 60
 
 GDRIVE_FILE_RE = re.compile(
     r"https?://drive\.google\.com/(?:file/d/|open\?id=|uc\?id=)([a-zA-Z0-9_-]{20,})"
@@ -185,7 +187,7 @@ def format_caption_with_gemini(title, file_path, post_text_snippet="", labels=No
             f"{model}:generateContent?key={GEMINI_API_KEY}"
         )
         try:
-            r = requests.post(url, json=payload, timeout=20)
+            r = requests.post(url, json=payload, timeout=15)
             if r.status_code != 200:
                 print(f"[Gemini {model}] HTTP {r.status_code}, пробуем следующую...")
                 continue
@@ -297,6 +299,7 @@ async def send_to_tg(client, file_path, caption):
 
 
 async def main():
+    start_time = time.time()
     done = load_state()
     posts = fetch_all_posts()
     print(f"Всего постов в ленте: {len(posts)} | Уже загружено: {len(done)} | Канал: {CHANNEL}")
@@ -309,12 +312,18 @@ async def main():
             if processed >= MAX_ITEMS_PER_RUN:
                 print(f"Достигнут лимит {MAX_ITEMS_PER_RUN} за один запуск.")
                 break
+            if time.time() - start_time >= MAX_RUNTIME_SECONDS:
+                print("Достигнут лимит времени работы, сохраняем прогресс и выходим.")
+                break
 
             links, snippet = extract_gdrive_links(html)
             if not links:
                 continue
 
             for kind, gid in links:
+                if time.time() - start_time >= MAX_RUNTIME_SECONDS:
+                    break
+
                 key = f"{kind}:{gid}"
                 if key in done:
                     continue
@@ -334,16 +343,18 @@ async def main():
                             if os.path.isfile(path):
                                 caption = format_caption_with_gemini(title, path, snippet, labels)
                                 await send_to_tg(client, path, caption)
-                                await asyncio.sleep(2)
+                                await asyncio.sleep(0.5)
 
                     done.add(key)
                     save_state(done)
                     processed += 1
-                    await asyncio.sleep(4)
+                    await asyncio.sleep(0.5)
                 except Exception as e:
                     print(f"Ошибка на {key} ({title}): {e}")
                 finally:
                     shutil.rmtree(tmp_dir, ignore_errors=True)
+
+    print(f"Запуск завершён. Обработано за этот прогон: {processed} | Всего готово: {len(done)}")
 
 
 if __name__ == "__main__":
