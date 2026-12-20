@@ -14,12 +14,16 @@ from telethon.sessions import StringSession
 # Ключи из GitHub Secrets (переменные окружения)
 API_ID = int(os.environ["TG_API_ID"])
 API_HASH = os.environ["TG_API_HASH"]
-SESSION_STRING = os.environ.get("TG_SESSION_STRING", "")
-CHANNEL = os.environ["TG_CHANNEL"]
-GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
+SESSION_STRING = os.environ.get("TG_SESSION_STRING", "").strip()
+RAW_CHANNEL = os.environ.get("TG_CHANNEL", "").strip()
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 
 if not SESSION_STRING:
     raise RuntimeError("TG_SESSION_STRING пуст! Проверь секрет TG_SESSION в GitHub Actions.")
+if not RAW_CHANNEL:
+    raise RuntimeError("TG_CHANNEL пуст! Проверь секрет TARGET_CHANNEL_ID в GitHub Actions.")
+
+CHANNEL = int(RAW_CHANNEL) if RAW_CHANNEL.lstrip("-").isdigit() else RAW_CHANNEL
 
 # Порядок перебора моделей Gemini (от самой быстрой/дешёвой к запасным)
 GEMINI_MODELS = [
@@ -291,7 +295,7 @@ async def send_to_tg(client, file_path, caption):
 async def main():
     done = load_state()
     posts = fetch_all_posts()
-    print(f"Всего постов в ленте: {len(posts)} | Уже загружено: {len(done)}")
+    print(f"Всего постов в ленте: {len(posts)} | Уже загружено: {len(done)} | Канал: {CHANNEL}")
 
     session = StringSession(SESSION_STRING)
     processed = 0
