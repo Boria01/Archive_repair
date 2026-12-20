@@ -26,7 +26,7 @@ jobs:
           TG_API_ID: ${{ secrets.TG_API_ID }}
           TG_API_HASH: ${{ secrets.TG_API_HASH }}
           TG_SESSION_STRING: ${{ secrets.TG_SESSION }}
-          TG_CHANNEL: ${{ secrets.TARGET_CHANNEL }}
+          TG_CHANNEL: ${{ secrets.TARGET_CHANNEL_ID }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           MAX_ITEMS_PER_RUN: "40"
         run: python indiafix_to_tg.py
