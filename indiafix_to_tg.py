@@ -37,7 +37,7 @@ GEMINI_MODELS = [
 
 STATE_FILE = "indiafix_uploaded.json"
 FEED_URL = "https://www.indiafix.in/feeds/posts/default"
-MAX_ITEMS_PER_RUN = int(os.environ.get("MAX_ITEMS_PER_RUN", "50"))
+MAX_ITEMS_PER_RUN = int(os.environ.get("MAX_ITEMS_PER_RUN", "40"))
 
 GDRIVE_FILE_RE = re.compile(
     r"https?://drive\.google\.com/(?:file/d/|open\?id=|uc\?id=)([a-zA-Z0-9_-]{20,})"
@@ -234,7 +234,10 @@ def fetch_all_posts():
         }
         r = requests.get(FEED_URL, params=params, timeout=30)
         r.raise_for_status()
-        entries = r.json().get("feed", {}).get("entry", [])
+        feed = r.json().get("feed", {})
+        total = int(feed.get("openSearch$totalResults", {}).get("$t", 0))
+        entries = feed.get("entry", [])
+
         if not entries:
             break
 
@@ -244,9 +247,10 @@ def fetch_all_posts():
             labels = [cat.get("term", "") for cat in entry.get("category", [])]
             posts.append((title, html, labels))
 
-        if len(entries) < page_size:
+        print(f"Собрано постов: {len(posts)} из {total}")
+        start_index += len(entries)
+        if total and len(posts) >= total:
             break
-        start_index += page_size
 
     return posts
 
