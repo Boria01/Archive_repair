@@ -1,0 +1,42 @@
+name: IndiaFix to Telegram
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 */6 * * *" # каждые 6 часов
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run sync
+        env:
+          TG_API_ID: ${{ secrets.TG_API_ID }}
+          TG_API_HASH: ${{ secrets.TG_API_HASH }}
+          TG_SESSION_STRING: ${{ secrets.TG_SESSION_STRING }}
+          TG_CHANNEL: ${{ secrets.TG_CHANNEL }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MAX_ITEMS_PER_RUN: "40"
+        run: python indiafix_to_tg.py
+
+      - name: Save state
+        run: |
+          if [ -n "$(git status --porcelain indiafix_uploaded.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add indiafix_uploaded.json
+            git commit -m "chore: update indiafix_uploaded.json"
+            git push
+          fi
