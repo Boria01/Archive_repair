@@ -3,14 +3,19 @@ name: IndiaFix to Telegram
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 */2 * * *" # каждые 2 часа
+    - cron: "*/30 * * * *" # проверка каждые 30 минут, если прошлый запуск уже закончил
 
 permissions:
   contents: write
 
+concurrency:
+  group: indiafix-sync
+  cancel-in-progress: false # не запускать второй параллельно, пока первый работает
+
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
 
@@ -28,7 +33,8 @@ jobs:
           TG_SESSION_STRING: ${{ secrets.TG_SESSION }}
           TG_CHANNEL: ${{ secrets.TARGET_CHANNEL_ID }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          MAX_ITEMS_PER_RUN: "100"
+          MAX_ITEMS_PER_RUN: "10000"
+          MAX_RUNTIME_MINUTES: "300"
         run: python indiafix_to_tg.py
 
       - name: Save state
